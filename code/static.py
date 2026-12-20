@@ -2,6 +2,7 @@
 
 Run from anywhere:  python code/static.py
 """
+import hashlib
 import html
 import json
 import re
@@ -54,7 +55,8 @@ COMPOSER_TYPES = {
     "Bhadrachala Ramadasu": "Keerthanas", "Mira Bai": "Bhajans", "Surdas": "Bhajans",
     "Narayana Tertha": "Tarangas",
 }
-LANGUAGE_TILES = {"Kannada": "ಕನ್ನಡ", "Sanskrit": "ಸಂಸ್ಕೃತ", "Telugu": "ತೆಲುಗು", "Tamizh": "ತಮಿಳ್"}
+LANGUAGE_TILES = {"Kannada": "ಕನ್ನಡ", "Sanskrit": "ಸಂಸ್ಕೃತ", "Telugu": "ತೆಲುಗು", "Tamizh": "ತಮಿಳ್",
+                  "Hindi": "ಹಿಂದಿ"}
 RAGA_TILES = 18
 # (picture, author, licence, licence address, Commons file, change made)
 CC = "https://creativecommons.org/licenses/"
@@ -114,9 +116,10 @@ def assign_filenames(songs):
     groups = defaultdict(list)
     for song in songs:
         groups[sanitize_filename(song["Name"]).lower() or "song"].append(song)
-    if {"index", "credits"} & set(groups):
+    reserved = {"index", "credits", "composers", "compositions", "ragas", "languages"}
+    if reserved & set(groups):
         raise SystemExit("A song name clashes with a site page")
-    used = {key for key in groups} | {"index", "credits"}
+    used = set(groups) | reserved
     for key, group in groups.items():
         base = sanitize_filename(group[-1]["Name"]) or "song"
         group[-1]["file"] = base + ".html"
@@ -323,16 +326,23 @@ def recordings_block(song):
     return '<section class="recordings">\n<h2>Recordings</h2>\n<ul>' + "".join(items) + "</ul>\n</section>"
 
 
+def versioned(name):
+    """Address of a file in static/ that changes when its contents do, so that
+    browsers never run a cached old copy against a new page."""
+    text = (CODE / "site" / name).read_text(encoding="utf-8")
+    return f"static/{name}?v={hashlib.md5(text.encode('utf-8')).hexdigest()[:8]}"
+
+
 def page(title, body, scripts, body_class):
-    tags = "".join(f'<script src="static/{name}" defer></script>\n' for name in scripts)
+    tags = "".join(f'<script src="{versioned(name)}" defer></script>\n' for name in scripts)
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
-<link rel="stylesheet" href="static/style.css">
-<script src="static/prefs.js"></script>
+<link rel="stylesheet" href="{versioned("style.css")}">
+<script src="{versioned("prefs.js")}"></script>
 {tags}</head>
 <body class="{body_class}">
 {body}
@@ -408,20 +418,28 @@ def browse_sections(listed):
     ragas = Counter(s["raga"] for s in listed if s["raga"])
     languages = Counter(s["language"] for s in listed if s["language"])
 
-    tiles = "".join(
-        f'<li><a href="{browse_link("composer", name)}">'
-        f'<img src="static/img/{image}.jpg" alt="" width="300" height="360" loading="lazy">'
-        f'<span class="tile-name" lang="kn">{kannada}</span><span class="en">{name}</span>'
-        f'<span class="count">{composers[name]:,} songs</span></a></li>'
-        for name, image, kannada in FEATURED if composers[name])
-    featured = {name for name, _, _ in FEATURED}
+    about = load_composers()
+    pictures = {name: image for name, image, _ in FEATURED}
+    for name, info in about.items():
+        if "image" in info:
+            pictures.setdefault(name, info["image"]["file"])
+    # The row: the featured composers, then everyone else with a picture.
+    row = [name for name, _, _ in FEATURED if composers[name]]
+    row += sorted(set(pictures) - set(row), key=lambda name: (-composers[name], name))
     kn_composer = {s["composer"]: s["composer_kn"] for s in listed}
     kn_raga = {s["raga"]: s["raga_kn"] for s in listed}
+    tiles = "".join(
+        f'<li><a href="{browse_link("composer", name)}">'
+        f'<img src="static/img/{pictures[name]}.jpg" alt="" width="300" height="360" loading="lazy">'
+        f'<span class="tile-name" lang="kn">{html.escape(kn_composer[name] or name)}</span>'
+        f'<span class="en">{html.escape(name)}</span>'
+        f'<span class="count">{composers[name]:,} songs</span></a></li>'
+        for name in row)
     # Most songs first.
     others = "".join(
         f'<li><a href="{browse_link("composer", name)}">{both_names(kn_composer[name], name)} <small>{n}</small></a></li>'
         for name, n in sorted(composers.items(), key=lambda item: (-item[1], item[0]))
-        if name not in featured)
+        if name not in row)
     raga_chips = "".join(
         f'<li><a href="{browse_link("raga", name)}">{both_names(kn_raga[name], name)} <small>{n}</small></a></li>'
         for name, n in ragas.most_common(RAGA_TILES))
@@ -440,25 +458,100 @@ def browse_sections(listed):
         f'<span class="tile-name">{name}</span><span class="count">{types[name]:,} songs</span></a></li>'
         for name, kannada in TYPES.items() if types[name])
 
+    compositions = f"""<section><h2>Compositions</h2>
+<ul class="languages kinds">{kinds}</ul>
+</section>"""
+    tongues = f"""<section><h2>Languages</h2>
+<ul class="languages">{big}</ul>
+<ul class="chips">{small}</ul>
+</section>"""
+
     return f"""<div id="browse">
 <section><h2>Composers</h2>
-<ul class="composers">{tiles}</ul>
-<details><summary>{len(composers) - len(featured & set(composers))} more composers</summary><ul class="chips">{others}</ul></details>
+<div class="row">
+<button type="button" class="arrow prev" aria-label="Previous composers" hidden>&lsaquo;</button>
+<ul class="composers scroller">{tiles}</ul>
+<button type="button" class="arrow next" aria-label="More composers" hidden>&rsaquo;</button>
+</div>
+<details><summary>{len(composers) - len(row)} more composers</summary><ul class="chips">{others}</ul></details>
 </section>
-<section><h2>Compositions</h2>
-<ul class="languages kinds">{kinds}</ul>
-</section>
+{compositions}
 <section><h2>Ragas</h2>
 <ul class="chips">{raga_chips}</ul>
 <p class="hint">These are the most common. All {len(ragas)} are in the raga menu after you pick anything.</p>
 </section>
-<section><h2>Languages</h2>
-<ul class="languages">{big}</ul>
-<ul class="chips">{small}</ul>
-</section>
+{tongues}
 <p class="all"><a href="index.html?all=1">Browse all {len(listed):,} songs</a></p>
 <p class="hint"><a href="credits.html">Picture credits</a></p>
 </div>"""
+
+
+# (page, label) for the menu.
+MENU = [("index.html", "ಮುಖಪುಟ"), ("composers.html", "ವಾಗ್ಗೇಯಕಾರರು"), ("compositions.html", "ರಚನೆಗಳು"),
+        ("ragas.html", "ರಾಗಗಳು"), ("languages.html", "ಭಾಷೆಗಳು")]
+
+
+def site_header(current):
+    links = "".join(
+        f'<a href="{name}"' + (' aria-current="page"' if name == current else "") + f'>{label}</a>'
+        for name, label in MENU)
+    return f"""<header class="bar">
+<a class="brand" href="index.html"><span class="logo" role="img" aria-label="ರಸಾರ್ಣವ"></span><span lang="kn">{SITE_TITLE}</span></a>
+<div class="tools"><button type="button" data-theme-toggle aria-label="Light or dark">&#9680;</button></div>
+</header>
+<nav class="menu" lang="kn">{links}</nav>"""
+
+
+def menu_pages(listed):
+    """One page each for composers, compositions, ragas and languages."""
+    sections = browse_sections(listed)
+
+    def section(heading):
+        start = sections.index(f"<section><h2>{heading}</h2>")
+        return sections[start:sections.index("</section>", start) + len("</section>")]
+
+    about = load_composers()
+    pictures = {name: image for name, image, _ in FEATURED}
+    composers = Counter(s["composer"] for s in listed)
+    kannada = {s["composer"]: s["composer_kn"] for s in listed}
+    order = [name for name, _, _ in FEATURED if composers[name]]
+    order += sorted(set(composers) - set(order), key=lambda name: (-composers[name], name))
+    tiles = []
+    for name in order:
+        image = pictures.get(name) or about.get(name, {}).get("image", {}).get("file")
+        picture = (f'<img src="static/img/{image}.jpg" alt="" loading="lazy">' if image
+                   else f'<span class="no-picture" lang="kn">{html.escape((kannada[name] or name)[:1])}</span>')
+        tiles.append(
+            f'<li><a href="{browse_link("composer", name)}">{picture}'
+            f'<span class="tile-name" lang="kn">{html.escape(kannada[name] or name)}</span>'
+            f'<span class="en">{html.escape(name)}</span>'
+            f'<span class="count">{composers[name]:,} songs</span></a></li>')
+
+    ragas = Counter(s["raga"] for s in listed if s["raga"])
+    kn_raga = {s["raga"]: s["raga_kn"] for s in listed}
+    chips = "".join(
+        f'<li><a href="{browse_link("raga", name)}">{both_names(kn_raga[name], name)} <small>{n}</small></a></li>'
+        for name, n in sorted(ragas.items(), key=lambda item: (-item[1], item[0])))
+
+    bodies = {
+        "composers.html": f'<section><h2>Composers</h2><ul class="composers">{"".join(tiles)}</ul></section>',
+        "compositions.html": section("Compositions"),
+        "ragas.html": f'<section><h2>Ragas</h2><ul class="chips">{chips}</ul></section>',
+        "languages.html": section("Languages"),
+    }
+    labels = dict(MENU)
+    for name, body in bodies.items():
+        yield name, page(f"{labels[name]} – {SITE_TITLE}",
+                         f'{site_header(name)}\n<main class="home browse">\n{body}\n</main>', [], "menu-page")
+
+
+def link_headings(sections):
+    """On the home page each section heading opens that section's own page."""
+    for heading in ("Composers", "Compositions", "Ragas", "Languages"):
+        sections = sections.replace(
+            f"<h2>{heading}</h2>",
+            f'<h2><a class="heading" href="{heading.lower()}.html">{heading} <span aria-hidden="true">&rsaquo;</span></a></h2>')
+    return sections
 
 
 def load_composers():
@@ -522,10 +615,7 @@ def credits_page():
 
 def index_page(listed):
     count = len(listed)
-    body = f"""<header class="bar">
-<a class="brand" href="index.html"><span class="logo" role="img" aria-label="ರಸಾರ್ಣವ"></span><span lang="kn">{SITE_TITLE}</span></a>
-<div class="tools"><button type="button" data-theme-toggle aria-label="Light or dark">&#9680;</button></div>
-</header>
+    body = f"""{site_header("index.html")}
 <main class="home">
 <div class="search">
 <h1 lang="kn">ಕರ್ನಾಟಕ ಸಂಗೀತ ರಚನೆಗಳ ಸಾಹಿತ್ಯ</h1>
@@ -534,7 +624,7 @@ def index_page(listed):
 <a href="index.html?q=%E0%B2%B0%E0%B2%BE%E0%B2%AE">ರಾಮ</a>, <a href="index.html?q=vatapi">vatapi</a> or
 <a href="index.html?q=endaro">endaro</a>.</p>
 </div>
-{browse_sections(listed)}
+{link_headings(browse_sections(listed))}
 <div id="found" hidden>
 {composer_panels(listed)}
 <div class="listing">
@@ -594,6 +684,8 @@ def main():
         for s in ordered])
     write(DOCS / "index.html", index_page(listed))
     write(DOCS / "credits.html", credits_page())
+    for name, text in menu_pages(listed):
+        write(DOCS / name, text)
     print(f"Built {len(songs)} song pages ({len(listed)} listed) and the home page in {DOCS}")
 
 

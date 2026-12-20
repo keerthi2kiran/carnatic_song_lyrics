@@ -91,6 +91,7 @@
     var browsing = !showAll && !$("q").value.trim() && !FILTERS.some(function (f) { return f.value; });
     $("browse").hidden = !browsing;
     $("found").hidden = browsing;
+    if (browsing) row.dispatchEvent(new Event("scroll"));
     showComposer(browsing ? "" : FILTERS[0].value);
   }
 
@@ -159,8 +160,24 @@
     return response.json();
   }
 
+  // Arrows for the composer row, for those without a touch screen.
+  var row = document.querySelector(".composers.scroller");
+  var prev = document.querySelector(".arrow.prev"), next = document.querySelector(".arrow.next");
+  function arrows() {
+    prev.hidden = row.scrollLeft < 5;
+    next.hidden = row.scrollLeft + row.clientWidth > row.scrollWidth - 5;
+  }
+  [prev, next].forEach(function (button) {
+    button.addEventListener("click", function () {
+      row.scrollBy({ left: (button === next ? 0.8 : -0.8) * row.clientWidth, behavior: "smooth" });
+    });
+  });
+  row.addEventListener("scroll", arrows, { passive: true });
+  window.addEventListener("resize", arrows);
+
   readUrl();
   arrange();
+  arrows();
   $("q").addEventListener("input", function () {
     clearTimeout(timer);
     timer = setTimeout(function () { if (songs.length) changed(); }, 150);
