@@ -1,0 +1,40 @@
+{
+  "_help": [
+    "Editorial decisions applied by static.py. Songs are named by their page file.",
+    "duplicates: \"removed page\": \"page to keep\"; the removed address redirects.",
+    "titles: show a different title.",
+    "alternate: add another entry's lyrics to 'page' as alternate lyrics; 'from' then redirects there.",
+    "highlight: mark verses (counted from 1, within the Charanam) with a note."
+  ],
+  "duplicates": {
+    "vEdavEdyulu_vedikETi.html": "vEdavEdyulu_vedikETi-2.html",
+    "kAla_haraNa.html": "kAla_haraNamElarA.html",
+    "n_r_ya_a_ninna_n_mada_smara_eya.html": "n_r_ya_a_ninna_n_mada_smara_eya-2.html"
+  },
+  "titles": {
+    "vEdavEdyulu_vedikETi-2.html": "Vedavedyulu vediketi",
+    "parimaLa_raMganAthaM-2.html": "Parimala Ranganatham"
+  },
+  "alternate": [
+    {
+      "page": "ma_ga_a__jaya_ma_ga_a.html",
+      "from": "ma_ga_a__jayama_ga_a.html"
+    },
+    {
+      "page": "parimaLa_raMganAthaM-2.html",
+      "from": "parimaLa_raMganAthaM.html"
+    }
+  ],
+  "highlight": [
+    {
+      "page": "n_r_ya_a_ninna_n_mada_smara_eya-2.html",
+      "verses": [
+        4,
+        5,
+        7
+      ],
+      "note": "Highlighted verses are the ones usually sung.",
+      "note_kn": "ಗುರುತಿಸಿದ ಚರಣಗಳನ್ನು ಸಾಮಾನ್ಯವಾಗಿ ಹಾಡಲಾಗುತ್ತದೆ."
+    }
+  ]
+}
