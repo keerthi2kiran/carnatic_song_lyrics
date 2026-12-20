@@ -48,7 +48,7 @@ KANNADA_SPELLINGS = {"Gopalakrishna Bharati": "ಗೋಪಾಲಕೃಷ್ಣ �
 # Kinds of composition, in the order shown. A song is a Krithi unless its
 # composer is listed below or curation.json says otherwise.
 TYPES = {"Krithis": "ಕೃತಿಗಳು", "Keerthanas": "ಕೀರ್ತನೆಗಳು", "Varnams": "ವರ್ಣಗಳು",
-         "Nottuswaras": "ನೊಟ್ಟುಸ್ವರಗಳು", "Bhajans": "ಭಜನೆಗಳು", "Tarangas": "ತರಂಗಗಳು",
+         "Nottuswaras": "ನೋಟ್ಟುಸ್ವರಗಳು", "Bhajans": "ಭಜನೆಗಳು", "Tarangas": "ತರಂಗಗಳು",
          "Jathiswarams": "ಜತಿಸ್ವರಗಳು", "Padams": "ಪದಗಳು", "Javalis": "ಜಾವಳಿಗಳು", "Vachanas": "ವಚನಗಳು"}
 COMPOSER_TYPES = {
     "Purandara Dasa": "Keerthanas", "Kanaka Dasa": "Keerthanas", "Annamacharya": "Keerthanas",
