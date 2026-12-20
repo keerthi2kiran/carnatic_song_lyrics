@@ -13,7 +13,7 @@ from urllib.parse import quote
 
 CODE = Path(__file__).resolve().parent
 DOCS = CODE.parent / "docs"
-SITE_TITLE = "Karnataka Sangeetha Sahitya Maale"
+SITE_TITLE = "ಕರ್ನಾಟಕ ಸಂಗೀತ ಸಾಹಿತ್ಯ ಮಾಲೆ"
 
 # The stored recording links no longer reach their recordings (checked
 # December 2026). They stay in the database; set True once they are replaced.
@@ -31,6 +31,46 @@ COMPOSERS = {
     "papanasam sivan": "Papanasam Sivan",
     "mysore vasudevacarya": "Mysore Vasudevacharya",
 }
+
+
+# Home page tiles: (composer, picture, Kannada name). Pictures are in site/img.
+FEATURED = [
+    ("Tyagaraja", "tyagaraja", "ತ್ಯಾಗರಾಜ"),
+    ("Muthuswami Dikshitar", "dikshitar", "ಮುತ್ತುಸ್ವಾಮಿ ದೀಕ್ಷಿತರ್"),
+    ("Shyama Shastri", "shyama", "ಶ್ಯಾಮಾ ಶಾಸ್ತ್ರಿ"),
+    ("Purandara Dasa", "purandara", "ಪುರಂದರ ದಾಸರು"),
+    ("Kanaka Dasa", "kanaka", "ಕನಕ ದಾಸರು"),
+    ("Annamacharya", "annamacharya", "ಅನ್ನಮಾಚಾರ್ಯ"),
+]
+# Corrections to Kannada composer names as stored in the database.
+KANNADA_SPELLINGS = {"Gopalakrishna Bharati": "ಗೋಪಾಲಕೃಷ್ಣ ಭಾರತಿ"}
+# Kinds of composition, in the order shown. A song is a Krithi unless its
+# composer is listed below or curation.json says otherwise.
+TYPES = {"Krithis": "ಕೃತಿಗಳು", "Keerthanas": "ಕೀರ್ತನೆಗಳು", "Varnams": "ವರ್ಣಗಳು",
+         "Nottuswaras": "ನೊಟ್ಟುಸ್ವರಗಳು", "Bhajans": "ಭಜನೆಗಳು", "Tarangas": "ತರಂಗಗಳು",
+         "Jathiswarams": "ಜತಿಸ್ವರಗಳು", "Padams": "ಪದಗಳು", "Javalis": "ಜಾವಳಿಗಳು", "Vachanas": "ವಚನಗಳು"}
+COMPOSER_TYPES = {
+    "Purandara Dasa": "Keerthanas", "Kanaka Dasa": "Keerthanas", "Annamacharya": "Keerthanas",
+    "Bhadrachala Ramadasu": "Keerthanas", "Mira Bai": "Bhajans", "Surdas": "Bhajans",
+    "Narayana Tertha": "Tarangas",
+}
+LANGUAGE_TILES = {"Kannada": "ಕನ್ನಡ", "Sanskrit": "ಸಂಸ್ಕೃತ", "Telugu": "ತೆಲುಗು", "Tamizh": "ತಮಿಳ್"}
+RAGA_TILES = 18
+# (picture, author, licence, licence address, Commons file, change made)
+CC = "https://creativecommons.org/licenses/"
+GODL = "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+CREDITS = [
+    ("tyagaraja", "Unknown author", "Public domain", "", "Tyagaraja_(cropped).png", "cropped"),
+    ("dikshitar", "India Post, Government of India", "GODL-India", GODL,
+     "Muthuswami_Dikshitar_1976_stamp_of_India.jpg", "resized"),
+    ("shyama", "India Post, Government of India", "GODL-India", GODL,
+     "Shyama_Shastri_1985_stamp_of_India.jpg", "resized"),
+    ("purandara", "Vijayanrajapuram", "CC BY-SA 4.0", CC + "by-sa/4.0/", "Purandara_Dasa.png", "cropped"),
+    ("kanaka", "Creator unknown", "Free Art License", "https://artlibre.org/licence/lal/en/",
+     "Kanakadasa_art.jpg", "cropped"),
+    ("annamacharya", "Gautam Sanka", "CC BY-SA 3.0", CC + "by-sa/3.0/",
+     "Tallapaka_Annamacharya_Anakapalle.jpg", "cropped"),
+]
 
 
 def clean(value):
@@ -74,7 +114,9 @@ def assign_filenames(songs):
     groups = defaultdict(list)
     for song in songs:
         groups[sanitize_filename(song["Name"]).lower() or "song"].append(song)
-    used = {key for key in groups} | {"index"}
+    if {"index", "credits"} & set(groups):
+        raise SystemExit("A song name clashes with a site page")
+    used = {key for key in groups} | {"index", "credits"}
     for key, group in groups.items():
         base = sanitize_filename(group[-1]["Name"]) or "song"
         group[-1]["file"] = base + ".html"
@@ -130,6 +172,27 @@ def without_exact_duplicates(songs):
     return [song for song in songs if id(song) in kept]
 
 
+def add_kannada_names(songs, field, column):
+    """Give each composer or raga its most often used Kannada spelling."""
+    seen = defaultdict(Counter)
+    for song in songs:
+        name = clean(song[column])
+        if song[field] and name:
+            seen[song[field]][name] += 1
+    fixed = {name: kannada for name, _, kannada in FEATURED} if field == "composer" else {}
+    if field == "composer":
+        fixed.update(KANNADA_SPELLINGS)
+    for song in songs:
+        common = seen[song[field]].most_common(1)
+        song[field + "_kn"] = fixed.get(song[field]) or (common[0][0] if common else "")
+
+
+def both_names(kannada, english):
+    """Kannada first, then English, as escaped HTML."""
+    first = f'<span lang="kn">{html.escape(kannada)}</span> ' if kannada else ""
+    return f'{first}<span class="en">{html.escape(english)}</span>'
+
+
 def load_songs():
     con = sqlite3.connect(CODE / "songlyrics.db")
     con.row_factory = sqlite3.Row
@@ -142,8 +205,11 @@ def load_songs():
         plain = composer.lower()
         song["composer"] = COMPOSERS.get(plain) or tidy_label(composer)
         song["language"] = tidy_label(song["Lang"])
+        song["type"] = COMPOSER_TYPES.get(song["composer"], "Krithis")
         song["title"] = clean(song["Namekey"]) or clean(song["Name"])
         song["title_kn"] = clean(song["Name_kannada"])
+    add_kannada_names(songs, "composer", "Composer_kannada")
+    add_kannada_names(songs, "raga", "Raga_kannada")
     assign_filenames(songs)
     return songs
 
@@ -183,6 +249,14 @@ def load_curation(songs):
         page_song.setdefault("alternates", []).append(other)
         other["listed"] = False
         other["redirect"] = page_song["file"]
+    for entry in data.get("raga", []):
+        for name in entry["pages"]:
+            find(name).update(raga=entry["name"], raga_kn=entry["name_kn"])
+    for kind, names in data.get("type", {}).items():
+        if kind not in TYPES:
+            raise SystemExit(f"curation.json: unknown type {kind}")
+        for name in names:
+            find(name)["type"] = kind
     for entry in data.get("highlight", []):
         song = find(entry["page"])
         for column in ("Charanam", "Charanam_kannada"):
@@ -269,11 +343,11 @@ def page(title, body, scripts, body_class):
 
 def song_page(song):
     facts = []
-    for label, key, filter_name in [("Composer", "composer", "composer"), ("Raga", "raga", "raga"),
+    for label, key, filter_name in [("Composer", "composer", "composer"), ("Type", "type", "type"), ("Raga", "raga", "raga"),
                                     ("Tala", "tala", "tala"), ("Language", "language", "lang")]:
         if song[key]:
             facts.append(f'<div><dt>{label}</dt><dd><a href="index.html?{filter_name}='
-                         f'{html.escape(quote(song[key], safe=""))}">{html.escape(song[key])}</a></dd></div>')
+                         f'{html.escape(quote(song[key], safe=""))}">{both_names(song.get(key + "_kn", ""), song[key])}</a></dd></div>')
     kannada = lyrics_block(song, "kn")
     english = lyrics_block(song, "en")
     title_kn = f'<p class="title-kn" lang="kn">{html.escape(song["title_kn"])}</p>' if song["title_kn"] else ""
@@ -325,18 +399,148 @@ def redirect_page(song):
 """
 
 
-def index_page(count):
+def browse_link(name, value):
+    return f"index.html?{name}={quote(value, safe='')}"
+
+
+def browse_sections(listed):
+    composers = Counter(s["composer"] for s in listed)
+    ragas = Counter(s["raga"] for s in listed if s["raga"])
+    languages = Counter(s["language"] for s in listed if s["language"])
+
+    tiles = "".join(
+        f'<li><a href="{browse_link("composer", name)}">'
+        f'<img src="static/img/{image}.jpg" alt="" width="300" height="360" loading="lazy">'
+        f'<span class="tile-name" lang="kn">{kannada}</span><span class="en">{name}</span>'
+        f'<span class="count">{composers[name]:,} songs</span></a></li>'
+        for name, image, kannada in FEATURED if composers[name])
+    featured = {name for name, _, _ in FEATURED}
+    kn_composer = {s["composer"]: s["composer_kn"] for s in listed}
+    kn_raga = {s["raga"]: s["raga_kn"] for s in listed}
+    # Most songs first.
+    others = "".join(
+        f'<li><a href="{browse_link("composer", name)}">{both_names(kn_composer[name], name)} <small>{n}</small></a></li>'
+        for name, n in sorted(composers.items(), key=lambda item: (-item[1], item[0]))
+        if name not in featured)
+    raga_chips = "".join(
+        f'<li><a href="{browse_link("raga", name)}">{both_names(kn_raga[name], name)} <small>{n}</small></a></li>'
+        for name, n in ragas.most_common(RAGA_TILES))
+    kn_language = {s["language"]: clean(s["Lang_kannada"]) for s in listed}
+    big = "".join(
+        f'<li><a href="{browse_link("lang", name)}"><span class="script" lang="kn">{kannada}</span>'
+        f'<span class="tile-name">{name}</span><span class="count">{languages[name]:,} songs</span></a></li>'
+        for name, kannada in LANGUAGE_TILES.items() if languages[name])
+    small = "".join(
+        f'<li><a href="{browse_link("lang", name)}">{both_names(kn_language.get(name, ""), name)} <small>{n}</small></a></li>'
+        for name, n in languages.most_common() if name not in LANGUAGE_TILES)
+
+    types = Counter(s["type"] for s in listed)
+    kinds = "".join(
+        f'<li><a href="{browse_link("type", name)}"><span class="script" lang="kn">{kannada}</span>'
+        f'<span class="tile-name">{name}</span><span class="count">{types[name]:,} songs</span></a></li>'
+        for name, kannada in TYPES.items() if types[name])
+
+    return f"""<div id="browse">
+<section><h2>Composers</h2>
+<ul class="composers">{tiles}</ul>
+<details><summary>{len(composers) - len(featured & set(composers))} more composers</summary><ul class="chips">{others}</ul></details>
+</section>
+<section><h2>Compositions</h2>
+<ul class="languages kinds">{kinds}</ul>
+</section>
+<section><h2>Ragas</h2>
+<ul class="chips">{raga_chips}</ul>
+<p class="hint">These are the most common. All {len(ragas)} are in the raga menu after you pick anything.</p>
+</section>
+<section><h2>Languages</h2>
+<ul class="languages">{big}</ul>
+<ul class="chips">{small}</ul>
+</section>
+<p class="all"><a href="index.html?all=1">Browse all {len(listed):,} songs</a></p>
+<p class="hint"><a href="credits.html">Picture credits</a></p>
+</div>"""
+
+
+def load_composers():
+    return json.loads((CODE / "composers.json").read_text(encoding="utf-8"))
+
+
+def composer_panels(listed):
+    """One hidden panel per composer; app.js shows the one being filtered on."""
+    about = load_composers()
+    pictures = {name: image for name, image, _ in FEATURED}
+    songs = defaultdict(list)
+    for song in listed:
+        songs[song["composer"]].append(song)
+    unknown = set(about) - set(songs)
+    if unknown:
+        raise SystemExit(f"composers.json: no songs by {', '.join(sorted(unknown))}")
+
+    panels = []
+    for name, group in sorted(songs.items()):
+        info = about.get(name, {})
+        picture = pictures.get(name) or info.get("image", {}).get("file")
+        image = f'<img src="static/img/{picture}.jpg" alt="" loading="lazy">' if picture else ""
+        languages = Counter(s["language"] for s in group if s["language"])
+        kannada = {s["language"]: clean(s["Lang_kannada"]) for s in group}
+        facts = [("ಕಾಲ", info.get("years")), ("ಸ್ಥಳ", info.get("place")), ("ಅಂಕಿತ", info.get("signature")),
+                 ("ಭಾಷೆ", ", ".join(kannada[l] or l for l, _ in languages.most_common()))]
+        rows = "".join(f"<div><dt>{label}</dt><dd>{html.escape(value)}</dd></div>" for label, value in facts if value)
+        more = ""
+        if info.get("about"):
+            more = (f'<details><summary>ಪರಿಚಯ</summary><p>{html.escape(info["about"])}</p>'
+                    f'<p class="source"><a href="{html.escape(info["source"], quote=True)}" target="_blank" '
+                    f'rel="noopener">ಆಧಾರ</a></p></details>')
+        panels.append(
+            f'<section class="composer-panel" data-composer="{html.escape(name, quote=True)}" lang="kn" hidden>'
+            f'{image}<div class="who"><h2>{html.escape(group[0]["composer_kn"] or name)}</h2>'
+            f'<p class="en" lang="en">{html.escape(name)}</p><dl>{rows}</dl></div>{more}</section>')
+    return '<aside id="composer-panels">' + "".join(panels) + "</aside>"
+
+
+def credits_page():
+    names = {image: name for name, image, _ in FEATURED}
+    rows = []
+    for image, author, licence, address, filename, change in CREDITS:
+        licence_html = f'<a href="{address}">{licence}</a>' if address else licence
+        source = "https://commons.wikimedia.org/wiki/File:" + quote(filename, safe="_()")
+        rows.append(f'<li><b>{names[image]}</b>: {html.escape(author)}, {licence_html}, {change}. '
+                    f'<a href="{source}">Original on Wikimedia Commons</a>.</li>')
+    for name, info in load_composers().items():
+        image = info.get("image")
+        if image:
+            licence = html.escape(image["licence"])
+            if image["address"]:
+                licence = f'<a href="{html.escape(image["address"], quote=True)}">{licence}</a>'
+            rows.append(f'<li><b>{html.escape(name)}</b>: {html.escape(image["author"])}, {licence}, '
+                        f'{image["change"]}. <a href="{html.escape(image["source"], quote=True)}">'
+                        'Source</a>.</li>')
+    body = f"""<header class="bar"><a class="back" href="index.html">&larr; Home</a></header>
+<main><h1>Picture credits</h1><ul>{"".join(rows)}</ul></main>"""
+    return page("Picture credits", body, [], "credits-page")
+
+
+def index_page(listed):
+    count = len(listed)
     body = f"""<header class="bar">
-<a class="brand" href="index.html">{SITE_TITLE}</a>
+<a class="brand" href="index.html"><span class="logo" role="img" aria-label="ರಸಾರ್ಣವ"></span><span lang="kn">{SITE_TITLE}</span></a>
 <div class="tools"><button type="button" data-theme-toggle aria-label="Light or dark">&#9680;</button></div>
 </header>
 <main class="home">
 <div class="search">
-<input id="q" type="search" placeholder="Search by title or a line of the song" aria-label="Search songs" autocomplete="off" enterkeyhint="search">
-<p class="hint">Type in English (any spelling) or in ಕನ್ನಡ. {count:,} songs.</p>
+<h1 lang="kn">ಕರ್ನಾಟಕ ಸಂಗೀತ ರಚನೆಗಳ ಸಾಹಿತ್ಯ</h1>
+<input id="q" type="search" placeholder="Search title or lyrics" aria-label="Search songs" autocomplete="off" enterkeyhint="search">
+<p class="hint">{count:,} songs. Type in English or ಕನ್ನಡ. Try
+<a href="index.html?q=%E0%B2%B0%E0%B2%BE%E0%B2%AE">ರಾಮ</a>, <a href="index.html?q=vatapi">vatapi</a> or
+<a href="index.html?q=endaro">endaro</a>.</p>
 </div>
+{browse_sections(listed)}
+<div id="found" hidden>
+{composer_panels(listed)}
+<div class="listing">
 <div class="filters">
 <select id="composer" aria-label="Composer"></select>
+<select id="type" aria-label="Composition type"></select>
 <select id="raga" aria-label="Raga"></select>
 <select id="tala" aria-label="Tala"></select>
 <select id="lang" aria-label="Language"></select>
@@ -344,6 +548,8 @@ def index_page(count):
 <div class="status"><span id="status" aria-live="polite">Loading songs…</span><button type="button" id="clear" hidden>Clear all</button></div>
 <ul id="results"></ul>
 <button type="button" id="more" hidden>Show more</button>
+</div>
+</div>
 <noscript><p>Search needs JavaScript.</p></noscript>
 </main>"""
     return page(SITE_TITLE, body, ["search.js", "app.js"], "home-page")
@@ -366,6 +572,8 @@ def main():
     load_curation(songs)
     listed = without_exact_duplicates([s for s in songs if s.get("listed", True)])
     for song in songs:
+        song["type_kn"] = TYPES[song["type"]]
+    for song in songs:
         make = redirect_page if "redirect" in song else song_page
         write(DOCS / song["file"], make(song))
         # Older English-only pages of a removed duplicate must not linger.
@@ -376,7 +584,7 @@ def main():
     # Short keys keep the download small on phones.
     write_json(DOCS / "static" / "songs.json", [
         {"f": s["file"], "t": s["title"], "k": s["title_kn"], "a": clean(s["Name"]),
-         "c": s["composer"], "r": s["raga"], "tl": s["tala"], "l": s["language"]}
+         "c": s["composer"], "ck": s["composer_kn"], "ty": s["type"], "tk": s["type_kn"], "r": s["raga"], "rk": s["raga_kn"], "tl": s["tala"], "l": s["language"]}
         for s in ordered])
     # Lyrics are a separate, larger file, fetched after the list is usable.
     write_json(DOCS / "static" / "lyrics.json", [
@@ -384,7 +592,8 @@ def main():
                   for c in ("Pallavi", "Anupallavi", "Charanam") for l in lines(v[c + suffix]))
          for suffix in ("", "_kannada")]
         for s in ordered])
-    write(DOCS / "index.html", index_page(len(listed)))
+    write(DOCS / "index.html", index_page(listed))
+    write(DOCS / "credits.html", credits_page())
     print(f"Built {len(songs)} song pages ({len(listed)} listed) and the home page in {DOCS}")
 
 

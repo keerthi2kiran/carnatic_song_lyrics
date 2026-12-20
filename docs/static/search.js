@@ -69,13 +69,18 @@
       return query.words.every(function (w) { return hay.indexOf(w) !== -1; });
     };
     if (all(titles.join(" "))) return 3;
-    if (query.key.length >= 4 && lyrics && lyrics.indexOf(query.key) !== -1) return 4;
+    // Kannada packs more sound into each character, so shorter words count.
+    if (!lyrics || query.typed < (query.kannada ? 2 : 3)) return -1;
+    if (lyrics.indexOf(query.key) !== -1) return 4;
+    // Otherwise every word must appear somewhere in the title or lyrics.
+    if (query.words.length > 1 && all(titles.join(" ") + " " + lyrics)) return 5;
     return -1;
   }
 
   function parse(text) {
     var folded = fold(text);
-    return { kannada: KANNADA.test(text), key: folded.replace(/ /g, ""), words: folded.split(" ") };
+    return { kannada: KANNADA.test(text), key: folded.replace(/ /g, ""), words: folded.split(" "),
+             typed: text.replace(/\s/g, "").length };
   }
 
   // Returns { items: [{song, inLyrics}], fuzzy: bool }.
@@ -85,7 +90,7 @@
     var hits = [];
     songs.forEach(function (song, order) {
       var s = score(query, song);
-      if (s >= 0) hits.push({ song: song, score: s, order: order, inLyrics: s === 4 });
+      if (s >= 0) hits.push({ song: song, score: s, order: order, inLyrics: s >= 4 });
     });
     var fuzzy = false;
     if (!hits.length && query.key.length >= 4) {

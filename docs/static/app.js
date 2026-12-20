@@ -3,18 +3,21 @@
   "use strict";
 
   var PAGE = 50;
+  var wide = matchMedia("(min-width: 900px)");
   var FILTERS = [
-    { id: "composer", field: "c", all: "All composers" },
-    { id: "raga", field: "r", all: "All ragas" },
+    { id: "composer", field: "c", kn: "ck", all: "All composers" },
+    { id: "type", field: "ty", kn: "tk", all: "All types" },
+    { id: "raga", field: "r", kn: "rk", all: "All ragas" },
     { id: "tala", field: "tl", all: "All talas" },
     { id: "lang", field: "l", all: "All languages" }
   ];
   var $ = function (id) { return document.getElementById(id); };
-  var songs = [], results = [], shown = 0, timer;
+  var songs = [], results = [], shown = 0, timer, showAll = false;
 
   function readUrl() {
     var params = new URLSearchParams(location.search);
     $("q").value = params.get("q") || "";
+    showAll = params.has("all");
     FILTERS.forEach(function (f) { f.value = params.get(f.id) || ""; });
   }
 
@@ -23,6 +26,7 @@
     var params = new URLSearchParams();
     if ($("q").value.trim()) params.set("q", $("q").value.trim());
     FILTERS.forEach(function (f) { if (f.value) params.set(f.id, f.value); });
+    if (showAll && !params.toString()) params.set("all", "1");
     var text = params.toString();
     history.replaceState(history.state, "", text ? "?" + text : location.pathname);
   }
@@ -36,17 +40,20 @@
   // Each menu counts what would match given the search and the other menus.
   function fillMenus(matched) {
     FILTERS.forEach(function (f) {
-      var counts = new Map();
+      var counts = new Map(), kannada = new Map();
       matched.forEach(function (hit) {
         var v = hit.song[f.field];
+        if (v && f.kn && hit.song[f.kn]) kannada.set(v, hit.song[f.kn]);
         if (v && passes(hit.song, f)) counts.set(v, (counts.get(v) || 0) + 1);
       });
       if (f.value && !counts.has(f.value)) counts.set(f.value, 0);
       var select = $(f.id);
       select.textContent = "";
       select.add(new Option(f.all, ""));
-      Array.from(counts.keys()).sort(function (a, b) { return a.localeCompare(b); }).forEach(function (v) {
-        select.add(new Option(v + " (" + counts.get(v) + ")", v));
+      // Kannada first, and listed in Kannada order.
+      var label = function (v) { return kannada.has(v) ? kannada.get(v) + " · " + v : v; };
+      Array.from(counts.keys()).sort(function (a, b) { return label(a).localeCompare(label(b), "kn"); }).forEach(function (v) {
+        select.add(new Option(label(v) + " (" + counts.get(v) + ")", v));
       });
       select.value = f.value;
       select.classList.toggle("active", !!f.value);
@@ -68,7 +75,7 @@
       link.href = s.f;
       link.appendChild(element("span", "name", s.t));
       if (s.k) link.appendChild(element("span", "name-kn", s.k));
-      var meta = [s.c, s.r, s.tl].filter(Boolean).join(" · ");
+      var meta = [s.ck || s.c, s.rk || s.r, s.tl].filter(Boolean).join(" · ");
       link.appendChild(element("span", "meta", meta));
       if (hit.inLyrics) link.appendChild(element("span", "tag", "found in lyrics"));
       var item = element("li");
@@ -79,14 +86,35 @@
     $("more").hidden = shown >= results.length;
   }
 
+  // With nothing asked for, show the browse sections; otherwise the results.
+  function arrange() {
+    var browsing = !showAll && !$("q").value.trim() && !FILTERS.some(function (f) { return f.value; });
+    $("browse").hidden = !browsing;
+    $("found").hidden = browsing;
+    showComposer(browsing ? "" : FILTERS[0].value);
+  }
+
+  function showComposer(name) {
+    var any = false;
+    document.querySelectorAll(".composer-panel").forEach(function (panel) {
+      panel.hidden = panel.dataset.composer !== name;
+      any = any || !panel.hidden;
+      // Room for the text on a wide screen; folded away on a phone.
+      var more = panel.querySelector("details");
+      if (more && !panel.hidden) more.open = wide.matches;
+    });
+    document.body.classList.toggle("with-panel", any);
+  }
+
   function update(keep) {
+    arrange();
     var found = SongSearch.search(songs, $("q").value);
     results = found.items.filter(function (hit) { return passes(hit.song); });
     fillMenus(found.items);
     var count = results.length.toLocaleString() + (results.length === 1 ? " song" : " songs");
     $("status").textContent = !results.length ? "No songs match. Try fewer words or clear the filters."
       : found.fuzzy ? "No exact match. Closest: " + count : count;
-    $("clear").hidden = !($("q").value || FILTERS.some(function (f) { return f.value; }));
+    $("clear").hidden = false;
     $("results").textContent = "";
     shown = 0;
     showMore();
@@ -107,6 +135,7 @@
       s.enLyrics = s.knLyrics = "";
     });
     var saved = history.state || {};
+    writeUrl();
     update(saved.shown);
     if (saved.scroll) window.scrollTo(0, saved.scroll);
     loadLyrics();
@@ -131,15 +160,17 @@
   }
 
   readUrl();
+  arrange();
   $("q").addEventListener("input", function () {
     clearTimeout(timer);
-    timer = setTimeout(changed, 150);
+    timer = setTimeout(function () { if (songs.length) changed(); }, 150);
   });
   FILTERS.forEach(function (f) {
     $(f.id).addEventListener("change", function () { f.value = this.value; changed(); });
   });
   $("clear").addEventListener("click", function () {
     $("q").value = "";
+    showAll = false;
     FILTERS.forEach(function (f) { f.value = ""; });
     changed();
   });

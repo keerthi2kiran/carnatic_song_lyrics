@@ -4,7 +4,9 @@
     "duplicates: \"removed page\": \"page to keep\"; the removed address redirects.",
     "titles: show a different title.",
     "alternate: add another entry's lyrics to 'page' as alternate lyrics; 'from' then redirects there.",
-    "highlight: mark verses (counted from 1, within the Charanam) with a note."
+    "highlight: mark verses (counted from 1, within the Charanam) with a note.",
+    "raga: put the listed pages under this raga name.",
+    "type: kind of composition for songs that differ from their composer's usual kind."
   ],
   "duplicates": {
     "vEdavEdyulu_vedikETi.html": "vEdavEdyulu_vedikETi-2.html",
@@ -36,5 +38,96 @@
       "note": "Highlighted verses are the ones usually sung.",
       "note_kn": "ಗುರುತಿಸಿದ ಚರಣಗಳನ್ನು ಸಾಮಾನ್ಯವಾಗಿ ಹಾಡಲಾಗುತ್ತದೆ."
     }
-  ]
+  ],
+  "raga": [
+    {
+      "name": "Nottuswara (Shankarabharana)",
+      "name_kn": "ನೊಟ್ಟುಸ್ವರ (ಶಂಕರಾಭರಣ)",
+      "pages": [
+        "AnjanEyaM_sadA.html",
+        "cintayE_a_haM_sadA.html",
+        "dAsharathE_dIna_dayA.html",
+        "dIna_bandhO_dayA.html",
+        "guru_guha-3.html",
+        "guru_guha-4.html",
+        "hE_mAyE.html",
+        "jagadIsha_guru.html",
+        "kAncIsha_mEkAmra.html",
+        "kamalAsana_vandita.html",
+        "mAyE_citkalE.html",
+        "mucukunda_varada.html",
+        "pAhi_durgE.html",
+        "pAhi_mAM_jAnakI.html",
+        "pArvatI_patE.html",
+        "pIta_varNaM.html",
+        "paMkaja_mukha_shaMkara.html",
+        "para_dEvatE_bhava.html",
+        "rAma_candraM.html",
+        "rAma_janArdana.html",
+        "sAma_gAna_priyE.html",
+        "sOmAskandaM.html",
+        "sadA-shiva_jAyE.html",
+        "sakala_sura_vinuta.html",
+        "santAna_saubhAgya.html",
+        "santataM_pAhi.html",
+        "shaMkara_vara_paMkaja.html",
+        "shakti_sahita.html",
+        "shyAmaLE_mInAkShi.html",
+        "vAgdEvi_mAmava.html",
+        "vandE_mInAkShi.html",
+        "vara_shiva_bAlaM.html",
+        "varada_rAja-3.html"
+      ]
+    }
+  ],
+  "type": {
+    "Nottuswaras": [
+      "AnjanEyaM_sadA.html",
+      "cintayE_a_haM_sadA.html",
+      "dAsharathE_dIna_dayA.html",
+      "dIna_bandhO_dayA.html",
+      "guru_guha-3.html",
+      "guru_guha-4.html",
+      "hE_mAyE.html",
+      "jagadIsha_guru.html",
+      "kAncIsha_mEkAmra.html",
+      "kamalAsana_vandita.html",
+      "mAyE_citkalE.html",
+      "mucukunda_varada.html",
+      "pAhi_durgE.html",
+      "pAhi_mAM_jAnakI.html",
+      "pArvatI_patE.html",
+      "pIta_varNaM.html",
+      "paMkaja_mukha_shaMkara.html",
+      "para_dEvatE_bhava.html",
+      "rAma_candraM.html",
+      "rAma_janArdana.html",
+      "sAma_gAna_priyE.html",
+      "sOmAskandaM.html",
+      "sadA-shiva_jAyE.html",
+      "sakala_sura_vinuta.html",
+      "santAna_saubhAgya.html",
+      "santataM_pAhi.html",
+      "shaMkara_vara_paMkaja.html",
+      "shakti_sahita.html",
+      "shyAmaLE_mInAkShi.html",
+      "vAgdEvi_mAmava.html",
+      "vandE_mInAkShi.html",
+      "vara_shiva_bAlaM.html",
+      "varada_rAja-3.html"
+    ],
+    "Varnams": [
+      "viribONi.html",
+      "calamEla_jEsEvayya.html",
+      "calamEla_jEsEvurA_sarasagu.html",
+      "calamEla_jEsEvurA_cAla.html",
+      "sAmi_ninne.html",
+      "inta_calamu.html",
+      "ErA__nApai.html",
+      "valaci_vacciyunna.html",
+      "sarasuDA.html",
+      "ninnu_kOri.html",
+      "vanajAkShirO.html"
+    ]
+  }
 }
