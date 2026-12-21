@@ -54,10 +54,19 @@
     return best;
   }
 
+  // The raga, as typed or close to it: "valachi" finds Valaji.
+  function isRaga(query, raga) {
+    if (!raga || query.typed < 3) return false;
+    if (raga.indexOf(query.key) === 0) return true;
+    if (query.key.length < 5 || Math.abs(raga.length - query.key.length) > 1) return false;
+    return distance(query.key, raga) <= (query.key.length >= 8 ? 2 : 1);
+  }
+
   // Lower score is a better match; -1 means no match.
   function score(query, song) {
     var titles = query.kannada ? [song.knTitle] : [song.enTitle, song.altTitle];
     var lyrics = query.kannada ? song.knLyrics : song.enLyrics;
+    var raga = query.kannada ? song.knRaga : song.enRaga;
     var i, at, best = -1;
     for (i = 0; i < titles.length; i++) {
       at = titles[i].indexOf(query.key);
@@ -68,7 +77,9 @@
     var all = function (hay) {
       return query.words.every(function (w) { return hay.indexOf(w) !== -1; });
     };
-    if (all(titles.join(" "))) return 3;
+    // A title with its raga: "jalandhara valaji".
+    if (all(titles.join(" ") + " " + raga)) return 3;
+    if (isRaga(query, raga)) return 3.5;
     // Kannada packs more sound into each character, so shorter words count.
     if (!lyrics || query.typed < (query.kannada ? 2 : 3)) return -1;
     if (lyrics.indexOf(query.key) !== -1) return 4;

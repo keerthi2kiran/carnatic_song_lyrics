@@ -9,6 +9,7 @@ import re
 import shutil
 import sqlite3
 from collections import Counter, defaultdict
+from fractions import Fraction
 from pathlib import Path
 from urllib.parse import quote
 
@@ -48,7 +49,8 @@ KANNADA_SPELLINGS = {"Gopalakrishna Bharati": "ಗೋಪಾಲಕೃಷ್ಣ �
 # Kinds of composition, in the order shown. A song is a Krithi unless its
 # composer is listed below or curation.json says otherwise.
 TYPES = {"Krithis": "ಕೃತಿಗಳು", "Keerthanas": "ಕೀರ್ತನೆಗಳು", "Varnams": "ವರ್ಣಗಳು",
-         "Nottuswaras": "ನೋಟ್ಟುಸ್ವರಗಳು", "Bhajans": "ಭಜನೆಗಳು", "Tarangas": "ತರಂಗಗಳು",
+         "Nottuswaras": "ನೋಟ್ಟುಸ್ವರಗಳು", "Swarajathis": "ಸ್ವರಜತಿಗಳು", "Geethams": "ಗೀತೆಗಳು",
+         "Pasurams": "ಪಾಶುರಗಳು", "Thillanas": "ತಿಲ್ಲಾನಗಳು", "Bhajans": "ಭಜನೆಗಳು", "Tarangas": "ತರಂಗಗಳು",
          "Jathiswarams": "ಜತಿಸ್ವರಗಳು", "Padams": "ಪದಗಳು", "Javalis": "ಜಾವಳಿಗಳು", "Vachanas": "ವಚನಗಳು"}
 COMPOSER_TYPES = {
     "Purandara Dasa": "Keerthanas", "Kanaka Dasa": "Keerthanas", "Annamacharya": "Keerthanas",
@@ -116,7 +118,7 @@ def assign_filenames(songs):
     groups = defaultdict(list)
     for song in songs:
         groups[sanitize_filename(song["Name"]).lower() or "song"].append(song)
-    reserved = {"index", "credits", "composers", "compositions", "ragas", "languages"}
+    reserved = {"index", "credits", "composers", "compositions", "ragas", "languages", "notation"}
     if reserved & set(groups):
         raise SystemExit("A song name clashes with a site page")
     used = set(groups) | reserved
@@ -164,14 +166,14 @@ def without_exact_duplicates(songs):
 
     best = {}
     for song in songs:
-        key = (song["composer"], text(song))
+        key = (song["composer"], text(song), song["file"] if "added" in song else "")
         # Prefer the fuller record; on a tie, the later one (plain filename).
         if key not in best or filled(song) >= filled(best[key]):
             best[key] = song
     kept = {id(song) for song in best.values()}
     for song in songs:
         if id(song) not in kept:
-            song["redirect"] = best[(song["composer"], text(song))]["file"]
+            song["redirect"] = best[(song["composer"], text(song), "")]["file"]
     return [song for song in songs if id(song) in kept]
 
 
@@ -190,6 +192,10 @@ def add_kannada_names(songs, field, column):
         song[field + "_kn"] = fixed.get(song[field]) or (common[0][0] if common else "")
 
 
+def count_songs(n):
+    return f"{n:,} song" + ("" if n == 1 else "s")
+
+
 def both_names(kannada, english):
     """Kannada first, then English, as escaped HTML."""
     first = f'<span lang="kn">{html.escape(kannada)}</span> ' if kannada else ""
@@ -201,6 +207,15 @@ def load_songs():
     con.row_factory = sqlite3.Row
     songs = [dict(row) for row in con.execute("SELECT * FROM songs ORDER BY rowid")]
     con.close()
+    # Songs that came with a notation but are not in the database.
+    extra = load_notations()["songs"]
+    for entry in extra:
+        song = dict.fromkeys(songs[0])
+        song.update(Name=entry["title"], Namekey=entry["title"], Name_kannada=entry["title_kn"],
+                    Composer=entry["composer"], Composer_kannada=entry["composer_kn"],
+                    Raga=entry["raga"], Raga_kannada=entry["raga_kn"], Tala=entry["tala"],
+                    Lang=entry["language"], Lang_kannada=entry["language_kn"], added=entry, **entry.get("lyrics", {}))
+        songs.append(song)
     merge_spellings(songs, "Raga")
     merge_spellings(songs, "Tala")
     for song in songs:
@@ -213,7 +228,24 @@ def load_songs():
         song["title_kn"] = clean(song["Name_kannada"])
     add_kannada_names(songs, "composer", "Composer_kannada")
     add_kannada_names(songs, "raga", "Raga_kannada")
-    assign_filenames(songs)
+    assign_filenames([s for s in songs if "added" not in s])
+    used = {s["file"].lower() for s in songs if "file" in s}
+    by_file = {}
+    for song in songs:
+        if "added" in song:
+            song.update(file=song["added"]["file"], type=song["added"]["type"])
+            if song["file"].lower() in used:
+                raise SystemExit(f"notations.json: {song['file']} is already another song's page")
+            used.add(song["file"].lower())
+        by_file[song["file"]] = song
+    for name in MEANINGS:
+        if name not in by_file and name != "_help":
+            raise SystemExit(f"meanings_kn.json: there is no page called {name}")
+    for notation in load_notations()["notations"]:
+        if notation["song"]:
+            if notation["song"] not in by_file:
+                raise SystemExit(f"notations.json: there is no page called {notation['song']}")
+            by_file[notation["song"]].setdefault("notations", []).append(notation)
     return songs
 
 
@@ -269,6 +301,207 @@ def load_curation(songs):
         song["highlight"] = entry
 
 
+MEANINGS = json.loads((CODE / "meanings_kn.json").read_text(encoding="utf-8"))
+
+
+def load_notations():
+    return json.loads((CODE / "notations.json").read_text(encoding="utf-8"))
+
+
+SHORT_SWARA = {"ಸಾ": "ಸ", "ರೀ": "ರಿ", "ಗಾ": "ಗ", "ಮಾ": "ಮ", "ಪಾ": "ಪ", "ದಾ": "ದ", "ನೀ": "ನಿ"}
+LONG_SWARA = {short: long for long, short in SHORT_SWARA.items()}
+
+
+def is_syllable(note):
+    return note.get("w", "-") != "-"
+
+
+def even_speed(notes, by_syllable):
+    """The Kannada notation at one speed for each syllable of the sahitya, or from
+    bar to bar in a line without one: every swara and dot of that part takes the
+    same time, the fastest in it, so the beats can be counted. A swara
+    held for two of those is written long (ಸಾ), and each one more is a dot. His "-"
+    takes no time and only spaces the swaras, so it goes. The fastest speed so made
+    is one underline: swaras under two lines are a quick phrase sung inside the beat,
+    and stay as they are."""
+    out, part = [], []
+
+    def flush():
+        lengths = [Fraction(0) if n["s"] == "-" else
+                   Fraction(2 if n["s"] in SHORT_SWARA else 1, 2 ** n.get("u", 0)) for n in part]
+        timed, phrase = [], Fraction(0)     # a quick phrase counts as one length
+        for note, length in zip(part, lengths):
+            if note.get("u", 0) >= 2:
+                phrase += length
+            elif length:
+                timed += [phrase, length]
+                phrase = Fraction(0)
+        timed.append(phrase)
+        speed = 0
+        while speed < 1 and any((length * 2 ** speed).denominator > 1 for length in timed):
+            speed += 1
+        spaced = False
+        for note, length in zip(part, lengths):
+            if note.get("u", 0) >= 2:
+                out.append({**note, "g": note.get("g") or spaced})
+                spaced = False
+                continue
+            slots = int(length * 2 ** speed)
+            if not slots:
+                spaced = spaced or note.get("g")
+                continue
+            first = {**note, "u": speed, "g": note.get("g") or spaced}
+            spaced = False
+            if note["s"] != ".":
+                short = SHORT_SWARA.get(note["s"], note["s"])
+                first["s"] = LONG_SWARA.get(short, short) if slots > 1 else short
+                slots = max(slots - 2, 0) if slots > 1 else 0
+            else:
+                slots -= 1
+            out.append(first)
+            out.extend({"s": ".", "u": speed} for _ in range(slots))
+        part.clear()
+
+    for note in notes:
+        if "bar" in note:
+            flush()
+            out.append(note)
+        else:
+            if by_syllable and is_syllable(note):
+                flush()
+            part.append(note)
+    flush()
+    return out
+
+
+def written_notation(name, kannada):
+    """A notation from code/kannada, every syllable under its swara: in Kannada,
+    at one speed for each syllable and grouped by syllable, or as the original has it."""
+    swara, sung, speed = ("s", "w", "u") if kannada else ("e", "ew", "eu")
+
+    def cell(note, below=True):
+        classes = "c" + ({1: " hi", -1: " lo"}.get(note.get("o"), "") if kannada else "")
+        classes += f" u{note[speed]}" if note.get(speed) else ""
+        below = f'<i>{html.escape(note[sung])}</i>' if below and note.get(sung) else ""
+        return f'<span class="{classes}"><b>{html.escape(note[swara])}</b>{below}</span>'
+
+    out = []
+    for block in json.loads((CODE / "kannada" / f"{name}.json").read_text(encoding="utf-8"))["blocks"]:
+        if "heading" in block:
+            out.append(f'<h4>{html.escape(block["heading" if kannada else "heading_en"])}</h4>')
+        elif "note" in block:
+            if kannada:
+                out.append(f'<p class="hint">{html.escape(block["note"])}</p>')
+        else:
+            # In Kannada the swaras of one syllable are underlined together, with the
+            # syllable below them all; without sahitya, and in English, they keep the
+            # original's spacing. A group stays whole on a narrow screen.
+            # One syllable under a line of swaras is a stray, not sahitya.
+            by_syllable = kannada and sum(map(is_syllable, block["notes"])) > 1
+            notes = even_speed(block["notes"], by_syllable) if kannada else block["notes"]
+            groups = []        # [swaras, syllable], or a bar line
+            for note in notes:
+                if "bar" in note:
+                    groups.append(f'<span class="bar-line">{note["bar"]}</span>')
+                else:
+                    starts = is_syllable(note) if by_syllable else note.get("g")
+                    if starts or not groups or isinstance(groups[-1], str):
+                        groups.append(["", note.get("w", "") if by_syllable else ""])
+                    groups[-1][0] += cell(note, not by_syllable)
+            items = []         # a bar stays on the line of the group it closes
+            for g in groups:
+                if isinstance(g, str):
+                    items.append(f'<span class="tie">{items.pop()}{g}</span>' if items else g)
+                else:
+                    items.append(f'<span class="group syl"><span class="sw">{g[0]}</span>'
+                                 f'<i>{html.escape(g[1])}</i></span>' if by_syllable
+                                 else f'<span class="group">{g[0]}</span>')
+            line = "".join(items)
+            only = "" if any(sung in note for note in block["notes"]) else " only"
+            out.append(f'<div class="swaras{only}"><span class="label">{block["label"]}</span>'
+                       f'<div class="notes">{line}</div></div>')
+    return "\n".join(out)
+
+
+FILE_LABELS = {"htm": "Web page", "pdf": "PDF", "doc": "Word"}
+
+
+def notation_links(notation):
+    links = [f'<a href="notation/{quote(notation["files"][kind])}">{label}</a>'
+             for kind, label in FILE_LABELS.items() if kind in notation["files"]]
+    return " · ".join(links)
+
+
+def notation_name(notation):
+    """The name of its file in code/kannada: that of the web page, else the PDF."""
+    return (notation["files"].get("htm") or notation["files"].get("pdf") or "").rsplit(".", 1)[0]
+
+
+def notation_block(song):
+    if not song.get("notations"):
+        return ""
+    out = []
+    for notation in song["notations"]:
+        name = notation_name(notation)
+        written = name and (CODE / "kannada" / f"{name}.json").exists()
+        if written:
+            out.append(f'<div class="written" lang="kn"><h3>ಕನ್ನಡ</h3>\n{written_notation(name, True)}</div>')
+            out.append(f'<div class="written" lang="en"><h3>English</h3>\n{written_notation(name, False)}</div>')
+        audio = "".join(f' · <a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener">Audio</a>'
+                        for url in notation["audio"][:1])
+        if not notation["files"]:
+            out.append("<p>The notation file on shivkumar.org is empty.</p>" + (f"<p>{audio[3:]}</p>" if audio else ""))
+            continue
+        out.append(f'<p>{"Original" if written else "English"}: {notation_links(notation)}{audio}</p>')
+    out.append('<p class="hint">Notation by <a href="https://www.shivkumar.org/music/" target="_blank" '
+               'rel="noopener">Shivkumar Kalyanaraman</a></p>')
+    return '<section class="notation">\n<h2>ಸ್ವರಲಿಪಿ <span class="en">Notation</span></h2>\n' + "\n".join(out) + "\n</section>"
+
+
+def is_checked(song):
+    """A song whose Kannada notation has been gone over by hand."""
+    for notation in song.get("notations", []):
+        path = CODE / "kannada" / f"{notation_name(notation)}.json"
+        if notation_name(notation) and path.exists():
+            with open(path, encoding="utf-8") as handle:
+                if '"checked": true' in handle.readline():
+                    return True
+    return False
+
+
+def notation_section(listed):
+    """For the home page: the songs whose notation has been checked, and a way to the rest."""
+    notated = [s for s in listed if s.get("notations")]
+    checked = sorted((s for s in notated if is_checked(s)), key=lambda s: s["title"].lower())
+    chips = "".join(
+        f'<li><a href="{s["file"]}">{both_names(s["title_kn"], s["title"])}'
+        f' <small>{html.escape(s["raga_kn"] or s["raga"])}</small></a></li>' for s in checked)
+    return f"""<section><h2>Notation</h2>
+<p class="hint" lang="kn">ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಸ್ವರಲಿಪಿ, ಸಾಹಿತ್ಯದ ಅಕ್ಷರಗಳ ಕೆಳಗೆ.</p>
+<ul class="chips">{chips}</ul>
+<p class="hint"><a href="notation.html">{len(notated) - len(checked)} more songs with notation &rsaquo;</a></p>
+</section>"""
+
+
+def notation_page(listed):
+    """Every song with a notation, searchable, and the exercises that belong to no song."""
+    rows = []
+    for song in sorted(listed, key=lambda s: s["title"].lower()):
+        if song.get("notations"):
+            details = " · ".join(v for v in (song["composer_kn"] or song["composer"], song["raga_kn"] or song["raga"]) if v)
+            rows.append(f'<li><a href="{song["file"]}">{both_names(song["title_kn"], song["title"])}'
+                        f'<small>{html.escape(details)}</small></a></li>')
+    exercises = "".join(
+        f'<li>{html.escape(n["title"].title() if n["title"].isupper() else n["title"])}: {notation_links(n)}</li>'
+        for n in load_notations()["notations"] if not n["song"])
+    return f"""<section><h2>Notation</h2>
+<p class="hint">{len(rows)} songs, notated by <a href="https://www.shivkumar.org/music/">Shivkumar Kalyanaraman</a>.</p>
+<div class="search"><input id="nq" type="search" placeholder="Search title, raga or lyrics" aria-label="Search songs with notation" autocomplete="off" enterkeyhint="search"></div>
+<p class="hint" id="nstatus" aria-live="polite"></p>
+<ul class="notated">{"".join(rows)}</ul></section>
+<section><h2>Exercises</h2><ul class="exercises">{exercises}</ul></section>"""
+
+
 def lyrics_block(song, script, heading=None):
     kannada = script == "kn"
     suffix = "_kannada" if kannada else ""
@@ -298,21 +531,34 @@ def lyrics_block(song, script, heading=None):
 
 
 def meaning_block(song):
-    out = []
-    for english, _, _, prefix in SECTIONS:
-        meaning = paragraph(song[prefix + "Meaning"])
-        words = pairs(song[prefix + "WMeaning"])
-        if not (meaning or words):
-            continue
-        out.append(f"<h3>{english}</h3>")
-        if meaning:
-            out.append(f"<p>{meaning}</p>")
-        if words:
-            rows = "".join(f"<dt>{html.escape(w)}</dt><dd>{html.escape(m)}</dd>" for w, m in words)
-            out.append(f"<details><summary>Word by word</summary><dl>{rows}</dl></details>")
-    if not out:
-        return ""
-    return '<section class="meaning">\n<h2>Meaning</h2>\n' + "\n".join(out) + "\n</section>"
+    """The Kannada meaning, then the English one below it."""
+    added = MEANINGS.get(song["file"], {})
+    given = added.get("en", {})
+
+    def block(title, lang, summary, parts):
+        out = []
+        for heading, meaning, words in parts:
+            if not (meaning or words):
+                continue
+            out.append(f"<h3>{heading}</h3>")
+            if meaning:
+                out.append(f"<p>{meaning}</p>")
+            if words:
+                rows = "".join(f"<dt>{html.escape(w)}</dt><dd>{html.escape(m)}</dd>" for w, m in words)
+                out.append(f"<details><summary>{summary}</summary><dl>{rows}</dl></details>")
+        if not out:
+            return ""
+        return f'<section class="meaning" lang="{lang}">\n<h2>{title}</h2>\n' + "\n".join(out)
+
+    kannada = block("ಅರ್ಥ", "kn", "ಪದಗಳ ಅರ್ಥ",
+                    [(name, paragraph(added.get("kn", {}).get(column)), added.get("words", {}).get(column))
+                     for _, name, column, _ in SECTIONS])
+    english = block("Meaning", "en", "Word by word",
+                    [(name, paragraph(song[prefix + "Meaning"] or given.get(column)), pairs(song[prefix + "WMeaning"]))
+                     for name, _, column, prefix in SECTIONS])
+    if english and added.get("source"):
+        english += f'\n<p class="hint">Meaning: {html.escape(added["source"])}</p>'
+    return "\n".join(part + "\n</section>" for part in (kannada, english) if part)
 
 
 def recordings_block(song):
@@ -361,7 +607,7 @@ def song_page(song):
     kannada = lyrics_block(song, "kn")
     english = lyrics_block(song, "en")
     title_kn = f'<p class="title-kn" lang="kn">{html.escape(song["title_kn"])}</p>' if song["title_kn"] else ""
-    content = "\n".join(b for b in [kannada, english] if b) or "<p>The lyrics for this song have not been added yet.</p>"
+    content = "\n".join(b for b in [kannada, english] if b) or ("" if song.get("notations") else "<p>The lyrics for this song have not been added yet.</p>")
     alternates = []
     for other in song.get("alternates", []):
         blocks = [lyrics_block(other, "kn", "ಪರ್ಯಾಯ ಸಾಹಿತ್ಯ"), lyrics_block(other, "en", "Alternate lyrics")]
@@ -388,6 +634,7 @@ def song_page(song):
 {content}
 </div>
 {alternates}
+{notation_block(song)}
 {meaning_block(song)}
 {recordings_block(song) if SHOW_RECORDINGS else ""}
 </main>"""
@@ -433,7 +680,7 @@ def browse_sections(listed):
         f'<img src="static/img/{pictures[name]}.jpg" alt="" width="300" height="360" loading="lazy">'
         f'<span class="tile-name" lang="kn">{html.escape(kn_composer[name] or name)}</span>'
         f'<span class="en">{html.escape(name)}</span>'
-        f'<span class="count">{composers[name]:,} songs</span></a></li>'
+        f'<span class="count">{count_songs(composers[name])}</span></a></li>'
         for name in row)
     # Most songs first.
     others = "".join(
@@ -446,7 +693,7 @@ def browse_sections(listed):
     kn_language = {s["language"]: clean(s["Lang_kannada"]) for s in listed}
     big = "".join(
         f'<li><a href="{browse_link("lang", name)}"><span class="script" lang="kn">{kannada}</span>'
-        f'<span class="tile-name">{name}</span><span class="count">{languages[name]:,} songs</span></a></li>'
+        f'<span class="tile-name">{name}</span><span class="count">{count_songs(languages[name])}</span></a></li>'
         for name, kannada in LANGUAGE_TILES.items() if languages[name])
     small = "".join(
         f'<li><a href="{browse_link("lang", name)}">{both_names(kn_language.get(name, ""), name)} <small>{n}</small></a></li>'
@@ -455,7 +702,7 @@ def browse_sections(listed):
     types = Counter(s["type"] for s in listed)
     kinds = "".join(
         f'<li><a href="{browse_link("type", name)}"><span class="script" lang="kn">{kannada}</span>'
-        f'<span class="tile-name">{name}</span><span class="count">{types[name]:,} songs</span></a></li>'
+        f'<span class="tile-name">{name}</span><span class="count">{count_songs(types[name])}</span></a></li>'
         for name, kannada in TYPES.items() if types[name])
 
     compositions = f"""<section><h2>Compositions</h2>
@@ -476,6 +723,7 @@ def browse_sections(listed):
 <details><summary>{len(composers) - len(row)} more composers</summary><ul class="chips">{others}</ul></details>
 </section>
 {compositions}
+{notation_section(listed)}
 <section><h2>Ragas</h2>
 <ul class="chips">{raga_chips}</ul>
 <p class="hint">These are the most common. All {len(ragas)} are in the raga menu after you pick anything.</p>
@@ -488,7 +736,7 @@ def browse_sections(listed):
 
 # (page, label) for the menu.
 MENU = [("index.html", "ಮುಖಪುಟ"), ("composers.html", "ವಾಗ್ಗೇಯಕಾರರು"), ("compositions.html", "ರಚನೆಗಳು"),
-        ("ragas.html", "ರಾಗಗಳು"), ("languages.html", "ಭಾಷೆಗಳು")]
+        ("ragas.html", "ರಾಗಗಳು"), ("languages.html", "ಭಾಷೆಗಳು"), ("notation.html", "ಸ್ವರಲಿಪಿ")]
 
 
 def site_header(current):
@@ -525,7 +773,7 @@ def menu_pages(listed):
             f'<li><a href="{browse_link("composer", name)}">{picture}'
             f'<span class="tile-name" lang="kn">{html.escape(kannada[name] or name)}</span>'
             f'<span class="en">{html.escape(name)}</span>'
-            f'<span class="count">{composers[name]:,} songs</span></a></li>')
+            f'<span class="count">{count_songs(composers[name])}</span></a></li>')
 
     ragas = Counter(s["raga"] for s in listed if s["raga"])
     kn_raga = {s["raga"]: s["raga_kn"] for s in listed}
@@ -538,16 +786,19 @@ def menu_pages(listed):
         "compositions.html": section("Compositions"),
         "ragas.html": f'<section><h2>Ragas</h2><ul class="chips">{chips}</ul></section>',
         "languages.html": section("Languages"),
+        "notation.html": notation_page(listed),
     }
     labels = dict(MENU)
+    scripts = {"notation.html": ["search.js", "notation.js"]}
     for name, body in bodies.items():
         yield name, page(f"{labels[name]} – {SITE_TITLE}",
-                         f'{site_header(name)}\n<main class="home browse">\n{body}\n</main>', [], "menu-page")
+                         f'{site_header(name)}\n<main class="home browse">\n{body}\n</main>',
+                         scripts.get(name, []), "menu-page")
 
 
 def link_headings(sections):
     """On the home page each section heading opens that section's own page."""
-    for heading in ("Composers", "Compositions", "Ragas", "Languages"):
+    for heading in ("Composers", "Compositions", "Notation", "Ragas", "Languages"):
         sections = sections.replace(
             f"<h2>{heading}</h2>",
             f'<h2><a class="heading" href="{heading.lower()}.html">{heading} <span aria-hidden="true">&rsaquo;</span></a></h2>')
@@ -619,7 +870,7 @@ def index_page(listed):
 <main class="home">
 <div class="search">
 <h1 lang="kn">ಕರ್ನಾಟಕ ಸಂಗೀತ ರಚನೆಗಳ ಸಾಹಿತ್ಯ</h1>
-<input id="q" type="search" placeholder="Search title or lyrics" aria-label="Search songs" autocomplete="off" enterkeyhint="search">
+<input id="q" type="search" placeholder="Search title, raga or lyrics" aria-label="Search songs" autocomplete="off" enterkeyhint="search">
 <p class="hint">{count:,} songs. Type in English or ಕನ್ನಡ. Try
 <a href="index.html?q=%E0%B2%B0%E0%B2%BE%E0%B2%AE">ರಾಮ</a>, <a href="index.html?q=vatapi">vatapi</a> or
 <a href="index.html?q=endaro">endaro</a>.</p>
@@ -674,7 +925,8 @@ def main():
     # Short keys keep the download small on phones.
     write_json(DOCS / "static" / "songs.json", [
         {"f": s["file"], "t": s["title"], "k": s["title_kn"], "a": clean(s["Name"]),
-         "c": s["composer"], "ck": s["composer_kn"], "ty": s["type"], "tk": s["type_kn"], "r": s["raga"], "rk": s["raga_kn"], "tl": s["tala"], "l": s["language"]}
+         "c": s["composer"], "ck": s["composer_kn"], "ty": s["type"], "tk": s["type_kn"], "r": s["raga"], "rk": s["raga_kn"], "tl": s["tala"], "l": s["language"],
+         **({"n": 1} if s.get("notations") else {})}
         for s in ordered])
     # Lyrics are a separate, larger file, fetched after the list is usable.
     write_json(DOCS / "static" / "lyrics.json", [

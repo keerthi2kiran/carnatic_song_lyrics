@@ -77,6 +77,11 @@
       if (s.k) link.appendChild(element("span", "name-kn", s.k));
       var meta = [s.ck || s.c, s.rk || s.r, s.tl].filter(Boolean).join(" · ");
       link.appendChild(element("span", "meta", meta));
+      if (s.n) {
+        var badge = element("span", "has-notation", "ಸ್ವರಲಿಪಿ");
+        badge.title = "Notation available";
+        link.appendChild(badge);
+      }
       if (hit.inLyrics) link.appendChild(element("span", "tag", "found in lyrics"));
       var item = element("li");
       item.appendChild(link);
@@ -133,6 +138,8 @@
       s.enTitle = SongSearch.key(s.t);
       s.altTitle = SongSearch.key(s.a);
       s.knTitle = SongSearch.key(s.k);
+      s.enRaga = SongSearch.key(s.r || "");
+      s.knRaga = SongSearch.key(s.rk || "");
       s.enLyrics = s.knLyrics = "";
     });
     var saved = history.state || {};

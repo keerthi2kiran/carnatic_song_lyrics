@@ -47,7 +47,7 @@ button, select {
 main { max-width: 760px; margin: 0 auto; padding: 16px; }
 
 /* Home */
-#q {
+#q, #nq {
   width: 100%; padding: 12px 14px; font-size: 18px;
   background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
 }
@@ -64,6 +64,10 @@ main { max-width: 760px; margin: 0 auto; padding: 16px; }
 .name { font-weight: 600; color: var(--accent); }
 .meta, #results .tag { font-size: 13px; color: var(--muted); }
 #results .tag { font-style: italic; }
+/* Songs with a notation carry a small badge in the results. */
+#results .has-notation { display: inline-block; margin-top: 4px; padding: 1px 9px; font-size: 12px;
+  color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 10px; }
+#results .has-notation::before { content: "\266A  "; }
 #more { display: block; margin: 16px auto; }
 
 /* Song */
@@ -226,3 +230,38 @@ details dd { margin: 0; }
 .arrow.next { right: -14px; }
 @media (max-width: 760px) { .composers.scroller { gap: 8px; } .composers.scroller li { flex-basis: 108px; } }
 @media (hover: none) and (max-width: 760px) { .arrow { display: none; } }
+
+/* Notation: each column holds a swara with its syllable below. */
+.notation { margin-top: 24px; }
+.notation .en { font-size: .7em; color: var(--muted); }
+.written { font-size: var(--lyric-size); margin-bottom: 28px; }
+.written h3 { padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+.written h4 { margin: 14px 0 6px; font-size: 1em; }
+.swaras { display: flex; margin: 0 0 14px; }
+.swaras .label { flex: 0 0 1.6em; padding-top: .5em; font-size: .85em; color: var(--muted); }
+.notes { display: flex; flex-wrap: wrap; column-gap: .55em; }
+.group { display: inline-flex; }
+.tie { display: inline-flex; column-gap: .55em; }
+.c { display: flex; flex-direction: column; }
+.c b { font-weight: inherit; position: relative; min-width: .5em; padding: .4em .05em; line-height: 1.5; font-size: 1.1em; white-space: nowrap; }
+.syl { flex-direction: column; }
+.sw { display: flex; }
+.c i, .syl > i { font-style: normal; min-height: 1.6em; padding-right: .2em; color: var(--accent); white-space: nowrap; }
+/* One line for each doubling of speed, below the dot of the lower octave. */
+.c b { padding-bottom: 1.1em; }
+.u1 b, .u2 b, .u3 b {
+  background: repeating-linear-gradient(var(--text) 0 1.5px, transparent 1.5px 5px) no-repeat 0 2.4em / 100% 1.5px;
+}
+.u2 b { background-size: 100% 6.5px; }
+.u3 b { background-size: 100% 11.5px; }
+.hi b::before, .lo b::after {
+  content: "\2022"; position: absolute; left: 0; right: 0; text-align: center; font-size: .8em; line-height: 1;
+}
+.hi b::before { top: 0; }
+.lo b::after { top: 2em; }
+.bar-line { padding-top: .4em; font-size: 1.1em; color: var(--muted); }
+.notated, .exercises { padding: 0; list-style: none; }
+.notated a { display: block; padding: 10px 4px; color: inherit; text-decoration: none; border-top: 1px solid var(--line); }
+.notated a:hover { background: var(--accent-soft); }
+.notated small { display: block; color: var(--muted); }
+.exercises li { padding: 6px 4px; }
