@@ -6,6 +6,8 @@
   var status = document.getElementById("nstatus");
   var list = document.querySelector(".notated");
   var items = Array.prototype.slice.call(list.children);
+  // The page may count compositions instead of songs.
+  var one = list.dataset.one || "song", many = list.dataset.many || "songs";
   var byFile = new Map(), songs = [];
   items.forEach(function (li) { byFile.set(li.querySelector("a").getAttribute("href"), li); });
 
@@ -18,8 +20,8 @@
     var found = SongSearch.search(songs, input.value).items;
     items.forEach(function (li) { li.hidden = true; });
     found.forEach(function (hit) { hit.song.li.hidden = false; list.appendChild(hit.song.li); });
-    status.textContent = found.length ? found.length + (found.length === 1 ? " song" : " songs")
-      : "No song with notation matches. Try fewer words.";
+    status.textContent = found.length ? found.length + " " + (found.length === 1 ? one : many)
+      : "No " + one + " with notation matches. Try fewer words.";
   }
 
   function ok(response) {

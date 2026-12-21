@@ -76,13 +76,17 @@ def tala_of(data):
     return ascii_name(tala)
 
 
+def ready(data):
+    """A piece as read from its file, with what the pages need worked out."""
+    data["raga_iast"], data["mela_number"] = raga_of(data)
+    data["order"] = [int(x) for x in data["id"].split(".")]
+    return data
+
+
 def load():
     pieces = []
     for path in (HERE / "data").glob("*.json"):
-        data = json.loads(path.read_text(encoding="utf-8"))
-        data["raga_iast"], data["mela_number"] = raga_of(data)
-        data["order"] = [int(x) for x in data["id"].split(".")]
-        pieces.append(data)
+        pieces.append(ready(json.loads(path.read_text(encoding="utf-8"))))
     pieces.sort(key=lambda d: d["order"])
     return pieces
 
@@ -151,6 +155,52 @@ def pages_text(data):
     return f'volume {data["source"]["book"]} ({data["source"]["pdf"]}), PDF page{"s" if len(pages) > 1 else ""} {span}'
 
 
+MURCCHANA = json.loads((HERE / "murcchana.json").read_text(encoding="utf-8"))["ragas"]
+BOOK_PDF = {"I": "ssp_cakram1-4.pdf", "II": "ssp_cakram5-6.pdf", "III": "ssp_7to12.pdf"}
+
+
+def raga_key(data):
+    """"29.9" for a janya raga, "29" for a mela raga: the keys of murcchana.json."""
+    return data["janya"][0] if data.get("janya") else str(data["mela"][0])
+
+
+def printed(items):
+    """The swaras as the English edition prints them: "s r g m p d n ṡ"."""
+    out = []
+    for it in items:
+        if "s" in it:
+            o = it.get("o", 0)
+            mark = "\u0307" * o if o > 0 else "\u0323" * -o
+            out.append(it.get("acc", "") + (it.get("pre") or "") + it.get("jh", "") + it["s"] + mark)
+        elif "bar" in it:
+            out.append("∥" if it["bar"] == "||" else "|")
+        elif "x" in it:
+            out.append(it["x"])
+    return " ".join(out)
+
+
+def murcchana_block(song):
+    """The raga's mūrcchana as SSP gives it, in place of the scale from elsewhere."""
+    return murcchana_html(list(dict.fromkeys(raga_key(d) for d in song.get("ssp", []))))
+
+
+def murcchana_html(keys):
+    """SSP's mūrcchana for these raga keys ("65.4"), or "" for none."""
+    keys = [k for k in keys if k in MURCCHANA]
+    parts = []
+    for key in keys:
+        entry = MURCCHANA[key]
+        name = (f'<div class="mn"><span lang="kn">{esc(kannada.text(entry["raga"]))}</span> '
+                f'<span class="en">{esc(entry["raga"])}</span></div>') if len(keys) > 1 else ""
+        rows = "".join(
+            f'<div class="ml" lang="kn">{label}</div><div class="mv">{render.line({"line": entry[side]}, True)}'
+            f'<span class="en">{esc(printed(entry[side]))}</span></div>'
+            for label, side in (("ಆರೋಹಣ", "a"), ("ಅವರೋಹಣ", "av")))
+        parts.append(f'{name}<div class="mh" lang="kn">ಮೂರ್ಛನ <span aria-hidden="true">⇒</span></div>{rows}'
+                     f'<p class="hint">Sangita Sampradaya Pradarshini, {BOOK_PDF[entry["book"]]} p. {entry["page"]}</p>')
+    return f'<div class="scale-ssp">{"".join(parts)}</div>' if parts else ""
+
+
 def block(song):
     """The SSP section of a song page."""
     out = []
@@ -211,6 +261,7 @@ def index_body(pieces_pages):
 Kannada script with the gamaka symbols, from the English web edition by Swami and Vidya Jayaraman. Swaras and
 sahitya are transliterated letter for letter; the kaala is as printed. Gitas, tanas and sancharis are not yet
 included. The pages are read from the PDF by program and have not been checked by hand.</p>
+<p><a href="ssp_songs.html">ರಚನೆಗಳನ್ನು ಹುಡುಕಿ <span class="en">Search the compositions</span> &rsaquo;</a></p>
 </section>
 <section id="key"><h2>ಚಿಹ್ನೆಗಳು <span class="en">Symbols</span></h2>
 {key_html()}

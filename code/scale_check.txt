@@ -1,0 +1,721 @@
+What the sources give for each raga name on the site: made by code/raga_scales.py.
+ok: two or more agree (shown); hand: code/ragas_checked.json; HELD: not shown until checked.
+
+ok    Abheri  (some sources differ)
+   4: S G2 M1 P N2 S / S N2 D2 P M1 G2 R2 S  <- Wikipedia (article Abheri), Wikipedia (list of janya ragas), karnatik.com, ragasurabhi.com
+   1: S M1 G2 M1 P P S / S N2 D2 P M1 G2 R2 S  <- Wikipedia (list of janya ragas)
+ok    Abhogi
+ok    Ahiri  (some sources differ)
+   3: S R1 S G3 M1 P D1 N2 S / S N2 D1 P M1 G3 R1 S  <- Wikipedia (list of janya ragas), karnatik.com, ragasurabhi.com
+   1: S R1 M1 G3 M1 P D1 N2 S / S R1 S G3 M1 P D1 N2 S  <- Wikipedia (article Ahiri)
+   notes outside mela [8, 14]: G3
+ok    Thodi
+HELD  Vasantabhairavi: no two sources agree
+   1: S R1 G3 M1 D1 N2 S / S N2 D1 M1 G3 R1 S  <- karnatik.com
+   1: S R1 G3 M1 D1 N2 S / S N2 D1 M1 P M1 G3 R1 S  <- Wikipedia (list of janya ragas)
+ok    amritavAhini
+ok    amritavarshini
+ok    Ananda Bhairavi  (some sources differ)
+   2: S G2 R2 G2 M1 P D2 P S / S N2 D2 P M1 G2 R2 S  <- Wikipedia (list of janya ragas), ragasurabhi.com
+   1: S G2 R2 G2 M1 P D2 P N2 S / S N2 D2 P M1 G2 R2 S  <- karnatik.com
+   1: S G2 R2 / S N2 D2 P M1 G2 R2 S  <- Wikipedia (article Anandabhairavi)
+   notes outside mela [20]: D2
+ok    Andali
+ok    Andhali
+ok    Andolika
+ok    Arabhi  (some sources differ)
+   3: S R2 M1 P D2 S / S N3 D2 P M1 G3 R2 S  <- Wikipedia (article Arabhi), karnatik.com, ragasurabhi.com
+   1: S R2 M1 P D2 S / S R2 M1 P D2 S  <- Wikipedia (list of janya ragas)
+ok    Ardra Desi
+ok    Asaveri  (some sources differ)
+   2: S R1 M1 P D1 S / S N2 S P D1 M1 P R1 G2 R1 S  <- Wikipedia (list of janya ragas), karnatik.com
+   1: S R1 M1 P D1 S / S N2 S P D1 P M1 G2 R1 S  <- ragasurabhi.com
+   1: S R1 M1 P D1 S / S N2 S P D1 M1 P R2 G2 R1 S  <- Wikipedia (article Asaveri)
+ok    Atana  (some sources differ)
+   2: S R2 M1 P N3 S / S N3 D2 P M1 P G3 R2 S  <- Wikipedia (article Atana), karnatik.com
+   1: S R2 M1 P N2 S / S N2 D2 P M1 G2 M1 R2 S  <- Wikipedia (list of janya ragas)
+   1: S R2 M1 P N3 S / S N3 S D2 P M1 R2 G3 R2 S  <- ragasurabhi.com
+ok    Athana  (some sources differ)
+   2: S R2 M1 P N3 S / S N3 D2 P M1 P G3 R2 S  <- Wikipedia (article Atana), karnatik.com
+   1: S R2 M1 P N2 S / S N2 D2 P M1 G2 M1 R2 S  <- Wikipedia (list of janya ragas)
+   1: S R2 M1 P N3 S / S N3 S D2 P M1 R2 G3 R2 S  <- ragasurabhi.com
+ok    Bahudari
+ok    Balahamsa
+HELD  Bangala: no two sources agree
+   1: S R2 G3 M1 P M1 R2 P S / S N3 P M1 R2 G3 R2 S  <- karnatik.com
+   1: S R2 G3 M1 P M1 R2 P S / S N3 P M1 R2 G3 M1 R2 S  <- Wikipedia (list of janya ragas)
+ok    bowLi
+hand  Begada
+ok    Behag  (some sources differ)
+   2: S G3 M1 P N3 D2 N3 S / S N3 D2 P M1 G3 R2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   1: S G3 M1 P N3 D2 N3 S / S N3 D2 P M2 G3 M1 G3 R2 S  <- ragasurabhi.com
+ok    Bhairavam
+hand  Bhairavi
+HELD  Bhanumati: no two sources agree
+   1: N2 S M1 P N2 S / S N2 D2 P M1 G2 R2 S  <- Wikipedia (list of janya ragas)
+ok    Bhauli
+ok    Karaharapriya
+ok    Bhava Priya
+HELD  Bhavani: no two sources agree
+   1: S R1 G2 M2 D1 N2 S / S N2 D1 M2 G2 R1 S  <- Wikipedia (list of janya ragas)
+   1: S R1 G2 M2 P D1 P N2 S / S N2 D1 P M2 G2 R1 S  <- Wikipedia (list of janya ragas)
+ok    Bhinna Panchamam
+ok    Bhinna Shadjam
+HELD  Bhogachāyā Nāttai: no two sources agree
+   1: S R3 G3 R3 G3 M1 P N2 N2 S / S N2 D2 N2 P S N2 P M1 M1 R3 S  <- Wikipedia (list of janya ragas)
+ok    Bhooshavali
+ok    Bhupalam
+ok    Bhushavali
+HELD  Bhushavathi: no two sources agree
+   1: S R2 G3 M2 P D2 N2 S / S N2 D2 P M2 G3 R2 S  <- Wikipedia (list of janya ragas)
+HELD  Bhushavati: no two sources agree
+   1: S R2 G3 M2 P D2 N2 S / S N2 D2 P M2 G3 R2 S  <- Wikipedia (list of janya ragas)
+ok    Bilahari
+HELD  Bindumalini: no two sources agree
+   1: S G3 R1 G3 M1 P N2 S / S N2 S D2 P G3 R1 S  <- karnatik.com
+   1: S G3 R1 G3 M1 P N2 S / S N2 S D2 P G3 M1 P G3 R1 S  <- Wikipedia (list of janya ragas)
+HELD  Brindavana Saranga: no two sources agree
+   1: S R2 M1 P N3 S / S N2 P M1 R2 G2 R2 S  <- karnatik.com
+   1: S R2 M1 P N3 S / S N2 P M1 R2 G2 S  <- ragasurabhi.com
+HELD  Brindavani: no two sources agree
+   1: S R2 M1 P N3 S / S N2 P M1 R2 S  <- karnatik.com
+   1: S R2 M1 P N3 S / S N2 P M1 R2 G2 S  <- ragasurabhi.com
+HELD  brindAvani: no two sources agree
+   1: S R2 M1 P N3 S / S N2 P M1 R2 S  <- karnatik.com
+   1: S R2 M1 P N3 S / S N2 P M1 R2 G2 S  <- ragasurabhi.com
+ok    Bujangini
+HELD  Camara: no two sources agree
+   1: S R2 M2 P D1 N2 S / S N2 D1 P M2 G2 R2 S  <- Wikipedia (list of janya ragas)
+ok    Chaaya Tharangini
+ok    Chakravakam
+ok    Chalanata
+ok    Nata  (some sources differ)
+   2: S R3 G3 M1 P D3 N3 S / S N3 P M1 R3 S  <- Wikipedia (article Nata (raga)), karnatik.com
+   1: S R3 G3 M1 P N3 S / S N3 P M1 G3 R3 S  <- Wikipedia (list of janya ragas)
+   1: S R3 G3 M1 P D3 N3 S / S N3 P M1 G3 M1 R3 S  <- ragasurabhi.com
+HELD  Chamaram: no two sources agree
+   1: S R2 M2 P D1 N2 S / S N2 D1 P M2 G2 R2 S  <- Wikipedia (list of janya ragas)
+ok    Shanmukha Priya
+ok    Chandra Jyothi
+ok    Chandrajyoti
+ok    Charukesi
+HELD  Chaturangini: no two sources agree
+   1: S R2 G3 M2 P N3 S / S N3 D3 N3 P G3 M2 G3 R2 S  <- Wikipedia (list of janya ragas)
+ok    Chaya Gaula
+ok    cAyanATTai
+ok    Chaya Tharangini
+ok    Chayatarangini
+HELD  Chayavati: no two sources agree
+   1: S R1 G3 M1 D2 N3 S / S N3 D2 P M1 G3 R1 S  <- Wikipedia (list of janya ragas)
+ok    shencukAmbhOji
+ok    Chintamani
+   2: S G2 R2 G2 M2 G2 R2 G2 P M2 P D2 N2 S / S N2 D2 P M2 G2 R2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   notes outside mela [56]: D2
+ok    Chittaranjani  (some sources differ)
+   2: S R2 G2 M1 P D2 N2 / N2 D2 P M1 G2 R2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   1: S R2 G2 M1 P D1 N1 / N1 D1 P M1 G2 R2 S  <- Wikipedia (list of janya ragas)
+ok    Darbar  (some sources differ)
+   2: S R2 M1 P D2 N2 S / R2 S N2 S D2 P M1 R2 G2 G2 R2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   1: S R2 M1 P D2 N2 S / S N2 S D2 P M1 R2 G2 G2 R2 S  <- ragasurabhi.com
+ok    Darbari Kanada  (some sources differ)
+   2: N2 S R2 G2 R2 S M1 P D1 N2 S / S D1 N2 P M1 P G2 M1 R2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   1: S R2 G2 M1 P D1 N2 S / S D1 N2 P M1 P G2 M1 R2 S  <- ragasurabhi.com
+ok    Darbaru  (some sources differ)
+   2: S R2 M1 P D2 N2 S / R2 S N2 S D2 P M1 R2 G2 G2 R2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   1: S R2 M1 P D2 N2 S / S N2 S D2 P M1 R2 G2 G2 R2 S  <- ragasurabhi.com
+ok    darbAr  (some sources differ)
+   2: S R2 M1 P D2 N2 S / R2 S N2 S D2 P M1 R2 G2 G2 R2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   1: S R2 M1 P D2 N2 S / S N2 S D2 P M1 R2 G2 G2 R2 S  <- ragasurabhi.com
+ok    Desakshi
+HELD  Kanada: no two sources agree
+   2: S R2 G3 M1 P M1 D2 N3 S / S N3 S D2 P M1 G3 M1 G3 M1 R2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   2: S R2 P G2 M1 D2 N2 S / S N2 P M1 G2 M1 R2 S  <- Wikipedia (list of janya ragas), ragasurabhi.com
+   1: S R2 G2 M1 D N2 S / S N2 P M1 G2 M1 R2 S  <- karnatik.com
+   1: S G3 M1 P M1 D2 N3 S / S D2 P M1 G3 M1 R2 S  <- ragasurabhi.com
+HELD  Desalam: no source has it
+ok    Desh
+   2: S R2 M1 P N3 S / S N2 D2 P M1 G3 R2 S  <- karnatik.com, ragasurabhi.com
+   notes outside mela [28]: N3
+HELD  Desi: no source has it
+HELD  Desi Simharavam: no two sources agree
+   1: S R2 G2 M2 P D2 N2 S / S N2 D2 P M2 G2 R2 S  <- Wikipedia (list of janya ragas)
+ok    dEshyatODi
+   2: S G2 M1 P D1 N2 S / S N2 D1 P M1 G2 R1 S  <- Wikipedia (list of janya ragas), karnatik.com
+   notes outside mela [8, 31]: G2 N2 R1
+HELD  Deva Gandharam: no two sources agree
+   2: S R2 M1 P D2 S / S N3 D2 P M1 G3 R2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   2: S R2 M1 P D2 S / S N3 D2 N2 D2 P M1 G3 R2 S  <- Wikipedia (article Devagandhari#In Carnatic music), ragasurabhi.com
+HELD  Deva Kriya: no two sources agree
+   1: S R2 M1 P N2 S / S N2 D1 N P M1 G2 R2 S  <- karnatik.com
+   1: S R2 M1 P N2 S / S N2 D1 N2 P M1 G2 R2 S  <- Wikipedia (list of janya ragas)
+ok    Deva Ranji
+hand  Devagandhari
+ok    Devamanohari
+ok    dEvAmrutavarshani
+HELD  Dhamavathi: no two sources agree
+   1: S R2 G2 M2 P D2 N3 S / S N3 D2 P M2 G2 R2 S  <- Wikipedia (list of janya ragas)
+ok    Dhanyasi  (some sources differ)
+   3: S G2 M1 P N2 S / S N2 D1 P M1 G2 R1 S  <- Wikipedia (list of janya ragas), karnatik.com, ragasurabhi.com
+   1: S G1 M1 P N1 S / S N1 D1 P M1 G1 R1 S  <- Wikipedia (article Dhanyasi)
+ok    Dharmavati
+HELD  Dhauta Panchamam: no two sources agree
+   1: S R3 G3 M2 P N3 P S / S N3 D1 P M2 R3 G3 M2 R3 S  <- Wikipedia (list of janya ragas)
+HELD  Dhavalangam: no two sources agree
+   1: S R1 G3 M2 P D1 S / S N1 D1 P M2 G3 R1 S  <- Wikipedia (list of janya ragas)
+HELD  Dhavalangi: no two sources agree
+   1: S R1 G3 M2 P D1 S / S N1 D1 P M2 G3 R1 S  <- Wikipedia (list of janya ragas)
+ok    Dhenuka
+ok    Dhirasankarabharanam
+HELD  Dhuni Bhinna Shadjam: no two sources agree
+   1: S R1 G2 R1 P M1 P N3 S / S D1 P M1 G2 R1 S  <- Wikipedia (list of janya ragas)
+HELD  Dileepaka: no source has it
+ok    Dipakam
+   2: S R2 M2 P D1 P S / S N3 D1 N3 P M2 G3 R1 S  <- Wikipedia (list of janya ragas), karnatik.com
+   notes outside mela [51]: R2
+ok    Divyamani
+ok    Dundubhi
+HELD  Dwijavanti: no two sources agree
+   1: S R2 M1 G3 M1 P D2 S / S N2 D2 P M1 G3 M1 R2 G2 R2 S N2 D2 N2 S  <- karnatik.com
+   1: S R2 G3 M1 P D2 S / S N2 D2 P M1 G3 M1 R2 G2 R2 S  <- ragasurabhi.com
+ok    yadukula kAmbhOji
+HELD  Gaana Varidhi: no two sources agree
+   1: S M1 R3 G3 M1 P D2 N2/N3 S / S D2 N2/N3 P M1 R3 S  <- karnatik.com
+   1: S M1 R3 G3 M1 P D2 N2 S / S M1 R3 G3 M1 P D2 N3 S  <- Wikipedia (list of janya ragas)
+HELD  Gamaka Kriya: no two sources agree
+   1: S R1 G3 M2 P D2 S / S N3 D2 P M2 G3 R1 S  <- Wikipedia (list of janya ragas)
+ok    gambhIranATTai
+ok    Gambhiravani
+HELD  Gana Sama Varali: no two sources agree
+   1: S R1 M1 P D1 N3 S / S N3 D1 P M1 G1 R1 S  <- Wikipedia (list of janya ragas)
+ok    Ganamurti
+HELD  Ganga Tarangini: no two sources agree
+   1: S R3 G3 M1 P D1 N3 S / S N3 D1 P M1 M1 G3 M1 R3 S  <- Wikipedia (list of janya ragas)
+ok    Gangeya Bhushani
+ok    Garudadhwani
+ok    Gaula  (some sources differ)
+   3: S R1 M1 P N3 S / S N3 P M1 R1 G3 M1 R1 S  <- Wikipedia (article Gaula (raga)), Wikipedia (list of janya ragas), karnatik.com
+   1: S R1 M1 P N3 S / S N3 P M1 G3 M1 R1 G3 M1 R1 S  <- ragasurabhi.com
+ok    Gaulipantu
+ok    gowLipantu
+ok    Gauri
+ok    Gauri Manohari
+ok    gowri manOhari
+HELD  Geya Hejjajji: no two sources agree
+   1: S R1 M1 G3 M1 P D1 S / S N3 D1 P M1 G3 R1 S  <- Wikipedia (list of janya ragas)
+ok    Ghanta
+   2: S G2 R2 M1 P N2 S / S N2 D1 P M1 G2 R1 S  <- Wikipedia (list of janya ragas), karnatik.com
+   notes outside mela [8]: R2
+ok    Ghurjari
+HELD  Girvani: no two sources agree
+   1: S R2 G2 M1 P D1 N3 S / S N3 D1 P M1 G2 R2 S  <- karnatik.com
+   1: S R1 G2 M2 P D1 N1 S / S N1 D1 P M2 G2 R1 S  <- Wikipedia (list of janya ragas)
+HELD  Gita Priya: no two sources agree
+   1: S R2 G3 M2 P D1 N3 S / S N3 D1 P M2 G3 R2 S  <- Wikipedia (list of janya ragas)
+ok    Gopika Vasantam
+ok    gurjari
+ok    Gundakriya
+ok    Gundhakriya
+ok    Gurjari
+ok    Hamir Kalyani
+   2: S P M2 P D2 N3 S / S N3 D2 P M2 M1 G3 P M1 R2 S  <- karnatik.com, ragasurabhi.com
+   notes outside mela [65]: M1
+ok    Hamsa Bhramari
+ok    Hamsadhvani
+ok    Hamsadhwani
+ok    Hamsanadam  (some sources differ)
+   2: S R2 M2 P N3 S / S N3 P M2 R2 S  <- Wikipedia (article Hamsanadam), ragasurabhi.com
+   1: S R2 M2 P D3 N3 S / S N3 D3 P M2 R2 S  <- karnatik.com
+   1: S R2 M2 P D3 N3 S / S R2 M2 P N3 S  <- Wikipedia (list of janya ragas)
+ok    Hamsanandi
+ok    Hari Kambhoj
+ok    Hari Kambhoji
+ok    Hemavathi
+ok    Hindola
+ok    Hindola Vasantam
+   2: S G2 M1 P D1 N2 D1 S / S N2 D1 P M1 D2 M1 G2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   notes outside mela [20]: D2
+ok    Hindolam
+ok    husEni  (some sources differ)
+   2: S R2 G2 M1 P N2 D2 N2 S / S N2 D1 P M1 G2 R2 S  <- karnatik.com, ragasurabhi.com
+   1: S R2 G2 M1 P N2 D2 N2 S / S R2 G3 M1 P N3 D2 M1 P N3 S  <- Wikipedia (list of janya ragas)
+   notes outside mela [22]: D1
+ok    Huseni  (some sources differ)
+   2: S R2 G2 M1 P N2 D2 N2 S / S N2 D1 P M1 G2 R2 S  <- karnatik.com, ragasurabhi.com
+   1: S R2 G2 M1 P N2 D2 N2 S / S R2 G3 M1 P N3 D2 M1 P N3 S  <- Wikipedia (list of janya ragas)
+   notes outside mela [22]: D1
+HELD  Sudharamakriya: no source has it
+ok    Isamanohari
+ok    Jaganmohanam
+   2: S R1 G1 M2 P D2 S / S N2 D1 P M2 G1 R1 S  <- Wikipedia (list of janya ragas), karnatik.com
+   notes outside mela [38]: D2
+ok    Jaganmohini
+ok    Jana Ranjani  (some sources differ)
+   3: S R2 G3 M1 P D2 P N3 S / S D2 P M1 R2 S  <- Wikipedia (article Jana Ranjani), Wikipedia (list of janya ragas), ragasurabhi.com
+   1: S R2 G3 M1 P D2 N3 S / S D2 P M1 R2 S  <- karnatik.com
+HELD  Janatodi: no two sources agree
+   1: S R1 G2 M1 P D1 N2 S / S N2 D1 P M1 G2 R1 S  <- Wikipedia (list of janya ragas)
+HELD  jhinjoTi: no two sources agree
+   1: D2 S R2 G3 M1 P D2 N2 / D2 P M1 G3 R2 S N2 D2 P D2 S  <- karnatik.com
+ok    Jaya Manohari
+ok    Jaya Narayani
+HELD  Jaya Suddha Malavi: no two sources agree
+   1: S R1 G3 M1 P N3 S / S N3 D3 P M1 G3 R1 S  <- Wikipedia (list of janya ragas)
+ok    Jayanta Sena
+ok    Jayantasri
+HELD  Jhankara Bhramaari: no two sources agree
+   1: S R2 G2 M1 P D1 N1 D1 P D1 S / S R2 G2 M1 P D1 S  <- Wikipedia (list of janya ragas)
+ok    Jhankara Dhvani
+ok    Jingala
+ok    Jivantika  (some sources differ)
+   2: S R1 M1 P D2 N3 S / S N3 D2 P M1 R1 S  <- Wikipedia (list of janya ragas), karnatik.com
+   1: S M2 P D3 N3 S / S N3 P M2 G2 S  <- Wikipedia (list of janya ragas)
+HELD  Jogiya: no source has it
+HELD  Jonpuri: no two sources agree
+   1: S R2 M1 P D1 N2 S / S N2 D1 P M1 G2 R2 S  <- karnatik.com
+ok    Jujahuli
+HELD  Jyothi: no two sources agree
+   1: S R3 G3 M2 P D1 N2 S / S N2 D1 P M2 G3 S  <- Wikipedia (list of janya ragas)
+ok    katanakutUhalam
+ok    Kaikavasi
+ok    Kalaa Nidhi
+ok    Kalakanthi
+HELD  Kalavati: no two sources agree
+   1: S R1 M1 P D2 S / S D2 P M1 G3 R1 S  <- karnatik.com
+   1: S R1 M1 P D2 S / S D2 P M1 G3 S R1 S  <- Wikipedia (list of janya ragas)
+   1: S R3 G3 M1 P D1 N1 S / S N1 D1 P M1 G3 R3 S  <- Wikipedia (list of janya ragas)
+   1: S R1 M1 P D2 S / S D2 P M1 G3 S R1 D2 S  <- ragasurabhi.com
+HELD  Kalagada: no source has it
+ok    Kalyana Vasanta
+ok    Kalyana Vasantam
+ok    Kalyani
+HELD  Kama Vardhini: no two sources agree
+   1: S R1 G3 M2 P D1 N3 S / S N3 D1 P M2 G3 R1 S  <- ragasurabhi.com
+ok    Kamala Manohari
+ok    Kamas
+ok    Kambhoji  (some sources differ)
+   2: S R2 G3 M1 P D2 S / S N2 D2 P M1 G3 R2 S N3 P D2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   1: S R2 G3 M1 P D2 S / S N2 D2 P M1 G3 R2 S  <- ragasurabhi.com
+   notes outside mela [28]: N3
+hand  Kanada
+ok    Karnataka Kapi
+ok    Kanadagaula
+HELD  Kanakambari: no two sources agree
+   1: S R1 M1 P D1 S / S N1 D1 P M1 G1 R1 S  <- Wikipedia (list of janya ragas)
+   1: S R1 G1 M1 P D1 N1 S / S N1 D1 P M1 G1 R1 S  <- Wikipedia (article Kanakangi)
+ok    Kanakangi
+ok    Kannada Bangala
+ok    Kannada Gaula
+HELD  kAnaDA: no two sources agree
+   2: S R2 G3 M1 P M1 D2 N3 S / S N3 S D2 P M1 G3 M1 G3 M1 R2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   2: S R2 P G2 M1 D2 N2 S / S N2 P M1 G2 M1 R2 S  <- Wikipedia (list of janya ragas), ragasurabhi.com
+   1: S R2 G2 M1 D N2 S / S N2 P M1 G2 M1 R2 S  <- karnatik.com
+   1: S G3 M1 P M1 D2 N3 S / S D2 P M1 G3 M1 R2 S  <- ragasurabhi.com
+ok    Kanthamani
+ok    Kapi
+   4: S R2 M1 P N3 S / S N2 D2 N2 P M1 G2 R2 S  <- Wikipedia (article Kapi (raga)), Wikipedia (list of janya ragas), karnatik.com, ragasurabhi.com
+   notes outside mela [22]: N3
+ok    Kapi Narayani
+ok    Karnaranjani
+ok    Karnataka Behag
+ok    Karnataka Kapa
+HELD  Kasi Ramakriya: no two sources agree
+   1: S G3 R1 G3 M2 P D1 N3 S / S N3 D1 P M1 G3 R1 S  <- Wikipedia (list of janya ragas)
+ok    Panthuvarali
+HELD  Kāshirāmakriyā: no two sources agree
+   1: S G3 R1 G3 M2 P D1 N3 S / S N3 D1 P M1 G3 R1 S  <- Wikipedia (list of janya ragas)
+ok    Kedara
+ok    Kedara Gaula
+ok    Kedaragoula
+ok    Kedaram
+ok    kEdAra gowLa
+ok    Keeravani
+ok    Khamas
+ok    Kharaharapriya
+HELD  Kiranavali: no two sources agree
+   1: S R2 G2 M1 P D1 N3 S / S N3 D1 P M1 G2 R2 S  <- karnatik.com
+   1: S R2 G2 M1 P D1 N3 S / S P M1 G2 R2 S  <- Wikipedia (list of janya ragas)
+HELD  Kokila Dhvani: no two sources agree
+   1: S R2 G3 M1 D2 N2 D2 S / S N2 D2 P M1 G3 R2 S  <- karnatik.com
+   1: S R2 G3 M1 D2 N2 D2 S / S N2 D2 N2 P M1 G3 R2 S  <- Wikipedia (list of janya ragas)
+ok    Kokila Priya
+HELD  Kokilaravam: no two sources agree
+   1: S R1 M1 P D2 N3 S / S N3 D2 P M1 G2 R2 S  <- Wikipedia (list of janya ragas)
+ok    Kokilavarali
+ok    Kolahalam
+HELD  Kumbhini: no two sources agree
+   1: S G1 R1 G1 M2 P N3 D2 N3 S / S N3 D2 P M2 G1 R1 S  <- Wikipedia (list of janya ragas)
+ok    Kumudakriya
+ok    Kunjari
+HELD  Kuntala: no two sources agree
+   1: S R2 G3 M2 P D1 S / S N1 D1 P M2 G3 R2 S  <- Wikipedia (list of janya ragas)
+ok    Kuntala Varali
+HELD  Kuntalam: no two sources agree
+   1: S R2 G3 M2 P D1 S / S N1 D1 P M2 G3 R2 S  <- Wikipedia (list of janya ragas)
+ok    Kunthalavarali
+ok    kurinji
+ok    Kurinji
+HELD  Kusumakaram: no two sources agree
+   1: S R3 G3 M2 P D2 N3 S / S N3 D2 P M2 G3 R3 S  <- Wikipedia (list of janya ragas)
+ok    Lalita
+ok    Lalita Panchamam
+ok    Latangi
+ok    Lathangi
+ok    Maara Ranjani
+HELD  Madhava Manohari: no two sources agree
+   1: S R2 G3 M1 P N2 D2 N2 S / S N2 D2 M1 G2 R2 S  <- karnatik.com
+   1: S R2 G2 M1 P N2 D2 N2 S / S N2 D2 M1 G2 R2 S  <- Wikipedia (list of janya ragas)
+ok    madyamAvati
+ok    Madhyamavathi
+ok    Madhyamavati
+ok    Mahuri
+ok    Malahari
+ok    Malava Panchamam
+hand  Malavagaula
+ok    Malavasri
+HELD  Malavi: no two sources agree
+   1: S R2 G3 M1 P M1 D2 N2 S / S N2 D2 P M1 G3 M1 R2 S  <- karnatik.com
+   1: S R2 G3 M1 P N2 M1 D2 N2 S / S N2 D2 N2 P M1 G3 M1 R2 S  <- Wikipedia (list of janya ragas)
+ok    Saveri
+HELD  Malavigaula: no source has it
+ok    Malayamarutam
+ok    Manavathi
+ok    Mandari  (some sources differ)
+   2: S R1 G3 M2 P N3 S / S N3 P M2 G3 R1 S  <- Wikipedia (list of janya ragas), ragasurabhi.com
+   1: S R1 G3 M2 P N2 S / S N2 P M2 G3 R1 S  <- karnatik.com
+ok    Nama Narayani
+HELD  Mandu: no two sources agree
+   1: S G3 M1 D2 N3 S / S N3 D2 P M1 G3 R2 S  <- ragasurabhi.com
+   1: S G3 M1 P D2 S / S N3 D2 P M1 G3 R2 S  <- karnatik.com
+ok    Mangala Kaisiki
+ok    Manirangu
+ok    Manjari
+HELD  Manji: no two sources agree
+   1: S R2 G2 M1 P D2 N2 S / S N2 D2 P M1 P M1 P G2 R2 S  <- karnatik.com
+   1: S R2 G2 M1 P D2 N2 S / S N2 D1 P M1 P M1 P G2 R2 S  <- Wikipedia (list of janya ragas)
+ok    Manohari
+HELD  Manoranjani: no two sources agree
+   1: S R1 M1 P D2 N3 S / S N3 D2 P M1 G1 R1 S  <- Wikipedia (list of janya ragas)
+ok    Marga Desi
+HELD  Marga Hindolam: no two sources agree
+   1: S R2 G2 M1 P D2 N2 S / S N2 D2 P M1 G2 S  <- karnatik.com
+HELD  Maruva: no two sources agree
+   1: S G3 M1 D1 N3 S / A N3 D1 P G3 M1 G3 R1 S R1 G3 R1 S  <- karnatik.com
+   1: S G3 M1 D1 N3 S / S N3 D1 P G3 M1 G3 R1 S R1 G3 R1 S  <- Wikipedia (list of janya ragas)
+ok    Maruva Dhanyasi
+hand  Mayamalava Gaula
+ok    Mechabauli
+ok    Megha Ranjani
+ok    Mohana Nata
+ok    Mohanam
+ok    Mukari
+   4: S R2 M1 P N2 D2 S / S N2 D1 P M1 G2 R2 S  <- Wikipedia (article Mukhari), Wikipedia (list of janya ragas), karnatik.com, ragasurabhi.com
+   notes outside mela [22]: D1
+ok    Revati
+ok    Mukhari
+   4: S R2 M1 P N2 D2 S / S N2 D1 P M1 G2 R2 S  <- Wikipedia (article Mukhari), Wikipedia (list of janya ragas), karnatik.com, ragasurabhi.com
+   notes outside mela [22]: D1
+ok    Cintamani
+   2: S G2 R2 G2 M2 G2 R2 G2 P M2 P D2 N2 S / S N2 D2 P M2 G2 R2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   notes outside mela [56]: D2
+ok    nATTai  (some sources differ)
+   2: S R3 G3 M1 P D3 N3 S / S N3 P M1 R3 S  <- Wikipedia (article Nata (raga)), karnatik.com
+   1: S R3 G3 M1 P N3 S / S N3 P M1 G3 R3 S  <- Wikipedia (list of janya ragas)
+   1: S R3 G3 M1 P D3 N3 S / S N3 P M1 G3 M1 R3 S  <- ragasurabhi.com
+HELD  Nabhomani: no two sources agree
+   1: S G1 R1 G1 M2 P S / S N2 D2 P M2 G1 R1 S  <- Wikipedia (list of janya ragas)
+HELD  Nada Ramakriya: no source has it
+HELD  Nada Ramakrriya: no source has it
+ok    Nada Namakriya
+ok    Nadanamakriya
+ok    Nadavarangini
+ok    Naga Dhvani
+ok    Naga Gandhari
+HELD  Nagabharanam: no two sources agree
+   1: S R2 G2 M1 P D3 N3 S / S N3 D3 P M1 G2 R2 S  <- Wikipedia (list of janya ragas)
+ok    Naganandini
+ok    nAgaswarAvaLi
+ok    Nagaswaravali
+ok    Nagavarali
+ok    Nalinakanthi
+ok    Nalinakanti
+HELD  Nama Desi: no two sources agree
+   1: S R1 G3 M2 P D1 N2 S / S N2 D1 P M2 G3 R1 S  <- Wikipedia (list of janya ragas)
+ok    Narayana Desakshi
+HELD  Narayana Gaula: no two sources agree
+   1: S R2 M1 P N2 D2 N2 S / S N2 D2 P M1 G3 R2 G3 R2 S  <- karnatik.com
+   1: S R2 M1 P N2 D2 N2 S / S N2 D2 P M1 G3 R2 G3 S  <- Wikipedia (list of janya ragas)
+ok    Narayani
+HELD  Nari Ritigaula: no source has it
+HELD  Nasamani: no two sources agree
+   1: S R3 S M2 P D2 N2 S / S N2 D2 P M2 G3 R3 S  <- Wikipedia (list of janya ragas)
+ok    Nasika Bhushani
+ok    nATTai kurinji  (some sources differ)
+   3: S R2 G3 M1 N2 D2 N2 P D2 N2 S / S N2 D2 M1 G3 M1 P G3 R2 S  <- Wikipedia (article Nattakurinji), karnatik.com, ragasurabhi.com
+   1: S R2 G3 M1 N2 D2 N2 P D2 N2 S / S R2 G3 M1 D2 N2 S  <- Wikipedia (list of janya ragas)
+ok    nATTai nArAyaNi
+HELD  Nataabharanam: no two sources agree
+   1: S R1 G2 M1 P D2 N2 S / S N2 D2 P M1 G2 R1 S  <- Wikipedia (list of janya ragas)
+ok    Natabhairavi
+ok    Natakapriya
+ok    Navaneetam
+ok    Navarasa Kannada
+ok    Navaratna Vilasam
+ok    Navaroj
+   2: P D2 N3 S R2 G3 M1 P / M1 G1 R3 S N2 D2 P  <- Wikipedia (list of janya ragas), karnatik.com
+   notes outside mela [29]: G1 N2 R3
+ok    Navaroju
+   2: P D2 N3 S R2 G3 M1 P / M1 G1 R3 S N2 D2 P  <- Wikipedia (list of janya ragas), karnatik.com
+   notes outside mela [29]: G1 N2 R3
+ok    Nayaki  (some sources differ)
+   2: S R2 M1 P D2 N2 D2 P S / S N2 D2 P M1 R2 G2 R2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   1: S R2 M1 P D2 N2 D2 P S / S N2 S P D2 N2 D2 P M1 R2 G2 R2 S  <- ragasurabhi.com
+ok    Neelambari  (some sources differ)
+   2: S R2 G3 M1 P D2 P N3 S / S N3 P M1 G3 R2 G3 S  <- Wikipedia (list of janya ragas), karnatik.com
+   1: S G3 M1 P N3 S / S N3 P D2 N2 P M1 G3 R2 M1 G3 S  <- ragasurabhi.com
+ok    Gopika Vasantham
+ok    Nilambari  (some sources differ)
+   2: S R2 G3 M1 P D2 P N3 S / S N3 P M1 G3 R2 G3 S  <- Wikipedia (list of janya ragas), karnatik.com
+   1: S G3 M1 P N3 S / S N3 P D2 N2 P M1 G3 R2 M1 G3 S  <- ragasurabhi.com
+HELD  Nishadha: no two sources agree
+   1: S R2 G2 M2 P D3 N3 S / S N3 P M2 G2 R2 S  <- Wikipedia (list of janya ragas)
+HELD  Nishadam: no two sources agree
+   1: S R2 G2 M2 P D3 N3 S / S N3 P M2 G2 R2 S  <- Wikipedia (list of janya ragas)
+HELD  Nishada: no two sources agree
+   1: S R2 G2 M2 P D3 N3 S / S N3 P M2 G2 R2 S  <- Wikipedia (list of janya ragas)
+ok    Shankarabharana
+ok    Padi
+ok    Harikambhoji
+HELD  Janjooti: no two sources agree
+   1: D2 S R2 G3 M1 P D2 N2 / D2 P M1 G3 R2 S N2 D2 P D2 S  <- karnatik.com
+ok    Pantuvarali
+ok    Kama Vardhani
+HELD  Paraju: no two sources agree
+   1: S G3 M1 P D1 N3 S / S N3 D1 P M1 G3 R1 S  <- karnatik.com
+ok    Phala Ranjani
+ok    Phalamanjari
+HELD  Phenadhyuti: no two sources agree
+   1: S R1 M1 P D1 P N2 S / S N2 D1 P M1 G1 R1 S  <- Wikipedia (list of janya ragas)
+ok    Poorna Chandrika
+ok    Poorva Gaula
+ok    Poorva Varali
+ok    Poorvi
+ok    Prathapa Varali
+ok    punnAgavarALi  (some sources differ)
+   2: N2 S R1 G2 M1 P D1 N2 / N2 D1 P M1 G2 R1 S N2  <- Wikipedia (article Punnagavarali), Wikipedia (list of janya ragas)
+   1: N2  S R1 G2 M1 P D1 N2 / N2 D1 P M1 G2 R1 S N2   <- karnatik.com
+ok    Punnagavarali  (some sources differ)
+   2: N2 S R1 G2 M1 P D1 N2 / N2 D1 P M1 G2 R1 S N2  <- Wikipedia (article Punnagavarali), Wikipedia (list of janya ragas)
+   1: N2  S R1 G2 M1 P D1 N2 / N2 D1 P M1 G2 R1 S N2   <- karnatik.com
+HELD  Purikalyani: no source has it
+HELD  Purna Panchamam: no two sources agree
+   1: S R1 G3 M1 P D1 S / S D1 P M1 G3 R1 S  <- karnatik.com
+ok    Purnachandrika
+HELD  Purnalalita: no two sources agree
+   1: S G2 R2 M1 P S / S N1 D1 P M1 G2 R2 S  <- karnatik.com
+   1: S R1 G3 M1 P D1 S / S D1 P M1 G3 R1 S  <- Wikipedia (list of janya ragas)
+   1: S G2 R2 M1 P S / S G2 R2 G2 R2 M1 P S  <- Wikipedia (list of janya ragas)
+   1: S R1 M2 G1 R1 M2 P N3 D2 N3 S / S N3 D2 P M2 G1 R1 S  <- Wikipedia (list of janya ragas)
+HELD  Purnashadjam: no two sources agree
+   1: S R2 G2 M1 N2 S / S N2 P M1 G2 R2 S  <- karnatik.com
+ok    Purvikalyani
+HELD  Raga Chudamani: no two sources agree
+   1: S R3 G3 M1 P N2 S / S N2 D1 M1 R3 G3 S  <- Wikipedia (list of janya ragas)
+ok    rAgapanjaramu
+HELD  Rama Manohari: no two sources agree
+   1: S R1 G3 M2 P D2 S / S N2 D2 P M2 G3 R1 S  <- Wikipedia (list of janya ragas)
+ok    Ramakali
+ok    Ramakriya
+ok    Simhendramadhyamam
+ok    Ramapriya
+HELD  Ranjani: no two sources agree
+   2: S R2 G2 M2 D2 S / S N3 D2 M2 G2 S R2 G2 S  <- karnatik.com, ragasurabhi.com
+   2: S R2 G2 M2 D2 S / S N3 D2 M2 G2 S  <- Wikipedia (article Ranjani), Wikipedia (list of janya ragas)
+HELD  Rasa Manjari: no two sources agree
+   1: S R3 G3 M2 P D3 N3 S / S N3 D3 P M2 G3 R3 S  <- Wikipedia (list of janya ragas)
+ok    Rasali
+HELD  Vanali: no source has it
+ok    Vanavali
+ok    Rasikapriya
+HELD  Rati Priya: no two sources agree
+   1: S R2 G3 M2 P D1 N2 S / S N2 D1 P M2 G3 R2 S  <- Wikipedia (list of janya ragas)
+ok    Ratnangi
+HELD  Ravi Kriya: no two sources agree
+   1: S G1 R1 G1 M2 P D3 N3 S / S N3 P M2 G1 R1 S  <- Wikipedia (list of janya ragas)
+HELD  Ravichandrika: no two sources agree
+   1: S R2 G3 M1 D2 N2 D2 S / S N2 D2 M1 G3 R2 S  <- karnatik.com
+   1: S R2 G3 M1 D2 S / S N2 D2 M1 G3 R2 S  <- Wikipedia (list of janya ragas)
+ok    Reeti Gaula  (some sources differ)
+   3: S G2 R2 G2 M1 N2 D2 M1 N2 N2 S / S N2 D2 M1 G2 M1 P M1 G2 R2 S  <- Wikipedia (article Reetigowla), Wikipedia (list of janya ragas), karnatik.com
+   1: S G2 R2 G2 M1 N2 N2 S / S N2 D2 M1 G2 M1 P M1 G2 R2 S  <- ragasurabhi.com
+ok    Revagupti
+ok    Revathi
+ok    Rishabha Priya
+ok    Roopavathi
+HELD  Rudrapriya: no two sources agree
+   1: S R2 G2 M1 N2 S / S N2 P M1 G2 R2 S  <- karnatik.com
+   1: S R2 G2 M1 P D2 N2 S / S N2 P M1 G2 R2 S  <- Wikipedia (list of janya ragas)
+hand  Sahana
+HELD  Shailadeshākshhi: no two sources agree
+   1: S M1 G3 P D2 S / S N3 D2 S N3 P M1 G3 S  <- Wikipedia (list of janya ragas)
+ok    Saindhavi
+ok    Salagabhairavi
+ok    Salanga Nata
+ok    sAlagabhairavi
+ok    Salanganatu
+ok    Sama  (some sources differ)
+   2: S R2 M1 P D2 S / S D2 P M1 G3 R2 S  <- karnatik.com, ragasurabhi.com
+   1: S R1 G3 P N2 S / S N2 P M1 G3 R1 S  <- Wikipedia (list of janya ragas)
+   1: S R2 M1 P D2 S / S R2 G3 S R2 P M1 D2 D2 S  <- Wikipedia (list of janya ragas)
+HELD  Samadyuti: no source has it
+ok    Samanta
+ok    Samantam
+ok    Samantha
+ok    Bhairavi  (equal votes, same notes: the article's version)
+   2: S R2 G2 M1 P D2 N2 S / S N2 D1 P M1 G2 R2 S  <- Wikipedia (article Bhairavi (Carnatic)), karnatik.com
+   2: S G2 R2 G2 M1 P D2 N2 S / S N2 D1 P M1 G2 R2 S  <- Wikipedia (list of janya ragas), ragasurabhi.com
+   notes outside mela [20]: D2
+ok    Vasanta
+ok    Samavarali
+ok    Sankarabharanam
+ok    Kuranji
+HELD  Rupakam: no source has it
+ok    Sankharabharanam
+HELD  Santakalyani: no two sources agree
+   1: S R2 G3 M2 P D2 N3 S / S N3 D2 P M2 G3 R2 S  <- Wikipedia (list of janya ragas)
+HELD  Santana Manjari: no two sources agree
+   1: S R3 G3 M2 P D1 S / S N1 D1 P M2 R3 S  <- Wikipedia (list of janya ragas)
+ok    Saramati  (some sources differ)
+   3: S R2 G2 M1 P D1 N2 S / S N2 D1 M1 G2 S  <- Wikipedia (article Saramati), Wikipedia (list of janya ragas), ragasurabhi.com
+   1: S R2 G2 M1 P D1 N2 S / S N2 D1 M G2 S  <- karnatik.com
+hand  Saranga: SSP 65.4
+ok    Saranga Tarangini
+ok    Sarasangi
+ok    Sarasvati Manohari
+ok    Saraswati
+HELD  Saugandhini: no two sources agree
+   1: S R1 M2 P D1 S / S N1 D1 P M2 G1 R1 S  <- Wikipedia (list of janya ragas)
+HELD  Saura Sena: no two sources agree
+   1: S R2 M1 P D1 S / S N3 D1 P M1 G3 R2 S  <- Wikipedia (list of janya ragas)
+ok    Saurashtram
+   3: S R1 G3 M1 P M1 D2 N3 S / S N3 D2 N2 D2 P M1 G3 R1 S  <- Wikipedia (list of janya ragas), karnatik.com, ragasurabhi.com
+   notes outside mela [17]: N2
+HELD  Sauveeram: no two sources agree
+   1: S R1 G2 M2 P D2 N3 S / S N3 D2 P M2 G2 R1 S  <- Wikipedia (list of janya ragas)
+HELD  Senagrani: no two sources agree
+   1: S R1 G2 R1 M1 G2 M1 P N1 D1 S / S N1 D1 P M1 G2 M1 G2 R1 S  <- Wikipedia (list of janya ragas)
+HELD  Senchurutti: no source has it
+ok    Shadvidhamargini
+ok    Shanmukapriya
+ok    Shanmukhapriya
+HELD  Sharavati: no two sources agree
+   1: S R2 G3 M1 P D1 N1 D1 S / S N1 D1 P M1 G3 R2 S  <- Wikipedia (list of janya ragas)
+HELD  Shenjurutti: no two sources agree
+   1: D2 S R2 G3 M1 P D2 N2 / N2 D2 P M1 G3 R2 S N2 D2 P D2 S  <- karnatik.com
+ok    Siddha Sena
+ok    Simha Vahini
+   2: S G2 M1 P D1 N3 S / S N3 D1 P M1 G3 R2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   notes outside mela [27]: G2
+ok    Simhendra Madhyamam
+ok    Sindhu Bhairavi  (some sources differ)
+   2: S R2 G2 M1 G2 P D1 N2 S / N2 D1 P M1 G2 R1 S N2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   1: S R1 G2 M1 P D1 N2 S / S N2 D1 P M1 G2 R1 S  <- ragasurabhi.com
+   notes outside mela [8, 10]: D1 R2
+ok    Sindhu Ramakriya
+ok    Sindhubairavi  (some sources differ)
+   2: S R2 G2 M1 G2 P D1 N2 S / N2 D1 P M1 G2 R1 S N2 S  <- Wikipedia (list of janya ragas), karnatik.com
+   1: S R1 G2 M1 P D1 N2 S / S N2 D1 P M1 G2 R1 S  <- ragasurabhi.com
+   notes outside mela [8, 10]: D1 R2
+ok    Sindhukannada
+ok    Siva Pantuvarali
+ok    Soolini
+ok    Sri  (some sources differ)
+   3: S R2 M1 P N2 S / S N2 P D2 N2 P M1 R2 G2 R2 S  <- Wikipedia (list of janya ragas), karnatik.com, ragasurabhi.com
+   1: S R2 M1 P N2 S / S N2 P M1 R2 G2 R2 S  <- Wikipedia (article Shree (Carnatic raga))
+ok    Sri Raga  (some sources differ)
+   3: S R2 M1 P N2 S / S N2 P D2 N2 P M1 R2 G2 R2 S  <- Wikipedia (list of janya ragas), karnatik.com, ragasurabhi.com
+   1: S R2 M1 P N2 S / S N2 P M1 R2 G2 R2 S  <- Wikipedia (article Shree (Carnatic raga))
+ok    Sri Ranjani
+ok    Srimani
+ok    Srutiranjani
+HELD  Stavarajam: no two sources agree
+   1: S R1 M2 P D2 S / S N2 D2 M2 G2 S  <- Wikipedia (list of janya ragas)
+HELD  Sthava Raja: no two sources agree
+   1: S R1 M2 P D2 S / S N2 D2 M2 G2 S  <- Wikipedia (list of janya ragas)
+ok    Subhapantuvarali
+ok    Suddha Bangala
+ok    Suddha Desi
+ok    Suddha Dhanyasi  (some sources differ)
+   2: S G2 M1 P N2 S / S N2 P M1 G2 S  <- Wikipedia (list of janya ragas), ragasurabhi.com
+   1: S G2 M1 P N2 P S / S N2 P M1 G2 S  <- karnatik.com
+   1: S G1 M1 P N1 S / S N1 P M1 G1 S  <- Wikipedia (article Udayaravichandrika)
+HELD  Udaya Ravichandrika: no two sources agree
+   1: S G2 M1 P N2 S / S N2 P M1 G2 S  <- karnatik.com
+   1: S G2 M1 P N3 S / S N3 P M1 G2 S  <- Wikipedia (list of janya ragas)
+ok    Suddha Mukhari
+ok    Suddha Saveri
+ok    Suddha Seemantini
+ok    Suddhavasanta
+ok    Suddhavasantam
+ok    Suddhavasantham
+HELD  Sumadyuthi: no source has it
+HELD  Sumadyuti: no source has it
+ok    Sunadavinodini
+HELD  Suposhini: no two sources agree
+   1: S R2 S M1 P N2 D2 S / S D2 P M1 R2 M1 S  <- karnatik.com
+ok    Supradeepam
+ok    shuruTTi  (some sources differ)
+   3: S R2 M1 P N2 D2 N2 S / S N2 D2 P M1 G3 P M1 R2 S  <- Wikipedia (article Surutti), Wikipedia (list of janya ragas), ragasurabhi.com
+   1: S R2 M1 P N2 S / S N2 D2 P M1 G3 P M1 R2 S  <- karnatik.com
+ok    Suryakantam
+ok    Svara Bhushani
+ok    Svaravali
+HELD  Syamalam: no two sources agree
+   1: S R2 G2 M2 P D1 N1 S / S N1 D1 P M2 G2 R2 S  <- Wikipedia (list of janya ragas)
+ok    Syamalangi
+ok    Takka
+HELD  Tarangini: no two sources agree
+   1: S R2 G3 P D1 N2 D1 S / S R2 G3 P D1 N2 D1 P D1 S  <- Wikipedia (list of janya ragas)
+ok    Teevra Vahini
+HELD  Thanu Keerthi: no two sources agree
+   1: S R1 M1 P N3 S / S N3 D3 N3 P M1 G1 M1 R1 S  <- Wikipedia (list of janya ragas)
+HELD  Tharangini: no two sources agree
+   1: S R2 G3 P D1 N2 D1 S / S R2 G3 P D1 N2 D1 P D1 S  <- Wikipedia (list of janya ragas)
+ok    Tilang
+   2: S G3 M1 P N3 S / S N2 P M1 G3 S  <- karnatik.com, ragasurabhi.com
+   notes outside mela [28]: N3
+ok    Todi
+HELD  Toyavegavāhini: no two sources agree
+   1: S R1 G3 M1 P D2 N2 S / S N2 D2 P M1 G3 R1 S  <- Wikipedia (list of janya ragas)
+ok    Umabharanam
+ok    Vachaspati
+ok    Vagadishwari
+HELD  Vairagibhairavi: no source has it
+ok    Vakulabharanam
+ok    Valaji
+HELD  Vamsavathi: no two sources agree
+   1: S R1 G3 M2 P D3 N3 S / S N3 P M2 G3 R1 S  <- Wikipedia (list of janya ragas)
+ok    Vanaspathi
+ok    Varali
+ok    Vardhani
+ok    Vasanta Varali
+HELD  Vasantha Bhairavi: no two sources agree
+   1: S R1 G3 M1 D1 N2 S / S N2 D1 M1 G3 R1 S  <- karnatik.com
+   1: S R1 G3 M1 D1 N2 S / S N2 D1 M1 P M1 G3 R1 S  <- Wikipedia (list of janya ragas)
+HELD  Vati Vasanta Bhairavi: no two sources agree
+   1: S R1 G3 M1 D1 N2 S / S N2 D1 M1 G3 R1 S  <- Wikipedia (list of janya ragas)
+HELD  Veera Vasantha: no two sources agree
+   1: S R2 G2 M1 P S / S N3 D3 P M1 G2 R2 S  <- Wikipedia (list of janya ragas)
+ok    Vegavahini
+ok    Vijaya Sri
+   2: S R1 G2 M2 P N2 S / S N2 P M2 G2 R1 S  <- Wikipedia (list of janya ragas), karnatik.com
+   notes outside mela [47]: N2
+ok    Vijaya Vasanta
+HELD  Vishnupriya: no two sources agree
+   1: S G3 M1 P D1 N2 S / S N2 D1 P M1 R2 S  <- karnatik.com
+HELD  Vivardhani: no two sources agree
+   1: S R2 M P S / S N2 D2 P M1 G3 R2 S  <- karnatik.com
+   1: S R2 M1 P S / S N2 D2 P M1 G3 R2 S  <- Wikipedia (list of janya ragas)
+ok    Yadukula Kambhoji
+HELD  Yamuna Kalyani: no two sources agree
+   1: S R2 G3 P M2 P D2 S / S D2 P M2 P G3 R2 S  <- karnatik.com
+   1: S R2 G3 P M2 G3 P D2 N3 D2 S / S N3 D2 P M2 G3 M1 R2 S  <- Wikipedia (article Yamunakalyani)

@@ -6,8 +6,8 @@ Reads the English web edition (Swami and Vidya Jayaraman, three LaTeX PDFs)
 and writes one JSON file per composition, every swara with its octave, kaala
 lines, gamaka symbols and the syllable sung on it, exactly as printed. The
 Kannada is made from this when the site is built (see kannada.py). A file
-whose first line says "checked": true has been corrected by hand and is left
-alone. Prints a report of anything it could not read.
+whose first line says "checked": true or "edited": true has been checked or
+corrected by hand and is left alone. Prints a report of anything it could not read.
 """
 import difflib
 import json
@@ -22,6 +22,7 @@ import fitz
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pdfpage  # noqa: E402
+from store import protected, write  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
@@ -726,7 +727,7 @@ def main(argv):
             data["check"] = timing(blocks)
             data["check"]["problems"] = problems(comp, blocks)
             out = DATA / f"{data['id']}.json"
-            if out.exists() and '"checked": true' in out.read_text(encoding="utf-8").split("\n", 1)[0]:
+            if protected(out):         # checked or corrected by hand
                 continue
             write(out, data)
             report.append(data)
@@ -736,27 +737,6 @@ def main(argv):
     print(len(report), "compositions")
     if unknown:
         print("Unread symbols:", unknown.most_common(40))
-
-
-def write(path, data):
-    """One item to a line, so that a hand correction is easy to find."""
-    lines = ["{" + f'"id": {json.dumps(data["id"])}, "checked": {json.dumps(data["checked"])},']
-    rest = {k: v for k, v in data.items() if k not in ("id", "checked", "blocks")}
-    for k, v in rest.items():
-        lines.append(f" {json.dumps(k)}: {json.dumps(v, ensure_ascii=False)},")
-    lines.append(' "blocks": [')
-    for n, block in enumerate(data["blocks"]):
-        comma = "," if n < len(data["blocks"]) - 1 else ""
-        kind = "line" if "line" in block else "fix" if "fix" in block else None
-        if kind:
-            inner = ",\n   ".join(json.dumps(it, ensure_ascii=False) for it in block[kind])
-            extra = f'"verses": {json.dumps(block["verses"])}, ' if "verses" in block else ""
-            lines.append(f'  {{"page": {block["page"]}, {extra}"{kind}": [\n   {inner}]}}{comma}')
-        else:
-            lines.append("  " + json.dumps(block, ensure_ascii=False) + comma)
-    lines.append(" ]")
-    lines.append("}")
-    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

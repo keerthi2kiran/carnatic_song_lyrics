@@ -13,6 +13,7 @@ from fractions import Fraction
 from pathlib import Path
 from urllib.parse import quote
 
+import checking
 from raga_scales import fold as raga_key
 from ssp import site as ssp
 
@@ -122,7 +123,7 @@ def assign_filenames(songs):
     groups = defaultdict(list)
     for song in songs:
         groups[sanitize_filename(song["Name"]).lower() or "song"].append(song)
-    reserved = {"index", "credits", "composers", "compositions", "ragas", "languages", "notation", "ssp"}
+    reserved = {"index", "credits", "composers", "compositions", "ragas", "languages", "notation", "ssp", "ssp_songs"}
     if reserved & set(groups):
         raise SystemExit("A song name clashes with a site page")
     used = set(groups) | reserved
@@ -209,7 +210,8 @@ def both_names(kannada, english):
 def load_songs():
     con = sqlite3.connect(CODE / "songlyrics.db")
     con.row_factory = sqlite3.Row
-    songs = [dict(row) for row in con.execute("SELECT * FROM songs ORDER BY rowid")]
+    # rowid: the editor saves corrected lyrics back to the right row.
+    songs = [dict(row) for row in con.execute("SELECT rowid AS _rowid, * FROM songs ORDER BY rowid")]
     con.close()
     # Songs that came with a notation but are not in the database.
     extra = load_notations()["songs"]
@@ -308,6 +310,8 @@ def load_curation(songs):
         song["highlight"] = entry
 
 
+# Lyrics checked by hand, by page and column (the editor adds to it).
+LYRICS_CHECKS = checking.lyrics_checks()
 MEANINGS = json.loads((CODE / "meanings_kn.json").read_text(encoding="utf-8"))
 
 
@@ -328,19 +332,27 @@ def scale_notes(notes):
 
 
 def scale_block(song):
-    """Arohanam and avarohanam under the facts (code/ragas.json)."""
+    """Arohanam and avarohanam under the facts (code/ragas.json); for a song
+    with SSP notation, the mūrcchana SSP gives (code/ssp/murcchana.json)."""
+    if song.get("ssp"):
+        given = ssp.murcchana_block(song)
+        if given:
+            return given
     rows = []
-    for entry in RAGA_SCALES.get(song["raga"], []):
-        several = len(RAGA_SCALES[song["raga"]]) > 1
-        name = f'<span class="en">{html.escape(entry["raga"])}</span> ' if several else ""
-        source = entry["source"]
-        if raga_key(entry["as"]) != raga_key(entry["raga"]):
-            source += f' ({html.escape(entry["as"])})'
+    entries = RAGA_SCALES.get(song["raga"], [])
+    # Where SSP's mūrcchana was chosen by hand (code/ragas_checked.json), it is shown as on SSP pages.
+    chosen = [e["ssp"] for e in entries if e.get("ssp")]
+    if chosen:
+        return ssp.murcchana_html(chosen)
+    for entry in entries:
+        # The name, where the page's raga is not simply this one ("Malavi - Saveri").
+        name = (f'<span class="en">{html.escape(entry["raga"])}</span> '
+                if len(entries) > 1 or raga_key(entry["raga"]) != raga_key(song["raga"]) else "")
         for label, key in (("ಆರೋಹಣ", "a"), ("ಅವರೋಹಣ", "av")):
             rows.append(f'<div><dt lang="kn">{name if key == "a" else ""}{label}</dt>'
                         f'<dd><span class="notes" lang="kn">{scale_notes(entry[key])}</span> '
                         f'<span class="en">{html.escape(" ".join(entry[key]))}</span></dd></div>')
-        rows.append(f'<p class="hint">{source}</p>')
+        rows.append(f'<p class="hint">{html.escape(" · ".join(entry["sources"]))}</p>')
     return f'<dl class="scale">{"".join(rows)}</dl>' if rows else ""
 
 
@@ -417,6 +429,14 @@ def even_speed(notes, by_syllable):
 def written_notation(name, kannada):
     """A notation from code/kannada, every syllable under its swara: in Kannada,
     at one speed for each syllable and grouped by syllable, or as the original has it."""
+    data = json.loads((CODE / "kannada" / f"{name}.json").read_text(encoding="utf-8"))
+    return "\n".join(html for html in written_blocks(data, kannada) if html)
+
+
+def written_blocks(data, kannada):
+    """The HTML of each block of a code/kannada notation ("" for none), with a
+    tick beside each section checked by hand."""
+    ticks = checking.section_ticks(data["blocks"], data.get("checks"))
     swara, sung, speed = ("s", "w", "u") if kannada else ("e", "ew", "eu")
 
     def cell(note, below=True):
@@ -426,12 +446,14 @@ def written_notation(name, kannada):
         return f'<span class="{classes}"><b>{html.escape(note[swara])}</b>{below}</span>'
 
     out = []
-    for block in json.loads((CODE / "kannada" / f"{name}.json").read_text(encoding="utf-8"))["blocks"]:
+    for n, block in enumerate(data["blocks"]):
+        tick = ticks.get(n, "")
         if "heading" in block:
-            out.append(f'<h4>{html.escape(block["heading" if kannada else "heading_en"])}</h4>')
+            out.append(f'<h4>{html.escape(block["heading" if kannada else "heading_en"])}{tick}</h4>')
         elif "note" in block:
-            if kannada:
-                out.append(f'<p class="hint">{html.escape(block["note"])}</p>')
+            # "Not yet checked": not once every section is.
+            checked = checking.all_checked(data["blocks"], data.get("checks"))
+            out.append(f'<p class="hint">{html.escape(block["note"])}</p>' if kannada and not checked else "")
         else:
             # In Kannada the swaras of one syllable are underlined together, with the
             # syllable below them all; without sahitya, and in English, they keep the
@@ -458,9 +480,11 @@ def written_notation(name, kannada):
                                  else f'<span class="group">{g[0]}</span>')
             line = "".join(items)
             only = "" if any(sung in note for note in block["notes"]) else " only"
-            out.append(f'<div class="swaras{only}"><span class="label">{block["label"]}</span>'
+            # A section with no heading has its tick above its first line.
+            out.append((f'<p class="hint">{tick}</p>\n' if tick else "") +
+                       f'<div class="swaras{only}"><span class="label">{block["label"]}</span>'
                        f'<div class="notes">{line}</div></div>')
-    return "\n".join(out)
+    return out
 
 
 FILE_LABELS = {"htm": "Web page", "pdf": "PDF", "doc": "Word"}
@@ -501,6 +525,11 @@ def notation_block(song):
     return f'<section class="notation">\n<h2>{heading}</h2>\n' + "\n".join(out) + "\n</section>"
 
 
+def has_notation(song):
+    """Shivkumar's notation, SSP's, or both."""
+    return bool(song.get("notations") or song.get("ssp"))
+
+
 def is_checked(song):
     """A song whose Kannada notation has been gone over by hand."""
     for notation in song.get("notations", []):
@@ -514,7 +543,7 @@ def is_checked(song):
 
 def notation_section(listed):
     """For the home page: the songs whose notation has been checked, and a way to the rest."""
-    notated = [s for s in listed if s.get("notations")]
+    notated = [s for s in listed if has_notation(s)]
     checked = sorted((s for s in notated if is_checked(s)), key=lambda s: s["title"].lower())
     chips = "".join(
         f'<li><a href="{s["file"]}">{both_names(s["title_kn"], s["title"])}'
@@ -523,6 +552,7 @@ def notation_section(listed):
 <p class="hint" lang="kn">ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಸ್ವರಲಿಪಿ, ಸಾಹಿತ್ಯದ ಅಕ್ಷರಗಳ ಕೆಳಗೆ.</p>
 <ul class="chips">{chips}</ul>
 <p class="hint"><a href="notation.html">{len(notated) - len(checked)} more songs with notation &rsaquo;</a></p>
+<p class="hint"><a href="ssp_songs.html"><span lang="kn">ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿಯ {sum(1 for s in listed if s.get("ssp"))} ರಚನೆಗಳು</span>, with gamakas: search &rsaquo;</a></p>
 </section>"""
 
 
@@ -530,7 +560,7 @@ def notation_page(listed):
     """Every song with a notation, searchable, and the exercises that belong to no song."""
     rows = []
     for song in sorted(listed, key=lambda s: s["title"].lower()):
-        if song.get("notations"):
+        if has_notation(song):
             details = " · ".join(v for v in (song["composer_kn"] or song["composer"], song["raga_kn"] or song["raga"]) if v)
             rows.append(f'<li><a href="{song["file"]}">{both_names(song["title_kn"], song["title"])}'
                         f'<small>{html.escape(details)}</small></a></li>')
@@ -538,14 +568,16 @@ def notation_page(listed):
         f'<li>{html.escape(n["title"].title() if n["title"].isupper() else n["title"])}: {notation_links(n)}</li>'
         for n in load_notations()["notations"] if not n["song"])
     return f"""<section><h2>Notation</h2>
-<p class="hint">{len(rows)} songs, notated by <a href="https://www.shivkumar.org/music/">Shivkumar Kalyanaraman</a>.</p>
+<p class="hint">{len(rows)} songs: {sum(1 for s in listed if s.get("notations"))} notated by <a href="https://www.shivkumar.org/music/">Shivkumar Kalyanaraman</a>,
+{sum(1 for s in listed if s.get("ssp"))} from <a href="ssp.html"><i>Sangita Sampradaya Pradarshini</i></a>.</p>
 <div class="search"><input id="nq" type="search" placeholder="Search title, raga or lyrics" aria-label="Search songs with notation" autocomplete="off" enterkeyhint="search"></div>
 <p class="hint" id="nstatus" aria-live="polite"></p>
 <ul class="notated">{"".join(rows)}</ul></section>
 <section><h2>Exercises</h2><ul class="exercises">{exercises}</ul></section>
 <section><h2 lang="kn">ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ</h2>
 <p><a href="ssp.html">{sum(len(s.get("ssp", [])) for s in listed)} compositions from Subbarama Dikshitar's
-<i>Sangita Sampradaya Pradarshini</i> (1904), with gamakas &rsaquo;</a></p></section>"""
+<i>Sangita Sampradaya Pradarshini</i> (1904), with gamakas &rsaquo;</a></p>
+<p><a href="ssp_songs.html">ಹುಡುಕಿ <span class="en">Search the compositions with SSP notation</span> &rsaquo;</a></p></section>"""
 
 
 def lyrics_block(song, script, heading=None):
@@ -558,14 +590,17 @@ def lyrics_block(song, script, heading=None):
     whole_song = [s[2] for s in present] == ["Charanam"] and not lines(song["Pallavi"])
     heading = heading or ("ಸಾಹಿತ್ಯ" if kannada else "Lyrics")
     mark = song.get("highlight")
+    checks = LYRICS_CHECKS.get(song["file"], {})
+    whole_tick = checking.tick(checks.get("Charanam" + suffix), kannada) if whole_song else ""
     out = [f'<section class="lyrics {script}" lang="{"kn" if kannada else "en"}">',
-           f"<h2>{heading}</h2>"]
+           f"<h2>{heading}{whole_tick}</h2>"]
     if mark:
         note = mark.get("note_kn" if kannada else "note", "")
         out.append(f'<p class="note">{html.escape(note)}</p>')
     for english, kannada_name, column, _ in present:
         if not whole_song:
-            out.append(f"<h3>{kannada_name if kannada else english}</h3>")
+            out.append(f"<h3>{kannada_name if kannada else english}"
+                       f"{checking.tick(checks.get(column + suffix), kannada)}</h3>")
         if mark and column == "Charanam":
             for number, verse in enumerate(verses(song[column + suffix]), 1):
                 sung = " sung" if number in mark["verses"] else ""
@@ -854,6 +889,25 @@ def ssp_page(songs):
                 f'{site_header("notation.html")}\n<main class="home browse ssp-index">\n{body}\n</main>', [], "menu-page")
 
 
+def ssp_songs_page(listed):
+    """Only the compositions with SSP notation, searchable as on the notation page."""
+    rows = []
+    for song in sorted((s for s in listed if s.get("ssp")), key=lambda s: s["title"].lower()):
+        types = sorted({ssp.kannada.text(d["type"]) for d in song["ssp"]})
+        details = " · ".join(v for v in [song["composer_kn"] or song["composer"], song["raga_kn"] or song["raga"]] + types if v)
+        rows.append(f'<li><a href="{song["file"]}">{both_names(song["title_kn"], song["title"])}'
+                    f'<small>{html.escape(details)}</small></a></li>')
+    body = f"""<section><h2>ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿಯ ರಚನೆಗಳು <span class="en">Compositions with SSP notation</span></h2>
+<p class="hint" lang="kn">{len(rows)} ರಚನೆಗಳು, ಗಮಕ ಚಿಹ್ನೆಗಳ ಸಹಿತ ಸ್ವರಲಿಪಿ. ಹೆಸರು, ರಾಗ ಅಥವಾ ಸಾಹಿತ್ಯದಿಂದ ಹುಡುಕಿ.</p>
+<div class="search"><input id="nq" type="search" placeholder="ಹುಡುಕಿ / Search title, raga or lyrics" aria-label="Search compositions with SSP notation" autocomplete="off" enterkeyhint="search"></div>
+<p class="hint" id="nstatus" aria-live="polite"></p>
+<ul class="notated" data-one="composition" data-many="compositions">{"".join(rows)}</ul>
+<p class="hint"><a href="ssp.html">ಮೇಳಗಳ ಪ್ರಕಾರ ಪಟ್ಟಿ ಮತ್ತು ಚಿಹ್ನೆಗಳು <span class="en">By mela, and the key to the symbols</span> &rsaquo;</a></p></section>"""
+    return page(f"ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿಯ ರಚನೆಗಳು – {SITE_TITLE}",
+                f'{site_header("notation.html")}\n<main class="home browse">\n{body}\n</main>',
+                ["search.js", "notation.js"], "menu-page")
+
+
 def link_headings(sections):
     """On the home page each section heading opens that section's own page."""
     for heading in ("Composers", "Compositions", "Notation", "Ragas", "Languages"):
@@ -963,11 +1017,9 @@ def write_json(path, data):
     write(path, json.dumps(data, ensure_ascii=False, separators=(",", ":")))
 
 
-def main():
+def prepare():
+    """Every song, ready for song_page(), and those listed in search."""
     songs = load_songs()
-    DOCS.mkdir(exist_ok=True)
-    shutil.copytree(CODE / "site", DOCS / "static", dirs_exist_ok=True)
-
     load_curation(songs)
     listed = without_exact_duplicates([s for s in songs if s.get("listed", True)])
     by_file = {song["file"]: song for song in songs}
@@ -979,6 +1031,13 @@ def main():
             target.setdefault("ssp", []).extend(song.pop("ssp"))
     for song in songs:
         song["type_kn"] = TYPES[song["type"]]
+    return songs, listed
+
+
+def main():
+    songs, listed = prepare()
+    DOCS.mkdir(exist_ok=True)
+    shutil.copytree(CODE / "site", DOCS / "static", dirs_exist_ok=True)
     for song in songs:
         make = redirect_page if "redirect" in song else song_page
         write(DOCS / song["file"], make(song))
@@ -991,7 +1050,7 @@ def main():
     write_json(DOCS / "static" / "songs.json", [
         {"f": s["file"], "t": s["title"], "k": s["title_kn"], "a": clean(s["Name"]),
          "c": s["composer"], "ck": s["composer_kn"], "ty": s["type"], "tk": s["type_kn"], "r": s["raga"], "rk": s["raga_kn"], "tl": s["tala"], "l": s["language"],
-         **({"n": 1} if s.get("notations") else {})}
+         **({"n": 1} if has_notation(s) else {})}
         for s in ordered])
     # Lyrics are a separate, larger file, fetched after the list is usable.
     write_json(DOCS / "static" / "lyrics.json", [
@@ -1004,6 +1063,7 @@ def main():
     for name, text in menu_pages(listed):
         write(DOCS / name, text)
     write(DOCS / "ssp.html", ssp_page(songs))
+    write(DOCS / "ssp_songs.html", ssp_songs_page(listed))
     print(f"Built {len(songs)} song pages ({len(listed)} listed) and the home page in {DOCS}")
 
 

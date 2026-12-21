@@ -1,0 +1,70 @@
+/* The offline editor. The site's own style.css is loaded first, so previews look as on the site. */
+body { margin: 0; }
+.ed-bar { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center;
+  padding: 8px 16px; background: var(--surface); border-bottom: 1px solid var(--line); }
+.ed-bar #title { font-size: 1.1em; }
+.ed-bar input { font: inherit; padding: 4px 8px; width: 14em; }
+#status { color: var(--muted); }
+#status.bad { color: #b00020; }
+#tabs { display: flex; flex-wrap: wrap; gap: 4px; padding: 8px 16px 0; border-bottom: 1px solid var(--line); }
+#tabs button { border-radius: 6px 6px 0 0; border-bottom: none; }
+#tabs button[aria-selected="true"] { background: var(--accent-soft); font-weight: bold; }
+#tabs button.dirty::after { content: " ●"; color: var(--accent); }
+#panes { padding: 12px 16px 200px; }
+.pane[hidden] { display: none; }
+.pane-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+.pane-tools .save { background: var(--accent); color: #fff; font-weight: bold; }
+.pane-tools .save:disabled { opacity: .5; }
+
+/* Lyrics */
+.lyr { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 20px; }
+.lyr h3 { grid-column: 1 / -1; margin: 12px 0 0; }
+.lyr textarea { width: 100%; box-sizing: border-box; min-height: 7em; font: inherit; font-size: 1.05em; padding: 8px; }
+
+/* Notation: PDF on the left (SSP only), blocks on the right */
+.two { display: grid; grid-template-columns: minmax(300px, 46%) 1fr; gap: 16px; align-items: start; }
+.pdf { position: sticky; top: 100px; max-height: calc(100vh - 110px); overflow: auto; border: 1px solid var(--line); }
+.pdf img { display: block; width: 100%; }
+.blk { border: 1px solid var(--line); border-radius: 6px; padding: 8px; margin-bottom: 8px; background: var(--surface); }
+.blk.sel-line { outline: 2px solid var(--accent-soft); }
+.blk-tools { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; font-size: .85em; color: var(--muted); margin-bottom: 6px; }
+.blk-tools button { min-height: 28px; padding: 2px 8px; font-size: .9em; }
+.blk-tools input { font: inherit; width: 8em; }
+.blk input.heading { font: inherit; font-weight: bold; width: 18em; }
+.check { display: inline-flex; gap: 6px; align-items: center; margin-left: auto; padding: 2px 8px; border-radius: 12px;
+  background: var(--accent-soft); color: var(--text); }
+.check small { color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 3px; margin-bottom: 6px; }
+.chip { display: inline-flex; flex-direction: column; align-items: center; min-width: 1.8em; padding: 2px 3px;
+  border: 1px solid var(--line); border-radius: 4px; cursor: pointer; font-size: .95em; line-height: 1.25; background: var(--bg); }
+.chip:hover { border-color: var(--accent); }
+.chip.sel { border-color: var(--accent); background: var(--accent-soft); }
+.chip .g { font-size: .7em; min-height: 1.1em; color: var(--muted); font-family: "Segoe UI Symbol", sans-serif; }
+.chip .s { font-weight: bold; }
+.chip .u { font-size: .6em; color: var(--muted); min-height: 1em; letter-spacing: -1px; }
+.chip .w { font-size: .75em; color: var(--accent); min-height: 1.1em; }
+.chip.bar .s { color: var(--muted); }
+.chip.podi .s { font-style: italic; font-size: .8em; }
+.prev { border-top: 1px dashed var(--line); padding-top: 4px; overflow-x: auto; }
+.prev .en { opacity: .8; }
+
+/* The inspector: edits the selected cell */
+#inspector { position: fixed; right: 12px; bottom: 12px; z-index: 30; width: min(440px, calc(100vw - 24px));
+  max-height: 70vh; overflow: auto; padding: 12px; background: var(--surface); border: 1px solid var(--accent);
+  border-radius: 8px; box-shadow: 0 4px 18px #0003; }
+#inspector h4 { margin: 0 0 8px; display: flex; justify-content: space-between; align-items: center; }
+#inspector .row { display: grid; grid-template-columns: 9em 1fr; gap: 6px; align-items: center; margin-bottom: 6px; }
+#inspector .row > span { color: var(--muted); font-size: .9em; }
+#inspector input[type=text], #inspector select { font: inherit; padding: 3px 6px; width: 100%; box-sizing: border-box; }
+#inspector .gms { display: flex; flex-wrap: wrap; gap: 3px; }
+#inspector .gms button { min-height: 30px; min-width: 34px; padding: 2px 6px; font-family: "Segoe UI Symbol", sans-serif; }
+#inspector .gms button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+#inspector .acts { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 10px; }
+#inspector .acts button { min-height: 30px; padding: 2px 8px; font-size: .9em; }
+@media (max-width: 800px) { .two { grid-template-columns: 1fr; } .pdf { position: static; max-height: 50vh; } .lyr { grid-template-columns: 1fr; } }
+#panes { max-width: none; margin: 0; }
+.two { grid-template-columns: minmax(320px, 50%) 1fr; }
+.pdf-tools { position: sticky; top: 0; z-index: 2; display: flex; gap: 6px; padding: 4px; background: var(--surface); border-bottom: 1px solid var(--line); }
+.pdf-tools button { min-height: 28px; padding: 2px 10px; }
+.pdf.zoom img { width: 170%; max-width: none; }
+.chip.group { border-left: 3px solid var(--accent); }

@@ -9,10 +9,14 @@ import json
 import unicodedata
 from pathlib import Path
 
+import sys
+
 try:
     from . import kannada
 except ImportError:
     import kannada
+sys.path.insert(1, str(Path(__file__).resolve().parent.parent))
+import checking  # noqa: E402
 
 DATA = Path(__file__).resolve().parent / "data"
 
@@ -131,7 +135,8 @@ def syllables(item, kn, verses):
         suffix = "" if n == 0 else str(n + 1)
         sung = item.get("w" + suffix, "")
         if sung and kn:
-            sung = item.get("_kw" + suffix, kannada.text(sung))
+            # "kn": the Kannada as corrected by hand, where letter for letter is wrong.
+            sung = item.get("kn" + suffix) or item.get("_kw" + suffix, kannada.text(sung))
         out.append(f'<i class="mudra">{esc(sung)}</i>' if item.get("b" + suffix) else f"<i>{esc(sung)}</i>")
     return "".join(out)
 
@@ -221,18 +226,29 @@ def line(block, kn):
 
 
 def notation(data, kn):
+    return "\n".join(html for html in blocks(data, kn) if html)
+
+
+def blocks(data, kn):
+    """The HTML of each block ("" for none), with a tick beside each section
+    checked by hand."""
     if kn:
         join_nasals(data)
+    ticks = checking.section_ticks(data["blocks"], data.get("checks"))
     out = []
-    for block in data["blocks"]:
+    for n, block in enumerate(data["blocks"]):
+        tick = ticks.get(n, "")
         if "heading" in block:
             text = block["heading"]
-            out.append(f"<h4>{esc(kannada.text(text) if kn else text)}</h4>")
+            out.append(f"<h4>{esc(kannada.text(text) if kn else text)}{tick}</h4>")
         elif "errata" in block:
             out.append(f'<h4 class="errata">✍ {esc(kannada.text(block["errata"]) if kn else block["errata"])} SSP (1904)</h4>')
         elif "line" in block or "fix" in block:
-            out.append(line(block, kn))
-    return "\n".join(out)
+            # A section with no heading has its tick above its first line.
+            out.append((f'<p class="hint">{tick}</p>\n' if tick else "") + line(block, kn))
+        else:
+            out.append("")
+    return out
 
 
 def key_table():

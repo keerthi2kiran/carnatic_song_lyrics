@@ -30,12 +30,14 @@ site. The PDFs stay outside the repo, in G:\Keerthi\carnatic_song_lyrics\SSP.
 ## Not yet checked by hand
 
 5. No piece is marked "checked". The program checks every page, but nobody
-   has compared them with the book, so each page says so. To check one, run
-   `python -B code/ssp/compare.py <id>`. It puts the PDF pages beside the
-   Kannada. If the two agree, set `"checked": true` on the first line of the
-   data file. The converter then never overwrites that file, and the note on
-   the page goes away. I compared these by eye: 29.9.2 (Vatapi), 22.19.3,
-   15.22.3 and 29.16.1.
+   has compared them with the book yet, so each page says so. To check and
+   correct, run `python -B code/editor/server.py` and open
+   http://localhost:8001/: every song page gets an edit button, and the
+   editor shows the PDF page beside the notation. Tick each section once it
+   matches the book; when all are ticked the note on the page goes away. A
+   piece saved there is marked "edited" and the converter never redoes it.
+   `python -B code/ssp/compare.py <id>` still makes a side-by-side picture.
+   I compared these by eye: 29.9.2 (Vatapi), 22.19.3, 15.22.3 and 29.16.1.
 6. What the program reported (ids are in each file's "check" field):
    - two syllables under one swara: 97 pieces. This is usually a long word
      printed whole, such as a bold mudra. It is shown under the first swara,
@@ -93,3 +95,18 @@ site. The PDFs stay outside the repo, in G:\Keerthi\carnatic_song_lyrics\SSP.
 13. "·" (one held akshara) and the ↗ … ↖ braces are shown as printed.
 14. The errata at the end of some pieces (✍ marks) are shown as printed, under
     their own heading. They are not applied to the notation.
+
+## Mūrcchana (added 21 December 2026)
+
+Pages with SSP notation show the raga's mūrcchana (ārōhaṇa and avarōhaṇa) as
+SSP prints it, in place of the scale from karnatik.com or Wikipedia.
+`python -B code/ssp/murcchana.py` reads all 188 from the PDFs into
+code/ssp/murcchana.json; the 118 ragas of the pieces on the site are all there.
+
+- They are shown exactly as printed, so some have no tara dot where one is
+  meant (mēḷa 1 kanakāmbari: "S ♭r m p ♭d S"), and long swaras stay long.
+- The book misprints some labels ("āōhaṇa", "ōhaṇa", "avaōhaṇa"); the reader
+  allows for them.
+- Seven ragas have a second ārōhaṇa or avarōhaṇa later, in the prose (lists of
+  prayōgas); only the first, the one in the mūrcchana box, is used.
+- "#" before a swara (mēḷa 43 gīrvāṇi) is kept as printed.

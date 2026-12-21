@@ -5,7 +5,8 @@
 
 Reads the PDFs in docs/notation for where every character sits and the web
 pages for the underlines, and writes code/kannada/<name>.json, which static.py
-shows on the song's page. Files that say "checked": true are left alone; set
+shows on the song's page. Files that say "checked": true (or "edited": true,
+from the editor) are left alone; set
 that after correcting one by hand.
 Needs Calibre (for pdftohtml) and Pillow.
 """
@@ -538,8 +539,12 @@ def save(name, blocks, checked=False):
 
 
 def is_checked(name):
+    """Checked, or corrected in the editor: either way it is not redone."""
     path = CODE / "kannada" / f"{name}.json"
-    return path.exists() and json.loads(path.read_text(encoding="utf-8")).get("checked")
+    if not path.exists():
+        return False
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return data.get("checked") or data.get("edited")
 
 
 def convert_all():

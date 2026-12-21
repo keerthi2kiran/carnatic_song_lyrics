@@ -106,20 +106,33 @@ After correcting a file in `code/kannada`, set `"checked": true` in its first li
 - **Kannada** (4): Keraya Neeranu; Krishna Nee Begane Baro; Kunda Goura; Padumanabha
 - **Malayalam** (1): Karuna CheivAn Entu
 
-## Arohanam and avarohanam (added 21 December 2026)
+## Arohanam and avarohanam (added 21 December 2026, rechecked the same day)
 
-Song pages now show the raga's arohanam and avarohanam under the facts, from
-karnatik.com, or Wikipedia where karnatik.com does not have the raga
-(code/raga_scales.py writes code/ragas.json). 450 of the 466 raga names
-have one; a name like "Malavi - Saveri" gets both scales.
+Song pages show the raga's arohanam and avarohanam under the facts. After
+wrong scales were found (Athana, then more), every scale was rechecked:
 
-- No scale for: the ragamalikas, Senchuruti, Kalgada, Jogiya, Malavigaula,
-  Vairagibhairavi, Dileepaka, Samadyuti, Sumadyuti, Nari Ritigaula and
-  Jhankara Bhramari (26 songs). karnatik.com gives the last four as other
-  names of a melakarta, but Dikshitar's raga of that name has its own scale,
-  so I left them out rather than show the mela's.
-- The sources mark no octaves. The program places each note in the octave
-  nearest the note before it (Kurinji: ಸ ನಿ₃ ಸ, with the ನಿ below), which
-  is right for the ones I looked at, but vakra scales are worth a glance.
-- Where the scale was found under another name, the page says so
-  (e.g. "karnatik.com (jhinjoTi)" for Janjooti).
+- A scale is shown only where two or more sources give exactly the same
+  notes: karnatik.com, Wikipedia's List of Janya ragas, the raga's own
+  Wikipedia article, and ragasurabhi.com. The page names the sources that
+  agree. Where two versions tie and use the same notes (they differ only in
+  vakra phrasing), the article's version is used. Bhairavi and Sahana are now
+  set by hand; inside "Samantha - Bhairavi" and "Samavarali - Bhairavi" the
+  Bhairavi part still comes from this rule.
+- Scales checked by hand go in code/ragas_checked.json and win over the
+  sources, for that exact name only (not inside combined names such as
+  "Desakshi - Kanada"): Mayamalava Gaula, Malavagaula, Devagandhari, Begada
+  (from ragasurabhi.com; its avarohanam ends on R2 on purpose), Kanada,
+  Sahana and Bhairavi so far. An entry can
+  instead name an SSP raga ("ssp": "65.4"): Saranga shows SSP's mūrcchana on
+  all its pages, "#" before ma as SSP prints it.
+- Everything else is held back, not shown: 117 raga names, 238 songs.
+  code/scale_check.txt lists, for every raga name, what each source gives,
+  so the held ones can be decided by hand and added to ragas_checked.json.
+- Run: `python -B code/raga_scales.py <download folder>` (it calls
+  code/check_scales.py), then build the site.
+- Names are matched whole first. The old loose matching had given Athana
+  Attan's scale, Bhairavi bhairavam's, Surati Sūryā's, Nagasvarali
+  Nagavarali's and others; spellings that only match loosely are now used only
+  where checked by hand (BY_HAND in code/raga_scales.py).
+- Songs with SSP notation show SSP's own mūrcchana instead (see
+  code/ssp/OPEN_POINTS.md).

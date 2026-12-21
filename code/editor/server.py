@@ -1,0 +1,278 @@
+"""The offline editor: correct lyrics and notation, and tick what has been
+checked, section by section.
+
+    python -B code/editor/server.py [port]        (default 8001)
+
+then open http://localhost:8001/ . It shows the built site (docs/) with an
+"edit" button on every song page. Saving writes to the files the site is
+built from and rebuilds that one page:
+
+    lyrics          code/songlyrics.db, or code/notations.json for a song
+                    added with its notation; ticks in code/checks.json
+    SSP notation    code/ssp/data/<id>.json
+    Shivkumar's     code/kannada/<name>.json
+
+A notation saved here is marked "edited", so the converters never redo it.
+Run python -B code/static.py before committing: search and the lists are
+only brought up to date by a full build.
+"""
+import copy
+import datetime
+import json
+import mimetypes
+import sqlite3
+import sys
+import threading
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import parse_qs, unquote, urlsplit
+
+HERE = Path(__file__).resolve().parent
+CODE = HERE.parent
+DOCS = CODE.parent / "docs"
+sys.path.insert(0, str(CODE))
+
+import checking  # noqa: E402
+import static  # noqa: E402
+from ssp import render as ssp_render  # noqa: E402
+from ssp import site as ssp_site  # noqa: E402
+from ssp import store as ssp_store  # noqa: E402
+
+PDFS = Path(r"G:\Keerthi\carnatic_song_lyrics\SSP")
+LYRIC_COLUMNS = [c + s for c in ("Pallavi", "Anupallavi", "Charanam") for s in ("_kannada", "")]
+LOCK = threading.Lock()
+
+print("Reading the songs...", flush=True)
+SONGS, LISTED = static.prepare()
+BY_FILE = {song["file"]: song for song in SONGS}
+PDF_CACHE = {}
+
+
+def today():
+    return datetime.date.today().isoformat()
+
+
+# ---- reading -------------------------------------------------------------
+
+def lyric_source(song):
+    """Where this song's lyrics live: "db", "added" (notations.json) or None."""
+    if song.get("_rowid"):
+        return "db"
+    # Songs added with a Shivkumar notation have an entry in notations.json;
+    # pages added for an SSP piece have only the SSP sahitya.
+    if "title" in (song.get("added") or {}):
+        return "added"
+    return None
+
+
+def shivkumar_names(song):
+    out = []
+    for notation in song.get("notations", []):
+        name = static.notation_name(notation)
+        if name and (CODE / "kannada" / f"{name}.json").exists():
+            out.append(name)
+    return out
+
+
+def song_json(song):
+    source = lyric_source(song)
+    lyrics = None
+    if source:
+        lyrics = {"source": source,
+                  "columns": {c: "\n".join(static.lines(song.get(c) or "")) for c in LYRIC_COLUMNS},
+                  "checks": static.LYRICS_CHECKS.get(song["file"], {})}
+    ssp = [json.loads((ssp_site.HERE / "data" / f"{d['id']}.json").read_text(encoding="utf-8"))
+           for d in song.get("ssp", [])]
+    shiv = [{"name": n, "data": json.loads((CODE / "kannada" / f"{n}.json").read_text(encoding="utf-8"))}
+            for n in shivkumar_names(song)]
+    return {"file": song["file"], "title": song["title"], "title_kn": song["title_kn"],
+            "raga": song["raga"], "composer": song["composer"], "lyrics": lyrics, "ssp": ssp, "shiv": shiv,
+            "gamakas": [s for s, _ in ssp_render.GAMAKA_NAMES]}
+
+
+def preview(kind, data):
+    """The HTML of each block, as the site will show it."""
+    data = copy.deepcopy(data)
+    if kind == "ssp":
+        return {"kn": ssp_render.blocks(data, True)}
+    return {"kn": static.written_blocks(data, True), "en": static.written_blocks(data, False)}
+
+
+def pdf_page(piece_id, n):
+    data = json.loads((ssp_site.HERE / "data" / f"{piece_id}.json").read_text(encoding="utf-8"))
+    source = data["source"]
+    key = (source["pdf"], source["pages"][n])
+    if key not in PDF_CACHE:
+        import fitz
+        doc = fitz.open(PDFS / source["pdf"])
+        PDF_CACHE[key] = doc[source["pages"][n] - 1].get_pixmap(dpi=110).tobytes("png")
+    return PDF_CACHE[key]
+
+
+# ---- saving --------------------------------------------------------------
+
+def mark_checked(data):
+    data["checked"] = checking.all_checked(data["blocks"], data.get("checks"))
+
+
+def save_ssp(song, data):
+    path = ssp_site.HERE / "data" / f"{data['id']}.json"
+    if not path.exists():
+        raise ValueError(f"no SSP piece {data['id']}")
+    data["edited"] = True
+    mark_checked(data)
+    ssp_store.write(path, data)
+    fresh = ssp_site.ready(json.loads(path.read_text(encoding="utf-8")))
+    song["ssp"] = [fresh if d["id"] == data["id"] else d for d in song["ssp"]]
+
+
+def save_shivkumar(name, data):
+    path = CODE / "kannada" / f"{name}.json"
+    if not path.exists():
+        raise ValueError(f"no notation {name}")
+    # A notation marked "checked" before section checks existed stays so.
+    if not (data.get("checked") and not data.get("checks")):
+        mark_checked(data)
+    rows = []
+    for block in data["blocks"]:
+        if "notes" in block:
+            block = dict(block, notes=[{k: v for k, v in note.items() if v not in (0, "", None)}
+                                       for note in block["notes"]])
+        rows.append(json.dumps(block, ensure_ascii=False, separators=(",", ":")))
+    head = {"checked": data["checked"], "edited": True}
+    if data.get("checks"):
+        head["checks"] = data["checks"]
+    head = json.dumps(head, ensure_ascii=False, separators=(", ", ": "))[:-1]
+    with open(path, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(head + ', "blocks": [\n' + ",\n".join(rows) + "\n]}\n")
+
+
+def save_lyrics(song, columns, checks):
+    source = lyric_source(song)
+    # Only the columns that were changed: the rest keep their stored form.
+    stored = {c: "<br>".join(columns[c].split("\n")) for c in LYRIC_COLUMNS
+              if c in columns and columns[c] != "\n".join(static.lines(song.get(c) or ""))}
+    if source == "db":
+        con = sqlite3.connect(CODE / "songlyrics.db")
+        with con:
+            for c, value in stored.items():
+                con.execute(f'UPDATE songs SET "{c}" = ? WHERE rowid = ?', (value, song["_rowid"]))
+        con.close()
+    elif source == "added":
+        path = CODE / "notations.json"
+        notations = json.loads(path.read_text(encoding="utf-8"))
+        entry = next(e for e in notations["songs"] if e["file"] == song["file"])
+        entry["lyrics"] = {c: v for c, v in {**entry.get("lyrics", {}), **stored}.items() if v}
+        with open(path, "w", encoding="utf-8", newline="\n") as handle:
+            handle.write(json.dumps(notations, ensure_ascii=False, indent=1) + "\n")
+    else:
+        raise ValueError("this page has no lyrics of its own")
+    song.update(stored)
+    all_checks = checking.lyrics_checks()
+    if checks:
+        all_checks[song["file"]] = checks
+    else:
+        all_checks.pop(song["file"], None)
+    with open(checking.LYRICS_CHECKS, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(json.dumps(all_checks, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    static.LYRICS_CHECKS = all_checks
+
+
+def save(body):
+    song = BY_FILE.get(body.get("file"))
+    if not song:
+        raise ValueError("no such page")
+    with LOCK:
+        if body["kind"] == "ssp":
+            save_ssp(song, body["data"])
+        elif body["kind"] == "shiv":
+            if body["name"] not in shivkumar_names(song):
+                raise ValueError("that notation is not on this page")
+            save_shivkumar(body["name"], body["data"])
+        elif body["kind"] == "lyrics":
+            save_lyrics(song, body["columns"], body.get("checks") or {})
+        else:
+            raise ValueError("unknown kind")
+        static.write(DOCS / song["file"], static.song_page(song))
+    return {"saved": True, "on": today()}
+
+
+# ---- the server ----------------------------------------------------------
+
+EDIT_BUTTON = ('<a href="/_edit/{file}" style="position:fixed;right:16px;bottom:16px;z-index:99;'
+               'padding:10px 16px;border-radius:24px;background:#8c2f1b;color:#fff;text-decoration:none;'
+               'font:16px sans-serif;box-shadow:0 2px 8px #0004">✎ ಸಂಪಾದಿಸಿ</a>')
+
+
+class Handler(SimpleHTTPRequestHandler):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, directory=str(DOCS), **kwargs)
+
+    def log_message(self, *args):
+        pass
+
+    def send(self, body, kind="application/json; charset=utf-8", status=200):
+        if isinstance(body, (dict, list)):
+            body = json.dumps(body, ensure_ascii=False)
+        if isinstance(body, str):
+            body = body.encode("utf-8")
+        self.send_response(status)
+        self.send_header("Content-Type", kind)
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(body)
+
+    def do_GET(self):
+        url = urlsplit(self.path)
+        path, query = unquote(url.path), parse_qs(url.query)
+        try:
+            if path.startswith("/_edit/"):
+                name = path[len("/_edit/"):]
+                if name not in BY_FILE:
+                    return self.send("No such page", "text/plain; charset=utf-8", 404)
+                page = (HERE / "editor.html").read_text(encoding="utf-8").replace("{{file}}", name)
+                return self.send(page, "text/html; charset=utf-8")
+            if path.startswith("/_editor/"):
+                asset = HERE / path[len("/_editor/"):]
+                if asset.parent != HERE or not asset.exists():
+                    return self.send("Not found", "text/plain", 404)
+                kind = mimetypes.guess_type(asset.name)[0] or "text/plain"
+                return self.send(asset.read_bytes(), kind + "; charset=utf-8")
+            if path == "/_api/song":
+                return self.send(song_json(BY_FILE[query["f"][0]]))
+            if path == "/_api/pdf":
+                return self.send(pdf_page(query["id"][0], int(query["n"][0])), "image/png")
+            name = path.lstrip("/")
+            if name in BY_FILE and "redirect" not in BY_FILE[name] and (DOCS / name).exists():
+                page = (DOCS / name).read_text(encoding="utf-8")
+                page = page.replace("</body>", EDIT_BUTTON.format(file=name) + "</body>")
+                return self.send(page, "text/html; charset=utf-8")
+        except Exception as error:      # shown in the editor, not a crash
+            return self.send({"error": f"{type(error).__name__}: {error}"}, status=500)
+        return super().do_GET()
+
+    def do_POST(self):
+        try:
+            body = json.loads(self.rfile.read(int(self.headers["Content-Length"])).decode("utf-8"))
+            if self.path == "/_api/preview":
+                return self.send(preview(body["kind"], body["data"]))
+            if self.path == "/_api/save":
+                return self.send(save(body))
+            return self.send({"error": "unknown request"}, status=404)
+        except Exception as error:
+            return self.send({"error": f"{type(error).__name__}: {error}"}, status=500)
+
+
+def main():
+    port = int(sys.argv[1]) if len(sys.argv) > 1 else 8001
+    server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+    print(f"Editor: http://localhost:{port}/   (Ctrl+C to stop)", flush=True)
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+
+
+if __name__ == "__main__":
+    main()

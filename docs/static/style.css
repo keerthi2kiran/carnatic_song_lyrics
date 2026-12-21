@@ -320,3 +320,17 @@ details dd { margin: 0; }
 .scale .l::after { bottom: -.45em; }
 .scale .en { font-size: .8em; color: var(--muted); margin-left: 8px; }
 .scale .hint { grid-column: 1 / -1; margin: 0 0 4px; font-size: .75em; }
+/* A section checked by hand (code/editor) */
+.ok { color: #2e7d32; font-size: .8em; font-weight: bold; cursor: help; }
+
+/* A raga's mūrcchana as SSP prints it: "mūrcchana ⇒" beside ārōhaṇa and avarōhaṇa. */
+.scale-ssp { margin: -6px 0 16px; display: grid; grid-template-columns: auto auto 1fr; column-gap: 12px; align-items: center; }
+.scale-ssp .mn { grid-column: 1 / -1; margin-top: 6px; }
+.scale-ssp .mh { grid-row: span 2; color: var(--muted); white-space: nowrap; }
+.scale-ssp .ml { color: var(--muted); }
+.scale-ssp .mv { display: flex; flex-wrap: wrap; align-items: center; column-gap: 10px; }
+.scale-ssp .sl { margin: 0; }
+.scale-ssp .sl .sc b { padding-bottom: .45em; }
+.scale-ssp .sl .m1 b::after, .scale-ssp .sl .m2 b::after { bottom: .32em; }
+.scale-ssp .mv .en { font-size: .8em; color: var(--muted); }
+.scale-ssp .hint { grid-column: 1 / -1; margin: 2px 0 4px; font-size: .75em; }
