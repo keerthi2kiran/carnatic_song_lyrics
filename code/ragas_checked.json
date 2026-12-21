@@ -1,4 +1,4 @@
-{"_help": "Arohanam and avarohanam checked by hand: these win over the sources (code/check_scales.py). One entry per raga name exactly as the site writes it (it is not used for that raga inside a combined name like 'Desakshi - Kanada'), e.g. \"Bhairavi\": {\"a\": \"S R2 G2 M1 P D2 N2 S\", \"av\": \"S N2 D1 P M1 G2 R2 S\", \"by\": \"name\", \"on\": \"2026-12-21\"}. Octaves are worked out; write notes as in the sources (S R1 R2 R3 G1 G2 G3 M1 M2 P D1 D2 D3 N1 N2 N3). Or \"ssp\": \"65.4\" to show SSP's own mūrcchana for that raga (code/ssp/murcchana.json).",
+{"_help": "Arohanam and avarohanam checked by hand: these win over the sources (code/check_scales.py). One entry per raga name exactly as the site writes it (it is not used for that raga inside a combined name like 'Desakshi - Kanada'), e.g. \"Bhairavi\": {\"a\": \"S R2 G2 M1 P D2 N2 S\", \"av\": \"S N2 D1 P M1 G2 R2 S\", \"by\": \"name\", \"on\": \"2026-12-21\"}. Octaves are worked out; write notes as in the sources (S R1 R2 R3 G1 G2 G3 M1 M2 P D1 D2 D3 N1 N2 N3). Or \"ssp\": \"65.4\" to show SSP's own mūrcchana for that raga (code/ssp/murcchana.json). Or \"hold\": [\"Bhairavi\"] for a combined name whose part is a different raga from the one of that name: no scale is shown for it.",
  "ragas": {
   "Mayamalava Gaula": {"a": "S R1 G3 M1 P D1 N3 S", "av": "S N3 D1 P M1 G3 R1 S", "by": "Keerthi", "on": "2026-12-21"},
   "Malavagaula": {"a": "S R1 G3 M1 P D1 N3 S", "av": "S N3 D1 P M1 G3 R1 S", "by": "Keerthi", "on": "2026-12-21", "note": "the same raga as Mayamalava Gaula"},
@@ -7,5 +7,8 @@
   "Begada": {"a": "S G3 R2 G3 M1 P D2 P S", "av": "S N3 D2 P M1 G3 R2", "by": "Keerthi", "on": "2026-12-21", "note": "from ragasurabhi.com; the avarohanam ends on R2 on purpose"},
   "Kanada": {"a": "S R2 G2 M1 D2 N2 S", "av": "S N2 P M1 G2 M1 R2 S", "by": "Keerthi", "on": "2026-12-21", "note": "Kaanada, janya of mela 22"},
   "Sahana": {"a": "S R2 G3 M1 P M1 D2 N2 S", "av": "S N2 S D2 P M1 G3 M1 R2 G3 R2 S", "by": "Keerthi", "on": "2026-12-21"},
-  "Bhairavi": {"a": "S G2 R2 G2 M1 P D2 N2 S", "av": "S N2 D1 P M1 G2 R2 S", "by": "Keerthi", "on": "2026-12-21"}
+  "Bhairavi": {"a": "S G2 R2 G2 M1 P D2 N2 S", "av": "S N2 D1 P M1 G2 R2 S", "by": "Keerthi", "on": "2026-12-21"},
+  "Samantha - Bhairavi": {"hold": ["Bhairavi"], "by": "Keerthi", "on": "2026-12-21", "note": "a different raga from Bhairavi"},
+  "Samavarali - Bhairavi": {"hold": ["Bhairavi"], "by": "Keerthi", "on": "2026-12-21", "note": "a different raga from Bhairavi"},
+  "Yamuna Kalyani": {"a": "S R2 G3 P M2 P D2 S", "av": "S D2 P M2 P G3 R2 S", "by": "Keerthi", "on": "2026-12-21", "note": "rasikas.org t=17518 (Unnykrish; Raganidhi type 1, quoted by Lakshman); the same as karnatik.com"}
  }}

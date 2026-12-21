@@ -116,8 +116,9 @@ wrong scales were found (Athana, then more), every scale was rechecked:
   Wikipedia article, and ragasurabhi.com. The page names the sources that
   agree. Where two versions tie and use the same notes (they differ only in
   vakra phrasing), the article's version is used. Bhairavi and Sahana are now
-  set by hand; inside "Samantha - Bhairavi" and "Samavarali - Bhairavi" the
-  Bhairavi part still comes from this rule.
+  set by hand. "Samantha - Bhairavi" and "Samavarali - Bhairavi" are different
+  ragas from Bhairavi: their Bhairavi part is held ("hold" in
+  code/ragas_checked.json), so only Samantha / Samavarali is shown.
 - Scales checked by hand go in code/ragas_checked.json and win over the
   sources, for that exact name only (not inside combined names such as
   "Desakshi - Kanada"): Mayamalava Gaula, Malavagaula, Devagandhari, Begada

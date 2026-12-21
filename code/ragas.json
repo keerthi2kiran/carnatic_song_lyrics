@@ -8467,33 +8467,6 @@
 "Wikipedia (list of janya ragas)",
 "karnatik.com"
 ]
-},
-{
-"raga": "Bhairavi",
-"a": [
-"S",
-"R2",
-"G2",
-"M1",
-"P",
-"D2",
-"N2",
-"S'"
-],
-"av": [
-"S'",
-"N2",
-"D1",
-"P",
-"M1",
-"G2",
-"R2",
-"S"
-],
-"sources": [
-"Wikipedia (article Bhairavi (Carnatic))",
-"karnatik.com"
-]
 }
 ],
 "Samantha - Bilahari": [
@@ -8903,33 +8876,6 @@
 ],
 "sources": [
 "Wikipedia (list of janya ragas)",
-"karnatik.com"
-]
-},
-{
-"raga": "Bhairavi",
-"a": [
-"S",
-"R2",
-"G2",
-"M1",
-"P",
-"D2",
-"N2",
-"S'"
-],
-"av": [
-"S'",
-"N2",
-"D1",
-"P",
-"M1",
-"G2",
-"R2",
-"S"
-],
-"sources": [
-"Wikipedia (article Bhairavi (Carnatic))",
 "karnatik.com"
 ]
 }
@@ -10976,6 +10922,34 @@
 "ragasurabhi.com"
 ]
 }
+],
+"Yamuna Kalyani": [
+{
+"raga": "Yamuna Kalyani",
+"a": [
+"S",
+"R2",
+"G3",
+"P",
+"M2",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M2",
+"P",
+"G3",
+"R2",
+"S"
+],
+"sources": [
+"checked by hand: Keerthi, 2026-12-21"
+]
+}
 ]
 },
 "held": {
@@ -11280,8 +11254,14 @@
 "Samadyuti": [
 "Samadyuti"
 ],
+"Samantha - Bhairavi": [
+"Bhairavi"
+],
 "Samantha - Kanada": [
 "Kanada"
+],
+"Samavarali - Bhairavi": [
+"Bhairavi"
 ],
 "Sankarabharanam - Rupakam": [
 "Rupakam"
@@ -11369,9 +11349,6 @@
 ],
 "Vivardhani": [
 "Vivardhani"
-],
-"Yamuna Kalyani": [
-"Yamuna Kalyani"
 ]
 }
 }

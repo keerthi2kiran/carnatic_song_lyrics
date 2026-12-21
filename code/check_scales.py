@@ -187,8 +187,14 @@ def confirm(found, folder):
             part = e["raga"]
             # A scale checked by hand is for that raga name exactly as the site writes it,
             # and nothing else: not for the same raga inside a combined name ("Desakshi - Kanada").
+            # "hold": parts of a combined name that are a different raga from the one
+            # of the same name, so no scale is shown for them (checked by hand).
+            if part in by_hand.get(site_raga, {}).get("hold", []):
+                held.setdefault(site_raga, []).append(part)
+                report.append(f"hand  {site_raga}: {part} held (a different raga)")
+                continue
             h = by_hand.get(site_raga) if len(entries) == 1 else None
-            if h:
+            if h and not h.get("hold"):
                 given = ({"ssp": h["ssp"]} if h.get("ssp") else
                          {"a": with_octaves(notes(h["a"]), False), "av": with_octaves(notes(h["av"]), True)})
                 confirmed.setdefault(site_raga, []).append(
