@@ -309,3 +309,14 @@ details dd { margin: 0; }
 .gkey { border-collapse: collapse; margin: 8px 0; }
 .gkey td { padding: 3px 12px 3px 0; border-bottom: 1px solid var(--line); }
 .gkey .sym { font-family: "Segoe UI Symbol", "Noto Sans Math", sans-serif; text-align: center; }
+/* Arohanam and avarohanam under the facts */
+.scale { margin: -6px 0 16px; display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; align-items: baseline; }
+.scale div { display: contents; }
+.scale dt { color: var(--muted); }
+.scale dd { margin: 0; }
+.scale .notes span { position: relative; display: inline-block; padding: .2em .05em .3em; }
+.scale .t::before, .scale .l::after { content: "\2022"; position: absolute; left: 0; right: 0; text-align: center; font-size: .5em; line-height: 1; }
+.scale .t::before { top: -.1em; }
+.scale .l::after { bottom: -.45em; }
+.scale .en { font-size: .8em; color: var(--muted); margin-left: 8px; }
+.scale .hint { grid-column: 1 / -1; margin: 0 0 4px; font-size: .75em; }

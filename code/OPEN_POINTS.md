@@ -105,3 +105,21 @@ After correcting a file in `code/kannada`, set `"checked": true` in its first li
 - **Unknown** (4): Analekara; Dheem Dheem (Thillana); Rere Sriramachandra; Sri Ramachandra
 - **Kannada** (4): Keraya Neeranu; Krishna Nee Begane Baro; Kunda Goura; Padumanabha
 - **Malayalam** (1): Karuna CheivAn Entu
+
+## Arohanam and avarohanam (added 21 December 2026)
+
+Song pages now show the raga's arohanam and avarohanam under the facts, from
+karnatik.com, or Wikipedia where karnatik.com does not have the raga
+(code/raga_scales.py writes code/ragas.json). 450 of the 466 raga names
+have one; a name like "Malavi - Saveri" gets both scales.
+
+- No scale for: the ragamalikas, Senchuruti, Kalgada, Jogiya, Malavigaula,
+  Vairagibhairavi, Dileepaka, Samadyuti, Sumadyuti, Nari Ritigaula and
+  Jhankara Bhramari (26 songs). karnatik.com gives the last four as other
+  names of a melakarta, but Dikshitar's raga of that name has its own scale,
+  so I left them out rather than show the mela's.
+- The sources mark no octaves. The program places each note in the octave
+  nearest the note before it (Kurinji: ಸ ನಿ₃ ಸ, with the ನಿ below), which
+  is right for the ones I looked at, but vakra scales are worth a glance.
+- Where the scale was found under another name, the page says so
+  (e.g. "karnatik.com (jhinjoTi)" for Janjooti).

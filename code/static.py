@@ -13,6 +13,7 @@ from fractions import Fraction
 from pathlib import Path
 from urllib.parse import quote
 
+from raga_scales import fold as raga_key
 from ssp import site as ssp
 
 CODE = Path(__file__).resolve().parent
@@ -310,6 +311,39 @@ def load_curation(songs):
 MEANINGS = json.loads((CODE / "meanings_kn.json").read_text(encoding="utf-8"))
 
 
+RAGA_SCALES = json.loads((CODE / "ragas.json").read_text(encoding="utf-8"))["ragas"]
+SCALE_LETTERS = {"S": "ಸ", "R": "ರಿ", "G": "ಗ", "M": "ಮ", "P": "ಪ", "D": "ದ", "N": "ನಿ"}
+SUBSCRIPTS = str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")
+
+
+def scale_notes(notes):
+    """['S', 'R2', "S'", 'N3,'] -> Kannada swaras with the variant below and
+    a dot above an upper note, below a lower one."""
+    out = []
+    for note in notes:
+        octave = "t" if note.endswith("'") else "l" if note.endswith(",") else ""
+        body = "/".join(SCALE_LETTERS[n[0]] + n[1:].translate(SUBSCRIPTS) for n in note.strip("',").split("/"))
+        out.append(f'<span class="{octave}">{body}</span>' if octave else f"<span>{body}</span>")
+    return " ".join(out)
+
+
+def scale_block(song):
+    """Arohanam and avarohanam under the facts (code/ragas.json)."""
+    rows = []
+    for entry in RAGA_SCALES.get(song["raga"], []):
+        several = len(RAGA_SCALES[song["raga"]]) > 1
+        name = f'<span class="en">{html.escape(entry["raga"])}</span> ' if several else ""
+        source = entry["source"]
+        if raga_key(entry["as"]) != raga_key(entry["raga"]):
+            source += f' ({html.escape(entry["as"])})'
+        for label, key in (("ಆರೋಹಣ", "a"), ("ಅವರೋಹಣ", "av")):
+            rows.append(f'<div><dt lang="kn">{name if key == "a" else ""}{label}</dt>'
+                        f'<dd><span class="notes" lang="kn">{scale_notes(entry[key])}</span> '
+                        f'<span class="en">{html.escape(" ".join(entry[key]))}</span></dd></div>')
+        rows.append(f'<p class="hint">{source}</p>')
+    return f'<dl class="scale">{"".join(rows)}</dl>' if rows else ""
+
+
 def load_notations():
     return json.loads((CODE / "notations.json").read_text(encoding="utf-8"))
 
@@ -461,7 +495,10 @@ def notation_block(song):
         out.append(f'<p>{"Original" if written else "English"}: {notation_links(notation)}{audio}</p>')
     out.append('<p class="hint">Notation by <a href="https://www.shivkumar.org/music/" target="_blank" '
                'rel="noopener">Shivkumar Kalyanaraman</a></p>')
-    return '<section class="notation">\n<h2>ಸ್ವರಲಿಪಿ <span class="en">Notation</span></h2>\n' + "\n".join(out) + "\n</section>"
+    # Below the SSP notation, Shivkumar's is a variant reading (ಪಾಠಾಂತರ).
+    heading = ('ಪಾಠಾಂತರ <span class="en">Variant notation</span>' if song.get("ssp")
+               else 'ಸ್ವರಲಿಪಿ <span class="en">Notation</span>')
+    return f'<section class="notation">\n<h2>{heading}</h2>\n' + "\n".join(out) + "\n</section>"
 
 
 def is_checked(song):
@@ -639,12 +676,13 @@ def song_page(song):
 <h1>{html.escape(song["title"])}</h1>
 {title_kn}
 <dl class="facts">{"".join(facts)}</dl>
+{scale_block(song)}
 <div class="columns">
 {content}
 </div>
 {alternates}
-{notation_block(song)}
 {ssp.block(song)}
+{notation_block(song)}
 {meaning_block(song)}
 {recordings_block(song) if SHOW_RECORDINGS else ""}
 </main>"""

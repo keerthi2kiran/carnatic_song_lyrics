@@ -1,0 +1,12990 @@
+{
+"_help": "Arohanam (a) and avarohanam (av) for each raga name used on the site, from code/raga_scales.py: karnatik.com first, then Wikipedia. 'as' is the name it was found under. Where the site gives two ragas ('Malavi - Saveri') each has a scale. S' is the upper sa, N2, a lower ni.",
+"ragas": {
+"Abheri": [
+{
+"raga": "Abheri",
+"as": "AbhEri",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Abhogi": [
+{
+"raga": "Abhogi",
+"as": "AbhOgi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Ahiri": [
+{
+"raga": "Ahiri",
+"as": "Ahiri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"S",
+"G3",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Ahiri - Thodi": [
+{
+"raga": "Ahiri",
+"as": "Ahiri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"S",
+"G3",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+},
+{
+"raga": "Thodi",
+"as": "tODi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Ahiri - Vasantabhairavi": [
+{
+"raga": "Ahiri",
+"as": "Ahiri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"S",
+"G3",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+},
+{
+"raga": "Vasantabhairavi",
+"as": "vasantabhairavi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Amrta Vahini": [
+{
+"raga": "Amrta Vahini",
+"as": "amritavAhini",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Amrta Varshini": [
+{
+"raga": "Amrta Varshini",
+"as": "amritavarshini",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M2",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M2",
+"G3",
+"S"
+]
+}
+],
+"Amrutavarshini": [
+{
+"raga": "Amrutavarshini",
+"as": "amritavarshini",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M2",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M2",
+"G3",
+"S"
+]
+}
+],
+"Ananda Bhairavi": [
+{
+"raga": "Ananda Bhairavi",
+"as": "Ananda bhairavi",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Andali": [
+{
+"raga": "Andali",
+"as": "andhali",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"R2",
+"G3",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Andhali": [
+{
+"raga": "Andhali",
+"as": "andhali",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"R2",
+"G3",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Andolika": [
+{
+"raga": "Andolika",
+"as": "AndOLikA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Arabhi": [
+{
+"raga": "Arabhi",
+"as": "Arabi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Ardra Desi": [
+{
+"raga": "Ardra Desi",
+"as": "ardhradEsi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Asaveri": [
+{
+"raga": "Asaveri",
+"as": "asAvEri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"S'",
+"P",
+"D1",
+"M1",
+"P",
+"R1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Atana": [
+{
+"raga": "Atana",
+"as": "Attan",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Athana": [
+{
+"raga": "Athana",
+"as": "Attan",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Bahudari": [
+{
+"raga": "Bahudari",
+"as": "bahudAri",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G3",
+"S"
+]
+}
+],
+"Balahamsa": [
+{
+"raga": "Balahamsa",
+"as": "bAlahamsa",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"R2",
+"M1",
+"G3",
+"S"
+]
+}
+],
+"Bangala": [
+{
+"raga": "Bangala",
+"as": "bangALa",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"M1",
+"R2",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"R2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Bauli": [
+{
+"raga": "bowLi",
+"as": "bowLi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Begada": [
+{
+"raga": "Begada",
+"as": "bEgaDa",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N2",
+"D2",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Behag": [
+{
+"raga": "Behag",
+"as": "behAg",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"N3",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Bhairavam": [
+{
+"raga": "Bhairavam",
+"as": "bhairavam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Bhairavi": [
+{
+"raga": "Bhairavi",
+"as": "bhairavam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Bhanumati": [
+{
+"raga": "Bhanumati",
+"as": "Bhānumati",
+"source": "Wikipedia",
+"a": [
+"N2,",
+"S",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Bhauli": [
+{
+"raga": "bowLi",
+"as": "bowLi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Bhauli - Karaharapriya": [
+{
+"raga": "Bhauli",
+"as": "bowLi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"G3",
+"R1",
+"S"
+]
+},
+{
+"raga": "Karaharapriya",
+"as": "kharaharapriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Bhauli - Ragamalika": [
+{
+"raga": "Bhauli",
+"as": "bowLi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Bhauli - Thodi": [
+{
+"raga": "Bhauli",
+"as": "bowLi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"G3",
+"R1",
+"S"
+]
+},
+{
+"raga": "Thodi",
+"as": "tODi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Bhava Priya": [
+{
+"raga": "Bhava Priya",
+"as": "bhAvapriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M2",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M2",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Bhavani": [
+{
+"raga": "Bhavani",
+"as": "Bhavāni",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G2",
+"M2",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"M2",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Bhinna Panchamam": [
+{
+"raga": "Bhinna Panchamam",
+"as": "bhinnapancamam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G1",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Bhinna Shadjam": [
+{
+"raga": "Bhinna Shadjam",
+"as": "bhinnashaDjam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"R1",
+"P",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Bhogacchaya Nata": [
+{
+"raga": "Bhogacchaya Nata",
+"as": "Bhogachāyā Nāttai",
+"source": "Wikipedia",
+"a": [
+"S",
+"R3",
+"G3",
+"R3",
+"G3",
+"M1",
+"P",
+"N2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"N2",
+"P",
+"S'",
+"N2",
+"P",
+"M1",
+"M1",
+"R3",
+"S"
+]
+}
+],
+"Bhooshavali": [
+{
+"raga": "Bhooshavali",
+"as": "bhUshAvaLi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Bhupalam": [
+{
+"raga": "Bhupalam",
+"as": "bhUpALam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"P",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Bhushavali": [
+{
+"raga": "Bhushavali",
+"as": "bhUshAvaLi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Bhushavathi": [
+{
+"raga": "Bhushavathi",
+"as": "Bhooshāvathi",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Bhushavati": [
+{
+"raga": "Bhushavati",
+"as": "Bhooshāvathi",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Bilahari": [
+{
+"raga": "Bilahari",
+"as": "bilahari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Bindumalini": [
+{
+"raga": "Bindumalini",
+"as": "bindumAlini",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"R1",
+"G3",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"S'",
+"D2",
+"P",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Bouli": [
+{
+"raga": "bowLi",
+"as": "bowLi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Brindavana Saranga": [
+{
+"raga": "Brindavana Saranga",
+"as": "brindAvana sAranga",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"R2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Brindavani - Brindavana Saranga": [
+{
+"raga": "Brindavani",
+"as": "brindAvani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"R2",
+"S"
+]
+},
+{
+"raga": "Brindavana Saranga",
+"as": "brindAvana sAranga",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"R2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Brndavani": [
+{
+"raga": "Brndavani",
+"as": "brindAvani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Bujangini": [
+{
+"raga": "Bujangini",
+"as": "bhujAngini",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Camara": [
+{
+"raga": "Camara",
+"as": "Chāmaram",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"M2",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Chaaya Tharangini": [
+{
+"raga": "Chaaya Tharangini",
+"as": "cAyatArangini",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"G3",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Chakravakam": [
+{
+"raga": "Chakravakam",
+"as": "cakravAkam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Chalanata": [
+{
+"raga": "Chalanata",
+"as": "Chalanāṭa",
+"source": "Wikipedia",
+"a": [
+"S",
+"R3",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"P",
+"M1",
+"G3",
+"R3",
+"S"
+]
+}
+],
+"Chalanata - Nata": [
+{
+"raga": "Chalanata",
+"as": "Chalanāṭa",
+"source": "Wikipedia",
+"a": [
+"S",
+"R3",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"P",
+"M1",
+"G3",
+"R3",
+"S"
+]
+},
+{
+"raga": "Nata",
+"as": "nATTai",
+"source": "karnatik.com",
+"a": [
+"S",
+"R3",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"R3",
+"S"
+]
+}
+],
+"Chamaram": [
+{
+"raga": "Chamaram",
+"as": "Chāmaram",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"M2",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Chamaram - Shanmukha Priya": [
+{
+"raga": "Chamaram",
+"as": "Chāmaram",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"M2",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+},
+{
+"raga": "Shanmukha Priya",
+"as": "Śanmukhapriyā",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G2",
+"M2",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Chandra Jyothi": [
+{
+"raga": "Chandra Jyothi",
+"as": "candrajyOti",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G1",
+"M2",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M2",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Chandrajyoti": [
+{
+"raga": "Chandrajyoti",
+"as": "candrajyOti",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G1",
+"M2",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M2",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Charukesi": [
+{
+"raga": "Charukesi",
+"as": "cArukEshi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Chaturangini": [
+{
+"raga": "Chaturangini",
+"as": "Chaturāngini",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"N3",
+"P",
+"G3",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Chaya Gaula": [
+{
+"raga": "Chaya Gaula",
+"as": "cAyagowLa",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"G3",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Chaya Nata": [
+{
+"raga": "Chaya Nata",
+"as": "cAyanATTai",
+"source": "karnatik.com",
+"a": [
+"S",
+"R3",
+"G3",
+"M1",
+"P",
+"M1",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"N2",
+"P",
+"M1",
+"R3",
+"S"
+]
+}
+],
+"Chaya Tharangini": [
+{
+"raga": "Chaya Tharangini",
+"as": "cAyatArangini",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"G3",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Chayatarangini": [
+{
+"raga": "Chayatarangini",
+"as": "cAyatArangini",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"G3",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Chayavati": [
+{
+"raga": "Chayavati",
+"as": "Chāyāvathi",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Chenchu Kambhoji": [
+{
+"raga": "Chenchu Kambhoji",
+"as": "shencukAmbhOji",
+"source": "karnatik.com",
+"a": [
+"S",
+"P,",
+"M1,",
+"D2,",
+"N2,",
+"S"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Chintamani": [
+{
+"raga": "Chintamani",
+"as": "cintAmaNi",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"R2",
+"G2",
+"M2",
+"G2",
+"R2",
+"G2",
+"P",
+"M2",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Chittaranjani": [
+{
+"raga": "Chittaranjani",
+"as": "citta ranjani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"N2"
+],
+"av": [
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Darbar": [
+{
+"raga": "Darbar",
+"as": "darbAr",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"R2'",
+"S'",
+"N2",
+"S'",
+"D2",
+"P",
+"M1",
+"R2",
+"G2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Darbari Kanada": [
+{
+"raga": "Darbari Kanada",
+"as": "darbAri kAnaDa",
+"source": "karnatik.com",
+"a": [
+"N2,",
+"S",
+"R2",
+"G2",
+"R2",
+"S",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"N2",
+"P",
+"M1",
+"P",
+"G2",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Darbaru": [
+{
+"raga": "Darbaru",
+"as": "darbAr",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"R2'",
+"S'",
+"N2",
+"S'",
+"D2",
+"P",
+"M1",
+"R2",
+"G2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Darubaru": [
+{
+"raga": "Darubaru",
+"as": "darbAr",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"R2'",
+"S'",
+"N2",
+"S'",
+"D2",
+"P",
+"M1",
+"R2",
+"G2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Desakshi": [
+{
+"raga": "Desakshi",
+"as": "dEshAkshi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Desakshi - Athana": [
+{
+"raga": "Desakshi",
+"as": "dEshAkshi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+},
+{
+"raga": "Athana",
+"as": "Attan",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Desakshi - Kanada": [
+{
+"raga": "Desakshi",
+"as": "dEshAkshi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+},
+{
+"raga": "Kanada",
+"as": "kAnaDA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"D",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G2",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Desalam": [
+{
+"raga": "Desalam",
+"as": "dEshalam",
+"source": "karnatik.com",
+"a": [],
+"av": []
+}
+],
+"Desh": [
+{
+"raga": "Desh",
+"as": "dEsh",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Desi Simharavam": [
+{
+"raga": "Desi Simharavam",
+"as": "Deshisimhāravam",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G2",
+"M2",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Desiya Thodi": [
+{
+"raga": "dEshyatODi",
+"as": "dEshyatODi",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Deva Gandharam": [
+{
+"raga": "Deva Gandharam",
+"as": "dEvagAndhAri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Deva Kriya": [
+{
+"raga": "Deva Kriya",
+"as": "dEvakriya",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"N",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Deva Ranji": [
+{
+"raga": "Deva Ranji",
+"as": "dEvaranji",
+"source": "karnatik.com",
+"a": [
+"S",
+"M1",
+"P",
+"D1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"S"
+]
+}
+],
+"Devagandhari": [
+{
+"raga": "Devagandhari",
+"as": "dEvagAndhAri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Devamanohari": [
+{
+"raga": "Devamanohari",
+"as": "dEva manOhari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"N2",
+"P",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Devamrta Varshini": [
+{
+"raga": "Devamrta Varshini",
+"as": "dEvAmrutavarshani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"N2",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Dhamavathi": [
+{
+"raga": "Dhamavathi",
+"as": "Dhāmavathi",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G2",
+"M2",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Dhanyasi": [
+{
+"raga": "Dhanyasi",
+"as": "dhanyAsi",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Dharmavati": [
+{
+"raga": "Dharmavati",
+"as": "dharmAvati",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M2",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Dhauta Panchamam": [
+{
+"raga": "Dhauta Panchamam",
+"as": "Dhowtha Panchamam",
+"source": "Wikipedia",
+"a": [
+"S",
+"R3",
+"G3",
+"M2",
+"P",
+"N3",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M2",
+"R3",
+"G3",
+"M2",
+"R3",
+"S"
+]
+}
+],
+"Dhavalangam - Dhavalangi": [
+{
+"raga": "Dhavalangam",
+"as": "Dhavalāngam",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Dhenuka": [
+{
+"raga": "Dhenuka",
+"as": "dhEnukA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Dhirasankarabharanam": [
+{
+"raga": "Dhirasankarabharanam",
+"as": "Dhīraśankarābharaṇam",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Dhuni Bhinna Shadjam": [
+{
+"raga": "Dhuni Bhinna Shadjam",
+"as": "Dhunibhinnashadjam",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G2",
+"R1",
+"P",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Dipakam": [
+{
+"raga": "Dipakam",
+"as": "dIpakam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M2",
+"P",
+"D1",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"N3",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Divyamani - Dundubhi": [
+{
+"raga": "Divyamani",
+"as": "divyAmaNi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M2",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"P",
+"M2",
+"G2",
+"R1",
+"S"
+]
+},
+{
+"raga": "Dundubhi",
+"as": "dundubi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M2",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M2",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Dwijavanti": [
+{
+"raga": "Dwijavanti",
+"as": "dvijAvanti",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"G3",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"M1",
+"R2",
+"G2",
+"R2",
+"S",
+"N2,",
+"D2,",
+"N2,",
+"S"
+]
+}
+],
+"Erukalakambhoji": [
+{
+"raga": "yadukula kAmbhOji",
+"as": "yadukula kAmbhOji",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Gaana Varidhi": [
+{
+"raga": "Gaana Varidhi",
+"as": "gAnavAridhi",
+"source": "karnatik.com",
+"a": [
+"S",
+"M1",
+"R3",
+"G3",
+"M1",
+"P",
+"D2",
+"N2/N3",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"N2/N3",
+"P",
+"M1",
+"R3",
+"S"
+]
+}
+],
+"Gamaka Kriya": [
+{
+"raga": "Gamaka Kriya",
+"as": "Gamakakriyā",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Gambhira Nata": [
+{
+"raga": "Gambhira Nata",
+"as": "gambhIranATTai",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"G3",
+"S"
+]
+}
+],
+"Gambhiravani": [
+{
+"raga": "Gambhiravani",
+"as": "gambhIravani",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"P",
+"M1",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"G3",
+"R2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Gana Sama Varali": [
+{
+"raga": "Gana Sama Varali",
+"as": "Gānasāmavarāli",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Ganamurti": [
+{
+"raga": "Ganamurti",
+"as": "gAnamUrti",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G1",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Ganga Tarangini": [
+{
+"raga": "Ganga Tarangini",
+"as": "Gangātarangini",
+"source": "Wikipedia",
+"a": [
+"S",
+"R3",
+"G3",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"M1",
+"G3",
+"M1",
+"R3",
+"S"
+]
+}
+],
+"Gangeya Bhushani": [
+{
+"raga": "Gangeya Bhushani",
+"as": "Gāngeyabhuśani",
+"source": "Wikipedia",
+"a": [
+"S",
+"R3",
+"G3",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R3",
+"S"
+]
+}
+],
+"Garudadhwani": [
+{
+"raga": "Garudadhwani",
+"as": "garuDadhvani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Gaula": [
+{
+"raga": "Gaula",
+"as": "gowLa",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"R1",
+"G3",
+"M1",
+"R1",
+"S"
+]
+}
+],
+"Gaulipantu": [
+{
+"raga": "Gaulipantu",
+"as": "gowLipantu",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"D1",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Gaulipantu - Gaudipantu": [
+{
+"raga": "gowLipantu",
+"as": "gowLipantu",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"D1",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Gauri": [
+{
+"raga": "Gauri",
+"as": "gowri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Gauri Manohari": [
+{
+"raga": "Gauri Manohari",
+"as": "gowri manOhari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Gauri Velavali": [
+{
+"raga": "gowri manOhari",
+"as": "gowri manOhari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Geya Hejjajji": [
+{
+"raga": "Geya Hejjajji",
+"as": "Geya Hejjajji",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"M1",
+"G3",
+"M1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Ghanta": [
+{
+"raga": "Ghanta",
+"as": "ghanTa",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"R2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Ghurjari": [
+{
+"raga": "Ghurjari",
+"as": "gurjari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"N3",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Girvani": [
+{
+"raga": "Girvani",
+"as": "Geervāni",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G2",
+"M2",
+"P",
+"D1",
+"N1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M2",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Gita Priya": [
+{
+"raga": "Gita Priya",
+"as": "Geethapriyā",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Gopika Vasantam": [
+{
+"raga": "Gopika Vasantam",
+"as": "gOpikavasantam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D1",
+"P",
+"N2"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Gujjari": [
+{
+"raga": "Gujjari",
+"as": "gurjari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"N3",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Gundakriya": [
+{
+"raga": "Gundakriya",
+"as": "gunDakriya",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Gundhakriya": [
+{
+"raga": "Gundhakriya",
+"as": "gunDakriya",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Gurjari": [
+{
+"raga": "Gurjari",
+"as": "gurjari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"N3",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Hamir Kalyani": [
+{
+"raga": "Hamir Kalyani",
+"as": "hamIr kalyANi",
+"source": "karnatik.com",
+"a": [
+"S",
+"P,",
+"M2,",
+"P,",
+"D2,",
+"N3,",
+"S"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M2",
+"M1",
+"G3",
+"P",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Hamsa Bhramari": [
+{
+"raga": "Hamsa Bhramari",
+"as": "hamsabhramari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M2",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Hamsadhvani": [
+{
+"raga": "Hamsadhvani",
+"as": "hamsadwani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Hamsadhwani": [
+{
+"raga": "Hamsadhwani",
+"as": "hamsadwani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Hamsanadam": [
+{
+"raga": "Hamsanadam",
+"as": "hamsanAdam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M2",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"P",
+"M2",
+"R2",
+"S"
+]
+}
+],
+"Hamsanandi": [
+{
+"raga": "Hamsanandi",
+"as": "hamsAnandi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Hari Kambhoj": [
+{
+"raga": "Hari Kambhoj",
+"as": "harikAmbhOji",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Hari Kambhoji": [
+{
+"raga": "Hari Kambhoji",
+"as": "harikAmbhOji",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Hemavathi": [
+{
+"raga": "Hemavathi",
+"as": "hEmAvati",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M2",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Hindola": [
+{
+"raga": "Hindola",
+"as": "hindOLam",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"M1",
+"G2",
+"S"
+]
+}
+],
+"Hindola Vasantam": [
+{
+"raga": "Hindola Vasantam",
+"as": "hindOLavasantA",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"D1",
+"N2",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"D2",
+"M1",
+"G2",
+"S"
+]
+}
+],
+"Hindolam": [
+{
+"raga": "Hindolam",
+"as": "hindOLam",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"M1",
+"G2",
+"S"
+]
+}
+],
+"Husani": [
+{
+"raga": "husEni",
+"as": "husEni",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"N2",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Huseni": [
+{
+"raga": "Huseni",
+"as": "husEni",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"N2",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Huseni - Sudharamakriya": [
+{
+"raga": "Huseni",
+"as": "husEni",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"N2",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Isamanohari": [
+{
+"raga": "Isamanohari",
+"as": "IsamanOhari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"R2",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Jaganmohanam - Jaganmohini": [
+{
+"raga": "Jaganmohanam",
+"as": "jaganmOhana",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G1",
+"M2",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M2",
+"G1",
+"R1",
+"S"
+]
+},
+{
+"raga": "Jaganmohini",
+"as": "jaganmOhini",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Jaganmohini": [
+{
+"raga": "Jaganmohini",
+"as": "jaganmOhini",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Jana Ranjani": [
+{
+"raga": "Jana Ranjani",
+"as": "janaranjani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Janatodi": [
+{
+"raga": "Janatodi",
+"as": "Janatodi",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Janjooti": [
+{
+"raga": "jhinjoTi",
+"as": "jhinjoTi",
+"source": "karnatik.com",
+"a": [
+"D2,",
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N2"
+],
+"av": [
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S",
+"N2,",
+"D2,",
+"P,",
+"D2,",
+"S"
+]
+}
+],
+"Jaya Manohari": [
+{
+"raga": "Jaya Manohari",
+"as": "jayamanOhari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Jaya Narayani": [
+{
+"raga": "Jaya Narayani",
+"as": "jayanArAyaNi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Jaya Suddha Malavi": [
+{
+"raga": "Jaya Suddha Malavi",
+"as": "Jayashuddhamālavi",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Jayanta Sena": [
+{
+"raga": "Jayanta Sena",
+"as": "jayantasEna",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"S"
+]
+}
+],
+"Jayantasri": [
+{
+"raga": "Jayantasri",
+"as": "jayantashrI",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"M1",
+"P",
+"M1",
+"G2",
+"S"
+]
+}
+],
+"Jhankara Dhvani": [
+{
+"raga": "Jhankara Dhvani",
+"as": "jhankAradhwani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D1",
+"N1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Jingala": [
+{
+"raga": "Jingala",
+"as": "jingala",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D1",
+"N2",
+"D1",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Jivantika": [
+{
+"raga": "Jivantika",
+"as": "jIvantikA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"R1",
+"S"
+]
+}
+],
+"Jonpuri": [
+{
+"raga": "Jonpuri",
+"as": "jOnpuri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Jujahuli": [
+{
+"raga": "Jujahuli",
+"as": "jujahuli",
+"source": "karnatik.com",
+"a": [
+"S",
+"M1",
+"G3",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"S"
+]
+}
+],
+"Jyothi": [
+{
+"raga": "Jyothi",
+"as": "Jyothi",
+"source": "Wikipedia",
+"a": [
+"S",
+"R3",
+"G3",
+"M2",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M2",
+"G3",
+"S"
+]
+}
+],
+"Kadanakutuhalam": [
+{
+"raga": "Kadanakutuhalam",
+"as": "katanakutUhalam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"D2",
+"N3",
+"G3'",
+"P'",
+"S''"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Kaikavasi": [
+{
+"raga": "Kaikavasi",
+"as": "kaikavashi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M2",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Kalaa Nidhi": [
+{
+"raga": "Kalaa Nidhi",
+"as": "kalAnidhi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"S",
+"P,",
+"M1,",
+"D2,",
+"N2,",
+"S"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Kalakanthi": [
+{
+"raga": "Kalakanthi",
+"as": "kalAkAnti",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"D1",
+"N1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Kalavati": [
+{
+"raga": "Kalavati",
+"as": "kalAvati",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Kalyana Vasanta": [
+{
+"raga": "Kalyana Vasanta",
+"as": "kalyANa vasantam",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Kalyana Vasantam": [
+{
+"raga": "Kalyana Vasantam",
+"as": "kalyANa vasantam",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Kalyani": [
+{
+"raga": "Kalyani",
+"as": "kalyANi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Kama Vardhini": [
+{
+"raga": "Kama Vardhini",
+"as": "Kāmavardhini",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Kamala Manohari": [
+{
+"raga": "Kamala Manohari",
+"as": "kamalA manOhari",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"S"
+]
+}
+],
+"Kamas": [
+{
+"raga": "Kamas",
+"as": "kamAs",
+"source": "karnatik.com",
+"a": [
+"S",
+"M1",
+"G3",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Kambhoji": [
+{
+"raga": "Kambhoji",
+"as": "kAmbhOji",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S",
+"N3,",
+"P,",
+"D2,",
+"S"
+]
+}
+],
+"Kanada": [
+{
+"raga": "Kanada",
+"as": "kAnaDA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"D",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G2",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Kanada - Karnataka Kapi": [
+{
+"raga": "Kanada",
+"as": "kAnaDA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"D",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G2",
+"M1",
+"R2",
+"S"
+]
+},
+{
+"raga": "Karnataka Kapi",
+"as": "karnATaka kApi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Kanadagaula": [
+{
+"raga": "Kanadagaula",
+"as": "kannaDagowLa",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"S"
+]
+}
+],
+"Kanakambari": [
+{
+"raga": "Kanakambari",
+"as": "Kanakāmbari",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M1",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Kanakangi": [
+{
+"raga": "Kanakangi",
+"as": "kanakAngi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G1",
+"M1",
+"P",
+"D1",
+"N1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M1",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Kannada Bangala": [
+{
+"raga": "Kannada Bangala",
+"as": "kannaDabangALa",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"G3",
+"M1",
+"D1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Kannada Gaula": [
+{
+"raga": "Kannada Gaula",
+"as": "kannaDagowLa",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"S"
+]
+}
+],
+"Kannada-raga": [
+{
+"raga": "kAnaDA",
+"as": "kAnaDA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"D",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G2",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Kanthamani": [
+{
+"raga": "Kanthamani",
+"as": "kAntAmaNi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D1",
+"N1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Kapi": [
+{
+"raga": "Kapi",
+"as": "kApi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"N2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Kapi - Karnataka Kapi": [
+{
+"raga": "Kapi",
+"as": "kApi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"N2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+},
+{
+"raga": "Karnataka Kapi",
+"as": "karnATaka kApi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Kapi Narayani": [
+{
+"raga": "Kapi Narayani",
+"as": "kApi nArAyaNi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Karaharapriya": [
+{
+"raga": "Karaharapriya",
+"as": "kharaharapriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Karnaranjani": [
+{
+"raga": "Karnaranjani",
+"as": "karnaranjani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"G2",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Karnataka Behag": [
+{
+"raga": "Karnataka Behag",
+"as": "karnATaka behAg",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"N2",
+"P",
+"D2",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Karnataka Kapa - Kanada": [
+{
+"raga": "Karnataka Kapa",
+"as": "karnATaka kApi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+},
+{
+"raga": "Kanada",
+"as": "kAnaDA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"D",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G2",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Karnataka Kapi": [
+{
+"raga": "Karnataka Kapi",
+"as": "karnATaka kApi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Karnataka Kapi - Kanada": [
+{
+"raga": "Karnataka Kapi",
+"as": "karnATaka kApi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+},
+{
+"raga": "Kanada",
+"as": "kAnaDA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"D",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G2",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Kasi Ramakriya": [
+{
+"raga": "Kasi Ramakriya",
+"as": "Kāshirāmakriyā",
+"source": "Wikipedia",
+"a": [
+"S",
+"G3",
+"R1",
+"G3",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Kasi Ramakriya - Panthuvarali": [
+{
+"raga": "Kasi Ramakriya",
+"as": "Kāshirāmakriyā",
+"source": "Wikipedia",
+"a": [
+"S",
+"G3",
+"R1",
+"G3",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+},
+{
+"raga": "Panthuvarali",
+"as": "pantuvarALi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Kasiramakriyai": [
+{
+"raga": "Kasiramakriyai",
+"as": "Kāshirāmakriyā",
+"source": "Wikipedia",
+"a": [
+"S",
+"G3",
+"R1",
+"G3",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Kedara": [
+{
+"raga": "Kedara",
+"as": "kEdAram",
+"source": "karnatik.com",
+"a": [
+"S",
+"M1",
+"G3",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Kedara Gaula": [
+{
+"raga": "Kedara Gaula",
+"as": "kEdAra gowLa",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Kedaragoula": [
+{
+"raga": "Kedaragoula",
+"as": "kEdAra gowLa",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Kedaram": [
+{
+"raga": "Kedaram",
+"as": "kEdAram",
+"source": "karnatik.com",
+"a": [
+"S",
+"M1",
+"G3",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Kedaramgaula": [
+{
+"raga": "Kedaramgaula",
+"as": "kEdAra gowLa",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Keeravani": [
+{
+"raga": "Keeravani",
+"as": "kIravANi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Khamas": [
+{
+"raga": "Khamas",
+"as": "kamAs",
+"source": "karnatik.com",
+"a": [
+"S",
+"M1",
+"G3",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Kharaharapriya": [
+{
+"raga": "Kharaharapriya",
+"as": "kharaharapriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Kiranavali": [
+{
+"raga": "Kiranavali",
+"as": "Keeranāvali",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Kokila Dhvani": [
+{
+"raga": "Kokila Dhvani",
+"as": "kOkiladhwani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"D2",
+"N2",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Kokila Priya": [
+{
+"raga": "Kokila Priya",
+"as": "kOkilapriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Kokilaravam": [
+{
+"raga": "Kokilaravam",
+"as": "Kokilāravam",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Kokilavarali": [
+{
+"raga": "Kokilavarali",
+"as": "kOkilavarALi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"M1",
+"P",
+"M1",
+"G3",
+"R2",
+"G3",
+"S"
+]
+}
+],
+"Kolahalam": [
+{
+"raga": "Kolahalam",
+"as": "kOlAhalam",
+"source": "karnatik.com",
+"a": [
+"S",
+"P,",
+"M1,",
+"G3,",
+"M1,",
+"P,",
+"D2,",
+"N3,",
+"S"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Kumbhini": [
+{
+"raga": "Kumbhini",
+"as": "Kumbhini",
+"source": "Wikipedia",
+"a": [
+"S",
+"G1",
+"R1",
+"G1",
+"M2",
+"P",
+"N3",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M2",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Kumudakriya": [
+{
+"raga": "Kumudakriya",
+"as": "kumudakriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Kunjari": [
+{
+"raga": "Kunjari",
+"as": "kunjari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D2",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Kuntala": [
+{
+"raga": "Kuntala",
+"as": "Kunthalam",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Kuntala Varali": [
+{
+"raga": "Kuntala Varali",
+"as": "kuntala varALi",
+"source": "karnatik.com",
+"a": [
+"S",
+"M1",
+"P",
+"D2",
+"N2",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"S"
+]
+}
+],
+"Kuntalam": [
+{
+"raga": "Kuntalam",
+"as": "Kunthalam",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Kunthalavarali": [
+{
+"raga": "Kunthalavarali",
+"as": "kuntala varALi",
+"source": "karnatik.com",
+"a": [
+"S",
+"M1",
+"P",
+"D2",
+"N2",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"S"
+]
+}
+],
+"Kuranji": [
+{
+"raga": "kurinji",
+"as": "kurinji",
+"source": "karnatik.com",
+"a": [
+"S",
+"N3,",
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2"
+],
+"av": [
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S",
+"N3,",
+"S"
+]
+}
+],
+"Kurinji": [
+{
+"raga": "Kurinji",
+"as": "kurinji",
+"source": "karnatik.com",
+"a": [
+"S",
+"N3,",
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2"
+],
+"av": [
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S",
+"N3,",
+"S"
+]
+}
+],
+"Kusumakaram": [
+{
+"raga": "Kusumakaram",
+"as": "Kusumākaram",
+"source": "Wikipedia",
+"a": [
+"S",
+"R3",
+"G3",
+"M2",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M2",
+"G3",
+"R3",
+"S"
+]
+}
+],
+"Lalita": [
+{
+"raga": "Lalita",
+"as": "lalitA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Lalita - Balahamsa": [
+{
+"raga": "Lalita",
+"as": "lalitA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"M1",
+"G3",
+"R1",
+"S"
+]
+},
+{
+"raga": "Balahamsa",
+"as": "bAlahamsa",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"R2",
+"M1",
+"G3",
+"S"
+]
+}
+],
+"Lalita - Hindolam": [
+{
+"raga": "Lalita",
+"as": "lalitA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"M1",
+"G3",
+"R1",
+"S"
+]
+},
+{
+"raga": "Hindolam",
+"as": "hindOLam",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"M1",
+"G2",
+"S"
+]
+}
+],
+"Lalita Panchamam": [
+{
+"raga": "Lalita Panchamam",
+"as": "lalitapancamam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"M1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Latangi": [
+{
+"raga": "Latangi",
+"as": "latAngi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Lathangi": [
+{
+"raga": "Lathangi",
+"as": "latAngi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Maara Ranjani": [
+{
+"raga": "Maara Ranjani",
+"as": "mAraranjani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D1",
+"N1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Madhava Manohari": [
+{
+"raga": "Madhava Manohari",
+"as": "mAdhavamanOhari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"N2",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Madhayamavati": [
+{
+"raga": "Madhayamavati",
+"as": "madyamAvati",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Madhyamavathi": [
+{
+"raga": "Madhyamavathi",
+"as": "madyamAvati",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Madhyamavati": [
+{
+"raga": "Madhyamavati",
+"as": "madyamAvati",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Mahuri": [
+{
+"raga": "Mahuri",
+"as": "mahuri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"G3",
+"R2",
+"G3",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S",
+"R2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Malahari": [
+{
+"raga": "Malahari",
+"as": "malahari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Malava Panchamam": [
+{
+"raga": "Malava Panchamam",
+"as": "mALavapancamam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Malavagaula": [
+{
+"raga": "mAyamALava gowLa",
+"as": "mAyamALava gowLa",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Malavasri": [
+{
+"raga": "Malavasri",
+"as": "mALavashrI",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"N2",
+"D2",
+"N2",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Malavi": [
+{
+"raga": "Malavi",
+"as": "mALavi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"M1",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Malavi - Kurinji": [
+{
+"raga": "Malavi",
+"as": "mALavi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"M1",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"M1",
+"R2",
+"S"
+]
+},
+{
+"raga": "Kurinji",
+"as": "kurinji",
+"source": "karnatik.com",
+"a": [
+"S",
+"N3,",
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2"
+],
+"av": [
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S",
+"N3,",
+"S"
+]
+}
+],
+"Malavi - Saveri": [
+{
+"raga": "Malavi",
+"as": "mALavi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"M1",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"M1",
+"R2",
+"S"
+]
+},
+{
+"raga": "Saveri",
+"as": "sAvEri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Malayamarutam": [
+{
+"raga": "Malayamarutam",
+"as": "malayamArutam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Manavathi": [
+{
+"raga": "Manavathi",
+"as": "mAnavati",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G1",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Mandari - Nama Narayani": [
+{
+"raga": "Mandari",
+"as": "mandAri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+]
+},
+{
+"raga": "Nama Narayani",
+"as": "nAmanArAyaNi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Mandu": [
+{
+"raga": "Mandu",
+"as": "mAnD",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Mangala Kaisiki": [
+{
+"raga": "Mangala Kaisiki",
+"as": "mangaLakaishiki",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"G3",
+"D1",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Mangala Kaisiki - Gauri": [
+{
+"raga": "Mangala Kaisiki",
+"as": "mangaLakaishiki",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"G3",
+"D1",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+},
+{
+"raga": "Gauri",
+"as": "gowri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Manirangu": [
+{
+"raga": "Manirangu",
+"as": "maNirangu",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Manjari": [
+{
+"raga": "Manjari",
+"as": "manjari",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"R2",
+"G2",
+"M1",
+"P",
+"N2",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Manji": [
+{
+"raga": "Manji",
+"as": "mAnji",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"P",
+"M1",
+"P",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Manohari": [
+{
+"raga": "Manohari",
+"as": "manOharam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Manohari - Kamala Manohari": [
+{
+"raga": "Manohari",
+"as": "manOharam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"R2",
+"S"
+]
+},
+{
+"raga": "Kamala Manohari",
+"as": "kamalA manOhari",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"S"
+]
+}
+],
+"Manoranjani": [
+{
+"raga": "Manoranjani",
+"as": "Manoranjani",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Marga Desi": [
+{
+"raga": "Marga Desi",
+"as": "mArgadEsi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"R1",
+"G3",
+"D1",
+"M1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Marga Hindolam": [
+{
+"raga": "Marga Hindolam",
+"as": "mArgahindOLam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"S"
+]
+}
+],
+"Maruva": [
+{
+"raga": "Maruva",
+"as": "maruva",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"N3",
+"D1",
+"P",
+"G3",
+"M1",
+"G3",
+"R1",
+"S",
+"R1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Maruva Dhanyasi": [
+{
+"raga": "Maruva Dhanyasi",
+"as": "maruvadhanyAsi",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"D2",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Mayamalava Gaula": [
+{
+"raga": "Mayamalava Gaula",
+"as": "mAyamALava gowLa",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Mechabauli": [
+{
+"raga": "Mechabauli",
+"as": "mEcabowLi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Megha Ranjani": [
+{
+"raga": "Megha Ranjani",
+"as": "mEgharanjani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Mohana Nata": [
+{
+"raga": "Mohana Nata",
+"as": "Mohananāta",
+"source": "Wikipedia",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"D1",
+"P",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"D1",
+"P",
+"M1",
+"G2",
+"S"
+]
+}
+],
+"Mohanam": [
+{
+"raga": "Mohanam",
+"as": "mOhanam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Mukari - Revati": [
+{
+"raga": "Mukari",
+"as": "mukhAri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+},
+{
+"raga": "Revati",
+"as": "rEvati",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"R1",
+"S"
+]
+}
+],
+"Mukhari": [
+{
+"raga": "Mukhari",
+"as": "mukhAri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Mukhari - Cintamani": [
+{
+"raga": "Mukhari",
+"as": "mukhAri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+},
+{
+"raga": "Cintamani",
+"as": "cintAmaNi",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"R2",
+"G2",
+"M2",
+"G2",
+"R2",
+"G2",
+"P",
+"M2",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Naata": [
+{
+"raga": "nATTai",
+"as": "nATTai",
+"source": "karnatik.com",
+"a": [
+"S",
+"R3",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"R3",
+"S"
+]
+}
+],
+"Nabhomani": [
+{
+"raga": "Nabhomani",
+"as": "Nabhomani",
+"source": "Wikipedia",
+"a": [
+"S",
+"G1",
+"R1",
+"G1",
+"M2",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Nada Ramakriya": [
+{
+"raga": "Nada Ramakriya",
+"as": "nAdanAmakriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D1",
+"N3"
+],
+"av": [
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S",
+"N3,"
+]
+}
+],
+"Nada Ramakrriya - Nada Namakriya": [
+{
+"raga": "Nada Ramakrriya",
+"as": "nAdanAmakriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D1",
+"N3"
+],
+"av": [
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S",
+"N3,"
+]
+}
+],
+"Nadanamakriya": [
+{
+"raga": "Nadanamakriya",
+"as": "nAdanAmakriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D1",
+"N3"
+],
+"av": [
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S",
+"N3,"
+]
+}
+],
+"Nadavarangini": [
+{
+"raga": "Nadavarangini",
+"as": "nAdavarangini",
+"source": "karnatik.com",
+"a": [
+"S",
+"P,",
+"M1,",
+"N2,",
+"D2,",
+"N2,",
+"S"
+],
+"av": [
+"S'",
+"P",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"G2",
+"S"
+]
+}
+],
+"Naga Dhvani": [
+{
+"raga": "Naga Dhvani",
+"as": "nAgadhwani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"S",
+"M1",
+"G3",
+"M1",
+"P",
+"N3",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"N3",
+"P",
+"M1",
+"G3",
+"S"
+]
+}
+],
+"Naga Gandhari": [
+{
+"raga": "Naga Gandhari",
+"as": "nAgagAndhAri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"G2",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Nagabharanam": [
+{
+"raga": "Nagabharanam",
+"as": "Nāgabharanam",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Naganandini": [
+{
+"raga": "Naganandini",
+"as": "nAganandini",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Nagasvarali": [
+{
+"raga": "Nagasvarali",
+"as": "nAgavarALi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"M1",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Nagaswaravali": [
+{
+"raga": "Nagaswaravali",
+"as": "nAgaswarAvaLi",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M1",
+"G3",
+"S"
+]
+}
+],
+"Nagavarali": [
+{
+"raga": "Nagavarali",
+"as": "nAgavarALi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"M1",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Nalinakanthi": [
+{
+"raga": "Nalinakanthi",
+"as": "naLinakAnti",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"R2",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Nalinakanti": [
+{
+"raga": "Nalinakanti",
+"as": "naLinakAnti",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"R2",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Nama Desi": [
+{
+"raga": "Nama Desi",
+"as": "Nāmadeshi",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Narayana Desakshi": [
+{
+"raga": "Narayana Desakshi",
+"as": "nArAyaNadEshAkshi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"G3",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Narayana Gaula": [
+{
+"raga": "Narayana Gaula",
+"as": "nArAyaNa gowLa",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Narayani": [
+{
+"raga": "Narayani",
+"as": "nArAyaNi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Nasamani": [
+{
+"raga": "Nasamani",
+"as": "Nāsāmani",
+"source": "Wikipedia",
+"a": [
+"S",
+"R3",
+"S",
+"M2",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G3",
+"R3",
+"S"
+]
+}
+],
+"Nasika Bhushani": [
+{
+"raga": "Nasika Bhushani",
+"as": "Nāsikābhūśaṇi",
+"source": "Wikipedia",
+"a": [
+"S",
+"R3",
+"G3",
+"M2",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G3",
+"R3",
+"S"
+]
+}
+],
+"Nata": [
+{
+"raga": "nATTai",
+"as": "nATTai",
+"source": "karnatik.com",
+"a": [
+"S",
+"R3",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"R3",
+"S"
+]
+}
+],
+"Nata Kuranji": [
+{
+"raga": "nATTai kurinji",
+"as": "nATTai kurinji",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"N2",
+"D2",
+"N2",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"M1",
+"G3",
+"M1",
+"P",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Nata Narayani": [
+{
+"raga": "Nata Narayani",
+"as": "nATTai nArAyaNi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"D2",
+"N2",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Nataabharanam": [
+{
+"raga": "Nataabharanam",
+"as": "Natābharanam",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Natabhairavi": [
+{
+"raga": "Natabhairavi",
+"as": "naTabhairavi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Natakapriya": [
+{
+"raga": "Natakapriya",
+"as": "nATakapriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Natakurinji": [
+{
+"raga": "Natakurinji",
+"as": "nATTai kurinji",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"N2",
+"D2",
+"N2",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"M1",
+"G3",
+"M1",
+"P",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Navaneetam": [
+{
+"raga": "Navaneetam",
+"as": "navanItam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G1",
+"M2",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Navarasa Kannada": [
+{
+"raga": "Navarasa Kannada",
+"as": "navarasa kannaDa",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Navaratna Vilasam": [
+{
+"raga": "Navaratna Vilasam",
+"as": "navaratna vilAsam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D1",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"P",
+"M1",
+"G2",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Navaroj": [
+{
+"raga": "Navaroj",
+"as": "navarOj",
+"source": "karnatik.com",
+"a": [
+"P,",
+"D2,",
+"N3,",
+"S",
+"R2",
+"G3",
+"M1",
+"P"
+],
+"av": [
+"M1",
+"G1",
+"R3",
+"S",
+"N2,",
+"D2,",
+"P,"
+]
+}
+],
+"Navaroju": [
+{
+"raga": "Navaroju",
+"as": "navarOj",
+"source": "karnatik.com",
+"a": [
+"P,",
+"D2,",
+"N3,",
+"S",
+"R2",
+"G3",
+"M1",
+"P"
+],
+"av": [
+"M1",
+"G1",
+"R3",
+"S",
+"N2,",
+"D2,",
+"P,"
+]
+}
+],
+"Nayaki": [
+{
+"raga": "Nayaki",
+"as": "nAyaki",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"N2",
+"D2",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"R2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Neelambari": [
+{
+"raga": "Neelambari",
+"as": "nIlAmbari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"G3",
+"R2",
+"G3",
+"S"
+]
+}
+],
+"Neelambari - Gopika Vasantham": [
+{
+"raga": "Neelambari",
+"as": "nIlAmbari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"G3",
+"R2",
+"G3",
+"S"
+]
+},
+{
+"raga": "Gopika Vasantham",
+"as": "gOpikavasantam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D1",
+"P",
+"N2"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Nilambari": [
+{
+"raga": "Nilambari",
+"as": "nIlAmbari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"G3",
+"R2",
+"G3",
+"S"
+]
+}
+],
+"Nishadha - Nishadam - Nishada": [
+{
+"raga": "Nishadha",
+"as": "Nisshadham",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G2",
+"M2",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Nottuswara (Shankarabharana)": [
+{
+"raga": "Shankarabharana",
+"as": "shankarAbharaNam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Padi": [
+{
+"raga": "Padi",
+"as": "pADi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"D1",
+"P",
+"M1",
+"R1",
+"S"
+]
+}
+],
+"Padi - Abhogi": [
+{
+"raga": "Padi",
+"as": "pADi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"D1",
+"P",
+"M1",
+"R1",
+"S"
+]
+},
+{
+"raga": "Abhogi",
+"as": "AbhOgi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Padi - Harikambhoji": [
+{
+"raga": "Padi",
+"as": "pADi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"D1",
+"P",
+"M1",
+"R1",
+"S"
+]
+},
+{
+"raga": "Harikambhoji",
+"as": "harikAmbhOji",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Padi - Janjooti": [
+{
+"raga": "Padi",
+"as": "pADi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"D1",
+"P",
+"M1",
+"R1",
+"S"
+]
+},
+{
+"raga": "Janjooti",
+"as": "jhinjoTi",
+"source": "karnatik.com",
+"a": [
+"D2,",
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N2"
+],
+"av": [
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S",
+"N2,",
+"D2,",
+"P,",
+"D2,",
+"S"
+]
+}
+],
+"Pantuvarali": [
+{
+"raga": "Pantuvarali",
+"as": "pantuvarALi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Pantuvarali - Kama Vardhani": [
+{
+"raga": "Pantuvarali",
+"as": "pantuvarALi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Paraju": [
+{
+"raga": "Paraju",
+"as": "pharaju",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Phala Ranjani": [
+{
+"raga": "Phala Ranjani",
+"as": "phalaranjani",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"M1",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Phalamanjari": [
+{
+"raga": "Phalamanjari",
+"as": "phalamanjari",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Phenadyti": [
+{
+"raga": "Phenadyti",
+"as": "Phenadhyuti",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Poorna Chandrika": [
+{
+"raga": "Poorna Chandrika",
+"as": "pUrnacandrikA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"R2",
+"G3",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Poorva Gaula": [
+{
+"raga": "Poorva Gaula",
+"as": "pUrvagowLa",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"R2",
+"G3",
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Poorva Varali - Kama Vardhani": [
+{
+"raga": "Poorva Varali",
+"as": "pUrvavarALi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G1",
+"R1",
+"S"
+]
+},
+{
+"raga": "Kama Vardhani",
+"as": "pantuvarALi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Poorvi": [
+{
+"raga": "Poorvi",
+"as": "pUrvi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Prathapa Varali": [
+{
+"raga": "Prathapa Varali",
+"as": "pratApavarALi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Punnagara Varali": [
+{
+"raga": "Punnagara Varali",
+"as": "punnAgavarALi",
+"source": "karnatik.com",
+"a": [
+"N2,",
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"D1",
+"N2"
+],
+"av": [
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S",
+"N2,"
+]
+}
+],
+"Punnagavarali": [
+{
+"raga": "Punnagavarali",
+"as": "punnAgavarALi",
+"source": "karnatik.com",
+"a": [
+"N2,",
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"D1",
+"N2"
+],
+"av": [
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S",
+"N2,"
+]
+}
+],
+"Purikalyani": [
+{
+"raga": "Purikalyani",
+"as": "pUrvi kalyANi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"D2",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Purna Panchamam": [
+{
+"raga": "Purna Panchamam",
+"as": "pUrnapancamam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Purnachandrika": [
+{
+"raga": "Purnachandrika",
+"as": "pUrnacandrikA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"R2",
+"G3",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Purnalalita": [
+{
+"raga": "Purnalalita",
+"as": "pUrnalalitA",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"R2",
+"M1",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Purnashadjam": [
+{
+"raga": "Purnashadjam",
+"as": "pUrnashadjam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Purvikalyani": [
+{
+"raga": "Purvikalyani",
+"as": "pUrvi kalyANi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"D2",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Raga Chudamani": [
+{
+"raga": "Raga Chudamani",
+"as": "Rāgachoodāmani",
+"source": "Wikipedia",
+"a": [
+"S",
+"R3",
+"G3",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"M1",
+"R3",
+"G3",
+"S"
+]
+}
+],
+"Ragapanjaram": [
+{
+"raga": "Ragapanjaram",
+"as": "rAgapanjaramu",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"N2",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Rama Manohari": [
+{
+"raga": "Rama Manohari",
+"as": "Ramāmanohari",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Ramakali": [
+{
+"raga": "Ramakali",
+"as": "rAmakali",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Ramakriya": [
+{
+"raga": "Ramakriya",
+"as": "rAmakriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Ramakriya - Arabhi": [
+{
+"raga": "Ramakriya",
+"as": "rAmakriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+},
+{
+"raga": "Arabhi",
+"as": "Arabi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Ramakriya - Simhendramadhyamam": [
+{
+"raga": "Ramakriya",
+"as": "rAmakriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+},
+{
+"raga": "Simhendramadhyamam",
+"as": "simhEndra madhyamam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Ramapriya": [
+{
+"raga": "Ramapriya",
+"as": "rAmapriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Ranjani": [
+{
+"raga": "Ranjani",
+"as": "ranjani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M2",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"M2",
+"G2",
+"S",
+"R2",
+"G2",
+"S"
+]
+}
+],
+"Rasa Manjari": [
+{
+"raga": "Rasa Manjari",
+"as": "Rasamanjari",
+"source": "Wikipedia",
+"a": [
+"S",
+"R3",
+"G3",
+"M2",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"P",
+"M2",
+"G3",
+"R3",
+"S"
+]
+}
+],
+"Rasali - Vanali - Vanavali": [
+{
+"raga": "Rasali",
+"as": "rasALi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M1",
+"R1",
+"S"
+]
+},
+{
+"raga": "Vanavali",
+"as": "vanAvali",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M1",
+"R1",
+"S"
+]
+}
+],
+"Rasikapriya": [
+{
+"raga": "Rasikapriya",
+"as": "rasikapriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R3",
+"G3",
+"M2",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"P",
+"M2",
+"G3",
+"R3",
+"S"
+]
+}
+],
+"Rati Priya": [
+{
+"raga": "Rati Priya",
+"as": "Rathipriyā",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Ratnangi": [
+{
+"raga": "Ratnangi",
+"as": "ratnAngi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G1",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Ravi Kriya": [
+{
+"raga": "Ravi Kriya",
+"as": "Ravi Kriyā",
+"source": "Wikipedia",
+"a": [
+"S",
+"G1",
+"R1",
+"G1",
+"M2",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M2",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Ravichandrika": [
+{
+"raga": "Ravichandrika",
+"as": "ravi candrikA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"D2",
+"N2",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Reeti Gaula": [
+{
+"raga": "Reeti Gaula",
+"as": "rIti gowLa",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"R2",
+"G2",
+"M1",
+"N2",
+"D2",
+"M1",
+"N2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"M1",
+"G2",
+"M1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Revagupti": [
+{
+"raga": "Revagupti",
+"as": "rEvagupti",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"P",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Revathi": [
+{
+"raga": "Revathi",
+"as": "rEvati",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"R1",
+"S"
+]
+}
+],
+"Revati": [
+{
+"raga": "Revati",
+"as": "rEvati",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"R1",
+"S"
+]
+}
+],
+"Rishabha Priya": [
+{
+"raga": "Rishabha Priya",
+"as": "Riśabhapriyā",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Roopavathi": [
+{
+"raga": "Roopavathi",
+"as": "rUpavati",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Rudrapriya": [
+{
+"raga": "Rudrapriya",
+"as": "rudrapriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Sahana": [
+{
+"raga": "Sahana",
+"as": "sahAnA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"M1",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"S'",
+"D2",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"M1",
+"R2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Saila Desakshi": [
+{
+"raga": "Saila Desakshi",
+"as": "Shailadeshākshhi",
+"source": "Wikipedia",
+"a": [
+"S",
+"M1",
+"G3",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"S'",
+"N3",
+"P",
+"M1",
+"G3",
+"S"
+]
+}
+],
+"Saindhavi": [
+{
+"raga": "Saindhavi",
+"as": "saindhavi",
+"source": "karnatik.com",
+"a": [
+"N2,",
+"D2,",
+"N2,",
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"N2"
+],
+"av": [
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S",
+"N2,",
+"D2,",
+"N2,",
+"S"
+]
+}
+],
+"Salagabhairavi": [
+{
+"raga": "Salagabhairavi",
+"as": "sAlagabhairavi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Salanga Nata": [
+{
+"raga": "Salanga Nata",
+"as": "Salanganāta",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"P",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Salanga Nata - Jaganmohini": [
+{
+"raga": "Salanga Nata",
+"as": "Salanganāta",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"P",
+"G3",
+"R1",
+"S"
+]
+},
+{
+"raga": "Jaganmohini",
+"as": "jaganmOhini",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Salangabhairavi": [
+{
+"raga": "Salangabhairavi",
+"as": "sAlagabhairavi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Salanganatu": [
+{
+"raga": "Salanganatu",
+"as": "Salanganāta",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"P",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Sama": [
+{
+"raga": "Sama",
+"as": "shyAmA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Samanta": [
+{
+"raga": "Samanta",
+"as": "sAmanta",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"N3",
+"D3",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Samantam": [
+{
+"raga": "Samantam",
+"as": "sAmanta",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"N3",
+"D3",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Samantha": [
+{
+"raga": "Samantha",
+"as": "sAmanta",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"N3",
+"D3",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Samantha - Bhairavi": [
+{
+"raga": "Samantha",
+"as": "sAmanta",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"N3",
+"D3",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+},
+{
+"raga": "Bhairavi",
+"as": "bhairavam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Samantha - Bilahari": [
+{
+"raga": "Samantha",
+"as": "sAmanta",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"N3",
+"D3",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+},
+{
+"raga": "Bilahari",
+"as": "bilahari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Samantha - Kalyani": [
+{
+"raga": "Samantha",
+"as": "sAmanta",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"N3",
+"D3",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+},
+{
+"raga": "Kalyani",
+"as": "kalyANi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Samantha - Kanada": [
+{
+"raga": "Samantha",
+"as": "sAmanta",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"N3",
+"D3",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+},
+{
+"raga": "Kanada",
+"as": "kAnaDA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"D",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G2",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Samantha - Karaharapriya": [
+{
+"raga": "Samantha",
+"as": "sAmanta",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"N3",
+"D3",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+},
+{
+"raga": "Karaharapriya",
+"as": "kharaharapriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Samantha - Kurinji": [
+{
+"raga": "Samantha",
+"as": "sAmanta",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"N3",
+"D3",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+},
+{
+"raga": "Kurinji",
+"as": "kurinji",
+"source": "karnatik.com",
+"a": [
+"S",
+"N3,",
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2"
+],
+"av": [
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S",
+"N3,",
+"S"
+]
+}
+],
+"Samantha - Thodi": [
+{
+"raga": "Samantha",
+"as": "sAmanta",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"N3",
+"D3",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+},
+{
+"raga": "Thodi",
+"as": "tODi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Samantha - Vasanta": [
+{
+"raga": "Samantha",
+"as": "sAmanta",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"N3",
+"D3",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+},
+{
+"raga": "Vasanta",
+"as": "vasantA",
+"source": "karnatik.com",
+"a": [
+"S",
+"M1",
+"G3",
+"M1",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Samavarali - Bhairavi": [
+{
+"raga": "Samavarali",
+"as": "sAmavarALi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G1",
+"R1",
+"G1",
+"S"
+]
+},
+{
+"raga": "Bhairavi",
+"as": "bhairavam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Sankarabharanam": [
+{
+"raga": "Sankarabharanam",
+"as": "shankarAbharaNam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Sankarabharanam - Kuranji": [
+{
+"raga": "Sankarabharanam",
+"as": "shankarAbharaNam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+},
+{
+"raga": "Kuranji",
+"as": "kurinji",
+"source": "karnatik.com",
+"a": [
+"S",
+"N3,",
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2"
+],
+"av": [
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S",
+"N3,",
+"S"
+]
+}
+],
+"Sankarabharanam - Rupakam": [
+{
+"raga": "Sankarabharanam",
+"as": "shankarAbharaNam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Sankharabharanam": [
+{
+"raga": "Sankharabharanam",
+"as": "shankarAbharaNam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Santakalyani": [
+{
+"raga": "Santakalyani",
+"as": "Shānthakalyāni",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Santana Manjari": [
+{
+"raga": "Santana Manjari",
+"as": "Santhāna Manjari",
+"source": "Wikipedia",
+"a": [
+"S",
+"R3",
+"G3",
+"M2",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M2",
+"R3",
+"S"
+]
+}
+],
+"Saramati": [
+{
+"raga": "Saramati",
+"as": "sAramati",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"M",
+"G2",
+"S"
+]
+}
+],
+"Saranga": [
+{
+"raga": "Saranga",
+"as": "sArang",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Saranga Tarangini": [
+{
+"raga": "Saranga Tarangini",
+"as": "sAranga tArangini",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M2",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M2",
+"R2",
+"S"
+]
+}
+],
+"Sarasangi": [
+{
+"raga": "Sarasangi",
+"as": "sarasAngi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Sarasvati Manohari": [
+{
+"raga": "Sarasvati Manohari",
+"as": "saraswati manOhari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"N2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Saraswati": [
+{
+"raga": "Saraswati",
+"as": "saraswati",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M2",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"R2",
+"S"
+]
+}
+],
+"Saugandhini": [
+{
+"raga": "Saugandhini",
+"as": "Sowgandhini",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"M2",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M2",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Saura Sena": [
+{
+"raga": "Saura Sena",
+"as": "Sowrasenā",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Saurashtram": [
+{
+"raga": "Saurashtram",
+"as": "sowrAshTram",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"M1",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Saurashtram - Ragamalika": [
+{
+"raga": "Saurashtram",
+"as": "sowrAshTram",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"M1",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Sauveeram": [
+{
+"raga": "Sauveeram",
+"as": "Sowveeram",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G2",
+"M2",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M2",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Saveri": [
+{
+"raga": "Saveri",
+"as": "sAvEri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Senagrani": [
+{
+"raga": "Senagrani",
+"as": "Senāgrani",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G2",
+"R1",
+"M1",
+"G2",
+"M1",
+"P",
+"N1",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M1",
+"G2",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Shadvidhamargini": [
+{
+"raga": "Shadvidhamargini",
+"as": "Shaḍvidhamārgini",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G2",
+"M2",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Shanmukapriya": [
+{
+"raga": "Shanmukapriya",
+"as": "Śanmukhapriyā",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G2",
+"M2",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Shanmukhapriya": [
+{
+"raga": "Shanmukhapriya",
+"as": "Śanmukhapriyā",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G2",
+"M2",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Sharavati": [
+{
+"raga": "Sharavati",
+"as": "Sharāvathi",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D1",
+"N1",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Shenjurutti": [
+{
+"raga": "Shenjurutti",
+"as": "shenjuruTTi",
+"source": "karnatik.com",
+"a": [
+"D2,",
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N2"
+],
+"av": [
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S",
+"N2,",
+"D2,",
+"P,",
+"D2,",
+"S"
+]
+}
+],
+"Siddha Sena": [
+{
+"raga": "Siddha Sena",
+"as": "siddhasEna",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"M1",
+"P",
+"M1",
+"R2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Simha Vahini": [
+{
+"raga": "Simha Vahini",
+"as": "simhavAhini",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Simhendra Madhyamam": [
+{
+"raga": "Simhendra Madhyamam",
+"as": "simhEndra madhyamam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Sindhu Bhairavi": [
+{
+"raga": "Sindhu Bhairavi",
+"as": "sindu bhairavi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"G2",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S",
+"N2,",
+"S"
+]
+}
+],
+"Sindhu Ramakriya": [
+{
+"raga": "Sindhu Ramakriya",
+"as": "sindu rAmakriyA",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"G3",
+"R1",
+"G3",
+"S"
+]
+}
+],
+"Sindhubairavi": [
+{
+"raga": "Sindhubairavi",
+"as": "sindu bhairavi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"G2",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S",
+"N2,",
+"S"
+]
+}
+],
+"Sindhukannada": [
+{
+"raga": "Sindhukannada",
+"as": "sindu kannaDa",
+"source": "karnatik.com",
+"a": [
+"S",
+"M1",
+"G3",
+"M1",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Siva Pantuvarali": [
+{
+"raga": "Siva Pantuvarali",
+"as": "Shivapanthuvarāli",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G2",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M2",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Soolini": [
+{
+"raga": "Soolini",
+"as": "shUlini",
+"source": "karnatik.com",
+"a": [
+"S",
+"R3",
+"G3",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R3",
+"S"
+]
+}
+],
+"Sri": [
+{
+"raga": "Sri",
+"as": "shrIrAgam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"D2",
+"N2",
+"P",
+"M1",
+"R2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Sri - Thodi": [
+{
+"raga": "Sri",
+"as": "shrIrAgam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"D2",
+"N2",
+"P",
+"M1",
+"R2",
+"G2",
+"R2",
+"S"
+]
+},
+{
+"raga": "Thodi",
+"as": "tODi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Sri Raga": [
+{
+"raga": "Sri Raga",
+"as": "shrIrAgam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"D2",
+"N2",
+"P",
+"M1",
+"R2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Sri Ranjani": [
+{
+"raga": "Sri Ranjani",
+"as": "shrI ranjani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Srimani": [
+{
+"raga": "Srimani",
+"as": "shrImaNi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Srutiranjani": [
+{
+"raga": "Srutiranjani",
+"as": "shrutiranjani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D1",
+"N1"
+],
+"av": [
+"N1",
+"D1",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Stavarajam": [
+{
+"raga": "Stavarajam",
+"as": "Sthavarājam",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"M2",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"M2",
+"G2",
+"S"
+]
+}
+],
+"Sthava Raja": [
+{
+"raga": "Sthava Raja",
+"as": "Sthavarājam",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"M2",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"M2",
+"G2",
+"S"
+]
+}
+],
+"Subhapantuvarali": [
+{
+"raga": "Subhapantuvarali",
+"as": "shubhapantuvarALi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M2",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Suddha Bangala": [
+{
+"raga": "Suddha Bangala",
+"as": "sudda bangALa",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M1",
+"R2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Suddha Desi": [
+{
+"raga": "Suddha Desi",
+"as": "sudda dEsi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"R2",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Suddha Dhanyasi": [
+{
+"raga": "Suddha Dhanyasi",
+"as": "sudda dhanyAsi",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"N2",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G2",
+"S"
+]
+}
+],
+"Suddha Dhanyasi - Udaya Ravichandrika": [
+{
+"raga": "Suddha Dhanyasi",
+"as": "sudda dhanyAsi",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"N2",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G2",
+"S"
+]
+},
+{
+"raga": "Udaya Ravichandrika",
+"as": "udhaya ravi candrikA",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G2",
+"S"
+]
+}
+],
+"Suddha Mukhari": [
+{
+"raga": "Suddha Mukhari",
+"as": "sudda mukhAri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M1",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Suddha Saveri": [
+{
+"raga": "Suddha Saveri",
+"as": "sudda sAvEri",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Suddha Seemantini": [
+{
+"raga": "Suddha Seemantini",
+"as": "sudda sImantini",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Suddhavasanta": [
+{
+"raga": "Suddhavasanta",
+"as": "sudda vasantA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"N3",
+"P",
+"M1",
+"G3",
+"S"
+]
+}
+],
+"Suddhavasantam": [
+{
+"raga": "Suddhavasantam",
+"as": "sudda vasantA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"N3",
+"P",
+"M1",
+"G3",
+"S"
+]
+}
+],
+"Suddhavasantham": [
+{
+"raga": "Suddhavasantham",
+"as": "sudda vasantA",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"N3",
+"P",
+"M1",
+"G3",
+"S"
+]
+}
+],
+"Sunadavinodini": [
+{
+"raga": "Sunadavinodini",
+"as": "sunAda vinOdini",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M2",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"M2",
+"G3",
+"S"
+]
+}
+],
+"Suposhini": [
+{
+"raga": "Suposhini",
+"as": "supOshini",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"S",
+"M1",
+"P",
+"N2",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M1",
+"R2",
+"M1",
+"S"
+]
+}
+],
+"Supradeepam": [
+{
+"raga": "Supradeepam",
+"as": "supradIpam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"M1",
+"R1",
+"S"
+]
+}
+],
+"Surat": [
+{
+"raga": "Surat",
+"as": "Sūryā",
+"source": "Wikipedia",
+"a": [
+"S",
+"G3",
+"M1",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"M1",
+"G3",
+"S"
+]
+}
+],
+"Surati": [
+{
+"raga": "Surati",
+"as": "Sūryā",
+"source": "Wikipedia",
+"a": [
+"S",
+"G3",
+"M1",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"M1",
+"G3",
+"S"
+]
+}
+],
+"Suryakantam": [
+{
+"raga": "Suryakantam",
+"as": "sUryakAntam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Svara Bhushani": [
+{
+"raga": "Svara Bhushani",
+"as": "swarabhUshani",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Svaravali": [
+{
+"raga": "Svaravali",
+"as": "swarAvaLi",
+"source": "karnatik.com",
+"a": [
+"S",
+"M1",
+"G3",
+"M1",
+"P",
+"N2",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Syamalam - Syamalangi": [
+{
+"raga": "Syamalam",
+"as": "shyAmaLi",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"G3",
+"R1",
+"S"
+]
+},
+{
+"raga": "Syamalangi",
+"as": "shyAmaLAngi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G2",
+"M2",
+"P",
+"D1",
+"N1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M2",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Takka": [
+{
+"raga": "Takka",
+"as": "takka",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"S",
+"G3",
+"M1",
+"G3",
+"P",
+"M1",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Tarangini": [
+{
+"raga": "Tarangini",
+"as": "ishtArangini",
+"source": "karnatik.com",
+"a": [
+"S",
+"R3",
+"M2",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"P",
+"M2",
+"G3",
+"R3",
+"S"
+]
+}
+],
+"Teevra Vahini": [
+{
+"raga": "Teevra Vahini",
+"as": "tIvravAhini",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M2",
+"P",
+"D2",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G2",
+"R1",
+"G2",
+"M2",
+"R1",
+"S"
+]
+}
+],
+"Thanu Keerthi": [
+{
+"raga": "Thanu Keerthi",
+"as": "Tanukeerti",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"N3",
+"P",
+"M1",
+"G1",
+"M1",
+"R1",
+"S"
+]
+}
+],
+"Tharangini": [
+{
+"raga": "Tharangini",
+"as": "ishtArangini",
+"source": "karnatik.com",
+"a": [
+"S",
+"R3",
+"M2",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"P",
+"M2",
+"G3",
+"R3",
+"S"
+]
+}
+],
+"Thodi": [
+{
+"raga": "Thodi",
+"as": "tODi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Tilang": [
+{
+"raga": "Tilang",
+"as": "tilang",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G3",
+"S"
+]
+}
+],
+"Todi": [
+{
+"raga": "Todi",
+"as": "tODi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Toyaveagavahini": [
+{
+"raga": "Toyaveagavahini",
+"as": "Toyavegavāhini",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Udaya Ravichandrika": [
+{
+"raga": "Udaya Ravichandrika",
+"as": "udhaya ravi candrikA",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G2",
+"S"
+]
+}
+],
+"Umabharanam": [
+{
+"raga": "Umabharanam",
+"as": "umAbharaNam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"R2",
+"G3",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Vachaspati": [
+{
+"raga": "Vachaspati",
+"as": "vAcaspati",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"M2",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M2",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Vagadishwari": [
+{
+"raga": "Vagadishwari",
+"as": "vAgadIshwari",
+"source": "karnatik.com",
+"a": [
+"S",
+"R3",
+"G3",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R3",
+"S"
+]
+}
+],
+"Vakulabharanam": [
+{
+"raga": "Vakulabharanam",
+"as": "vakulAbharaNam",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Valaji": [
+{
+"raga": "Valaji",
+"as": "Valaji",
+"source": "Wikipedia",
+"a": [
+"S",
+"G3",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"G3",
+"S"
+]
+}
+],
+"Vamsavathi": [
+{
+"raga": "Vamsavathi",
+"as": "Vamshavathi",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Vanaspathi": [
+{
+"raga": "Vanaspathi",
+"as": "vanaspati",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G1",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Varali": [
+{
+"raga": "Varali",
+"as": "varALi",
+"source": "karnatik.com",
+"a": [
+"S",
+"G1",
+"R1",
+"G1",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M2",
+"G1",
+"R1",
+"S"
+]
+}
+],
+"Vardhani": [
+{
+"raga": "Vardhani",
+"as": "vardhani",
+"source": "karnatik.com",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"M1",
+"P",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"P",
+"M1",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Vasanta": [
+{
+"raga": "Vasanta",
+"as": "vasantA",
+"source": "karnatik.com",
+"a": [
+"S",
+"M1",
+"G3",
+"M1",
+"D2",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Vasanta Varali": [
+{
+"raga": "Vasanta Varali",
+"as": "vasantavarALi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Vasantha Bhairavi": [
+{
+"raga": "Vasantha Bhairavi",
+"as": "vasantabhairavi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Vati Vasanta Bhairavi": [
+{
+"raga": "Vati Vasanta Bhairavi",
+"as": "Vātee Vasantabhairavi",
+"source": "Wikipedia",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Veera Vasantha": [
+{
+"raga": "Veera Vasantha",
+"as": "Veeravasantham",
+"source": "Wikipedia",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+]
+}
+],
+"Vegavahini": [
+{
+"raga": "Vegavahini",
+"as": "vEgavAhini",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"D2",
+"N2",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+]
+}
+],
+"Vijaya Sri": [
+{
+"raga": "Vijaya Sri",
+"as": "vijayashrI",
+"source": "karnatik.com",
+"a": [
+"S",
+"R1",
+"G2",
+"M2",
+"P",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M2",
+"G2",
+"R1",
+"S"
+]
+}
+],
+"Vijaya Vasanta": [
+{
+"raga": "Vijaya Vasanta",
+"as": "vijayavasantam",
+"source": "karnatik.com",
+"a": [
+"S",
+"M2",
+"P",
+"D3",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M2",
+"G3",
+"S"
+]
+}
+],
+"Vishnupriya": [
+{
+"raga": "Vishnupriya",
+"as": "vishnupriya",
+"source": "karnatik.com",
+"a": [
+"S",
+"G3",
+"M1",
+"P",
+"D1",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D1",
+"P",
+"M1",
+"R2",
+"S"
+]
+}
+],
+"Vivardhani": [
+{
+"raga": "Vivardhani",
+"as": "vivardhani",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Yadukula Kambhoji": [
+{
+"raga": "Yadukula Kambhoji",
+"as": "yadukula kAmbhOji",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"M1",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"D2",
+"P",
+"M1",
+"G3",
+"R2",
+"S"
+]
+}
+],
+"Yamuna Kalyani": [
+{
+"raga": "Yamuna Kalyani",
+"as": "yamunA kalyANi",
+"source": "karnatik.com",
+"a": [
+"S",
+"R2",
+"G3",
+"P",
+"M2",
+"P",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"D2",
+"P",
+"M2",
+"P",
+"G3",
+"R2",
+"S"
+]
+}
+]
+}
+}
