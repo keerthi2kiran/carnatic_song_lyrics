@@ -265,3 +265,47 @@ details dd { margin: 0; }
 .notated a:hover { background: var(--accent-soft); }
 .notated small { display: block; color: var(--muted); }
 .exercises li { padding: 6px 4px; }
+
+/* Sangita Sampradaya Pradarshini: kaala as printed, gamakas above the swara. */
+.ssp .written { margin-bottom: 20px; }
+.ssp h4 { margin: 18px 0 6px; font-size: 1em; }
+.sl { display: flex; flex-wrap: wrap; align-items: flex-end; row-gap: .5em; margin: 0 0 .9em; --syl: 1.3em; }
+.sl.ns { --syl: 0px; }
+.sl .sc { display: inline-flex; flex-direction: column; align-items: center; padding: 0 .16em; }
+.sl .sc b { position: relative; font-weight: inherit; font-size: 1.05em; line-height: 1.3; padding: .3em 0 .75em; white-space: nowrap; }
+.sl .sc i { font-style: normal; height: var(--syl); line-height: 1.3; font-size: .88em; color: var(--accent); white-space: nowrap; }
+.sl.ns .c i { display: none; }
+.sl .sc i.mudra { font-weight: 700; }
+.sl .gk { display: flex; flex-direction: column; align-items: center; font-size: .78em; line-height: 1; color: var(--text);
+  font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", "Noto Sans Math", "DejaVu Sans", sans-serif; white-space: nowrap; }
+.sl .gk .icon { width: 1.3em; height: .9em; display: block; }
+.sl .podi b { font-size: .75em; font-style: italic; }
+.sl sub { font-size: .6em; }
+.sl .pre { margin-right: .05em; }
+.sl .o1 b::before, .sl .o2 b::before, .sl .m1 b::after, .sl .m2 b::after {
+  position: absolute; left: 0; right: 0; text-align: center; font-size: .5em; line-height: 1; letter-spacing: -.1em; }
+.sl .o1 b::before { content: "\2022"; top: .05em; }
+.sl .o2 b::before { content: "\2022\2022"; top: .05em; }
+.sl .m1 b::after { content: "\2022"; bottom: .62em; }
+.sl .m2 b::after { content: "\2022\2022"; bottom: .62em; }
+.sl .k { display: inline-flex; align-items: flex-end; position: relative; --d: 1; }
+.sl .k .k { --d: 2; }
+.sl .k .k .k { --d: 3; }
+.sl .k .k .k .k { --d: 4; }
+.sl .k::after { content: ""; position: absolute; left: .12em; right: .12em; height: 1.2px; background: var(--text);
+  bottom: calc(var(--syl) * .88 * var(--nv, 1) + .62em - var(--d) * 4px); }
+.sl .sb { align-self: stretch; display: flex; align-items: center; padding: 0 .35em; color: var(--muted);
+  padding-bottom: calc(var(--syl) * .88 * var(--nv, 1)); }
+.sl .brace b { font-size: 1.6em; line-height: 1; color: var(--muted); }
+.sl .arrow b, .sl .lbl b, .sl .x b { color: var(--muted); }
+.sl .mk b { padding-bottom: 0; }
+.sl .vn i { color: var(--muted); }
+.sl .icon.hook { width: .5em; height: 1.1em; }
+.ssp .errata { font-size: .85em; color: var(--muted); }
+.sl .icon.segno { width: 1em; height: 1.2em; }
+.icon { vertical-align: middle; width: 1em; height: 1em; }
+.icon.hook { width: .5em; height: 1.1em; }
+.ssp-index .notated small { display: block; }
+.gkey { border-collapse: collapse; margin: 8px 0; }
+.gkey td { padding: 3px 12px 3px 0; border-bottom: 1px solid var(--line); }
+.gkey .sym { font-family: "Segoe UI Symbol", "Noto Sans Math", sans-serif; text-align: center; }

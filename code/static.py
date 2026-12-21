@@ -13,6 +13,8 @@ from fractions import Fraction
 from pathlib import Path
 from urllib.parse import quote
 
+from ssp import site as ssp
+
 CODE = Path(__file__).resolve().parent
 DOCS = CODE.parent / "docs"
 SITE_TITLE = "ಕರ್ನಾಟಕ ಸಂಗೀತ ಸಾಹಿತ್ಯ ಮಾಲೆ"
@@ -51,7 +53,8 @@ KANNADA_SPELLINGS = {"Gopalakrishna Bharati": "ಗೋಪಾಲಕೃಷ್ಣ �
 TYPES = {"Krithis": "ಕೃತಿಗಳು", "Keerthanas": "ಕೀರ್ತನೆಗಳು", "Varnams": "ವರ್ಣಗಳು",
          "Nottuswaras": "ನೋಟ್ಟುಸ್ವರಗಳು", "Swarajathis": "ಸ್ವರಜತಿಗಳು", "Geethams": "ಗೀತೆಗಳು",
          "Pasurams": "ಪಾಶುರಗಳು", "Thillanas": "ತಿಲ್ಲಾನಗಳು", "Bhajans": "ಭಜನೆಗಳು", "Tarangas": "ತರಂಗಗಳು",
-         "Jathiswarams": "ಜತಿಸ್ವರಗಳು", "Padams": "ಪದಗಳು", "Javalis": "ಜಾವಳಿಗಳು", "Vachanas": "ವಚನಗಳು"}
+         "Jathiswarams": "ಜತಿಸ್ವರಗಳು", "Padams": "ಪದಗಳು", "Javalis": "ಜಾವಳಿಗಳು", "Vachanas": "ವಚನಗಳು",
+         "Darus": "ದರುಗಳು", "Prabandhas": "ಪ್ರಬಂಧಗಳು", "Suladis": "ಸೂಳಾದಿಗಳು"}
 COMPOSER_TYPES = {
     "Purandara Dasa": "Keerthanas", "Kanaka Dasa": "Keerthanas", "Annamacharya": "Keerthanas",
     "Bhadrachala Ramadasu": "Keerthanas", "Mira Bai": "Bhajans", "Surdas": "Bhajans",
@@ -118,7 +121,7 @@ def assign_filenames(songs):
     groups = defaultdict(list)
     for song in songs:
         groups[sanitize_filename(song["Name"]).lower() or "song"].append(song)
-    reserved = {"index", "credits", "composers", "compositions", "ragas", "languages", "notation"}
+    reserved = {"index", "credits", "composers", "compositions", "ragas", "languages", "notation", "ssp"}
     if reserved & set(groups):
         raise SystemExit("A song name clashes with a site page")
     used = set(groups) | reserved
@@ -216,6 +219,8 @@ def load_songs():
                     Raga=entry["raga"], Raga_kannada=entry["raga_kn"], Tala=entry["tala"],
                     Lang=entry["language"], Lang_kannada=entry["language_kn"], added=entry, **entry.get("lyrics", {}))
         songs.append(song)
+    # Sangita Sampradaya Pradarshini pieces that no song page has.
+    songs += ssp.songs(songs[0], [clean(s["Raga"]) for s in songs])
     merge_spellings(songs, "Raga")
     merge_spellings(songs, "Tala")
     for song in songs:
@@ -235,7 +240,7 @@ def load_songs():
         if "added" in song:
             song.update(file=song["added"]["file"], type=song["added"]["type"])
             if song["file"].lower() in used:
-                raise SystemExit(f"notations.json: {song['file']} is already another song's page")
+                raise SystemExit(f"notations.json or ssp: {song['file']} is already another song's page")
             used.add(song["file"].lower())
         by_file[song["file"]] = song
     for name in MEANINGS:
@@ -246,6 +251,7 @@ def load_songs():
             if notation["song"] not in by_file:
                 raise SystemExit(f"notations.json: there is no page called {notation['song']}")
             by_file[notation["song"]].setdefault("notations", []).append(notation)
+    ssp.attach(by_file)
     return songs
 
 
@@ -499,7 +505,10 @@ def notation_page(listed):
 <div class="search"><input id="nq" type="search" placeholder="Search title, raga or lyrics" aria-label="Search songs with notation" autocomplete="off" enterkeyhint="search"></div>
 <p class="hint" id="nstatus" aria-live="polite"></p>
 <ul class="notated">{"".join(rows)}</ul></section>
-<section><h2>Exercises</h2><ul class="exercises">{exercises}</ul></section>"""
+<section><h2>Exercises</h2><ul class="exercises">{exercises}</ul></section>
+<section><h2 lang="kn">ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ</h2>
+<p><a href="ssp.html">{sum(len(s.get("ssp", [])) for s in listed)} compositions from Subbarama Dikshitar's
+<i>Sangita Sampradaya Pradarshini</i> (1904), with gamakas &rsaquo;</a></p></section>"""
 
 
 def lyrics_block(song, script, heading=None):
@@ -607,7 +616,7 @@ def song_page(song):
     kannada = lyrics_block(song, "kn")
     english = lyrics_block(song, "en")
     title_kn = f'<p class="title-kn" lang="kn">{html.escape(song["title_kn"])}</p>' if song["title_kn"] else ""
-    content = "\n".join(b for b in [kannada, english] if b) or ("" if song.get("notations") else "<p>The lyrics for this song have not been added yet.</p>")
+    content = "\n".join(b for b in [kannada, english] if b) or ("" if song.get("notations") or song.get("ssp") else "<p>The lyrics for this song have not been added yet.</p>")
     alternates = []
     for other in song.get("alternates", []):
         blocks = [lyrics_block(other, "kn", "ಪರ್ಯಾಯ ಸಾಹಿತ್ಯ"), lyrics_block(other, "en", "Alternate lyrics")]
@@ -635,6 +644,7 @@ def song_page(song):
 </div>
 {alternates}
 {notation_block(song)}
+{ssp.block(song)}
 {meaning_block(song)}
 {recordings_block(song) if SHOW_RECORDINGS else ""}
 </main>"""
@@ -796,6 +806,16 @@ def menu_pages(listed):
                          scripts.get(name, []), "menu-page")
 
 
+def ssp_page(songs):
+    pieces = {}
+    for song in songs:
+        for data in song.get("ssp", []):
+            pieces[data["id"]] = (song["file"], song["title_kn"], song["title"])
+    body = ssp.index_body(pieces)
+    return page(f"ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ – {SITE_TITLE}",
+                f'{site_header("notation.html")}\n<main class="home browse ssp-index">\n{body}\n</main>', [], "menu-page")
+
+
 def link_headings(sections):
     """On the home page each section heading opens that section's own page."""
     for heading in ("Composers", "Compositions", "Notation", "Ragas", "Languages"):
@@ -912,6 +932,13 @@ def main():
 
     load_curation(songs)
     listed = without_exact_duplicates([s for s in songs if s.get("listed", True)])
+    by_file = {song["file"]: song for song in songs}
+    for song in songs:
+        if song.get("ssp") and "redirect" in song:
+            target = by_file[song["redirect"]]
+            if "redirect" in target:
+                raise SystemExit(f"{song['file']}: its SSP notation would go to a redirect")
+            target.setdefault("ssp", []).extend(song.pop("ssp"))
     for song in songs:
         song["type_kn"] = TYPES[song["type"]]
     for song in songs:
@@ -938,6 +965,7 @@ def main():
     write(DOCS / "credits.html", credits_page())
     for name, text in menu_pages(listed):
         write(DOCS / name, text)
+    write(DOCS / "ssp.html", ssp_page(songs))
     print(f"Built {len(songs)} song pages ({len(listed)} listed) and the home page in {DOCS}")
 
 

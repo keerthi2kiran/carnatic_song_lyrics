@@ -1,0 +1,242 @@
+"""HTML for an SSP notation, in Kannada or as printed (IAST).
+
+Kaala is shown as written: each kaala line of the book is drawn under the
+same swaras, nested for second and third speed. Gamaka symbols stay as they
+are, above the swara; the tara dot sits above, the mandra dot below.
+"""
+import html
+import json
+import unicodedata
+from pathlib import Path
+
+try:
+    from . import kannada
+except ImportError:
+    import kannada
+
+DATA = Path(__file__).resolve().parent / "data"
+
+# Names in the key on page 19 of volume I, in Kannada letter for letter.
+GAMAKA_NAMES = [
+    ("∼∼∼", "kaṁpitam"), ("∴", "sphuritam"), ("∵", "pratyāhatam"), ("w", "nokku"), ("∧", "ravai"),
+    ("✓", "kaṇḍippu"), ("⌢", "vaḷi"), ("/", "ētrajāru"), ("\\", "iṟakkajāru"), ("×", "odukkal"),
+    ("⋎", "orikai"),
+]
+
+FERMATA = ('<svg class="icon" viewBox="0 0 12 8" aria-label="fermata"><path d="M1 7.5a5 5 0 0 1 10 0" '
+           'fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="6" cy="6" r="1.2" fill="currentColor"/></svg>')
+SEGNO = ('<svg class="icon segno" viewBox="0 0 12 14" role="img" aria-label="segno"><path d="M8.6 3.2C8 1.6 6.8 1 5.6 1 '
+         '4 1 3 2.1 3 3.3c0 3 6 2.6 6 6.4 0 1.6-1.4 3.2-3.4 3.2-1.4 0-2.6-.8-3-2" fill="none" stroke="currentColor" '
+         'stroke-width="1.3"/><path d="M1.5 12.5 10.5 1.5" stroke="currentColor" stroke-width="1"/>'
+         '<circle cx="2.4" cy="6.4" r="1" fill="currentColor"/><circle cx="9.6" cy="7.6" r="1" fill="currentColor"/></svg>')
+
+
+# The two drawn signs of the key's "additional symbols" (an upright with a hook).
+HOOK_UP = ('<svg class="icon hook" viewBox="0 0 8 16" aria-hidden="true"><path d="M1.5 1v14" stroke="currentColor"/>'
+           '<path d="M1.5 1.6c2.5-1 5 0 5 1.8" fill="none" stroke="currentColor"/><circle cx="5.4" cy="3.3" r="1.2" '
+           'fill="currentColor"/></svg>')
+HOOK_DOWN = ('<svg class="icon hook" viewBox="0 0 8 16" aria-hidden="true"><path d="M6.5 1v14" stroke="currentColor"/>'
+             '<path d="M6.5 14.4c-2.5 1-5 0-5-1.8" fill="none" stroke="currentColor"/><circle cx="2.6" cy="12.7" r="1.2" '
+             'fill="currentColor"/></svg>')
+MARKS = {"segno": SEGNO, "hook-up": HOOK_UP, "hook-down": HOOK_DOWN}
+# Pieces whose held ṁ is joined to the syllable before (see join_nasals).
+# None means every piece; a set of ids limits it to those.
+JOIN_NASALS = None
+NASAL = ("ṁ", "ṃ")
+VOWEL_ENDS = set("aāiīuūeēoōṛṝĕŏ")
+HELD = ("-", "–", "·")
+
+
+def ends_in_vowel(word):
+    last = word[-1:].lower()
+    # Also the accented vowels the scheme lacks and reads as plain ones (ụ, ȧ).
+    return last in VOWEL_ENDS or unicodedata.normalize("NFD", last)[:1] in set("aiueo")
+
+
+def load(name):
+    return json.loads((DATA / f"{name}.json").read_text(encoding="utf-8"))
+
+
+def esc(value):
+    return html.escape(value, quote=False)
+
+
+def gamaka(symbols):
+    out = []
+    for s in symbols:
+        out.append(f"<span>{FERMATA}</span>" if s == "fermata" else f"<span>{esc(s)}</span>")
+    return f'<span class="gk">{"".join(out)}</span>'
+
+
+def join_nasals(data):
+    """The book often prints a held anusvara as its own syllable: "li ṁ ga ṁ ṁ".
+    In Kannada the first ṁ joins the syllable before it if that ends in a vowel
+    (ಲಿಂ, ಗಂ); a ṁ with nothing to join (the syllable already has its ṁ, or
+    another ṁ came first) becomes a dot. A lone m stays ಮ್.
+    "ṁma" gives its ṁ to the syllable before, and a syllable that is only a
+    consonant takes the vowel printed after it ("b ṙṁ" ಬೃಂ). The Kannada goes in "_kw", "_kw2"...; the IAST stays as printed."""
+    if JOIN_NASALS is not None and data["id"] not in JOIN_NASALS:
+        return
+    keys = sorted({k for b in data["blocks"] for it in b.get("line", []) for k in it
+                   if k[:1] == "w" and k[1:].isdigit() or k == "w"})
+    for key in keys:
+        words = {}                  # id(item) -> (item, [word, ...])
+        last = None                 # (word list, index) of the syllable a ṁ may join
+        consonant = None            # a syllable that is only consonants, waiting for its vowel
+        for block in data["blocks"]:
+            if "line" not in block:
+                last = consonant = None     # a new section starts afresh
+                continue
+            for item in block["line"]:
+                if not item.get(key):
+                    continue
+                text = unicodedata.normalize("NFC", item[key]).replace("ṙ", "ṛ")
+                cell = text.split()
+                words[id(item)] = (item, cell)
+                for i, word in enumerate(cell):
+                    bare = word.lower()
+                    if bare in HELD:
+                        continue        # the vowel before is held: a ṁ after it still joins it
+                    if bare and all(c in NASAL for c in bare):
+                        if last:
+                            target, j = last
+                            target[j] += "ṁ"
+                            cell[i] = ""
+                        else:
+                            cell[i] = "·"
+                        last = consonant = None
+                        continue
+                    if bare[:1] in NASAL and last:
+                        target, j = last
+                        target[j] += "ṁ"
+                        cell[i] = word = word[1:]
+                    parts = list(kannada.units(word.lower()))
+                    if consonant and parts and parts[0] in kannada.VOWELS:
+                        # "b ṙṁ": the consonant printed under the swara before.
+                        target, j = consonant
+                        target[j] += word
+                        cell[i] = ""
+                        cell, i, word = target, j, target[j]
+                    # (A lone m is the final m of a word: it stays ಮ್.)
+                    consonant = (cell, i) if bare != "m" and parts and \
+                        all(u in kannada.CONSONANTS for u in parts) else None
+                    last = (cell, i) if ends_in_vowel(word) else None
+        for item, cell in words.values():
+            item["_k" + key] = " ".join("·" if w == "·" else kannada.text(w) for w in cell if w)
+
+
+def syllables(item, kn, verses):
+    out = []
+    for n in range(verses):
+        suffix = "" if n == 0 else str(n + 1)
+        sung = item.get("w" + suffix, "")
+        if sung and kn:
+            sung = item.get("_kw" + suffix, kannada.text(sung))
+        out.append(f'<i class="mudra">{esc(sung)}</i>' if item.get("b" + suffix) else f"<i>{esc(sung)}</i>")
+    return "".join(out)
+
+
+def cell(item, kn, verses=1):
+    """One column: gamaka, swara (or dot, tie...), syllable."""
+    classes = ["sc"]
+    if "s" in item:
+        o = item.get("o", 0)
+        if o:
+            classes.append(f"o{o}" if o > 0 else f"m{-o}")
+        if item.get("podi"):
+            classes.append("podi")
+        letter = kannada.SWARAS[item["s"]] if kn else item["s"]
+        pre = f'<span class="pre">{esc(item["pre"])}</span>' if item.get("pre") else ""
+        if item.get("acc"):
+            pre += f'<span class="pre acc">{esc(item["acc"])}</span>'
+        jh = item.get("jh")
+        if jh:
+            pre += f"<sub>{kannada.SWARAS[jh] if kn else jh}</sub>"
+        body = pre + letter
+    elif "dot" in item:
+        body = "·"
+    elif "tie" in item:
+        body, classes = "⁐", classes + ["tie"]
+    elif "brace" in item:
+        body = {"open": "↗", "close": "↖"}.get(item["brace"], item["brace"])
+        classes.append("brace" if item["brace"] in "{}" else "arrow")
+    elif "label" in item:
+        body = item["label"]
+        classes.append("lbl")
+    elif "fix" in item:
+        body = f"✍{item['fix']}"
+        classes.append("x")
+    elif "mark" in item:
+        body, classes = MARKS[item["mark"]], classes + ["mk"]
+        return f'<span class="{" ".join(classes)}"><b>{body}</b>{"<i></i>" * verses}</span>'
+    else:
+        body = item.get("x", "")
+        classes.append("x")
+    syllable = syllables(item, kn, verses)
+    above = gamaka(item["g"]) if item.get("g") else ""
+    if body is not SEGNO and "s" not in item:
+        body = esc(body)
+    return f'<span class="{" ".join(classes)}">{above}<b>{body}</b>{syllable}</span>'
+
+
+def timed(item):
+    return "s" in item or "dot" in item
+
+
+def runs(items, kn, verses, level=1):
+    """Swaras under one kaala line are wrapped together; deeper lines nest."""
+    out, i = [], 0
+    while i < len(items):
+        it = items[i]
+        if timed(it) and it.get("u", 0) >= level:
+            j = i + 1
+            while j < len(items) and timed(items[j]) and items[j].get("u", 0) >= level \
+                    and not (0 < items[j].get("sp", 99) <= level):
+                j += 1
+            out.append(f'<span class="k">{runs(items[i:j], kn, verses, level + 1)}</span>')
+            i = j
+        else:
+            out.append(bar(it) if "bar" in it else cell(it, kn, verses))
+            i += 1
+    return "".join(out)
+
+
+def bar(item):
+    mark = "‖" if item["bar"] == "||" else "|"
+    if item.get("repeat"):
+        mark += "⁞"
+    return f'<span class="sb">{mark}</span>'
+
+
+def line(block, kn):
+    items = block.get("line") or block.get("fix")
+    labels = block.get("verses", [])
+    verses = max(1, len(labels))
+    sung = any(k.startswith("w") for it in items for k in it)
+    head = ""
+    if any(labels):
+        head = '<span class="sc vn"><b></b>' + "".join(f"<i>{esc(l)}</i>" for l in labels) + "</span>"
+    style = f' style="--nv:{verses}"' if verses > 1 else ""
+    return f'<div class="sl{"" if sung else " ns"}"{style}>{head}{runs(items, kn, verses)}</div>'
+
+
+def notation(data, kn):
+    if kn:
+        join_nasals(data)
+    out = []
+    for block in data["blocks"]:
+        if "heading" in block:
+            text = block["heading"]
+            out.append(f"<h4>{esc(kannada.text(text) if kn else text)}</h4>")
+        elif "errata" in block:
+            out.append(f'<h4 class="errata">✍ {esc(kannada.text(block["errata"]) if kn else block["errata"])} SSP (1904)</h4>')
+        elif "line" in block or "fix" in block:
+            out.append(line(block, kn))
+    return "\n".join(out)
+
+
+def key_table():
+    """The gamaka symbols and their names."""
+    rows = "".join(f'<tr><td class="sym">{esc(s)}</td><td lang="kn">{kannada.text(n)}</td><td>{esc(n)}</td></tr>'
+                   for s, n in GAMAKA_NAMES)
+    return f'<table class="gkey"><tbody>{rows}</tbody></table>'

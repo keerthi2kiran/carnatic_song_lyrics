@@ -1,0 +1,96 @@
+"""IAST, as printed in the SSP English edition, to Kannada letter for letter.
+
+    python -B code/ssp/kannada.py "vā tā pi ga ṇa"    (to try a spelling)
+"""
+import sys
+import unicodedata
+
+CONSONANTS = {
+    "kh": "ಖ", "gh": "ಘ", "ch": "ಛ", "jh": "ಝ", "ṭh": "ಠ", "ḍh": "ಢ", "th": "ಥ", "dh": "ಧ", "ph": "ಫ", "bh": "ಭ",
+    "k": "ಕ", "g": "ಗ", "ṅ": "ಙ", "c": "ಚ", "j": "ಜ", "ñ": "ಞ", "ṭ": "ಟ", "ḍ": "ಡ", "ṇ": "ಣ", "t": "ತ", "d": "ದ",
+    "n": "ನ", "p": "ಪ", "b": "ಬ", "m": "ಮ", "y": "ಯ", "r": "ರ", "l": "ಲ", "v": "ವ", "ś": "ಶ", "ṣ": "ಷ", "s": "ಸ",
+    "h": "ಹ", "ḷ": "ಳ", "ḻ": "ೞ", "ṟ": "ಱ", "ṉ": "ನ", "f": "ಫ", "z": "ಜ", "w": "ವ", "x": "ಕ್ಸ", "q": "ಕ",
+}
+# (independent letter, sign after a consonant)
+VOWELS = {
+    "ai": ("ಐ", "ೈ"), "au": ("ಔ", "ೌ"), "a": ("ಅ", ""), "ā": ("ಆ", "ಾ"), "i": ("ಇ", "ಿ"), "ī": ("ಈ", "ೀ"),
+    "u": ("ಉ", "ು"), "ū": ("ಊ", "ೂ"), "ṛ": ("ಋ", "ೃ"), "ṝ": ("ೠ", "ೄ"), "e": ("ಎ", "ೆ"), "ē": ("ಏ", "ೇ"),
+    "o": ("ಒ", "ೊ"), "ō": ("ಓ", "ೋ"), "ĕ": ("ಎ", "ೆ"), "ŏ": ("ಒ", "ೊ"),
+}
+SIGNS = {"ṁ": "ಂ", "ṃ": "ಂ", "ḥ": "ಃ", "'": "ಽ", "’": "ಽ"}
+VIRAMA = "್"
+DIGITS = str.maketrans("0123456789", "೦೧೨೩೪೫೬೭೮೯")
+
+SWARAS = {"s": "ಸ", "r": "ರಿ", "g": "ಗ", "m": "ಮ", "p": "ಪ", "d": "ದ", "n": "ನಿ",
+          "S": "ಸಾ", "R": "ರೀ", "G": "ಗಾ", "M": "ಮಾ", "P": "ಪಾ", "D": "ದಾ", "N": "ನೀ"}
+
+unknown = set()                     # letters met that the scheme lacks
+KEYS = sorted(list(CONSONANTS) + list(VOWELS) + list(SIGNS), key=len, reverse=True)
+
+
+def units(text):
+    i = 0
+    while i < len(text):
+        for key in KEYS:
+            if text.startswith(key, i):
+                yield key
+                i += len(key)
+                break
+        else:
+            yield text[i]
+            i += 1
+
+
+def word(text):
+    """One word or syllable."""
+    # The edition sometimes prints a dot above r for the vowel ṛ (dhṙ tē, kṙ ṣṇa).
+    text = unicodedata.normalize("NFC", text).lower().replace("ṙ", "ṛ")
+    # A nasal held on its own ("haṁ ṁ ṁ") or starting a syllable ("ṁma"):
+    # ಂ with no letter before it shows as a broken letter, so write ಮ್.
+    if text[:1] in ("ṁ", "ṃ"):
+        text = "m" + text[1:]
+    out, pending = [], False        # pending: a consonant still waiting for its vowel
+    for u in units(text):
+        if u in CONSONANTS:
+            if pending:
+                out.append(VIRAMA)
+            out.append(CONSONANTS[u])
+            pending = True
+        elif u in VOWELS:
+            out.append(VOWELS[u][1] if pending else VOWELS[u][0])
+            pending = False
+        else:
+            base = unicodedata.normalize("NFD", u)[0]
+            if u not in SIGNS and base != u and (base in CONSONANTS or base in VOWELS):
+                # An accent the scheme does not have (ḣ): the plain letter.
+                unknown.add(u)
+                if base in CONSONANTS:
+                    if pending:
+                        out.append(VIRAMA)
+                    out.append(CONSONANTS[base])
+                    pending = True
+                else:
+                    out.append(VOWELS[base][1] if pending else VOWELS[base][0])
+                    pending = False
+                continue
+            if pending:
+                out.append(VIRAMA)
+                pending = False
+            out.append(SIGNS.get(u, u))
+    if pending:
+        out.append(VIRAMA)
+    return "".join(out)
+
+
+def text(value):
+    """A line of words; the spaces stay where they are."""
+    return " ".join(word(w) for w in value.split(" "))
+
+
+def numbers(value):
+    return value.translate(DIGITS)
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    print(text(" ".join(sys.argv[1:])))
