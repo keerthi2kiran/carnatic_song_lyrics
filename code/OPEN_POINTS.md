@@ -123,10 +123,16 @@ wrong scales were found (Athana, then more), every scale was rechecked:
   sources, for that exact name only (not inside combined names such as
   "Desakshi - Kanada"): Mayamalava Gaula, Malavagaula, Devagandhari, Begada
   (from ragasurabhi.com; its avarohanam ends on R2 on purpose), Kanada,
-  Sahana and Bhairavi so far. An entry can
+  Sahana, Bhairavi and Yamuna Kalyani (rasikas.org, the same as karnatik.com).
+  From rasikas.org posts, approved one by one: Rudrapriya, Bangala,
+  Dhavalangam - Dhavalangi ("one_raga": one raga under two spellings),
+  Dhauta Panchamam, Jaya Suddha Malavi, Purnashadjam (S R2 G2 M1 N2 N2 S as
+  posted: to be checked), Udaya Ravichandrika, Kama Vardhini and Ranjani.
+  Each entry's note gives the post. An entry can
   instead name an SSP raga ("ssp": "65.4"): Saranga shows SSP's mūrcchana on
   all its pages, "#" before ma as SSP prints it.
-- Everything else is held back, not shown: 117 raga names, 238 songs.
+- Everything else is held back, not shown: 103 raga names with no scale at all (191 songs), and 19 combined names
+  where only one part has a scale.
   code/scale_check.txt lists, for every raga name, what each source gives,
   so the held ones can be decided by hand and added to ragas_checked.json.
 - Run: `python -B code/raga_scales.py <download folder>` (it calls

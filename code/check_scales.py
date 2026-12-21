@@ -193,12 +193,18 @@ def confirm(found, folder):
                 held.setdefault(site_raga, []).append(part)
                 report.append(f"hand  {site_raga}: {part} held (a different raga)")
                 continue
-            h = by_hand.get(site_raga) if len(entries) == 1 else None
+            # "one_raga": the parts of a combined name are spellings of one raga
+            # ("Dhavalangam - Dhavalangi"), so its scale is for the whole name, once.
+            whole = by_hand.get(site_raga, {}).get("one_raga")
+            h = by_hand.get(site_raga) if len(entries) == 1 or whole else None
+            if h and whole and site_raga in confirmed:
+                continue
             if h and not h.get("hold"):
                 given = ({"ssp": h["ssp"]} if h.get("ssp") else
                          {"a": with_octaves(notes(h["a"]), False), "av": with_octaves(notes(h["av"]), True)})
                 confirmed.setdefault(site_raga, []).append(
-                    {"raga": part, **given, "sources": [f"checked by hand: {h['by']}, {h['on']}"]})
+                    {"raga": site_raga if whole else part, **given,
+                     "sources": [f"checked by hand: {h['by']}, {h['on']}"]})
                 report.append(f"hand  {site_raga}" + (f": SSP {h['ssp']}" if h.get("ssp") else ""))
                 continue
             if part not in done:

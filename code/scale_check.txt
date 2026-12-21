@@ -41,9 +41,7 @@ ok    Athana  (some sources differ)
    1: S R2 M1 P N3 S / S N3 S D2 P M1 R2 G3 R2 S  <- ragasurabhi.com
 ok    Bahudari
 ok    Balahamsa
-HELD  Bangala: no two sources agree
-   1: S R2 G3 M1 P M1 R2 P S / S N3 P M1 R2 G3 R2 S  <- karnatik.com
-   1: S R2 G3 M1 P M1 R2 P S / S N3 P M1 R2 G3 M1 R2 S  <- Wikipedia (list of janya ragas)
+hand  Bangala
 ok    bowLi
 hand  Begada
 ok    Behag  (some sources differ)
@@ -158,12 +156,8 @@ ok    Dhanyasi  (some sources differ)
    3: S G2 M1 P N2 S / S N2 D1 P M1 G2 R1 S  <- Wikipedia (list of janya ragas), karnatik.com, ragasurabhi.com
    1: S G1 M1 P N1 S / S N1 D1 P M1 G1 R1 S  <- Wikipedia (article Dhanyasi)
 ok    Dharmavati
-HELD  Dhauta Panchamam: no two sources agree
-   1: S R3 G3 M2 P N3 P S / S N3 D1 P M2 R3 G3 M2 R3 S  <- Wikipedia (list of janya ragas)
-HELD  Dhavalangam: no two sources agree
-   1: S R1 G3 M2 P D1 S / S N1 D1 P M2 G3 R1 S  <- Wikipedia (list of janya ragas)
-HELD  Dhavalangi: no two sources agree
-   1: S R1 G3 M2 P D1 S / S N1 D1 P M2 G3 R1 S  <- Wikipedia (list of janya ragas)
+hand  Dhauta Panchamam
+hand  Dhavalangam - Dhavalangi
 ok    Dhenuka
 ok    Dhirasankarabharanam
 HELD  Dhuni Bhinna Shadjam: no two sources agree
@@ -258,8 +252,7 @@ HELD  jhinjoTi: no two sources agree
    1: D2 S R2 G3 M1 P D2 N2 / D2 P M1 G3 R2 S N2 D2 P D2 S  <- karnatik.com
 ok    Jaya Manohari
 ok    Jaya Narayani
-HELD  Jaya Suddha Malavi: no two sources agree
-   1: S R1 G3 M1 P N3 S / S N3 D3 P M1 G3 R1 S  <- Wikipedia (list of janya ragas)
+hand  Jaya Suddha Malavi
 ok    Jayanta Sena
 ok    Jayantasri
 HELD  Jhankara Bhramaari: no two sources agree
@@ -288,8 +281,7 @@ HELD  Kalagada: no source has it
 ok    Kalyana Vasanta
 ok    Kalyana Vasantam
 ok    Kalyani
-HELD  Kama Vardhini: no two sources agree
-   1: S R1 G3 M2 P D1 N3 S / S N3 D1 P M2 G3 R1 S  <- ragasurabhi.com
+hand  Kama Vardhini
 ok    Kamala Manohari
 ok    Kamas
 ok    Kambhoji  (some sources differ)
@@ -384,8 +376,8 @@ ok    Mandari  (some sources differ)
    1: S R1 G3 M2 P N2 S / S N2 P M2 G3 R1 S  <- karnatik.com
 ok    Nama Narayani
 HELD  Mandu: no two sources agree
-   1: S G3 M1 D2 N3 S / S N3 D2 P M1 G3 R2 S  <- ragasurabhi.com
    1: S G3 M1 P D2 S / S N3 D2 P M1 G3 R2 S  <- karnatik.com
+   1: S G3 M1 D2 N3 S / S N3 D2 P M1 G3 R2 S  <- ragasurabhi.com
 ok    Mangala Kaisiki
 ok    Manirangu
 ok    Manjari
@@ -515,8 +507,7 @@ HELD  Purnalalita: no two sources agree
    1: S R1 G3 M1 P D1 S / S D1 P M1 G3 R1 S  <- Wikipedia (list of janya ragas)
    1: S G2 R2 M1 P S / S G2 R2 G2 R2 M1 P S  <- Wikipedia (list of janya ragas)
    1: S R1 M2 G1 R1 M2 P N3 D2 N3 S / S N3 D2 P M2 G1 R1 S  <- Wikipedia (list of janya ragas)
-HELD  Purnashadjam: no two sources agree
-   1: S R2 G2 M1 N2 S / S N2 P M1 G2 R2 S  <- karnatik.com
+hand  Purnashadjam
 ok    Purvikalyani
 HELD  Raga Chudamani: no two sources agree
    1: S R3 G3 M1 P N2 S / S N2 D1 M1 R3 G3 S  <- Wikipedia (list of janya ragas)
@@ -527,9 +518,7 @@ ok    Ramakali
 ok    Ramakriya
 ok    Simhendramadhyamam
 ok    Ramapriya
-HELD  Ranjani: no two sources agree
-   2: S R2 G2 M2 D2 S / S N3 D2 M2 G2 S R2 G2 S  <- karnatik.com, ragasurabhi.com
-   2: S R2 G2 M2 D2 S / S N3 D2 M2 G2 S  <- Wikipedia (article Ranjani), Wikipedia (list of janya ragas)
+hand  Ranjani
 HELD  Rasa Manjari: no two sources agree
    1: S R3 G3 M2 P D3 N3 S / S N3 D3 P M2 G3 R3 S  <- Wikipedia (list of janya ragas)
 ok    Rasali
@@ -551,9 +540,7 @@ ok    Revagupti
 ok    Revathi
 ok    Rishabha Priya
 ok    Roopavathi
-HELD  Rudrapriya: no two sources agree
-   1: S R2 G2 M1 N2 S / S N2 P M1 G2 R2 S  <- karnatik.com
-   1: S R2 G2 M1 P D2 N2 S / S N2 P M1 G2 R2 S  <- Wikipedia (list of janya ragas)
+hand  Rudrapriya
 hand  Sahana
 HELD  Shailadeshākshhi: no two sources agree
    1: S M1 G3 P D2 S / S N3 D2 S N3 P M1 G3 S  <- Wikipedia (list of janya ragas)
@@ -684,6 +671,7 @@ ok    Tilang
 ok    Todi
 HELD  Toyavegavāhini: no two sources agree
    1: S R1 G3 M1 P D2 N2 S / S N2 D2 P M1 G3 R1 S  <- Wikipedia (list of janya ragas)
+hand  Udaya Ravichandrika
 ok    Umabharanam
 ok    Vachaspati
 ok    Vagadishwari

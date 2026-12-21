@@ -364,16 +364,25 @@ SHORT_SWARA = {"ಸಾ": "ಸ", "ರೀ": "ರಿ", "ಗಾ": "ಗ", "ಮಾ": "
 LONG_SWARA = {short: long for long, short in SHORT_SWARA.items()}
 
 
+# Geethams where Shivkumar's "-" is a held beat, not a space: each anga only
+# adds up with it ("D D P | P - | P M" in Triputa). Elsewhere it only spaces
+# the swaras, and his ";" and "," are the held beats.
+DASH_IS_A_BEAT = {f"varnams__{name}-geetham" for name in (
+    "padumanabha", "reresrirama-arabhi", "kundagoura", "kerayaneeranu", "kamalajathala-kalyani")}
+
+
 def is_syllable(note):
     return note.get("w", "-") != "-"
 
 
-def even_speed(notes, by_syllable):
+def even_speed(notes, by_syllable, dash_beats=False):
     """The Kannada notation at one speed for each syllable of the sahitya, or from
     bar to bar in a line without one: every swara and dot of that part takes the
     same time, the fastest in it, so the beats can be counted. A swara
     held for two of those is written long (ಸಾ), and each one more is a dot. His "-"
-    takes no time and only spaces the swaras, so it goes. The fastest speed so made
+    takes no time and only spaces the swaras, so it goes; with dash_beats it holds
+    the swara before it one beat more (a dot where none comes before it in the
+    part). The fastest speed so made
     is one underline: swaras under two lines are a quick phrase sung inside the beat,
     and stay as they are."""
     out, part = [], []
@@ -381,6 +390,17 @@ def even_speed(notes, by_syllable):
     def flush():
         lengths = [Fraction(0) if n["s"] == "-" else
                    Fraction(2 if n["s"] in SHORT_SWARA else 1, 2 ** n.get("u", 0)) for n in part]
+        if dash_beats:
+            held = None         # the swara a "-" holds on
+            for i, note in enumerate(part):
+                if note["s"] != "-":
+                    held = i if note.get("u", 0) < 2 else None
+                elif held is not None:
+                    lengths[held] += Fraction(1, 2 ** note.get("u", 0))
+                else:
+                    part[i] = {**note, "s": "."}
+                    lengths[i] = Fraction(1, 2 ** note.get("u", 0))
+                    held = None
         timed, phrase = [], Fraction(0)     # a quick phrase counts as one length
         for note, length in zip(part, lengths):
             if note.get("u", 0) >= 2:
@@ -430,10 +450,10 @@ def written_notation(name, kannada):
     """A notation from code/kannada, every syllable under its swara: in Kannada,
     at one speed for each syllable and grouped by syllable, or as the original has it."""
     data = json.loads((CODE / "kannada" / f"{name}.json").read_text(encoding="utf-8"))
-    return "\n".join(html for html in written_blocks(data, kannada) if html)
+    return "\n".join(html for html in written_blocks(data, kannada, name) if html)
 
 
-def written_blocks(data, kannada):
+def written_blocks(data, kannada, name=""):
     """The HTML of each block of a code/kannada notation ("" for none), with a
     tick beside each section checked by hand."""
     ticks = checking.section_ticks(data["blocks"], data.get("checks"))
@@ -460,7 +480,8 @@ def written_blocks(data, kannada):
             # original's spacing. A group stays whole on a narrow screen.
             # One syllable under a line of swaras is a stray, not sahitya.
             by_syllable = kannada and sum(map(is_syllable, block["notes"])) > 1
-            notes = even_speed(block["notes"], by_syllable) if kannada else block["notes"]
+            notes = (even_speed(block["notes"], by_syllable, name in DASH_IS_A_BEAT)
+                     if kannada else block["notes"])
             groups = []        # [swaras, syllable], or a bar line
             for note in notes:
                 if "bar" in note:

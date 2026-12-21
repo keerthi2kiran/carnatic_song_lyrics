@@ -336,7 +336,7 @@ class NotationEditor {
     clearTimeout(this.timer);
     this.timer = setTimeout(async () => {
       try {
-        const result = await api("/_api/preview", { kind: this.kind, data: this.data });
+        const result = await api("/_api/preview", { kind: this.kind, data: this.data, name: this.extra && this.extra.name });
         result.kn.forEach((html, i) => {
           if (!this.previews[i]) return;
           const english = result.en && result.en[i] ? `<div class="en" lang="en">${result.en[i]}</div>` : "";

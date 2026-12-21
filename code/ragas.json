@@ -569,6 +569,35 @@
 ]
 }
 ],
+"Bangala": [
+{
+"raga": "Bangala",
+"a": [
+"S",
+"R2",
+"G3",
+"M1",
+"P",
+"M1",
+"R2",
+"P",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"R2",
+"G3",
+"R2",
+"S"
+],
+"sources": [
+"checked by hand: Keerthi, 2026-12-21"
+]
+}
+],
 "Bauli": [
 {
 "raga": "bowLi",
@@ -2067,6 +2096,61 @@
 ]
 }
 ],
+"Dhauta Panchamam": [
+{
+"raga": "Dhauta Panchamam",
+"a": [
+"S",
+"R3",
+"G3",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M2",
+"G3",
+"R3",
+"S"
+],
+"sources": [
+"checked by hand: Keerthi, 2026-12-21"
+]
+}
+],
+"Dhavalangam - Dhavalangi": [
+{
+"raga": "Dhavalangam - Dhavalangi",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"D1",
+"S'"
+],
+"av": [
+"S'",
+"N1",
+"D1",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+],
+"sources": [
+"checked by hand: Keerthi, 2026-12-21"
+]
+}
+],
 "Dhenuka": [
 {
 "raga": "Dhenuka",
@@ -3387,6 +3471,33 @@
 ]
 }
 ],
+"Jaya Suddha Malavi": [
+{
+"raga": "Jaya Suddha Malavi",
+"a": [
+"S",
+"R1",
+"G3",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D3",
+"P",
+"M1",
+"G3",
+"R1",
+"S"
+],
+"sources": [
+"checked by hand: Keerthi, 2026-12-21"
+]
+}
+],
 "Jayanta Sena": [
 {
 "raga": "Jayanta Sena",
@@ -3759,6 +3870,34 @@
 "Wikipedia (article Kalyani (raga))",
 "karnatik.com",
 "ragasurabhi.com"
+]
+}
+],
+"Kama Vardhini": [
+{
+"raga": "Kama Vardhini",
+"a": [
+"S",
+"R1",
+"G3",
+"M2",
+"P",
+"D1",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D1",
+"P",
+"M2",
+"G3",
+"R1",
+"S"
+],
+"sources": [
+"checked by hand: Keerthi, 2026-12-21"
 ]
 }
 ],
@@ -7579,6 +7718,32 @@
 ]
 }
 ],
+"Purnashadjam": [
+{
+"raga": "Purnashadjam",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"N2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+],
+"sources": [
+"checked by hand: Keerthi, 2026-12-21"
+]
+}
+],
 "Purvikalyani": [
 {
 "raga": "Purvikalyani",
@@ -7833,6 +7998,33 @@
 "Wikipedia (list of janya ragas)",
 "karnatik.com",
 "ragasurabhi.com"
+]
+}
+],
+"Ranjani": [
+{
+"raga": "Ranjani",
+"a": [
+"S",
+"R2",
+"G2",
+"M2",
+"D2",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"D2",
+"M2",
+"G2",
+"S",
+"R2",
+"G2",
+"S"
+],
+"sources": [
+"checked by hand: Keerthi, 2026-12-21"
 ]
 }
 ],
@@ -8094,6 +8286,33 @@
 "Wikipedia (article Rupavati)",
 "Wikipedia (list of janya ragas)",
 "karnatik.com"
+]
+}
+],
+"Rudrapriya": [
+{
+"raga": "Rudrapriya",
+"a": [
+"S",
+"R2",
+"G2",
+"M1",
+"P",
+"D2",
+"N2",
+"S'"
+],
+"av": [
+"S'",
+"N2",
+"P",
+"M1",
+"G2",
+"R2",
+"S"
+],
+"sources": [
+"checked by hand: Keerthi, 2026-12-21"
 ]
 }
 ],
@@ -10520,6 +10739,30 @@
 ]
 }
 ],
+"Udaya Ravichandrika": [
+{
+"raga": "Udaya Ravichandrika",
+"a": [
+"S",
+"G2",
+"M1",
+"P",
+"N3",
+"S'"
+],
+"av": [
+"S'",
+"N3",
+"P",
+"M1",
+"G2",
+"S"
+],
+"sources": [
+"checked by hand: Keerthi, 2026-12-21"
+]
+}
+],
 "Umabharanam": [
 {
 "raga": "Umabharanam",
@@ -10956,9 +11199,6 @@
 "Ahiri - Vasantabhairavi": [
 "Vasantabhairavi"
 ],
-"Bangala": [
-"Bangala"
-],
 "Bhanumati": [
 "Bhanumati"
 ],
@@ -11023,13 +11263,6 @@
 "Dhamavathi": [
 "Dhamavathi"
 ],
-"Dhauta Panchamam": [
-"Dhauta Panchamam"
-],
-"Dhavalangam - Dhavalangi": [
-"Dhavalangam",
-"Dhavalangi"
-],
 "Dhuni Bhinna Shadjam": [
 "Dhuni Bhinna Shadjam"
 ],
@@ -11069,9 +11302,6 @@
 "Janjooti": [
 "jhinjoTi"
 ],
-"Jaya Suddha Malavi": [
-"Jaya Suddha Malavi"
-],
 "Jhankara Bhramaari": [
 "Jhankara Bhramaari"
 ],
@@ -11089,9 +11319,6 @@
 ],
 "Kalgada": [
 "Kalagada"
-],
-"Kama Vardhini": [
-"Kama Vardhini"
 ],
 "Kanada - Karnataka Kapi": [
 "Kanada"
@@ -11218,17 +11445,11 @@
 "Purnalalita": [
 "Purnalalita"
 ],
-"Purnashadjam": [
-"Purnashadjam"
-],
 "Raga Chudamani": [
 "Raga Chudamani"
 ],
 "Rama Manohari": [
 "Rama Manohari"
-],
-"Ranjani": [
-"Ranjani"
 ],
 "Rasa Manjari": [
 "Rasa Manjari"
@@ -11244,9 +11465,6 @@
 ],
 "Ravichandrika": [
 "Ravichandrika"
-],
-"Rudrapriya": [
-"Rudrapriya"
 ],
 "Saila Desakshi": [
 "Shailadeshākshhi"
@@ -11325,9 +11543,6 @@
 ],
 "Toyaveagavahini": [
 "Toyavegavāhini"
-],
-"Udaya Ravichandrika": [
-"Udaya Ravichandrika"
 ],
 "Vairagibhairavi": [
 "Vairagibhairavi"

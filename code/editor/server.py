@@ -90,12 +90,12 @@ def song_json(song):
             "gamakas": [s for s, _ in ssp_render.GAMAKA_NAMES]}
 
 
-def preview(kind, data):
+def preview(kind, data, name=""):
     """The HTML of each block, as the site will show it."""
     data = copy.deepcopy(data)
     if kind == "ssp":
         return {"kn": ssp_render.blocks(data, True)}
-    return {"kn": static.written_blocks(data, True), "en": static.written_blocks(data, False)}
+    return {"kn": static.written_blocks(data, True, name), "en": static.written_blocks(data, False, name)}
 
 
 def pdf_page(piece_id, n):
@@ -256,7 +256,7 @@ class Handler(SimpleHTTPRequestHandler):
         try:
             body = json.loads(self.rfile.read(int(self.headers["Content-Length"])).decode("utf-8"))
             if self.path == "/_api/preview":
-                return self.send(preview(body["kind"], body["data"]))
+                return self.send(preview(body["kind"], body["data"], body.get("name", "")))
             if self.path == "/_api/save":
                 return self.send(save(body))
             return self.send({"error": "unknown request"}, status=404)
