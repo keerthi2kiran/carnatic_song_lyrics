@@ -1,4 +1,4 @@
-{"id": "28.7.3", "checked": false,
+{"id": "28.7.3", "checked": false, "edited": true,
  "source": {"book": "II", "pdf": "ssp_cakram5-6.pdf", "pages": [95, 96, 97]},
  "type": "daru",
  "tala": "tiśra jāti ēka tāḷa",
@@ -12,6 +12,9 @@
  "title": "sarasāgrē sarasa",
  "check": {"usual": ["6"], "odd": [{"line": 2, "bars": ["6", "13/2"]}, {"line": 4, "bars": ["6", "11/2"]}, {"line": 13, "bars": ["6", "5"]}, {"line": 16, "bars": ["6", "11/2"]}, {"line": 21, "bars": ["8", "11/2"]}], "lines": 21, "problems": {}},
  "blocks": [
+  {"heading": "An Ode On", "lang": "en"},
+  {"heading": "M. R. Ry. Nāgayasvāmi Pāṇḍiyan Avargaḷ", "lang": "en"},
+  {"heading": "Zemindār of Periyūr.", "lang": "en"},
   {"heading": "pallavi"},
   {"page": 95, "line": [
    {"mark": "segno"},

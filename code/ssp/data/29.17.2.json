@@ -1,4 +1,4 @@
-{"id": "29.17.2", "checked": false,
+{"id": "29.17.2", "checked": false, "edited": true,
  "source": {"book": "II", "pdf": "ssp_cakram5-6.pdf", "pages": [355, 356]},
  "type": "kīrtana",
  "tala": "ādi tāḷa",
@@ -172,8 +172,6 @@
    {"s": "p", "u": 1, "w": "ha", "w3": "ya"},
    {"s": "d", "u": 1},
    {"bar": "||"},
-   {"mark": "segno"}]},
-  {"heading": "."},
-  {"heading": "."}
+   {"mark": "segno"}]}
  ]
 }

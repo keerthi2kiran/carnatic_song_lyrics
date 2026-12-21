@@ -1,4 +1,4 @@
-{"id": "28.12.7", "checked": false,
+{"id": "28.12.7", "checked": false, "edited": true,
  "source": {"book": "II", "pdf": "ssp_cakram5-6.pdf", "pages": [156, 157, 158, 159, 160, 161, 162, 163]},
  "type": "tāna varṇam",
  "tala": "aṭa tāḷa",
@@ -12,7 +12,9 @@
  "title": "śrī rājīvakṣadi",
  "check": {"usual": ["10", "4"], "odd": [{"line": 1, "bars": ["6"]}, {"line": 6, "bars": ["6"]}, {"line": 8, "bars": ["9/2", "10"]}, {"line": 11, "bars": ["11/2"]}, {"line": 12, "bars": ["19/2", "4", "9/2"]}, {"line": 16, "bars": ["6"]}, {"line": 17, "bars": ["11", "4", "3"]}, {"line": 24, "bars": ["10", "4", "7/2"]}, {"line": 31, "bars": ["21/2"]}, {"line": 40, "bars": ["10", "7/2", "4"]}, {"line": 48, "bars": ["5"]}, {"line": 49, "bars": ["6", "3", "4"]}], "lines": 52, "problems": {"two syllables on one swara": 3}},
  "blocks": [
-  {"heading": "Zemindār of Śivagiri."},
+  {"heading": "Tāna Varṇaṁ composed at the request of", "lang": "en"},
+  {"heading": "Rāja Varaguṇa Rāma Saṅgili Vīrappa Pāṇḍiyan Avargaḷ", "lang": "en"},
+  {"heading": "Zemindār of Śivagiri.", "lang": "en"},
   {"heading": "pallavi"},
   {"page": 157, "line": [
    {"mark": "segno"},

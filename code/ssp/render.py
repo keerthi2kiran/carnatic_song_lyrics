@@ -240,7 +240,16 @@ def blocks(data, kn):
         tick = ticks.get(n, "")
         if "heading" in block:
             text = block["heading"]
-            out.append(f"<h4>{esc(kannada.text(text) if kn else text)}{tick}</h4>")
+            # "lang": "en": an English line of the book (a dedication), shown as printed.
+            if block.get("lang") == "en":
+                out.append(f'<h4 lang="en">{esc(text)}{tick}</h4>')
+            else:
+                out.append(f"<h4>{esc(kannada.text(text) if kn else text)}{tick}</h4>")
+        elif "note" in block:
+            # A note of the book: in Kannada, and in English as printed.
+            note = block["note"] if kn else block.get("note_en", block["note"])
+            lang = "" if kn else ' lang="en"'
+            out.append(f'<p class="ssp-note"{lang}>{esc(note)}</p>')
         elif "errata" in block:
             out.append(f'<h4 class="errata">✍ {esc(kannada.text(block["errata"]) if kn else block["errata"])} SSP (1904)</h4>')
         elif "line" in block or "fix" in block:

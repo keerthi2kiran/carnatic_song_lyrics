@@ -110,3 +110,19 @@ code/ssp/murcchana.json; the 118 ragas of the pieces on the site are all there.
 - Seven ragas have a second ārōhaṇa or avarōhaṇa later, in the prose (lists of
   prayōgas); only the first, the one in the mūrcchana box, is used.
 - "#" before a swara (mēḷa 43 gīrvāṇi) is kept as printed.
+
+## Notes, dedications and English plurals (added 22 December 2026)
+
+- Notes the PDF reader had cut down to their last word are back, in Kannada,
+  with the English as printed beside the IAST: 65.1.4 (the three kālas in the
+  fourth svara), 22.9.2 (maṇipravāḷa) and 15.4.2 (the kīrtana on Eṭṭappa
+  Mahārāja). They are "note" blocks in code/ssp/data.
+- Dedications are shown in English as printed ("lang": "en" on the heading):
+  28.12.7, 29.12.4 (their lost lines put back) and 28.7.3 (the Ode, which had
+  been read onto the end of 28.7.2).
+- English plurals in headings are written as Kannada words (code/ssp/kannada.py,
+  WORDS): kālas ಕಾಲಗಳು, svarams ಸ್ವರಗಳು, sāhityas ಸಾಹಿತ್ಯಗಳು, caraṇams ಚರಣಗಳು;
+  jatisvaram is ಜತಿಸ್ವರ.
+- 29.17.2: the last caraṇam line of page 356 (verses 1–3, "sa va ni gra ha …")
+  was not read; only stray "." headings were left, now removed. The line is
+  still missing.

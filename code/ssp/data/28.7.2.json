@@ -1,4 +1,4 @@
-{"id": "28.7.2", "checked": false,
+{"id": "28.7.2", "checked": false, "edited": true,
  "source": {"book": "II", "pdf": "ssp_cakram5-6.pdf", "pages": [94, 95]},
  "type": "kīrtana",
  "tala": "ādi tāḷa",
@@ -190,9 +190,6 @@
    {"s": "s", "g": ["w"], "u": 1},
    {"s": "r", "u": 1},
    {"mark": "segno"},
-   {"bar": "||"}]},
-  {"heading": "An Ode On"},
-  {"heading": "M. R. Ry. Nāgayasvāmi Pāṇḍiyan Avargaḷ"},
-  {"heading": "Zemindār of Periyūr."}
+   {"bar": "||"}]}
  ]
 }

@@ -1,4 +1,4 @@
-{"id": "22.9.2", "checked": false,
+{"id": "22.9.2", "checked": false, "edited": true,
  "source": {"book": "I", "pdf": "ssp_cakram1-4.pdf", "pages": [563, 564, 565]},
  "type": "kīrtana",
  "tala": "ādi tāḷa",
@@ -12,7 +12,7 @@
  "title": "vēṁkaṭācalapatē",
  "check": {"usual": ["4", "8"], "odd": [{"line": 1, "bars": ["8", "7/2", "4"]}, {"line": 2, "bars": ["7", "4", "4"]}, {"line": 4, "bars": ["15/2", "4", "4"]}, {"line": 8, "bars": ["10", "4", "4"]}, {"line": 13, "bars": ["6", "5", "4"]}, {"line": 14, "bars": ["17/2", "4", "4"]}, {"line": 16, "bars": ["8", "5", "4"]}], "lines": 16, "problems": {}},
  "blocks": [
-  {"heading": "maṇipravāḷa."},
+  {"note": "ಈ ಕೀರ್ತನೆಯನ್ನು ಸಂಸ್ಕೃತ, ತೆಲುಗು ಮತ್ತು ತಮಿಳು ಭಾಷೆಗಳ ಮಿಶ್ರಣದಲ್ಲಿ ರಚಿಸಲಾಗಿದೆ. ಇದನ್ನು ಮಣಿಪ್ರವಾಳ ಎನ್ನುತ್ತಾರೆ.", "note_en": "This kīrtana is composed in the mixture of languages Sanskrit, Telugu, and Tamil. It is known as maṇipravāḷa."},
   {"heading": "pallavi"},
   {"page": 563, "line": [
    {"mark": "segno"},

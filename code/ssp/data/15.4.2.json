@@ -1,4 +1,4 @@
-{"id": "15.4.2", "checked": false,
+{"id": "15.4.2", "checked": false, "edited": true,
  "source": {"book": "I", "pdf": "ssp_cakram1-4.pdf", "pages": [204, 205]},
  "type": "kīrtana",
  "tala": "rūpaka tāḷa",
@@ -12,7 +12,7 @@
  "title": "veṁkaṭēśvara",
  "check": {"usual": ["2", "4", "6"], "odd": [{"line": 6, "bars": ["2", "4", "2", "5"]}, {"line": 12, "bars": ["1"]}, {"line": 13, "bars": ["1", "4", "2", "4"]}, {"line": 17, "bars": ["3/2", "4", "2", "4"]}], "lines": 22, "problems": {"two syllables on one swara": 1}},
  "blocks": [
-  {"heading": "aṁśa of Lord Viṣṇu."},
+  {"note": "ಸಾಮಾನ್ಯ ಮನುಷ್ಯರನ್ನು ಹೊಗಳಿ ಸಾಹಿತ್ಯಗಳನ್ನು ರಚಿಸದ ಪೂಜ್ಯ ದೀಕ್ಷಿತರು, ವೇಂಕಟೇಶ್ವರ ಎಟ್ಟಪ್ಪ ಮಹಾರಾಜರನ್ನು ಭಗವಾನ್ ವಿಷ್ಣುವಿನ ಅಂಶವೆಂದು ಭಾವಿಸಿ, ಅವರನ್ನು ಸ್ತುತಿಸಿ ಈ ಮೇಘರಂಜನಿ ಕೀರ್ತನೆಯನ್ನು ರಚಿಸಿದ್ದಾರೆ.", "note_en": "Revered Dīkṣita, who did not usually compose sāhityas in praise of ordinary human beings, has composed the following mēgharañjani kīrtana in praise of Vēṅkaṭēśvara Eṭṭappa Mahārāja, regarding him as an aṁśa of Lord Viṣṇu."},
   {"heading": "pallavi"},
   {"page": 204, "line": [
    {"mark": "segno"},

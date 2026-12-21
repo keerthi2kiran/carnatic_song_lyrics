@@ -1,4 +1,4 @@
-{"id": "65.1.4", "checked": false,
+{"id": "65.1.4", "checked": false, "edited": true,
  "source": {"book": "III", "pdf": "ssp_7to12.pdf", "pages": [218, 219]},
  "type": "jatisvaram",
  "tala": "ādi tāḷa",
@@ -312,6 +312,6 @@
    {"s": "r", "o": 1, "pre": "/", "u": 1},
    {"bar": "||"},
    {"mark": "segno"}]},
-  {"heading": "kālas."}
+  {"note": "ಈ ಜತಿಸ್ವರದ ನಾಲ್ಕನೆಯ ಸ್ವರದಲ್ಲಿ ಒಂದನೆಯ, ಎರಡನೆಯ ಮತ್ತು ಮೂರನೆಯ ಕಾಲಗಳು ಇರುವುದನ್ನು ಗಮನವಿಟ್ಟು ನೋಡಿ.", "note_en": "In this jatisvaram, in the fourth svara, please carefully note the presence of the first, second, and third kālas."}
  ]
 }

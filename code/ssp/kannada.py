@@ -82,9 +82,23 @@ def word(text):
     return "".join(out)
 
 
+# Whole words written as Kannada writes them, not letter for letter: English
+# plurals in the edition's headings ("svarams"), its misprints ("caraṇanm"),
+# and names chosen by hand.
+WORDS = {
+    "jatisvaram": "ಜತಿಸ್ವರ", "kālas": "ಕಾಲಗಳು", "svarams": "ಸ್ವರಗಳು", "sāhityas": "ಸಾಹಿತ್ಯಗಳು",
+    "sāhiytams": "ಸಾಹಿತ್ಯಗಳು", "caraṇams": "ಚರಣಗಳು", "caraṇanm": "ಚರಣಮ್",
+}
+
+
 def text(value):
     """A line of words; the spaces stay where they are."""
-    return " ".join(word(w) for w in value.split(" "))
+    out = []
+    for w in value.split(" "):
+        core = unicodedata.normalize("NFC", w).rstrip(".,;:")
+        given = WORDS.get(core.lower())
+        out.append(given + w[len(core):] if given else word(w))
+    return " ".join(out)
 
 
 def numbers(value):

@@ -1,4 +1,4 @@
-{"id": "29.12.4", "checked": false,
+{"id": "29.12.4", "checked": false, "edited": true,
  "source": {"book": "II", "pdf": "ssp_cakram5-6.pdf", "pages": [320, 321, 322, 323, 324, 325]},
  "type": "tāna varṇam",
  "tala": "aṭa tāḷa",
@@ -12,7 +12,9 @@
  "title": "śrī rājarāja",
  "check": {"usual": ["10", "4"], "odd": [{"line": 1, "bars": ["6"]}, {"line": 2, "bars": ["21/2", "4", "4"]}, {"line": 4, "bars": ["21/2", "4", "4"]}, {"line": 6, "bars": ["6"]}, {"line": 11, "bars": ["6"]}, {"line": 12, "bars": ["21/2", "4", "4"]}, {"line": 16, "bars": ["6"]}, {"line": 18, "bars": ["8"]}, {"line": 24, "bars": ["9/2"]}, {"line": 27, "bars": ["14"]}, {"line": 31, "bars": ["10", "4", "9/2"]}, {"line": 34, "bars": ["21/2", "4", "4"]}, {"line": 38, "bars": ["6"]}, {"line": 41, "bars": ["21/2", "4", "4"]}], "lines": 42, "problems": {}},
  "blocks": [
-  {"heading": "A Tāna Varṇam in honour of"},
+  {"heading": "A Tāna Varṇam in honour of", "lang": "en"},
+  {"heading": "His Highness Rājā jaga Vīra Rāma Vēṅkaṭēśvara Eṭṭappa Pāṇḍiya", "lang": "en"},
+  {"heading": "Rājāḥ of Eṭṭayāpuram.", "lang": "en"},
   {"heading": "pallavi"},
   {"page": 320, "line": [
    {"mark": "segno"},
