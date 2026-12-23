@@ -288,6 +288,8 @@ def load_curation(songs):
         find(name).update(listed=False, redirect=find(target)["file"])
     for name, title in data.get("titles", {}).items():
         find(name)["title"] = title
+    for name, title in data.get("titles_kn", {}).items():
+        find(name)["title_kn"] = title
     for entry in data.get("alternate", []):
         page_song, other = find(entry["page"]), find(entry["from"])
         page_song.setdefault("alternates", []).append(other)

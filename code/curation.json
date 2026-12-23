@@ -3,6 +3,7 @@
     "Editorial decisions applied by static.py. Songs are named by their page file.",
     "duplicates: \"removed page\": \"page to keep\"; the removed address redirects.",
     "titles: show a different title.",
+    "titles_kn: show a different Kannada title (the editor's ✎ writes titles and titles_kn).",
     "alternate: add another entry's lyrics to 'page' as alternate lyrics; 'from' then redirects there.",
     "highlight: mark verses (counted from 1, within the Charanam) with a note.",
     "raga: put the listed pages under this raga name.",
@@ -17,6 +18,7 @@
     "vEdavEdyulu_vedikETi-2.html": "Vedavedyulu vediketi",
     "parimaLa_raMganAthaM-2.html": "Parimala Ranganatham"
   },
+  "titles_kn": {},
   "alternate": [
     {
       "page": "ma_ga_a__jaya_ma_ga_a.html",

@@ -380,7 +380,8 @@ def add_gamakas(row, notes):
                 layers[-1][1].append(m)
             else:
                 layers.append((m.oy, [m]))
-        note["g"] = ["".join(m.c for m in sorted(ms, key=lambda m: m.x0)) for _, ms in layers]
+        # The book's ∼∼∼ (kampitam) is kept as one ∼.
+        note["g"] = [re.sub("∼+", "∼", "".join(m.c for m in sorted(ms, key=lambda m: m.x0))) for _, ms in layers]
 
 
 def add_drawn_marks(row, page, items, notes):

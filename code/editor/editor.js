@@ -147,14 +147,62 @@ function lyricsPane(pane, lyrics) {
 
 // ---- notation -------------------------------------------------------------
 
-let inspected = null;          // { editor, bi, ii }
+// The selected cells: { editor, bi, ii (the cell last moved to), cells: Set of "bi,ii", anchor: [bi, ii] }.
+// One cell opens all its fields; several show the batch buttons.
+let inspected = null;
+
+const KEYS_HINT = "Shift+click: ವ್ಯಾಪ್ತಿ / range · Ctrl+click: ಸೇರಿಸಿ, ತೆಗೆ / add, remove · " +
+  "↑ ↓ ಸ್ಥಾಯಿ / octave · 1 2 3 ಕಾಲ / kaala · [ ] ಕಾಲ − + · " +
+  "s r g m p d n ಸ್ವರ (Shift: ಸಾ ರೀ …) · ← → ಮುಂದಿನ ಕೋಶ (Shift: ಆಯ್ಕೆ ಹೆಚ್ಚಿಸಿ / extend) · " +
+  "< > ಸಾಹಿತ್ಯ ಎಡಕ್ಕೆ, ಬಲಕ್ಕೆ / sahitya left, right";
+const SWARA_KEYS = "srgmpdnSRGMPDN";
+
+// Shivkumar's English swara for a new letter: "R" → "S", "ṙ" → "ṡ", "P ;" → "S ;".
+// Upper or lower case is his speed, so it is kept; a cell with no letter
+// takes the case of the nearest swara in the line.
+const ENGLISH_SWARA = /^([srgmpdn])(\p{M}*)\s*([;,]?)\s*$/iu;
+function englishSwara(old, letter, long, caseNear) {
+  const m = ENGLISH_SWARA.exec((old || "").normalize("NFD"));
+  const upper = m ? m[1] === m[1].toUpperCase() : caseNear();
+  const mark = m ? m[2] : "";
+  const tail = long ? ` ${(m && m[3]) || ";"}` : "";
+  return ((upper ? letter.toUpperCase() : letter) + mark).normalize("NFC") + tail;
+}
+function nearCase(items, ii) {
+  for (let d = 1; d < items.length; d++) {
+    for (const j of [ii - d, ii + d]) {
+      const m = items[j] && ENGLISH_SWARA.exec((items[j].e || "").normalize("NFD"));
+      if (m) return m[1] === m[1].toUpperCase();
+    }
+  }
+  return true;
+}
 
 function closeInspector() {
   inspected = null;
   $("#inspector").hidden = true;
   document.querySelectorAll(".chip.sel").forEach((c) => c.classList.remove("sel"));
 }
-document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeInspector(); });
+
+// Keys act on the selected cells, but not while typing in a box.
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") { closeInspector(); return; }
+  if (!inspected || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.target.closest && e.target.closest("input, select, textarea")) return;
+  const ed = inspected.editor;
+  if (e.key === "ArrowUp") ed.octave(1);
+  else if (e.key === "ArrowDown") ed.octave(-1);
+  else if (e.key === "ArrowLeft") ed.moveFocus(-1, e.shiftKey);
+  else if (e.key === "ArrowRight") ed.moveFocus(1, e.shiftKey);
+  else if (e.key === "1" || e.key === "2" || e.key === "3") ed.kaala(0, Number(e.key) - 1);
+  else if (e.key === "[") ed.kaala(-1);
+  else if (e.key === "]") ed.kaala(1);
+  else if (e.key.length === 1 && SWARA_KEYS.includes(e.key)) ed.swara(e.key);
+  else if (e.key === "<" || e.key === ",") ed.shiftSahitya(-1);
+  else if (e.key === ">" || e.key === ".") ed.shiftSahitya(1);
+  else return;
+  e.preventDefault();
+});
 
 class NotationEditor {
   constructor(pane, kind, data, extra) {
@@ -172,6 +220,8 @@ class NotationEditor {
     } else {
       pane.body.append(h("p", { class: "hint" }, `code/kannada/${extra.name}.json`), this.list);
     }
+    pane.body.prepend(h("p", { class: "hint keys" }, "⌨ ", KEYS_HINT,
+                        kind === "shiv" ? " · ಸ್ವರ: ಕನ್ನಡ ಮತ್ತು English ಎರಡೂ · ಕಾಲ: ಕನ್ನಡ ಮಾತ್ರ" : ""));
     pane.save = () => {
       const sent = JSON.parse(JSON.stringify(data));
       if (sent.checks && !Object.keys(sent.checks).length) delete sent.checks;
@@ -321,12 +371,12 @@ class NotationEditor {
     row.replaceChildren();
     this.items(block).forEach((it, ii) => {
       const face = this.chipFace(block, it);
-      const selected = inspected && inspected.editor === this && inspected.bi === bi && inspected.ii === ii;
+      const selected = inspected && inspected.editor === this && inspected.cells.has(`${bi},${ii}`);
       const chip = h("span", { class: face.cls + (selected ? " sel" : ""), tabindex: "0", title: JSON.stringify(it) },
                      h("span", { class: "g" }, face.gamaka), h("span", { class: "s" }, face.swara),
                      h("span", { class: "u" }, face.lines), h("span", { class: "w" }, face.sung));
       const open = () => this.inspect(bi, ii);
-      chip.addEventListener("click", open);
+      chip.addEventListener("click", (e) => this.pick(bi, ii, e));
       chip.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
       row.append(chip);
     });
@@ -348,13 +398,253 @@ class NotationEditor {
     }, delay);
   }
 
+  // ---- selecting several cells ----
+
+  // Every cell of the notation, in order: [bi, ii].
+  order() {
+    const out = [];
+    this.data.blocks.forEach((block, bi) => {
+      const items = this.items(block);
+      if (items) items.forEach((_, ii) => out.push([bi, ii]));
+    });
+    return out;
+  }
+
+  range(from, to) {
+    const all = this.order();
+    const at = (c) => all.findIndex(([b, i]) => b === c[0] && i === c[1]);
+    const [lo, hi] = [at(from), at(to)].sort((a, b) => a - b);
+    return new Set(all.slice(lo, hi + 1).map((c) => c.join(",")));
+  }
+
+  // A click: alone it selects one cell; Shift adds the range from the first
+  // cell selected, Ctrl (⌘) adds or takes away one cell.
+  pick(bi, ii, e) {
+    const mine = inspected && inspected.editor === this;
+    if (mine && e.shiftKey) this.selectCells(this.range(inspected.anchor, [bi, ii]), inspected.anchor, [bi, ii]);
+    else if (mine && (e.ctrlKey || e.metaKey)) {
+      const cells = new Set(inspected.cells);
+      const key = `${bi},${ii}`;
+      if (cells.has(key) && cells.size > 1) cells.delete(key); else cells.add(key);
+      this.selectCells(cells, inspected.anchor, [bi, ii]);
+    } else this.inspect(bi, ii);
+  }
+
+  selectCells(cells, anchor, focus) {
+    if (cells.size === 1) {
+      const [b, i] = [...cells][0].split(",").map(Number);
+      this.inspect(b, i);
+      inspected.anchor = anchor;
+      return;
+    }
+    inspected = { editor: this, bi: focus[0], ii: focus[1], cells, anchor };
+    this.markSelection();
+    this.showBatch();
+  }
+
+  markSelection() {
+    document.querySelectorAll(".chip.sel").forEach((c) => c.classList.remove("sel"));
+    for (const key of inspected.cells) {
+      const [b, i] = key.split(",").map(Number);
+      const chip = this.chipRows[b] && this.chipRows[b].children[i];
+      if (chip) chip.classList.add("sel");
+    }
+  }
+
+  // ← →: the next cell; with Shift the selection grows or shrinks to it.
+  moveFocus(step, extend) {
+    const all = this.order();
+    const here = all.findIndex(([b, i]) => b === inspected.bi && i === inspected.ii);
+    const next = all[here + step];
+    if (!next) return;
+    if (extend) this.selectCells(this.range(inspected.anchor, next), inspected.anchor, next);
+    else this.inspect(next[0], next[1]);
+    const chip = this.chipRows[next[0]] && this.chipRows[next[0]].children[next[1]];
+    if (chip) chip.scrollIntoView({ block: "nearest" });
+  }
+
+  showBatch() {
+    const box = $("#inspector");
+    box.hidden = false;
+    box.replaceChildren();
+    const button = (label, title, fn) => h("button", { type: "button", title, onclick: fn }, label);
+    box.append(h("h4", {}, `${inspected.cells.size} ಕೋಶಗಳು / cells`,
+                 h("button", { type: "button", onclick: closeInspector, title: "close (Esc)" }, "✕")));
+    this.field(box, "ಸ್ಥಾಯಿ / octave", h("div", { class: "gms" },
+      button("▲ ಮೇಲೆ", "↑", () => this.octave(1)), button("▼ ಕೆಳಗೆ", "↓", () => this.octave(-1))));
+    this.field(box, "ಕಾಲ / kaala", h("div", { class: "gms" },
+      button("1", "1", () => this.kaala(0, 0)), button("2", "2", () => this.kaala(0, 1)), button("3", "3", () => this.kaala(0, 2)),
+      button("− ಕಾಲ", "[", () => this.kaala(-1)), button("+ ಕಾಲ", "]", () => this.kaala(1))));
+    this.sahityaButtons(box);
+    box.append(h("p", { class: "hint" }, KEYS_HINT));
+  }
+
+  // ---- changes to every selected cell ----
+
+  isSwara(it) { return this.kind === "ssp" ? "s" in it : !("bar" in it) && it.s !== "-"; }
+
+  hasKaala(it) { return this.kind === "ssp" ? "s" in it || "dot" in it : !("bar" in it); }
+
+  // fn(cell) changes the cell and says whether it did.
+  apply(fn) {
+    const touched = new Set();
+    for (const key of inspected.cells) {
+      const [bi, ii] = key.split(",").map(Number);
+      const items = this.items(this.data.blocks[bi]);
+      if (items && items[ii] && fn(items[ii], items, ii)) touched.add(bi);
+    }
+    this.refresh(touched);
+  }
+
+  // After a change to the selected cells: redraw their lines and the box.
+  refresh(touched) {
+    if (!touched.size) return;
+    this.pane.setDirty(true);
+    for (const bi of touched) this.fillChips(bi);
+    this.schedulePreview();
+    if (inspected.cells.size === 1) {
+      const anchor = inspected.anchor;
+      this.inspect(inspected.bi, inspected.ii);
+      inspected.anchor = anchor;
+    } else {
+      this.markSelection();
+      this.showBatch();
+    }
+  }
+
+  octave(step) {
+    const [lo, hi] = this.kind === "ssp" ? [-2, 2] : [-1, 1];
+    this.apply((it) => {
+      if (!this.isSwara(it)) return false;
+      const o = Math.max(lo, Math.min(hi, (it.o || 0) + step));
+      if (o === (it.o || 0)) return false;
+      this.setOrDelete(it, "o", o);
+      return true;
+    });
+  }
+
+  // kaala(step) moves each cell a kaala faster or slower; kaala(0, n) sets it:
+  // 0 lines for the first kaala, 1 for the second, 2 for the third. For
+  // Shivkumar's notations only the Kannada changes.
+  kaala(step, to = null) {
+    const hi = this.kind === "ssp" ? 4 : 3;
+    this.apply((it) => {
+      if (!this.hasKaala(it)) return false;
+      const now = it.u || 0;
+      const u = to == null ? Math.max(0, Math.min(hi, now + step)) : to;
+      if (u === now) return false;
+      this.setOrDelete(it, "u", u);
+      return true;
+    });
+  }
+
+  // s r g m p d n: that swara, short; with Shift long (ಸಾ ರೀ …). For
+  // Shivkumar's notations the English changes too: the same letter, keeping
+  // its case and octave dot; long adds " ;" (or keeps the "," or ";" there).
+  swara(key) {
+    if (this.kind === "ssp") {
+      this.apply((it) => {
+        if (!("s" in it) || it.s === key) return false;
+        it.s = key;
+        return true;
+      });
+      return;
+    }
+    const kannada = SWARAS[key];
+    const long = key !== key.toLowerCase();
+    this.apply((it, items, ii) => {
+      if ("bar" in it) return false;
+      const e = englishSwara(it.e, key.toLowerCase(), long, () => nearCase(items, ii));
+      if (it.s === kannada && it.e === e) return false;
+      it.s = kannada;
+      it.e = e;
+      return true;
+    });
+  }
+
+  // ---- moving the sahitya ----
+
+  // Each lane is the fields of one line of sahitya, moved together: in SSP the
+  // IAST and its Kannada for each verse; in Shivkumar's notations the Kannada
+  // and (unless "ಕನ್ನಡ ಮಾತ್ರ" is ticked) his English.
+  lanes(block) {
+    if (this.kind === "ssp") return this.verseKeys(block).map((k) => ["w" + k, "kn" + k]);
+    return localStorage.getItem("shiftKannadaOnly") === "1" ? [["w"]] : [["w"], ["ew"]];
+  }
+
+  isSlot(it) { return !("bar" in it) && (this.kind === "shiv" || "s" in it || "dot" in it); }
+
+  // shiftSahitya(±1): the syllables of the selected cells move one cell left or
+  // right in their line. One cell selected moves the syllables from it up to
+  // the next hold, which takes up the move (or to the end of the line). A hold
+  // ("-" or nothing) fills the place left behind. A syllable is never lost: it
+  // may only move onto a hold, else nothing moves.
+  shiftSahitya(step) {
+    const byBlock = new Map();
+    for (const key of inspected.cells) {
+      const [bi, ii] = key.split(",").map(Number);
+      if (!byBlock.has(bi)) byBlock.set(bi, []);
+      byBlock.get(bi).push(ii);
+    }
+    const get = (it, fields) => fields.map((f) => it[f]);
+    const put = (it, fields, vals) => fields.forEach((f, n) => (vals[n] == null ? delete it[f] : (it[f] = vals[n])));
+    const hold = (vals) => vals.every((v) => v == null || v === "" || v === "-");
+    const plan = [];          // [cell, fields, values] to write once all is known to fit
+    for (const [bi, chosen] of byBlock) {
+      const block = this.data.blocks[bi];
+      const items = this.items(block);
+      const slots = items.map((_, i) => i).filter((i) => this.isSlot(items[i]));
+      const picked = slots.filter((i) => chosen.includes(i)).map((i) => slots.indexOf(i));
+      if (!picked.length) continue;
+      for (const fields of this.lanes(block)) {
+        let at = picked;
+        if (inspected.cells.size === 1) {
+          let end = at[0] + 1;
+          while (end < slots.length - 1 && !hold(get(items[slots[end]], fields))) end++;
+          at = slots.slice(at[0], end + 1).map((_, n) => at[0] + n);
+        }
+        const cells = at.map((n) => items[slots[n]]);
+        const edge = step > 0 ? items[slots[at[at.length - 1] + 1]] : items[slots[at[0] - 1]];
+        const vals = cells.map((it) => get(it, fields));
+        if (vals.every(hold)) continue;
+        const leaving = step > 0 ? vals[vals.length - 1] : vals[0];
+        let filler = leaving;
+        if (!hold(leaving)) {
+          if (!edge || !hold(get(edge, fields))) {
+            status(`ಸಾಲು ${bi}: ${step > 0 ? "ಬಲಕ್ಕೆ" : "ಎಡಕ್ಕೆ"} ಜಾಗವಿಲ್ಲ — the syllable "${leaving.find((v) => v) || ""}" ` +
+                   `would land on another syllable or leave the line; nothing moved`, true);
+            return;
+          }
+          filler = get(edge, fields);
+          plan.push([edge, fields, leaving]);
+        }
+        const moved = step > 0 ? [filler, ...vals.slice(0, -1)] : [...vals.slice(1), filler];
+        cells.forEach((it, n) => plan.push([it, fields, moved[n]]));
+      }
+      plan.touched = (plan.touched || new Set()).add(bi);
+    }
+    for (const [it, fields, vals] of plan) put(it, fields, vals);
+    status(plan.length ? `ಸಾಹಿತ್ಯ ${step > 0 ? "ಬಲಕ್ಕೆ →" : "← ಎಡಕ್ಕೆ"}` : "ಸಾಹಿತ್ಯವಿಲ್ಲ / no sahitya here");
+    this.refresh(plan.length ? plan.touched : new Set());
+  }
+
+  sahityaButtons(box) {
+    const button = (label, title, fn) => h("button", { type: "button", title, onclick: fn }, label);
+    const row = h("div", { class: "gms" },
+      button("← ಎಡಕ್ಕೆ", "<", () => this.shiftSahitya(-1)), button("ಬಲಕ್ಕೆ →", ">", () => this.shiftSahitya(1)));
+    if (this.kind === "shiv") {
+      const only = h("input", { type: "checkbox", checked: localStorage.getItem("shiftKannadaOnly") === "1",
+                                onchange: (e) => localStorage.setItem("shiftKannadaOnly", e.target.checked ? "1" : "0") });
+      row.append(h("label", { title: "English sahitya stays where it is" }, only, " ಕನ್ನಡ ಮಾತ್ರ"));
+    }
+    this.field(box, "ಸಾಹಿತ್ಯ ಸರಿಸಿ", row);
+  }
+
   // ---- the inspector ----
 
   inspect(bi, ii) {
-    inspected = { editor: this, bi, ii };
-    document.querySelectorAll(".chip.sel").forEach((c) => c.classList.remove("sel"));
-    const chip = this.chipRows[bi] && this.chipRows[bi].children[ii];
-    if (chip) chip.classList.add("sel");
+    inspected = { editor: this, bi, ii, cells: new Set([`${bi},${ii}`]), anchor: [bi, ii] };
+    this.markSelection();
     const box = $("#inspector");
     box.hidden = false;
     box.replaceChildren();
@@ -381,6 +671,8 @@ class NotationEditor {
         this.changed(bi);
         this.inspect(bi, Math.min(ii, items.length - 1));
       } }, "ಅಳಿಸಿ")));
+    this.sahityaButtons(box);
+    box.append(h("p", { class: "hint" }, KEYS_HINT));
   }
 
   field(box, label, control) {
@@ -500,10 +792,50 @@ class NotationEditor {
 
 // ---- start ----------------------------------------------------------------
 
+// The page title, Kannada and English: ✎ opens two boxes; saving writes
+// code/curation.json and rebuilds the page.
+function titleEditor(song) {
+  const shown = $("#title");
+  const kn = h("input", { lang: "kn", value: song.title_kn || "", placeholder: "ಕನ್ನಡ ಶೀರ್ಷಿಕೆ", style: "width:16em" });
+  const en = h("input", { lang: "en", value: song.title, placeholder: "English title", style: "width:16em" });
+  const form = h("span", { class: "title-form", hidden: true });
+  const show = () => { shown.textContent = `${song.title_kn || ""} ${song.title}`; };
+  const save = async () => {
+    status("ಉಳಿಸಲಾಗುತ್ತಿದೆ… / saving…");
+    try {
+      await api("/_api/save", { kind: "title", file: FILE, title: en.value, title_kn: kn.value });
+      song.title = en.value.trim();
+      song.title_kn = kn.value.trim();
+      show();
+      form.hidden = true;
+      shown.hidden = edit.hidden = false;
+      status(`ಶೀರ್ಷಿಕೆ ಉಳಿಸಲಾಗಿದೆ — the page is rebuilt; lists and search change at the next full build`);
+    } catch (error) {
+      status(error.message, true);
+    }
+  };
+  const cancel = () => {
+    kn.value = song.title_kn || "";
+    en.value = song.title;
+    form.hidden = true;
+    shown.hidden = edit.hidden = false;
+  };
+  for (const box of [kn, en]) box.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") save();
+    if (e.key === "Escape") { e.stopPropagation(); cancel(); }
+  });
+  form.append(kn, en, h("button", { type: "button", onclick: save }, "ಉಳಿಸಿ / Save"),
+              h("button", { type: "button", onclick: cancel }, "ರದ್ದು / Cancel"));
+  const edit = h("button", { type: "button", title: "ಶೀರ್ಷಿಕೆ ಬದಲಿಸಿ / change the title",
+                             onclick: () => { form.hidden = false; shown.hidden = edit.hidden = true; kn.focus(); } }, "✎");
+  shown.after(edit, form);
+  show();
+}
+
 (async () => {
   try {
     const song = await api(`/_api/song?f=${encodeURIComponent(FILE)}`);
-    $("#title").textContent = `${song.title_kn || ""} ${song.title}`;
+    titleEditor(song);
     let first = null;
     for (const data of song.ssp) {
       const pane = addPane(`ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ ${data.id}`, (p) => { p.editor = new NotationEditor(p, "ssp", data, song); });
@@ -519,13 +851,13 @@ class NotationEditor {
       first = first || pane;
     }
     if (first) show(first);
+    else status("ಈ ಪುಟದಲ್ಲಿ ಸಂಪಾದಿಸುವುದಕ್ಕೆ ಏನೂ ಇಲ್ಲ / nothing to edit on this page");
     // #pane,block,cell opens that cell (for testing: #0,1,2).
     const at = location.hash.slice(1).split(",").map(Number);
     if (at.length === 3 && panes[at[0]] && panes[at[0]].editor) {
       show(panes[at[0]]);
       panes[at[0]].editor.inspect(at[1], at[2]);
     }
-    else status("ಈ ಪುಟದಲ್ಲಿ ಸಂಪಾದಿಸುವುದಕ್ಕೆ ಏನೂ ಇಲ್ಲ / nothing to edit on this page");
   } catch (error) {
     status(error.message, true);
   }

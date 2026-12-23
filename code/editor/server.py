@@ -9,6 +9,7 @@ built from and rebuilds that one page:
 
     lyrics          code/songlyrics.db, or code/notations.json for a song
                     added with its notation; ticks in code/checks.json
+    titles          code/curation.json (titles, titles_kn)
     SSP notation    code/ssp/data/<id>.json
     Shivkumar's     code/kannada/<name>.json
 
@@ -178,12 +179,29 @@ def save_lyrics(song, columns, checks):
     static.LYRICS_CHECKS = all_checks
 
 
+def save_title(song, title, title_kn):
+    """A changed title goes in curation.json, which static.py applies."""
+    title, title_kn = title.strip(), title_kn.strip()
+    if not title:
+        raise ValueError("the English title cannot be empty")
+    path = CODE / "curation.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    for key, field, value in (("titles", "title", title), ("titles_kn", "title_kn", title_kn)):
+        if value != song[field]:
+            data.setdefault(key, {})[song["file"]] = value
+            song[field] = value
+    with open(path, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+
+
 def save(body):
     song = BY_FILE.get(body.get("file"))
     if not song:
         raise ValueError("no such page")
     with LOCK:
-        if body["kind"] == "ssp":
+        if body["kind"] == "title":
+            save_title(song, body.get("title", ""), body.get("title_kn", ""))
+        elif body["kind"] == "ssp":
             save_ssp(song, body["data"])
         elif body["kind"] == "shiv":
             if body["name"] not in shivkumar_names(song):

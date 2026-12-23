@@ -6,6 +6,7 @@ are, above the swara; the tara dot sits above, the mandra dot below.
 """
 import html
 import json
+import re
 import unicodedata
 from pathlib import Path
 
@@ -22,7 +23,7 @@ DATA = Path(__file__).resolve().parent / "data"
 
 # Names in the key on page 19 of volume I, in Kannada letter for letter.
 GAMAKA_NAMES = [
-    ("∼∼∼", "kaṁpitam"), ("∴", "sphuritam"), ("∵", "pratyāhatam"), ("w", "nokku"), ("∧", "ravai"),
+    ("∼", "kaṁpitam"), ("∴", "sphuritam"), ("∵", "pratyāhatam"), ("w", "nokku"), ("∧", "ravai"),
     ("✓", "kaṇḍippu"), ("⌢", "vaḷi"), ("/", "ētrajāru"), ("\\", "iṟakkajāru"), ("×", "odukkal"),
     ("⋎", "orikai"),
 ]
@@ -68,7 +69,9 @@ def esc(value):
 def gamaka(symbols):
     out = []
     for s in symbols:
-        out.append(f"<span>{FERMATA}</span>" if s == "fermata" else f"<span>{esc(s)}</span>")
+        # The book prints kampitam as ∼∼∼; one ∼ marks it without seeming to
+        # reach the letters beside it.
+        out.append(f"<span>{FERMATA}</span>" if s == "fermata" else f"<span>{esc(re.sub('∼+', '∼', s))}</span>")
     return f'<span class="gk">{"".join(out)}</span>'
 
 
