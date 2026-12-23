@@ -126,3 +126,40 @@ code/ssp/murcchana.json; the 118 ragas of the pieces on the site are all there.
 - 29.17.2: the last caraṇam line of page 356 (verses 1–3, "sa va ni gra ha …")
   was not read; only stray "." headings were left, now removed. The line is
   still missing.
+
+# Prathamabhyasa Pustakamu: open points (24 December 2026)
+
+Subbarama Dikshitar's Prathamabhyasa Pustakamu (1905), English web edition by
+P. P. Narayanaswami (June 2010), prathamAbhyAsa_pustakamu.pdf in the same
+folder as the SSP PDFs. It is read by the same converter
+(`python -B code/ssp/convert.py PAP`) into code/ssp/data/P<number>.json, and is
+listed on pap.html. 120 pieces: 22 gitams, 33 nottuswarams, 2 jatiswarams and
+63 kirtanams, varnams, padams and a daru. 74 are on existing song pages
+(code/ssp/matches.json, 21 of them matched by hand); 46 have new pages
+(PAP_<number>_<name>.html).
+
+Left out, as you asked: the 6 tanams (2.4) and the 2 mangalams (3.8). Also
+not brought in: the sarali and alankaram exercises of the preliminaries
+(pages 17–46), which have no numbered pieces.
+
+## Decisions for you
+
+1. Ragas with no scale on the site, so their pages show none: Saranganata
+   (gitam 2.1.6), Gamaka Kriya (gitam 2.1.21), Paraju (daru 3.6.1) and Manji
+   (kirtanam 3.7.1, Syama Sastri). I have not added scales.
+2. The book names no composer for the gitams and the two jatiswarams; their
+   pages say Unknown.
+3. "Malayāḷapu Kulaśēkhara Mahārāja" (varnam 3.2.2 sāmi ninē, kirtanam 3.4.8
+   mandaradhara) is kept under that name. Is it Swati Tirunal?
+4. Raga names kept as the book has them where the site has no such name:
+   Saranganata (the site has Salanga Nata for Dikshitar's avyājakaruṇā),
+   Kedara (gitam 2.1.22) beside Kedaram (kirtanam 3.4.2).
+5. Kannada titles of new pages: the heading's nasal before a stop is written
+   as an anusvara (gōvinda → ಗೋವಿಂದ). Tell me if any should be spelled
+   otherwise; titles can also be changed in the editor (✎).
+
+## Not yet checked by hand
+
+All 120. The converter's line-length check flags lines whose bars differ in
+length (most in the eka and misra talas, where that is expected); the
+editor shows each piece beside its PDF page.

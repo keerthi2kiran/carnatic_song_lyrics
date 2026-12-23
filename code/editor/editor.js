@@ -838,7 +838,8 @@ function titleEditor(song) {
     titleEditor(song);
     let first = null;
     for (const data of song.ssp) {
-      const pane = addPane(`ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ ${data.id}`, (p) => { p.editor = new NotationEditor(p, "ssp", data, song); });
+      const book = data.source.book === "PAP" ? "ಪ್ರಥಮಾಭ್ಯಾಸ ಪುಸ್ತಕಮು" : "ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ";
+      const pane = addPane(`${book} ${data.id}`, (p) => { p.editor = new NotationEditor(p, "ssp", data, song); });
       first = first || pane;
     }
     for (const n of song.shiv) {

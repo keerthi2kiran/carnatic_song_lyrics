@@ -2,6 +2,7 @@
 
     python -B code/ssp/kannada.py "vā tā pi ga ṇa"    (to try a spelling)
 """
+import re
 import sys
 import unicodedata
 
@@ -23,6 +24,15 @@ DIGITS = str.maketrans("0123456789", "೦೧೨೩೪೫೬೭೮೯")
 
 SWARAS = {"s": "ಸ", "r": "ರಿ", "g": "ಗ", "m": "ಮ", "p": "ಪ", "d": "ದ", "n": "ನಿ",
           "S": "ಸಾ", "R": "ರೀ", "G": "ಗಾ", "M": "ಮಾ", "P": "ಪಾ", "D": "ದಾ", "N": "ನೀ"}
+
+# A nasal before a stop is written as an anusvara, as Kannada writes it:
+# śaṅkara ಶಂಕರ, kāmbhōji ಕಾಂಭೋಜಿ, pañca ಪಂಚ. Before another nasal, or y r l v
+# ś ṣ s h, it stays a letter: anna ಅನ್ನ, amma ಅಮ್ಮ, anya ಅನ್ಯ. Only after a
+# vowel, which ಂ sits on: at the start of a word, or after a consonant
+# (śārṅga ಶಾರ್ಙ್ಗ), it stays.
+NASALS = "nmṅñṇ"
+STOPS = "kgcjṭḍtdpb"
+NASAL_BEFORE_STOP = re.compile(f"(?<=[aāiīuūṛṝeēoōĕŏ])[{NASALS}](?=[{STOPS}])")
 
 unknown = set()                     # letters met that the scheme lacks
 KEYS = sorted(list(CONSONANTS) + list(VOWELS) + list(SIGNS), key=len, reverse=True)
@@ -49,6 +59,7 @@ def word(text):
     # ಂ with no letter before it shows as a broken letter, so write ಮ್.
     if text[:1] in ("ṁ", "ṃ"):
         text = "m" + text[1:]
+    text = NASAL_BEFORE_STOP.sub("ṁ", text)
     out, pending = [], False        # pending: a consonant still waiting for its vowel
     for u in units(text):
         if u in CONSONANTS:
@@ -86,7 +97,7 @@ def word(text):
 # plurals in the edition's headings ("svarams"), its misprints ("caraṇanm"),
 # and names chosen by hand.
 WORDS = {
-    "jatisvaram": "ಜತಿಸ್ವರ", "kālas": "ಕಾಲಗಳು", "svarams": "ಸ್ವರಗಳು", "sāhityas": "ಸಾಹಿತ್ಯಗಳು",
+    "jatisvaram": "ಜತಿಸ್ವರ", "jatīsvaram": "ಜತಿಸ್ವರ", "kālas": "ಕಾಲಗಳು", "svarams": "ಸ್ವರಗಳು", "sāhityas": "ಸಾಹಿತ್ಯಗಳು",
     "sāhiytams": "ಸಾಹಿತ್ಯಗಳು", "caraṇams": "ಚರಣಗಳು", "caraṇanm": "ಚರಣಮ್",
 }
 

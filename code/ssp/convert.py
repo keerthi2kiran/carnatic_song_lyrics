@@ -1,6 +1,10 @@
 """Convert the notation of Sangita Sampradaya Pradarshini into code/ssp/data.
 
     python -B code/ssp/convert.py [PDF folder] [composition id ...]
+    python -B code/ssp/convert.py PAP           (only Prathamabhyasa Pustakamu)
+
+Subbarama Dikshitar's Prathamabhyasa Pustakamu, in the same edition and type,
+is read the same way; its pieces have ids "P2.1.1" (see PAP_SECTIONS).
 
 Reads the English web edition (Swami and Vidya Jayaraman, three LaTeX PDFs)
 and writes one JSON file per composition, every swara with its octave, kaala
@@ -27,7 +31,14 @@ from store import protected, write  # noqa: E402
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
 PDFS = Path(r"G:\Keerthi\carnatic_song_lyrics\SSP")
-BOOKS = [("ssp_cakram1-4.pdf", "I"), ("ssp_cakram5-6.pdf", "II"), ("ssp_7to12.pdf", "III")]
+BOOKS = [("ssp_cakram1-4.pdf", "I"), ("ssp_cakram5-6.pdf", "II"), ("ssp_7to12.pdf", "III"),
+         ("prathamAbhyAsa_pustakamu.pdf", "PAP")]
+# Prathamabhyasa Pustakamu: the kind of piece in each section. Sections not
+# listed (2.4 tānams, 3.8 maṅgaḷams) are left out, at the user's request
+# (24 December 2026). A piece's heading there is "name — raga — tala — composer".
+PAP_SECTIONS = {"2.1": "gītam", "2.3": "nōṭṭusvaram", "2.5": "jatīsvaram", "3.1": "kīrtana",
+                "3.2": "varṇam", "3.3": "tāna varṇam", "3.4": "kīrtana", "3.5": "padam", "3.6": "daru",
+                "3.7": "kīrtana"}
 
 SWARA_LETTERS = set("srgmpdnSRGMPDN")
 # Symbols printed above a swara (key on page 19 of volume I).
@@ -199,12 +210,15 @@ def page_rows(page):
         if not page.rotated and (row.oy < 64 or row.oy > 728):
             continue                # running heads and page numbers
         row.kind = classify(row)
+        if page.rotated and row.kind == "title" and re.fullmatch(r"page \d+", row.text):
+            continue                # the page number of a page turned sideways
         keep.append(row)
     return keep, marks
 
 
 def scan_book(path, book, pages=None):
     """Every composition in one PDF: its heading and its rows, in order."""
+    prefix = "P" if book == "PAP" else ""
     doc = fitz.open(path)
     toc = [(level, title, page) for level, title, page in doc.get_toc()]
     compositions, current = [], None
@@ -223,7 +237,7 @@ def scan_book(path, book, pages=None):
                 number = next((HEADING.match(t) for t in tokens if HEADING.match(t)), None)
                 raga_number = next((RAGA_HEADING.match(t) for t in tokens[:1] if RAGA_HEADING.match(t)), None)
                 if number:
-                    current = {"id": ".".join(number.groups()), "book": book, "pdf": path.name,
+                    current = {"id": prefix + ".".join(number.groups()), "book": book, "pdf": path.name,
                                "heading": " ".join(t for t in tokens if not HEADING.match(t)),
                                "pages": [page.number], "rows": [], "raga": dict(raga), "subtitle": []}
                     compositions.append(current)
@@ -232,6 +246,8 @@ def scan_book(path, book, pages=None):
                 if current is not None and just_titled and not raga_number:
                     current["subtitle"].append(text)
                     continue
+                if current is not None and plain(text) == plain(current["heading"]):
+                    continue        # the heading again, on a page turned sideways
                 if raga_number:
                     raga["janya"] = (".".join(raga_number.groups()), " ".join(tokens[1:]))
                 elif re.match(r"^m[eē]ḷa \d+", text):
@@ -577,6 +593,37 @@ def build(comp):
     return blocks, prose
 
 
+def pap_section(comp):
+    """'2.1' for piece P2.1.4."""
+    return ".".join(comp["id"][1:].split(".")[:2])
+
+
+def pap_json(comp, blocks, prose):
+    """A piece of Prathamabhyasa Pustakamu: what its heading and section say."""
+    section = pap_section(comp)
+    kind = PAP_SECTIONS[section]
+    parts = [p.strip() for p in re.split(r"\s*[—–]\s*", comp["heading"]) if p.strip()]
+    name, composer, raga, tala = "", "", "", ""
+    if kind == "nōṭṭusvaram":         # "name — tiśram"; the composer is in the section's heading
+        name, tala = parts[0], parts[1] if len(parts) > 1 else ""
+        composer = re.split(r"[—–]", comp["raga"]["janya"][1])[-1].strip()
+    elif kind == "jatīsvaram":        # "jatīsvaram — bilahari rāgam — ādi tāḷam"
+        raga, tala = parts[1], parts[2]
+    else:                             # "name — raga — tala [— composer]"
+        name, raga, tala = parts[0], parts[1], parts[2]
+        composer = parts[3] if len(parts) > 3 else ""
+    # "sāmi ninē (cauka varṇam)", "taruṇi (tāna)": the kind, not the name.
+    name = re.sub(r"\s*\(.*?\)", "", name).strip()
+    raga = re.sub(r"\s*rāgam$", "", raga).strip()
+    return {
+        "id": comp["id"], "checked": False,
+        "source": {"book": comp["book"], "pdf": comp["pdf"], "pages": comp["pages"]},
+        "type": kind, "tala": tala, "composer": composer, "raga": raga, "section": section,
+        "heading": comp["heading"], "subtitle": comp["subtitle"], "mela": None, "janya": None,
+        "blocks": blocks, "prose": prose, "outline": "", "title": unicodedata.normalize("NFC", name),
+    }
+
+
 def to_json(comp, blocks, prose):
     parts = [p.strip() for p in re.split(r"\s*[—–]\s*", comp["heading"]) if p.strip()]
     kind = parts[0].rstrip("*† ") if parts else ""
@@ -704,6 +751,9 @@ def skipped(heading):
 
 def main(argv):
     folder = Path(argv[0]) if argv and Path(argv[0]).is_dir() else PDFS
+    # "PAP" reads only Prathamabhyasa Pustakamu; without it, only SSP.
+    pap = "PAP" in argv
+    argv = [a for a in argv if a != "PAP"]
     # "II:284-288" reads only those pages of the second book (for testing).
     ranges ={a.split(":")[0]: tuple(map(int, a.split(":")[1].split("-"))) for a in argv if re.match(r"^I+:\d+-\d+$", a)}
     wanted = set(a for a in argv if not Path(a).is_dir() and a.split(":")[0] not in ranges)
@@ -712,19 +762,27 @@ def main(argv):
     for name, book in BOOKS:
         if ranges and book not in ranges:
             continue
+        if pap != (book == "PAP"):
+            continue
         comps, toc = scan_book(folder / name, book, ranges.get(book))
         outline_titles(comps, toc)
         for comp in comps:
             if wanted and comp["id"] not in wanted:
                 continue
-            blocks, prose = build(comp)
-            if skipped(comp["heading"]):
-                continue
-            data = to_json(comp, blocks, prose)
-            data["outline"] = comp.get("outline", "")
-            data["title"], sure = spelled_title(comp.get("name", ""), blocks)
-            if not sure:
-                data["title_unsure"] = True
+            if book == "PAP":
+                if pap_section(comp) not in PAP_SECTIONS:
+                    continue
+                blocks, prose = build(comp)
+                data = pap_json(comp, blocks, prose)
+            else:
+                blocks, prose = build(comp)
+                if skipped(comp["heading"]):
+                    continue
+                data = to_json(comp, blocks, prose)
+                data["outline"] = comp.get("outline", "")
+                data["title"], sure = spelled_title(comp.get("name", ""), blocks)
+                if not sure:
+                    data["title_unsure"] = True
             data["check"] = timing(blocks)
             data["check"]["problems"] = problems(comp, blocks)
             out = DATA / f"{data['id']}.json"

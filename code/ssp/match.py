@@ -20,7 +20,11 @@ sys.path.insert(0, str(HERE.parent))
 COMPOSERS = [("muttusvāmi", "Muthuswami Dikshitar"), ("tyāgayya", "Tyagaraja"), ("śyāmā", "Shyama Shastri"),
              ("purandara", "Purandara Dasa"), ("rāmadāsar", "Bhadrachala Ramadasu"),
              ("svātittirunāḷ", "Swati Tirunal"), ("pallavi gōpālayyar", "Pallavi Gopala Iyer"),
-             ("ponnay", "Ponnaiah Pillai"), ("ponnai", "Ponnaiah Pillai")]
+             ("ponnay", "Ponnaiah Pillai"), ("ponnai", "Ponnaiah Pillai"),
+             # Prathamabhyasa Pustakamu's spellings.
+             ("tyāgarāja", "Tyagaraja"), ("śyāma śāstri", "Shyama Shastri"), ("purandardāsa", "Purandara Dasa"),
+             ("rāmadāsa", "Bhadrachala Ramadasu"), ("kṣētrajña", "Kshetrayya"), ("vīṇa kuppayyar", "Venai Kuppaiyer"),
+             ("subbarāma", "Subbarama Dikshitar")]
 
 
 def composer_of(name):
@@ -77,6 +81,8 @@ def accepted(best, known_composer):
 
 
 def raga_of(d):
+    if d["id"].startswith("P"):
+        return d["raga"]
     if d.get("janya") and d["id"].split(".")[1] != "0":
         return d["janya"][1].split("—")[-1].strip()
     return (d.get("mela") or [0, ""])[1]
@@ -89,7 +95,7 @@ def main():
     keep = json.loads((HERE / "matches.json").read_text(encoding="utf-8")) if (HERE / "matches.json").exists() else {}
     fixed = keep.get("by_hand", {})
     found = {}
-    for path in sorted((HERE / "data").glob("*.json"), key=lambda p: [int(x) for x in p.stem.split(".")]):
+    for path in sorted((HERE / "data").glob("*.json"), key=lambda p: [p.stem[0] == "P"] + [int(x) for x in re.findall(r"\d+", p.stem)]):
         d = json.loads(path.read_text(encoding="utf-8"))
         d["raga"] = raga_of(d)
         best = candidates(d, songs) if d["title"] else []
@@ -105,7 +111,7 @@ def main():
             found.pop(k, None)
     out = {"_help": "SSP composition id -> song page it is shown on. 'by_hand' overrides the automatic "
                     "matches (null: no page). Made by match.py.", "by_hand": fixed,
-           "matches": dict(sorted(found.items(), key=lambda kv: [int(x) for x in kv[0].split(".")]))}
+           "matches": dict(sorted(found.items(), key=lambda kv: [kv[0][0] == "P"] + [int(x) for x in re.findall(r"\d+", kv[0])]))}
     (HERE / "matches.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(len(found), "matched")
 

@@ -75,6 +75,27 @@ def gamaka(symbols):
     return f'<span class="gk">{"".join(out)}</span>'
 
 
+def nasals_before_stops(sung):
+    """sung: the syllables of one line of sahitya in order, as [cell, index]
+    pairs (cell: that swara's list of words). A nasal that closes a syllable,
+    or stands alone, before a syllable starting with a stop is an anusvara
+    ("raṅ ga" ರಂ ಗ, "kā n ti" ಕಾಂತಿ, "ra ṇga" ರಂ ಗ); kannada.word does the same
+    inside a syllable. Before a nasal it stays: "an na" ಅನ್ ನ. A lone m stays ಮ್."""
+    nasals, stops = kannada.NASALS, kannada.STOPS
+    for (cell, i), (nxt, j) in zip(sung, sung[1:]):
+        word, after = cell[i].lower(), nxt[j].lower()
+        if not word or not after:
+            continue
+        if len(after) > 1 and after[0] in nasals and after[1] in stops and ends_in_vowel(word):
+            nxt[j] = "ṁ" + nxt[j][1:]          # "ra ṇga": the ṁ joins ra below
+        elif after[0] in stops and word[-1] in nasals and word != "m":
+            before = word[-2:-1]
+            if before in NASAL:
+                cell[i] = cell[i][:-1]          # "kaṁn ja": the ṁ is already there
+            elif not before or ends_in_vowel(before):
+                cell[i] = cell[i][:-1] + "ṁ"    # "raṅ ga", "kā n ti"
+            # after a consonant ("zhn") the nasal stays a letter
+
 def join_nasals(data):
     """The book often prints a held anusvara as its own syllable: "li ṁ ga ṁ ṁ".
     In Kannada the first ṁ joins the syllable before it if that ends in a vowel
@@ -91,15 +112,22 @@ def join_nasals(data):
         last = None                 # (word list, index) of the syllable a ṁ may join
         consonant = None            # a syllable that is only consonants, waiting for its vowel
         for block in data["blocks"]:
+            if "line" in block:
+                for item in block["line"]:
+                    if item.get(key):
+                        text = unicodedata.normalize("NFC", item[key]).replace("ṙ", "ṛ")
+                        words[id(item)] = (item, text.split())
+                sung = [(cell, i) for item in block["line"] if id(item) in words
+                        for cell in [words[id(item)][1]] for i, w in enumerate(cell) if w.lower() not in HELD]
+                nasals_before_stops(sung)
+        for block in data["blocks"]:
             if "line" not in block:
                 last = consonant = None     # a new section starts afresh
                 continue
             for item in block["line"]:
                 if not item.get(key):
                     continue
-                text = unicodedata.normalize("NFC", item[key]).replace("ṙ", "ṛ")
-                cell = text.split()
-                words[id(item)] = (item, cell)
+                cell = words[id(item)][1]
                 for i, word in enumerate(cell):
                     bare = word.lower()
                     if bare in HELD:

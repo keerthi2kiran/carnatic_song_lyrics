@@ -1,5 +1,7 @@
 """Sangita Sampradaya Pradarshini on the site: the notation section of a song
 page, pages for the compositions the collection does not have, and ssp.html.
+Prathamabhyasa Pustakamu (ids "P2.1.1", book "PAP") is shown the same way,
+with its own index, pap.html.
 
 Used by static.py. Reads code/ssp/data (see convert.py) and matches.json.
 """
@@ -22,6 +24,7 @@ HERE = Path(__file__).resolve().parent
 
 # SSP's names for kinds of composition, and the site's.
 TYPES = [("varṇam", "Varnams"), ("svarajati", "Swarajathis"), ("jatisvaram", "Jathiswarams"),
+         ("jatīsvaram", "Jathiswarams"), ("gītam", "Geethams"), ("nōṭṭusvaram", "Nottuswaras"),
          ("padam", "Padams"), ("pada", "Padams"), ("daru", "Darus"), ("prabandham", "Prabandhas"),
          ("ūḷādi", "Suladis"), ("kīrtana", "Krithis")]
 # The same composer spelled several ways in the book, and names the site already uses.
@@ -38,7 +41,34 @@ COMPOSERS = [
     ("mūkkup", "Mukkup Pulavar"), ("mūkkuppulavar", "Mukkup Pulavar"), ("vīrabhadrayyā", "Virabhadrayya"),
     ("vīṇai kuppayyar", "Venai Kuppaiyer"), ("lakṃīkānta", "Lakshmikanta Maharaju"),
     ("pūrv", "Traditional"), ("prācīna", "Traditional"),
+    # Prathamabhyasa Pustakamu's spellings.
+    ("tyāgarāja", "Tyagaraja"), ("śyāma śāstri", "Shyama Shastri"), ("purandardāsa", "Purandara Dasa"),
+    ("rāmadāsa", "Bhadrachala Ramadasu"), ("vīṇa kuppayyar", "Venai Kuppaiyer"),
+    ("violin ponnusvāmi", "Violin Ponnuswamy"), ("rāmnād śrīnivāsa", "Ramanathapuram Srinivasa Iyengar"),
+    ("śēṣayyaṅgār", "Margadarshi Seshayyangar"), ("eṭṭayapuram", "Ettayapuram Maharaja"),
 ]
+BOOKS = {
+    "SSP": {"kn": "ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ", "en": "Sangita Sampradaya Pradarshini", "index": "ssp.html",
+            "credit": "From Subbarama Dikshitar's <i>Sangita Sampradaya Pradarshini</i> (1904), English web "
+                      "edition by Swami and Vidya Jayaraman"},
+    "PAP": {"kn": "ಪ್ರಥಮಾಭ್ಯಾಸ ಪುಸ್ತಕಮು", "en": "Prathamabhyasa Pustakamu", "index": "pap.html",
+            "credit": "From Subbarama Dikshitar's <i>Prathamabhyasa Pustakamu</i> (1905), English web edition "
+                      "by P. P. Narayanaswami (June 2010)"},
+}
+
+
+def book_of(data):
+    """"PAP" for Prathamabhyasa Pustakamu, else "SSP"."""
+    return "PAP" if data["source"]["book"] == "PAP" else "SSP"
+
+
+# Prathamabhyasa Pustakamu's sections, as they are named on pap.html.
+PAP_SECTIONS = [("2.1", "ಗೀತೆಗಳು", "Gitams"), ("2.3", "ನೋಟ್ಟುಸ್ವರಗಳು — ಮುತ್ತುಸ್ವಾಮಿ ದೀಕ್ಷಿತರು",
+                 "Nottuswarams — Muttuswami Dikshitar"), ("2.5", "ಜತಿಸ್ವರಗಳು", "Jatiswarams"),
+                ("3.1", "ಕೀರ್ತನೆಗಳು", "Kirtanams"), ("3.2", "ವರ್ಣಗಳು", "Varnams"),
+                ("3.3", "ತಾನ ವರ್ಣಗಳು", "Tana varnams"), ("3.4", "ಆರಂಭಿಕರಿಗೆ ಕೀರ್ತನೆಗಳು",
+                 "Kirtanams useful for beginners"), ("3.5", "ಪದಗಳು", "Padams"), ("3.6", "ದರು", "Daruvu"),
+                ("3.7", "ಕೀರ್ತನೆಗಳು", "Kirtanams")]
 
 
 def ascii_name(value):
@@ -65,6 +95,8 @@ def composer_of(data):
 
 def raga_of(data):
     """(IAST name, mela number)."""
+    if book_of(data) == "PAP":
+        return data["raga"], 0
     mela = data.get("mela") or [0, ""]
     if data.get("janya") and data["id"].split(".")[1] != "0":
         return data["janya"][1].split("—")[-1].strip(), mela[0]
@@ -79,7 +111,7 @@ def tala_of(data):
 def ready(data):
     """A piece as read from its file, with what the pages need worked out."""
     data["raga_iast"], data["mela_number"] = raga_of(data)
-    data["order"] = [int(x) for x in data["id"].split(".")]
+    data["order"] = [book_of(data) == "PAP"] + [int(x) for x in re.findall(r"\d+", data["id"])]
     return data
 
 
@@ -97,12 +129,16 @@ def matches():
 
 def page_name(data):
     slug = re.sub(r"[^a-zA-Z0-9]+", "_", ascii_name(data["title"] or data["type"]))[:40].strip("_")
+    if book_of(data) == "PAP":
+        return f"PAP_{data['id'][1:].replace('.', '-')}_{slug}.html"
     return f"SSP_{data['id'].replace('.', '-')}_{slug}.html"
 
 
-def songs(template, known_ragas):
+def songs(template, known_ragas, composer_types=None):
     """Song records for the pieces no song page has. known_ragas: the site's
-    raga names, so that 'haṁsadhvani' joins 'Hamsadhwani'."""
+    raga names, so that 'haṁsadhvani' joins 'Hamsadhwani'. composer_types: the
+    site's kind of piece for some composers (Purandara Dasa's are Keerthanas);
+    used for Prathamabhyasa Pustakamu's kīrtanams."""
     by_skeleton = {}
     for name, n in Counter(known_ragas).most_common():
         by_skeleton.setdefault(skeleton(name), name)
@@ -111,17 +147,22 @@ def songs(template, known_ragas):
     for data in load():
         if data["id"] in taken:
             continue
-        raga = by_skeleton.get(skeleton(data["raga_iast"])) or ascii_name(data["raga_iast"])
+        # Prathamabhyasa Pustakamu often leaves off the final m ("mōhana" is Mohanam).
+        raga = (by_skeleton.get(skeleton(data["raga_iast"])) or by_skeleton.get(skeleton(data["raga_iast"] + "m"))
+                or ascii_name(data["raga_iast"]))
         raga = " ".join(w[:1].upper() + w[1:] for w in raga.split())
         title = ascii_name(data["title"]) if data["title"] else f"{ascii_name(data['type'])} ({raga})"
         title_kn = kannada.text(data["title"]) if data["title"] else \
             f"{kannada.text(data['type'])} ({kannada.text(data['raga_iast'])})"
+        kind = kind_of(data)
+        if book_of(data) == "PAP" and kind == "Krithis":
+            kind = (composer_types or {}).get(composer_of(data), kind)
         song = dict.fromkeys(template)
         song.update(Name=title, Namekey=title, Name_kannada=title_kn, Composer=composer_of(data),
                     Composer_kannada=kannada.text(re.sub(r"\(.*?\)", "", data["composer"]).strip()),
                     Raga=raga, Raga_kannada=kannada.text(data["raga_iast"]), Tala=tala_of(data),
                     Tala_kannada=kannada.text(data["tala"]), Lang="", Lang_kannada="",
-                    added={"file": page_name(data), "type": kind_of(data)}, ssp=[data])
+                    added={"file": page_name(data), "type": kind}, ssp=[data])
         out.append(song)
     return out
 
@@ -152,6 +193,8 @@ def facts(data):
 def pages_text(data):
     pages = data["source"]["pages"]
     span = str(pages[0]) if len(pages) == 1 else f"{pages[0]}–{pages[-1]}"
+    if book_of(data) == "PAP":
+        return f'{data["source"]["pdf"]}, PDF page{"s" if len(pages) > 1 else ""} {span}'
     return f'volume {data["source"]["book"]} ({data["source"]["pdf"]}), PDF page{"s" if len(pages) > 1 else ""} {span}'
 
 
@@ -160,7 +203,10 @@ BOOK_PDF = {"I": "ssp_cakram1-4.pdf", "II": "ssp_cakram5-6.pdf", "III": "ssp_7to
 
 
 def raga_key(data):
-    """"29.9" for a janya raga, "29" for a mela raga: the keys of murcchana.json."""
+    """"29.9" for a janya raga, "29" for a mela raga: the keys of murcchana.json
+    (None for Prathamabhyasa Pustakamu, which gives no mūrcchana)."""
+    if book_of(data) == "PAP":
+        return None
     return data["janya"][0] if data.get("janya") else str(data["mela"][0])
 
 
@@ -186,7 +232,7 @@ def murcchana_block(song):
 
 def murcchana_html(keys):
     """SSP's mūrcchana for these raga keys ("65.4"), or "" for none."""
-    keys = [k for k in keys if k in MURCCHANA]
+    keys = [k for k in keys if k and k in MURCCHANA]
     parts = []
     for key in keys:
         entry = MURCCHANA[key]
@@ -206,12 +252,13 @@ def block(song):
     out = []
     for data in song.get("ssp", []):
         kn, en = facts(data)
+        book = BOOKS[book_of(data)]
         checked = data.get("checked")
         note_kn = "" if checked else ('<p class="hint" lang="kn">ಈ ಸ್ವರಲಿಪಿಯನ್ನು PDF ಇಂದ ಯಂತ್ರದ ಮೂಲಕ ಓದಲಾಗಿದೆ; '
                                       'ಇನ್ನೂ ಕೈಯಿಂದ ಪರಿಶೀಲಿಸಿಲ್ಲ.</p>')
         note_en = "" if checked else ' Read from the PDF by program; not yet checked by hand.'
         out.append(f"""<section class="notation ssp" id="ssp-{data['id']}">
-<h2>ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ <span class="en">Sangita Sampradaya Pradarshini</span></h2>
+<h2>{book["kn"]} <span class="en">{book["en"]}</span></h2>
 <p class="ssp-facts" lang="kn">{kn}</p>
 <p class="ssp-facts en" lang="en">{data['id']} · {en}</p>
 {note_kn}
@@ -222,9 +269,8 @@ def block(song):
 <div class="written">
 {render.notation(data, False)}
 </div></details>
-<p class="hint">From Subbarama Dikshitar's <i>Sangita Sampradaya Pradarshini</i> (1904), English web edition by
-Swami and Vidya Jayaraman, {pages_text(data)}.{note_en} <a href="ssp.html#key">Symbols</a> ·
-<a href="ssp.html">All SSP compositions</a></p>
+<p class="hint">{book["credit"]}, {pages_text(data)}.{note_en} <a href="ssp.html#key">Symbols</a> ·
+<a href="{book["index"]}">All {"SSP" if book_of(data) == "SSP" else book["en"]} compositions</a></p>
 </section>""")
     return "\n".join(out)
 
@@ -235,6 +281,8 @@ def index_body(pieces_pages):
     by_mela = defaultdict(list)
     mela_names = {}
     for data in load():
+        if book_of(data) == "PAP":
+            continue
         n = data["mela_number"]
         by_mela[n].append(data)
         if data.get("mela"):
@@ -253,7 +301,7 @@ def index_body(pieces_pages):
         name = mela_names.get(n, "")
         sections.append(f'<h3 id="mela-{n}">{n}. <span lang="kn">{esc(kannada.text(name))}</span> '
                         f'<span class="en">{esc(name)}</span></h3><ul class="notated">{"".join(rows)}</ul>')
-    count = len(pieces_pages)
+    count = sum(1 for k in pieces_pages if not k.startswith("P"))
     return f"""<section><h2>ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ <span class="en">Sangita Sampradaya Pradarshini</span></h2>
 <p lang="kn">ಸುಬ್ಬರಾಮ ದೀಕ್ಷಿತರ ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿಯ (1904) {count} ರಚನೆಗಳ ಸ್ವರಲಿಪಿ, ಗಮಕ ಚಿಹ್ನೆಗಳ ಸಹಿತ, ಕನ್ನಡ ಲಿಪಿಯಲ್ಲಿ.
 ಕಾಲ (ವೇಗ) ಪುಸ್ತಕದಲ್ಲಿ ಇರುವಂತೆಯೇ ಇದೆ. ಗೀತೆ, ತಾನ, ಸಂಚಾರಿಗಳು ಇನ್ನೂ ಸೇರಿಲ್ಲ.</p>
@@ -267,6 +315,40 @@ included. The pages are read from the PDF by program and have not been checked b
 {key_html()}
 </section>
 <section><h2>ಮೇಳಗಳ ಪ್ರಕಾರ <span class="en">By mela</span></h2>
+{"".join(sections)}
+</section>"""
+
+
+def pap_index_body(pieces_pages):
+    """pap.html: Prathamabhyasa Pustakamu's pieces, section by section."""
+    by_section = defaultdict(list)
+    for data in load():
+        if book_of(data) == "PAP" and data["id"] in pieces_pages:
+            by_section[data["section"]].append(data)
+    sections = []
+    for key, kn, en in PAP_SECTIONS:
+        rows = []
+        for data in by_section.get(key, []):
+            page, title_kn, title_en = pieces_pages[data["id"]]
+            about = [kannada.text(data["raga_iast"]), kannada.text(data["tala"]), kannada.text(data["composer"]),
+                     data["id"][1:]]
+            rows.append(f'<li><a href="{page}#ssp-{data["id"]}"><span lang="kn">{esc(title_kn)}</span> '
+                        f'<span class="en">{esc(title_en)}</span>'
+                        f'<small lang="kn">{esc(" · ".join(p for p in about if p.strip()))}</small></a></li>')
+        if rows:
+            sections.append(f'<h3 id="s{key}">{key} <span lang="kn">{kn}</span> <span class="en">{en}</span></h3>'
+                            f'<ul class="notated">{"".join(rows)}</ul>')
+    count = sum(1 for k in pieces_pages if k.startswith("P"))
+    return f"""<section><h2>ಪ್ರಥಮಾಭ್ಯಾಸ ಪುಸ್ತಕಮು <span class="en">Prathamabhyasa Pustakamu</span></h2>
+<p lang="kn">ಸುಬ್ಬರಾಮ ದೀಕ್ಷಿತರ ಪ್ರಥಮಾಭ್ಯಾಸ ಪುಸ್ತಕಮು (1905) – ಆರಂಭಿಕರಿಗಾಗಿ ಬರೆದ ಪುಸ್ತಕ – ಇದರ {count} ರಚನೆಗಳ ಸ್ವರಲಿಪಿ,
+ಗಮಕ ಚಿಹ್ನೆಗಳ ಸಹಿತ, ಕನ್ನಡ ಲಿಪಿಯಲ್ಲಿ. ಕಾಲ (ವೇಗ) ಪುಸ್ತಕದಲ್ಲಿ ಇರುವಂತೆಯೇ ಇದೆ. ತಾನ, ಮಂಗಳಗಳು ಸೇರಿಲ್ಲ.</p>
+<p class="hint">{count} compositions from Subbarama Dikshitar's <i>Prathamabhyasa Pustakamu</i> (1905), his book
+for beginners, in Kannada script with the gamaka symbols, from the English web edition by P. P. Narayanaswami
+(June 2010). Swaras and sahitya are transliterated letter for letter; the kaala is as printed. The tanams and
+mangalams are not included. The pages are read from the PDF by program and have not been checked by hand.
+The symbols are those of <a href="ssp.html#key">Sangita Sampradaya Pradarshini</a>.</p>
+</section>
+<section><h2>ವಿಭಾಗಗಳು <span class="en">Sections</span></h2>
 {"".join(sections)}
 </section>"""
 

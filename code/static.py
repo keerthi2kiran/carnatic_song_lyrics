@@ -123,7 +123,8 @@ def assign_filenames(songs):
     groups = defaultdict(list)
     for song in songs:
         groups[sanitize_filename(song["Name"]).lower() or "song"].append(song)
-    reserved = {"index", "credits", "composers", "compositions", "ragas", "languages", "notation", "ssp", "ssp_songs"}
+    reserved = {"index", "credits", "composers", "compositions", "ragas", "languages", "notation", "ssp", "ssp_songs",
+                "pap"}
     if reserved & set(groups):
         raise SystemExit("A song name clashes with a site page")
     used = set(groups) | reserved
@@ -223,7 +224,7 @@ def load_songs():
                     Lang=entry["language"], Lang_kannada=entry["language_kn"], added=entry, **entry.get("lyrics", {}))
         songs.append(song)
     # Sangita Sampradaya Pradarshini pieces that no song page has.
-    songs += ssp.songs(songs[0], [clean(s["Raga"]) for s in songs])
+    songs += ssp.songs(songs[0], [clean(s["Raga"]) for s in songs], COMPOSER_TYPES)
     merge_spellings(songs, "Raga")
     merge_spellings(songs, "Tala")
     for song in songs:
@@ -575,7 +576,8 @@ def notation_section(listed):
 <p class="hint" lang="kn">ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಸ್ವರಲಿಪಿ, ಸಾಹಿತ್ಯದ ಅಕ್ಷರಗಳ ಕೆಳಗೆ.</p>
 <ul class="chips">{chips}</ul>
 <p class="hint"><a href="notation.html">{len(notated) - len(checked)} more songs with notation &rsaquo;</a></p>
-<p class="hint"><a href="ssp_songs.html"><span lang="kn">ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿಯ {sum(1 for s in listed if s.get("ssp"))} ರಚನೆಗಳು</span>, with gamakas: search &rsaquo;</a></p>
+<p class="hint"><a href="ssp_songs.html"><span lang="kn">ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿಯ {sum(1 for s in listed if from_book(s, "SSP"))} ರಚನೆಗಳು</span>, with gamakas: search &rsaquo;</a></p>
+<p class="hint"><a href="pap.html"><span lang="kn">ಪ್ರಥಮಾಭ್ಯಾಸ ಪುಸ್ತಕಮು: {pieces_from(listed, "PAP")} ರಚನೆಗಳು</span>: gitams, nottuswarams, kirtanams for beginners &rsaquo;</a></p>
 </section>"""
 
 
@@ -592,15 +594,20 @@ def notation_page(listed):
         for n in load_notations()["notations"] if not n["song"])
     return f"""<section><h2>Notation</h2>
 <p class="hint">{len(rows)} songs: {sum(1 for s in listed if s.get("notations"))} notated by <a href="https://www.shivkumar.org/music/">Shivkumar Kalyanaraman</a>,
-{sum(1 for s in listed if s.get("ssp"))} from <a href="ssp.html"><i>Sangita Sampradaya Pradarshini</i></a>.</p>
+{sum(1 for s in listed if from_book(s, "SSP"))} from <a href="ssp.html"><i>Sangita Sampradaya Pradarshini</i></a>,
+{sum(1 for s in listed if from_book(s, "PAP"))} from <a href="pap.html"><i>Prathamabhyasa Pustakamu</i></a>.</p>
 <div class="search"><input id="nq" type="search" placeholder="Search title, raga or lyrics" aria-label="Search songs with notation" autocomplete="off" enterkeyhint="search"></div>
 <p class="hint" id="nstatus" aria-live="polite"></p>
 <ul class="notated">{"".join(rows)}</ul></section>
 <section><h2>Exercises</h2><ul class="exercises">{exercises}</ul></section>
 <section><h2 lang="kn">ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ</h2>
-<p><a href="ssp.html">{sum(len(s.get("ssp", [])) for s in listed)} compositions from Subbarama Dikshitar's
+<p><a href="ssp.html">{pieces_from(listed, "SSP")} compositions from Subbarama Dikshitar's
 <i>Sangita Sampradaya Pradarshini</i> (1904), with gamakas &rsaquo;</a></p>
-<p><a href="ssp_songs.html">ಹುಡುಕಿ <span class="en">Search the compositions with SSP notation</span> &rsaquo;</a></p></section>"""
+<p><a href="ssp_songs.html">ಹುಡುಕಿ <span class="en">Search the compositions with SSP notation</span> &rsaquo;</a></p></section>
+<section><h2 lang="kn">ಪ್ರಥಮಾಭ್ಯಾಸ ಪುಸ್ತಕಮು</h2>
+<p><a href="pap.html">{pieces_from(listed, "PAP")} compositions from Subbarama Dikshitar's
+<i>Prathamabhyasa Pustakamu</i> (1905), his book for beginners: gitams, nottuswarams, kirtanams, varnams and
+padams, with gamakas &rsaquo;</a></p></section>"""
 
 
 def lyrics_block(song, script, heading=None):
@@ -902,6 +909,25 @@ def menu_pages(listed):
                          scripts.get(name, []), "menu-page")
 
 
+def from_book(song, book):
+    """Song has a piece from this book: "SSP" or "PAP" (Prathamabhyasa Pustakamu)."""
+    return any(ssp.book_of(d) == book for d in song.get("ssp", []))
+
+
+def pieces_from(songs, book):
+    return sum(1 for s in songs for d in s.get("ssp", []) if ssp.book_of(d) == book)
+
+
+def pap_page(songs):
+    pieces = {}
+    for song in songs:
+        for data in song.get("ssp", []):
+            pieces[data["id"]] = (song["file"], song["title_kn"], song["title"])
+    return page(f"ಪ್ರಥಮಾಭ್ಯಾಸ ಪುಸ್ತಕಮು – {SITE_TITLE}",
+                f'{site_header("notation.html")}\n<main class="home browse ssp-index">\n{ssp.pap_index_body(pieces)}\n</main>',
+                [], "menu-page")
+
+
 def ssp_page(songs):
     pieces = {}
     for song in songs:
@@ -915,8 +941,8 @@ def ssp_page(songs):
 def ssp_songs_page(listed):
     """Only the compositions with SSP notation, searchable as on the notation page."""
     rows = []
-    for song in sorted((s for s in listed if s.get("ssp")), key=lambda s: s["title"].lower()):
-        types = sorted({ssp.kannada.text(d["type"]) for d in song["ssp"]})
+    for song in sorted((s for s in listed if from_book(s, "SSP")), key=lambda s: s["title"].lower()):
+        types = sorted({ssp.kannada.text(d["type"]) for d in song["ssp"] if ssp.book_of(d) == "SSP"})
         details = " · ".join(v for v in [song["composer_kn"] or song["composer"], song["raga_kn"] or song["raga"]] + types if v)
         rows.append(f'<li><a href="{song["file"]}">{both_names(song["title_kn"], song["title"])}'
                     f'<small>{html.escape(details)}</small></a></li>')
@@ -1087,6 +1113,7 @@ def main():
         write(DOCS / name, text)
     write(DOCS / "ssp.html", ssp_page(songs))
     write(DOCS / "ssp_songs.html", ssp_songs_page(listed))
+    write(DOCS / "pap.html", pap_page(songs))
     print(f"Built {len(songs)} song pages ({len(listed)} listed) and the home page in {DOCS}")
 
 
