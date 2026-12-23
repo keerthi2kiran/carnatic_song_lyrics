@@ -25,14 +25,15 @@ DIGITS = str.maketrans("0123456789", "೦೧೨೩೪೫೬೭೮೯")
 SWARAS = {"s": "ಸ", "r": "ರಿ", "g": "ಗ", "m": "ಮ", "p": "ಪ", "d": "ದ", "n": "ನಿ",
           "S": "ಸಾ", "R": "ರೀ", "G": "ಗಾ", "M": "ಮಾ", "P": "ಪಾ", "D": "ದಾ", "N": "ನೀ"}
 
-# A nasal before a stop is written as an anusvara, as Kannada writes it:
-# śaṅkara ಶಂಕರ, kāmbhōji ಕಾಂಭೋಜಿ, pañca ಪಂಚ. Before another nasal, or y r l v
-# ś ṣ s h, it stays a letter: anna ಅನ್ನ, amma ಅಮ್ಮ, anya ಅನ್ಯ. Only after a
+# A nasal before a stop, or before ś ṣ s h, is written as an anusvara, as
+# Kannada writes it: śaṅkara ಶಂಕರ, kāmbhōji ಕಾಂಭೋಜಿ, pañca ಪಂಚ, haṁsa ಹಂಸ.
+# Before another nasal, or y r l v, it stays a letter: anna ಅನ್ನ, amma ಅಮ್ಮ,
+# anya ಅನ್ಯ. Only after a
 # vowel, which ಂ sits on: at the start of a word, or after a consonant
 # (śārṅga ಶಾರ್ಙ್ಗ), it stays.
 NASALS = "nmṅñṇ"
 STOPS = "kgcjṭḍtdpb"
-NASAL_BEFORE_STOP = re.compile(f"(?<=[aāiīuūṛṝeēoōĕŏ])[{NASALS}](?=[{STOPS}])")
+NASAL_BEFORE_STOP = re.compile(f"(?<=[aāiīuūṛṝeēoōĕŏ])[{NASALS}](?=[{STOPS}śṣsh])")
 
 unknown = set()                     # letters met that the scheme lacks
 KEYS = sorted(list(CONSONANTS) + list(VOWELS) + list(SIGNS), key=len, reverse=True)
@@ -99,6 +100,7 @@ def word(text):
 WORDS = {
     "jatisvaram": "ಜತಿಸ್ವರ", "jatīsvaram": "ಜತಿಸ್ವರ", "kālas": "ಕಾಲಗಳು", "svarams": "ಸ್ವರಗಳು", "sāhityas": "ಸಾಹಿತ್ಯಗಳು",
     "sāhiytams": "ಸಾಹಿತ್ಯಗಳು", "caraṇams": "ಚರಣಗಳು", "caraṇanm": "ಚರಣಮ್",
+    "nōṭṭusvaram": "ನೋಟ್ಟುಸ್ವರ", "caturaśram": "ಚತುರಶ್ರ", "tiśram": "ತಿಶ್ರ",
 }
 
 
@@ -110,6 +112,20 @@ def text(value):
         given = WORDS.get(core.lower())
         out.append(given + w[len(core):] if given else word(w))
     return " ".join(out)
+
+
+# Names of kinds of piece, talas and ragas end in -am in the edition (gītam,
+# rūpakam, śaṅkarābharaṇam); Kannada writes them without the m (ಗೀತ, ರೂಪಕ,
+# ಶಂಕರಾಭರಣ). A Tamil word keeps its m: list it here.
+KEEP_M = set()
+FINAL_M = re.compile(r"(?<=a)[mṁ](?=$|[\s)—–,])")
+
+
+def name(value):
+    """A kind of piece, a tala or a raga, in Kannada."""
+    words = [w if unicodedata.normalize("NFC", w).lower().strip("(),") in KEEP_M else FINAL_M.sub("", w)
+             for w in unicodedata.normalize("NFC", value or "").split(" ")]
+    return text(" ".join(words))
 
 
 def numbers(value):

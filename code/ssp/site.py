@@ -46,6 +46,7 @@ COMPOSERS = [
     ("rāmadāsa", "Bhadrachala Ramadasu"), ("vīṇa kuppayyar", "Venai Kuppaiyer"),
     ("violin ponnusvāmi", "Violin Ponnuswamy"), ("rāmnād śrīnivāsa", "Ramanathapuram Srinivasa Iyengar"),
     ("śēṣayyaṅgār", "Margadarshi Seshayyangar"), ("eṭṭayapuram", "Ettayapuram Maharaja"),
+    ("kulaśēkhara", "Swati Tirunal"),
 ]
 BOOKS = {
     "SSP": {"kn": "ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ", "en": "Sangita Sampradaya Pradarshini", "index": "ssp.html",
@@ -153,15 +154,15 @@ def songs(template, known_ragas, composer_types=None):
         raga = " ".join(w[:1].upper() + w[1:] for w in raga.split())
         title = ascii_name(data["title"]) if data["title"] else f"{ascii_name(data['type'])} ({raga})"
         title_kn = kannada.text(data["title"]) if data["title"] else \
-            f"{kannada.text(data['type'])} ({kannada.text(data['raga_iast'])})"
+            f"{kannada.name(data['type'])} ({kannada.name(data['raga_iast'])})"
         kind = kind_of(data)
         if book_of(data) == "PAP" and kind == "Krithis":
             kind = (composer_types or {}).get(composer_of(data), kind)
         song = dict.fromkeys(template)
         song.update(Name=title, Namekey=title, Name_kannada=title_kn, Composer=composer_of(data),
                     Composer_kannada=kannada.text(re.sub(r"\(.*?\)", "", data["composer"]).strip()),
-                    Raga=raga, Raga_kannada=kannada.text(data["raga_iast"]), Tala=tala_of(data),
-                    Tala_kannada=kannada.text(data["tala"]), Lang="", Lang_kannada="",
+                    Raga=raga, Raga_kannada=kannada.name(data["raga_iast"]), Tala=tala_of(data),
+                    Tala_kannada=kannada.name(data["tala"]), Lang="", Lang_kannada="",
                     added={"file": page_name(data), "type": kind}, ssp=[data])
         out.append(song)
     return out
@@ -182,9 +183,10 @@ def esc(value):
 
 def facts(data):
     raga = data["raga_iast"]
-    parts_kn = [kannada.text(data["type"]), kannada.text(data["tala"]), kannada.text(data["composer"]),
-                f"ರಾಗ {kannada.text(raga)}"]
-    parts_en = [data["type"], data["tala"], data["composer"], f"rāga {raga}"]
+    # The nottuswarams name no raga: then no "ರಾಗ" either.
+    parts_kn = [kannada.name(data["type"]), kannada.name(data["tala"]), kannada.text(data["composer"]),
+                f"ರಾಗ {kannada.name(raga)}" if raga else ""]
+    parts_en = [data["type"], data["tala"], data["composer"], f"rāga {raga}" if raga else ""]
     kn = " · ".join(esc(p) for p in parts_kn if p.strip())
     en = " · ".join(esc(p) for p in parts_en if p.strip())
     return kn, en
@@ -236,7 +238,7 @@ def murcchana_html(keys):
     parts = []
     for key in keys:
         entry = MURCCHANA[key]
-        name = (f'<div class="mn"><span lang="kn">{esc(kannada.text(entry["raga"]))}</span> '
+        name = (f'<div class="mn"><span lang="kn">{esc(kannada.name(entry["raga"]))}</span> '
                 f'<span class="en">{esc(entry["raga"])}</span></div>') if len(keys) > 1 else ""
         rows = "".join(
             f'<div class="ml" lang="kn">{label}</div><div class="mv">{render.line({"line": entry[side]}, True)}'
@@ -294,12 +296,12 @@ def index_body(pieces_pages):
             if data["id"] not in pieces_pages:
                 continue
             page, title_kn, title_en = pieces_pages[data["id"]]
-            about = [kannada.text(data["type"]), kannada.text(data["raga_iast"]), kannada.text(data["composer"]), data["id"]]
+            about = [kannada.name(data["type"]), kannada.name(data["raga_iast"]), kannada.text(data["composer"]), data["id"]]
             rows.append(f'<li><a href="{page}#ssp-{data["id"]}"><span lang="kn">{esc(title_kn)}</span> '
                         f'<span class="en">{esc(title_en)}</span>'
                         f'<small lang="kn">{esc(" · ".join(p for p in about if p.strip()))}</small></a></li>')
         name = mela_names.get(n, "")
-        sections.append(f'<h3 id="mela-{n}">{n}. <span lang="kn">{esc(kannada.text(name))}</span> '
+        sections.append(f'<h3 id="mela-{n}">{n}. <span lang="kn">{esc(kannada.name(name))}</span> '
                         f'<span class="en">{esc(name)}</span></h3><ul class="notated">{"".join(rows)}</ul>')
     count = sum(1 for k in pieces_pages if not k.startswith("P"))
     return f"""<section><h2>ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ <span class="en">Sangita Sampradaya Pradarshini</span></h2>
@@ -330,7 +332,7 @@ def pap_index_body(pieces_pages):
         rows = []
         for data in by_section.get(key, []):
             page, title_kn, title_en = pieces_pages[data["id"]]
-            about = [kannada.text(data["raga_iast"]), kannada.text(data["tala"]), kannada.text(data["composer"]),
+            about = [kannada.name(data["raga_iast"]), kannada.name(data["tala"]), kannada.text(data["composer"]),
                      data["id"][1:]]
             rows.append(f'<li><a href="{page}#ssp-{data["id"]}"><span lang="kn">{esc(title_kn)}</span> '
                         f'<span class="en">{esc(title_en)}</span>'

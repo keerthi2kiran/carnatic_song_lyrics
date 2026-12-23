@@ -942,7 +942,7 @@ def ssp_songs_page(listed):
     """Only the compositions with SSP notation, searchable as on the notation page."""
     rows = []
     for song in sorted((s for s in listed if from_book(s, "SSP")), key=lambda s: s["title"].lower()):
-        types = sorted({ssp.kannada.text(d["type"]) for d in song["ssp"] if ssp.book_of(d) == "SSP"})
+        types = sorted({ssp.kannada.name(d["type"]) for d in song["ssp"] if ssp.book_of(d) == "SSP"})
         details = " · ".join(v for v in [song["composer_kn"] or song["composer"], song["raga_kn"] or song["raga"]] + types if v)
         rows.append(f'<li><a href="{song["file"]}">{both_names(song["title_kn"], song["title"])}'
                     f'<small>{html.escape(details)}</small></a></li>')
