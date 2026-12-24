@@ -31,9 +31,15 @@
     history.replaceState(history.state, "", text ? "?" + text : location.pathname);
   }
 
+  // What a song has for a menu, [[English, Kannada]]: a song may have several ragas ("rs").
+  function values(song, f) {
+    if (f.id === "raga" && song.rs) return song.rs;
+    return song[f.field] ? [[song[f.field], f.kn && song[f.kn]]] : [];
+  }
+
   function passes(song, except) {
     return FILTERS.every(function (f) {
-      return f === except || !f.value || song[f.field] === f.value;
+      return f === except || !f.value || values(song, f).some(function (v) { return v[0] === f.value; });
     });
   }
 
@@ -42,9 +48,11 @@
     FILTERS.forEach(function (f) {
       var counts = new Map(), kannada = new Map();
       matched.forEach(function (hit) {
-        var v = hit.song[f.field];
-        if (v && f.kn && hit.song[f.kn]) kannada.set(v, hit.song[f.kn]);
-        if (v && passes(hit.song, f)) counts.set(v, (counts.get(v) || 0) + 1);
+        var counted = passes(hit.song, f);
+        values(hit.song, f).forEach(function (v) {
+          if (v[1]) kannada.set(v[0], v[1]);
+          if (counted) counts.set(v[0], (counts.get(v[0]) || 0) + 1);
+        });
       });
       if (f.value && !counts.has(f.value)) counts.set(f.value, 0);
       var select = $(f.id);
@@ -75,7 +83,7 @@
       link.href = s.f;
       link.appendChild(element("span", "name", s.t));
       if (s.k) link.appendChild(element("span", "name-kn", s.k));
-      var meta = [s.ck || s.c, s.rk || s.r, s.tl].filter(Boolean).join(" · ");
+      var meta = [s.ck || s.c, SongSearch.ragas(s).map(function (r) { return r[1] || r[0]; }).join(" / "), s.tl].filter(Boolean).join(" · ");
       link.appendChild(element("span", "meta", meta));
       if (s.n) {
         var badge = element("span", "has-notation", "ಸ್ವರಲಿಪಿ");
@@ -138,8 +146,8 @@
       s.enTitle = SongSearch.key(s.t);
       s.altTitle = SongSearch.key(s.a);
       s.knTitle = SongSearch.key(s.k);
-      s.enRaga = SongSearch.key(s.r || "");
-      s.knRaga = SongSearch.key(s.rk || "");
+      s.enRaga = SongSearch.ragaKey(s, 0);
+      s.knRaga = SongSearch.ragaKey(s, 1);
       s.enLyrics = s.knLyrics = "";
     });
     var saved = history.state || {};

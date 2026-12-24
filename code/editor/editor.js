@@ -832,10 +832,54 @@ function titleEditor(song) {
   show();
 }
 
+// The ragas of the song: dasara padas are sung in many, so more can be added.
+// "+" takes a raga of the site from the list, or a new one as "ಕಲ್ಯಾಣಿ · Kalyani".
+function ragaEditor(song) {
+  const label = (r) => [r.name_kn, r.name].filter(Boolean).join(" · ");
+  const known = new Map(song.raga_names.map(([name, name_kn]) => [label({ name, name_kn }), { name, name_kn }]));
+  const box = h("span", { class: "ragas" });
+  const send = async (added) => {
+    status("ಉಳಿಸಲಾಗುತ್ತಿದೆ… / saving…");
+    try {
+      song.ragas = (await api("/_api/save", { kind: "ragas", file: FILE, ragas: added })).ragas;
+      status("ರಾಗಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ — the page is rebuilt; lists and search change at the next full build");
+      show();
+    } catch (error) {
+      status(error.message, true);
+    }
+  };
+  const show = () => {
+    const added = song.ragas.filter((r) => r.added);
+    const input = h("input", { list: "raga-names", placeholder: "ಇನ್ನೊಂದು ರಾಗ / another raga", "aria-label": "Add a raga" });
+    const add = () => {
+      const text = input.value.trim();
+      if (!text) return;
+      const parts = text.split("·").map((s) => s.trim());
+      const kannada = (s) => /[\u0c80-\u0cff]/.test(s);
+      const raga = known.get(text) || { name: parts.find((s) => !kannada(s)) || "", name_kn: parts.find(kannada) || "" };
+      send([...added, raga]);
+    };
+    input.addEventListener("keydown", (e) => { if (e.key === "Enter") add(); e.stopPropagation(); });
+    box.textContent = "";
+    box.append("ರಾಗ: ", ...song.ragas.map((r) => {
+      const chip = h("span", { class: "raga" }, label(r));
+      if (r.added) chip.append(h("button", { type: "button", title: "ತೆಗೆಯಿರಿ / remove",
+                                             onclick: () => send(added.filter((other) => other !== r)) }, "×"));
+      return chip;
+    }), input, h("button", { type: "button", onclick: add }, "+ ರಾಗ ಸೇರಿಸಿ / Add"));
+  };
+  const list = h("datalist", { id: "raga-names" });
+  for (const name of known.keys()) list.append(h("option", { value: name }));
+  document.body.append(list);
+  $(".ed-bar").append(box);
+  show();
+}
+
 (async () => {
   try {
     const song = await api(`/_api/song?f=${encodeURIComponent(FILE)}`);
     titleEditor(song);
+    ragaEditor(song);
     let first = null;
     for (const data of song.ssp) {
       const book = data.source.book === "PAP" ? "ಪ್ರಥಮಾಭ್ಯಾಸ ಪುಸ್ತಕಮು" : "ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ";

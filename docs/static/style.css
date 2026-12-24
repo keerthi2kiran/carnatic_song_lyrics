@@ -335,3 +335,21 @@ details dd { margin: 0; }
 .scale-ssp .sl .m1 b::after, .scale-ssp .sl .m2 b::after { bottom: .32em; }
 .scale-ssp .mv .en { font-size: .8em; color: var(--muted); }
 .scale-ssp .hint { grid-column: 1 / -1; margin: 2px 0 4px; font-size: .75em; }
+
+/* Purandara Dasara Kriti Shataka: arcs over joined swaras, held units and rests. */
+.shataka .sl .sc { min-width: 1.15em; }
+.shataka .sl .sc.cue { align-items: flex-start; margin-left: .6em; }
+.shataka .sl .sc.cue i { color: var(--muted); }
+.shataka .sl .k { margin: 0 .18em; }
+.shataka .arc { display: inline-flex; align-items: flex-end; position: relative; }
+.shataka .arc::before { content: ""; position: absolute; left: .25em; right: .25em; top: -.15em; height: .5em;
+  border-top: 1.5px solid currentColor; border-radius: 50% 50% 0 0; }
+.shataka .arc.on::before { right: 0; border-top-right-radius: 0; }
+.shataka .arc.from::before { left: 0; border-top-left-radius: 0; }
+.shataka .sangati { margin: 12px 0 4px; font-size: .85em; color: var(--muted); }
+.shataka .book-scale { display: flex; align-items: center; gap: 12px; margin: 4px 0; }
+.shataka .book-scale .sl { margin: 0; }
+.shataka .book-scale .lbl { color: var(--muted); }
+/* A song with several ragas */
+.facts .several a { display: inline-block; margin-right: 14px; }
+.scale-raga { margin: 0 0 8px; font-size: 1em; }

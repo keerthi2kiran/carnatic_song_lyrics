@@ -10,6 +10,7 @@ built from and rebuilds that one page:
     lyrics          code/songlyrics.db, or code/notations.json for a song
                     added with its notation; ticks in code/checks.json
     titles          code/curation.json (titles, titles_kn)
+    more ragas      code/curation.json (ragas)
     SSP notation    code/ssp/data/<id>.json
     Shivkumar's     code/kannada/<name>.json
 
@@ -75,6 +76,33 @@ def shivkumar_names(song):
     return out
 
 
+def raga_list():
+    """Every raga of the site, [[English, Kannada]], for the raga box."""
+    return sorted({tuple(r) for s in LISTED for r in s["ragas"]}, key=lambda r: (r[1] or r[0], r[0]))
+
+
+def added_ragas(song):
+    data = json.loads((CODE / "curation.json").read_text(encoding="utf-8"))
+    return data.get("ragas", {}).get(song["file"], [])
+
+
+def ragas_json(song):
+    """The ragas of the page; "added" are those added by hand, which can be taken away."""
+    added = {static.raga_key(r["name"]) for r in added_ragas(song)}
+    fixed = {static.raga_key(r) for r in fixed_ragas(song)}
+    return [{"name": name, "name_kn": kannada,
+             "added": static.raga_key(name) in added and static.raga_key(name) not in fixed}
+            for name, kannada in song["ragas"]]
+
+
+def fixed_ragas(song):
+    """Ragas that do not come from the raga box: the page's own and the Kriti Shataka's."""
+    out = [static.shataka.raga(d)[0] for d in song.get("shataka", [])]
+    added = {static.raga_key(r["name"]) for r in added_ragas(song)}
+    first = song["ragas"][:1]
+    return out + [name for name, _ in first if static.raga_key(name) not in added]
+
+
 def song_json(song):
     source = lyric_source(song)
     lyrics = None
@@ -87,7 +115,7 @@ def song_json(song):
     shiv = [{"name": n, "data": json.loads((CODE / "kannada" / f"{n}.json").read_text(encoding="utf-8"))}
             for n in shivkumar_names(song)]
     return {"file": song["file"], "title": song["title"], "title_kn": song["title_kn"],
-            "raga": song["raga"], "composer": song["composer"], "lyrics": lyrics, "ssp": ssp, "shiv": shiv,
+            "raga": song["raga"], "ragas": ragas_json(song), "raga_names": raga_list(), "composer": song["composer"], "lyrics": lyrics, "ssp": ssp, "shiv": shiv,
             "gamakas": [s for s, _ in ssp_render.GAMAKA_NAMES]}
 
 
@@ -194,6 +222,34 @@ def save_title(song, title, title_kn):
         handle.write(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
 
 
+def save_ragas(song, ragas):
+    """The ragas added by hand, all of them, in curation.json. The page's own stay."""
+    fixed = {static.raga_key(r) for r in fixed_ragas(song)}
+    keep = [r for r in song["ragas"] if static.raga_key(r[0]) in fixed]
+    names = static.common_ragas(LISTED)
+    added, seen = [], set(fixed)
+    for entry in ragas:
+        name, kannada = " ".join(entry["name"].split()), " ".join(entry.get("name_kn", "").split())
+        key = static.raga_key(name)
+        if not key:
+            raise ValueError("the raga needs its English name")
+        if key not in names and not kannada:
+            raise ValueError(f"{name} is new to the site: write its Kannada name too")
+        if key not in seen:
+            seen.add(key)
+            added.append(names.get(key, (name, kannada)))
+    path = CODE / "curation.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    given = data.setdefault("ragas", {})
+    given.pop(song["file"], None)
+    if added:
+        given[song["file"]] = [{"name": name, "name_kn": kannada} for name, kannada in added]
+    with open(path, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+    song["ragas"] = keep + added
+    song["raga"], song["raga_kn"] = song["ragas"][0] if song["ragas"] else ("", "")
+
+
 def save(body):
     song = BY_FILE.get(body.get("file"))
     if not song:
@@ -201,6 +257,8 @@ def save(body):
     with LOCK:
         if body["kind"] == "title":
             save_title(song, body.get("title", ""), body.get("title_kn", ""))
+        elif body["kind"] == "ragas":
+            save_ragas(song, body["ragas"])
         elif body["kind"] == "ssp":
             save_ssp(song, body["data"])
         elif body["kind"] == "shiv":
@@ -212,7 +270,7 @@ def save(body):
         else:
             raise ValueError("unknown kind")
         static.write(DOCS / song["file"], static.song_page(song))
-    return {"saved": True, "on": today()}
+    return {"saved": True, "on": today(), "ragas": ragas_json(song)}
 
 
 # ---- the server ----------------------------------------------------------

@@ -49,7 +49,7 @@
       if (!li) return;
       at.set(i, songs.length);
       songs.push({ li: li, enTitle: SongSearch.key(s.t), altTitle: SongSearch.key(s.a), knTitle: SongSearch.key(s.k),
-                   enRaga: SongSearch.key(s.r || ""), knRaga: SongSearch.key(s.rk || ""), enLyrics: "", knLyrics: "" });
+                   enRaga: SongSearch.ragaKey(s, 0), knRaga: SongSearch.ragaKey(s, 1), enLyrics: "", knLyrics: "" });
     });
     if (input.value) update();
     return fetch("static/lyrics.json").then(ok).then(function (lyrics) {

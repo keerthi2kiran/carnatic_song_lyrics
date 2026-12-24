@@ -54,8 +54,22 @@
     return best;
   }
 
-  // The raga, as typed or close to it: "valachi" finds Valaji.
-  function isRaga(query, raga) {
+  // Every raga of a song in songs.json, [[English, Kannada]].
+  function ragas(song) {
+    return song.rs || (song.r ? [[song.r, song.rk]] : []);
+  }
+
+  // Their search keys, "|" between them; which: 0 English, 1 Kannada.
+  function ragaKey(song, which) {
+    return ragas(song).map(function (r) { return key(r[which] || ""); }).join("|");
+  }
+
+  // One of the ragas, as typed or close to it: "valachi" finds Valaji.
+  function isRaga(query, keys) {
+    return keys.split("|").some(function (raga) { return isOneRaga(query, raga); });
+  }
+
+  function isOneRaga(query, raga) {
     if (!raga || query.typed < 3) return false;
     if (raga.indexOf(query.key) === 0) return true;
     if (query.key.length < 5 || Math.abs(raga.length - query.key.length) > 1) return false;
@@ -117,5 +131,5 @@
     return { items: hits, fuzzy: fuzzy };
   }
 
-  root.SongSearch = { fold: fold, key: key, search: search, distance: distance };
+  root.SongSearch = { fold: fold, key: key, search: search, distance: distance, ragas: ragas, ragaKey: ragaKey };
 })(this);

@@ -7,6 +7,7 @@
     "alternate: add another entry's lyrics to 'page' as alternate lyrics; 'from' then redirects there.",
     "highlight: mark verses (counted from 1, within the Charanam) with a note.",
     "raga: put the listed pages under this raga name.",
+    "ragas: more ragas a song is sung in (dasara padas), beside its own: \"page\": [{name, name_kn}]; the editor's raga box writes it.",
     "type: kind of composition for songs that differ from their composer's usual kind."
   ],
   "duplicates": {
