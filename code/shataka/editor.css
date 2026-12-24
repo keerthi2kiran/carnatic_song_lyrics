@@ -1,0 +1,41 @@
+body{margin-top:0}
+.top{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;align-items:center;
+  background:#fff;border-bottom:1px solid #ccc;padding:.5rem 0;margin-bottom:.6rem}
+tr[id]{scroll-margin-top:4rem}
+button{font:inherit;font-size:.9rem;padding:.3rem .7rem;border:1px solid #999;border-radius:6px;background:#fff;cursor:pointer}
+button:hover{background:#eee}
+button.yes{background:#256b2b;border-color:#256b2b;color:#fff}
+button.yes:hover{background:#1b5220}
+button.undo{border-color:transparent;background:none;color:#555;text-decoration:underline}
+.do{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem}
+.checks li{margin:.35rem 0}
+.scale-row{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.lyric{margin-bottom:.6rem}
+#status{font-size:.9rem;color:#256b2b}
+#status.bad{color:#a40000;font-weight:bold}
+
+/* the box to correct a line */
+tr.editing>td{background:#fff;border-top:2px solid #1b4f8a}
+tr.editing td.read>img{display:block;width:100%;max-width:1000px}
+.ed{border:1px solid #1b4f8a;border-radius:8px;padding:.7rem;background:#f8fafd;margin:.4rem 0;box-sizing:border-box}
+.ed .strip{display:flex;flex-wrap:wrap;gap:.35rem .1rem;outline:none;padding:.2rem 0 .5rem;font-size:1.35rem;line-height:1}
+.ed .k{display:flex;flex-direction:column;align-items:center;min-width:1.7em;padding:.15em 0;border:1px solid transparent;
+  border-radius:5px;cursor:pointer;user-select:none}
+.ed .k:hover{border-color:#9bb3d0}
+.ed .k.sel{background:#cfe2f8;border-color:#1b4f8a}
+.ed .k .gk{height:1.2em;font-size:.65em;line-height:1.2em;color:#8c2f1b;white-space:nowrap}
+.ed .k b{font-weight:normal;position:relative;padding:.25em .1em .4em;align-self:stretch;text-align:center;border-bottom:2px solid transparent}
+.ed .k b.u{border-bottom-color:#222}
+.ed .k.gap{margin-left:.45em}
+.ed .k i{font-style:normal;font-size:.8em;min-height:1.4em;padding-top:.3em;color:#1b4f8a}
+.ed .k.bar{min-width:1em;padding:.15em 0;align-self:stretch;color:#777}
+.ed .k.bar i{color:#8a5a00;font-size:.6em}
+.ed .tools{display:flex;flex-wrap:wrap;gap:.3rem;margin:.35rem 0;align-items:center}
+.ed .tools button{min-width:2.3rem}
+.ed .tools button.on{background:#cfe2f8;border-color:#1b4f8a}
+.ed .tools span{color:#555;font-size:.85rem;margin-left:.5rem}
+.ed input{font:inherit;font-size:1.05rem;padding:.25rem .4rem;width:6rem}
+.ed input.cue{width:13rem}
+.ed textarea{width:min(100%,40rem);box-sizing:border-box;font:inherit;font-size:1.05rem;line-height:1.6;display:block;margin:.4rem 0}
+.ed .shown{border-top:1px solid #ccd;margin-top:.6rem;padding-top:.8rem;min-height:4rem}
+.ed .hint{font-size:.8rem;color:#666;margin:.4rem 0 0}
