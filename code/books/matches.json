@@ -1,0 +1,38 @@
+{
+ "_help": "book/number -> the page it belongs to, or another book's number whose new page it shares. Songs not named here get a page of their own. 'ask' lists those left on their own page until it is decided.",
+ "matches": {
+  "sudhasagara/77": "SSP_51-0-3_Acyuta_Anamta.html",
+  "sudhasagara/78": "SSP_22-6-2_Hahukala.html",
+  "sudhasagara/83": "satata_ga_an_tha_siddhiyan_va_k_ryadali.html",
+  "navaratnamale/14": "sudhasagara/88",
+  "gururaya/3": "harapurisha/5",
+  "gururaya/4": "harapurisha/65",
+  "navaratnamale/1": "lamb_dara_lakumi_kar__amb__suta_amara_vinuta.html",
+  "navaratnamale/2": "Kunda_Goura_Malahari.html",
+  "navaratnamale/3": "Keraya_Neeranu_Malahari.html",
+  "navaratnamale/4": "Padumanabha_Malahari.html",
+  "navaratnamale/5": "jaya_j_nak_k_nta_jaya_s_dhujana_vinuta.html",
+  "navaratnamale/6": "idan__ra_ga_adbhutadindali.html",
+  "navaratnamale/7": "kallusakkare_ko__ir__n_vellaru.html",
+  "navaratnamale/8": "i_b_rayya__r__vaiku__hapati_ninna.html",
+  "navaratnamale/9": "sakalagrahabala_n_n__sarasij_k_a.html",
+  "navaratnamale/10": "p_gadirelo_ra_ga_b_gilind_cege.html",
+  "navaratnamale/12": "k___am_rti_ka__a_munde_nintidantide.html",
+  "navaratnamale/13": "bandan_ne_ra_ga_bandan_ne.html",
+  "navaratnamale/15": "haridy_navemba.html",
+  "kovur/1": "girirAjasutA_tanaya.html",
+  "kovur/2": "guru_lEkayeTuvaNTi.html",
+  "kovur/3": "nammi_vaccina.html",
+  "kovur/4": "I_vasudha.html",
+  "kovur/5": "shambhO_mahAdEva.html",
+  "kovur/6": "kOri_sEvimpa.html",
+  "kovur/7": "sundarEshvaruni.html",
+  "kovur/8": "nAdatanumanishaM_shaMkaram.html",
+  "kovur/9": "nAda_sudhA.html",
+  "kovur/10": "ramincuvArevarurA.html"
+ },
+ "ask": {
+  "sudhasagara/75": ["SSP_9-2-3_Tamdeyagi.html", "the book gives Vyasaraya, the page Purandara Dasa"],
+  "sudhasagara/10": ["KS_17_I_sarirada_bhranti_inneke.html", "the book gives Vijaya Dasa, the page Purandara Dasa"]
+ }
+}

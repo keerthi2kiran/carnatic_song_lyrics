@@ -1,0 +1,47 @@
+title: ಶ್ರೀ ರಾಘವೇಂದ್ರ (ವರ್ಣ)
+by: ಆರ್. ಕೆ. ಸೂರ್ಯನಾರಾಯಣ
+raga: ಹಂಸನಾದ
+tala: ಆದಿ
+pages: 5-6
+aro: s r2 m2 p n3 s'
+ava: s' n3 p m2 r2 s
+book: 60 ನೇ ನೀತಿಮತಿ ಜನ್ಯ
+= ಪಲ್ಲವಿ
+ಶ್ರೀ ರಾಘವೇಂದ್ರ ನಾಮ ಸ್ಮರಣಂ ನಿತ್ಯಂ
+ಸರ್ವ ದುಃಖ ನಿವಾರಕಂ ನಮಾಮ್ಯಹಂ
+= ಅನುಪಲ್ಲವಿ
+ತುಂಗಭದ್ರ ಕ್ಷೇತ್ರ ನಿವಾಸಂ ಸರ್ವಜನಾಭೀಷ್ಟಪ್ರದಂ
+ಕಲಿಯುಗ ಕಾಮಧೇನುಂ ಪರಮಾನಂದ ದಾಯಕಂ
+= ಚರಣ
+ಮಾರ ಕೋಟಿ ಸುಂದರಂ ತುಳಸೀ ವನಮಾಲಾಧರಂ
+%page 5
+# ಪಲ್ಲವಿ
+|| P=ಶ್ರೀ P | p=ರಾ m R | R=ಘ r=ವೇಂ m | r r S=ದ್ರ | r=ನಾ r s n, | S=ಮ p=ಸ್ಮ m | r=ರ s R=ಣಂ | p=ನಿ m r=ತ್ಯಂ m ||
+|| p=ಸ m p=ರ್ವ n=ದುಃ | . p=ಖ n=ನಿ p | p=ವಾ m r s=ರ | R=ಕಂ M | p=ನ m p s'=ಮಾ | . . s'=ಮ್ಯ n | p=ಹಂ m r s | n, s r m ||
+# ಅನುಪಲ್ಲವಿ
+|| p=ತುಂ n p=ಗ s'=ಭ | n p=ದ್ರ s'=ಕ್ಷೇ n | p=ತ್ರ m=ನಿ r s | r=ವಾ m P=ಸಂ | P=ಸ m=ರ್ವ p=ಜ | N=ನಾ s'=ಭೀ n | P=ಷ್ಟ p=ಪ್ರ n | S'=ದಂ . . ||
+* «ಭ», «ಭೀ» ಯ ಸ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+|| s'=ಕ n s' r'=ಲಿ | s' r' p'=ಯು m' | r'=ಗ s'=ಕಾ n p=ಮ | n=ಧೇ s' R'=ನುಂ | s'=ಪ r'=ರ s'=ಮಾ r' | s'=ನಂ n P=ದ | s'=ದಾ n p m=ಯ | r=ಕಂ s r m ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| P n p | n p m p | N p m | p n p m | p m r s | n, p, n, s | r p m p | M . . ||
+|| p n p n | p n m p | n p s' n | r' s' m' r' | . s' n p | r' S' n | p m n p | . m r m || ; ಶ್ರೀ ರಾಘವೇಂದ್ರ
+* «ರಿ ಸಾ» ದ ರಿ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+# ಚರಣ
+|| P=ಮಾ N=ರ | r'=ಕೋ s' n p=ಟಿ | p=ಸುಂ m r m=ದ | P=ರಂ . . |
+%page 6
+| p=ತು n=ಳ s'=ಸೀ n | p=ವ n=ನ p=ಮಾ m | p=ಲಾ m r=ಧ s | n,=ರಂ s r m ||
+* «ಸೀ» ಯ ಸ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೧
+|| P . . | . . M | . . R | . . S | . . N, | . . S | . . R | . . M || ; ಮಾರ ಕೋಟಿ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೨
+|| p n p n | . p m p | n P m | r s r m | r r m m | p p n n | s' n p m | r s r m || ; ಮಾರ ಕೋಟಿ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೩
+|| p m r s | . s' n p | m R r | s' n p m | . m r s | m r p m | n p s' n | r' s' n r' ||
+! ಎರಡನೆಯ ಭಾಗದ ಸ ದ ಮೇಲೆ ಚುಕ್ಕೆ ಇಲ್ಲ; ಮುಂದಿನ ಸ್ವರಗಳಂತೆ ತಾರ ಎಂದು ಬರೆದಿದೆ / no dot over the sa of the second bar; written tara to suit what follows
+|| s' r' m' p' | m' m' r' r' | s' n p m | r m n r' | m' r' m' s' | s' n p n | M p m | r s r m || ; ಮಾರ ಕೋಟಿ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೪
+|| S s s' | . s' r' s' | n p m r | s n, r s | N, n, n | . n r' s' | n p m r | m p N ||
+|| m p n s' | . s' p n | s' R' r' | n s' r' m' | . m' r' m' | p' m' r' s' | . n p m | . r s n, ||
+|| s r s s | p n p p | s' r' s' s' | . r' s' n | s' R' s' | . n p n | p N p | . m p m ||
+|| r m p n | r' M' r' | . S' n | . p R' | S' N | P m n | . P m | . R m || ; ಮಾರ ಕೋಟಿ
+! «ಪ ರೀ ಸಾ ನೀ ಪಾ»: ಚುಕ್ಕೆಗಳಿಲ್ಲದೆ ಮುದ್ರಣದಂತೆ ಬರೆದಿದೆ; ರೀ ಸಾ ತಾರವಿರಬಹುದು / as printed, without dots; the ri and sa may be meant in the upper octave

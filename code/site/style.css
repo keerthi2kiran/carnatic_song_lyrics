@@ -353,3 +353,7 @@ details dd { margin: 0; }
 /* A song with several ragas */
 .facts .several a { display: inline-block; margin-right: 14px; }
 .scale-raga { margin: 0 0 8px; font-size: 1em; }
+/* The other books typed from scans, drawn as the Kriti Shataka */
+.shataka .sc small { font-size: .6em; vertical-align: super; }
+.shataka .sc.stress b { font-weight: 700; }
+.shataka h4 small { font-weight: 400; color: var(--muted); }

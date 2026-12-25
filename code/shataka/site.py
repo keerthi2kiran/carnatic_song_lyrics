@@ -28,8 +28,8 @@ BY = {"ಬಿ.ಕೆ.ಪ.": "B. K. Padmanabha Rao", "ಟಿ.ಕ.ರಾ.": "T. Ka
       "ಎಂ.ಎಲ್.ವಿ.": "M. L. Vasanthakumari", "ಎಲ್.ರಾ.ರಾ.": "L. Raja Rao",
       "ಬೆ.ವ.ಐ.": "Belakavadi Varadaraja Iyengar", "ರಾಜಶ್ರೀ": "K. Srinivasa Iyengar (Rajashri)"}
 
-SWARAS = {"s": "ಸ", "r": "ರಿ", "g": "ಗ", "m": "ಮ", "p": "ಪ", "d": "ಧ", "n": "ನಿ",
-          "S": "ಸಾ", "R": "ರೀ", "G": "ಗಾ", "M": "ಮಾ", "P": "ಪಾ", "D": "ಧಾ", "N": "ನೀ"}
+SWARAS = {"s": "ಸ", "r": "ರಿ", "g": "ಗ", "m": "ಮ", "p": "ಪ", "d": "ದ", "n": "ನಿ",
+          "S": "ಸಾ", "R": "ರೀ", "G": "ಗಾ", "M": "ಮಾ", "P": "ಪಾ", "D": "ದಾ", "N": "ನೀ"}
 SUBSCRIPTS = str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")
 COLUMNS = {"ಪಲ್ಲವಿ": "Pallavi", "ಅನುಪಲ್ಲವಿ": "Anupallavi", "ಚರಣ": "Charanam", "ಸಾಹಿತ್ಯ": "Charanam"}
 HEADINGS_EN = {"ಪಲ್ಲವಿ": "Pallavi", "ಅನುಪಲ್ಲವಿ": "Anupallavi", "ಚರಣ": "Charanam", "ಸಾಹಿತ್ಯ": "Sahitya",
@@ -72,6 +72,8 @@ def iast(text, following=""):
             out.append("ḥ")
         elif "೦" <= c <= "೯":
             out.append(str(ord(c) - ord("೦")))
+        elif c == "ಽ":
+            out.append("’")
         elif c != "್":
             out.append(c)
     return "".join(out)
@@ -88,12 +90,15 @@ def cell(it, kn):
         body = SWARAS[it["s"]] if kn else it["s"]
         if it.get("n"):
             body += str(it["n"]).translate(SUBSCRIPTS)
+        if it.get("from"):      # the small swara printed above, from which it comes
+            body = f'<small>{SWARAS[it["from"][0]] if kn else it["from"][0]}</small>{body}'
     elif "dot" in it:
         body = "."
     else:
         body = "×"
     o = it.get("o", 0)
     cls = "sc" + (" o1" if o > 0 else " m1" if o < 0 else "") + ("" if "s" in it else " hold" if "dot" in it else " rest")
+    cls += " stress" if it.get("stress") else ""
     marks = "".join(it.get("g", [])).replace("ˇ", "∨").replace("⌒", "")
     above = f'<span class="gk">{marks}</span>' if marks else ""
     # ". ." under the swaras: no syllable there, as printed
@@ -104,7 +109,7 @@ def cell(it, kn):
 
 def line(items, kn, cue=""):
     """A line, as review.py draws it: an underline runs over the items that
-    carry "u" (a bar inside it too), a new one starts at "sp"; an arc runs from
+    carry "u" (a bar inside it too; 2: a second line under it), a new one starts at "sp"; an arc runs from
     the note with "arc" to the one book.joined marks "_close"."""
     shown = book.joined(items)
     sung = [it for it in shown if it.get("w") and it["w"] != "."]
@@ -113,7 +118,7 @@ def line(items, kn, cue=""):
     # an arc past the last note goes on in the next line; "⌒" marks its other end
     timed = [it for it in items if "bar" not in it]
     going_on = any(it.get("arc") and i + it["arc"] > len(timed) for i, it in enumerate(timed))
-    out, under, arcs = [], False, 0
+    out, under, arcs = [], 0, 0
 
     def cut_arcs():
         """An arc that runs on over the end of an underline: closed here, and
@@ -125,15 +130,11 @@ def line(items, kn, cue=""):
         out.append("</span>" * arcs)
 
     for i, it in enumerate(shown):
-        has = bool(it.get("u"))
-        ends = under and (not has or it.get("sp"))
-        starts = has and (ends or not under)
-        if ends or starts:
+        has = it.get("u", 0)
+        kept = max(has - 1, 0) if it.get("sp") and has <= under else min(has, under)
+        if kept < under or kept < has:
             cut_arcs()
-            if ends:
-                out.append("</span>")
-            if starts:
-                out.append('<span class="k">')
+            out.append("</span>" * (under - kept) + '<span class="k">' * (has - kept))
             out.append('<span class="arc from">' * arcs)
             under = has
         incoming = "⌒" in it.get("g", [])
@@ -153,7 +154,7 @@ def line(items, kn, cue=""):
             arcs = closing = 0
         out.append("</span>" * closing)
         arcs -= closing
-    out.append("</span>" * arcs + ("</span>" if under else ""))
+    out.append("</span>" * (arcs + under))
     if cue:
         out.append(f'<span class="sc cue"><b>\u00a0</b><i>{esc(cue if kn else iast(cue))}</i></span>')
     return f'<div class="sl{"" if sung or cue else " ns"}">{"".join(out)}</div>'
@@ -291,8 +292,8 @@ Obvious slips of the print are corrected. <a href="{INDEX}#key">Symbols</a> · <
 
 def key_html():
     rows = [
-        ("ಸ ರಿ ಗ ಮ ಪ ಧ ನಿ", "s r g m p d n", "ಒಂದು ಮಾತ್ರೆ", "one unit"),
-        ("ಸಾ ರೀ ಗಾ ಮಾ ಪಾ ಧಾ ನೀ", "S R G M P D N", "ಎರಡು ಮಾತ್ರೆ", "two units"),
+        ("ಸ ರಿ ಗ ಮ ಪ ದ ನಿ", "s r g m p d n", "ಒಂದು ಮಾತ್ರೆ", "one unit"),
+        ("ಸಾ ರೀ ಗಾ ಮಾ ಪಾ ದಾ ನೀ", "S R G M P D N", "ಎರಡು ಮಾತ್ರೆ", "two units"),
         (".", ".", "ಹಿಂದಿನ ಸ್ವರ ಇನ್ನೊಂದು ಮಾತ್ರೆ", "the swara before it held one more unit"),
         ("×", "×", "ಒಂದು ಮಾತ್ರೆ ವಿರಾಮ", "a rest of one unit"),
         ("ಕೆಳಗೆ ಗೆರೆ", "line below", "ಅರ್ಧ ಕಾಲ", "half the time"),

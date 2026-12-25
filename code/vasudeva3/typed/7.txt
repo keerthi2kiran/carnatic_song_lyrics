@@ -1,0 +1,48 @@
+title: ವರಮುಲೊಸಗಿ
+by: ಮೈಸೂರು ವಾಸುದೇವಾಚಾರ್ಯ
+raga: ಶುದ್ಧ ಸಾವೇರಿ
+tala: ಆದಿ
+pages: 17-18
+aro: s r2 m1 p d2 s'
+ava: s' d2 p m1 r2 s
+book: ತಾಳ: ಆದಿ (2 ಕಳೆ)
+note: ಆವರ್ತನದ ನಡುವಿನ ಗೆರೆ (ದ್ರುತ) ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲದ ಸಾಲುಗಳಲ್ಲಿ ಸೇರಿಸಿದೆ
+= ಪಲ್ಲವಿ
+ವರಮುಲೊಸಗಿ ಬ್ರೋಚೇ ಬಿರುದು ನೀ ಕುಂಡಗ
+ಸರಗುನ ನನ್ನು ಪಾಲಿಂಪ ರಾದ ರಾಮ
+= ಅನುಪಲ್ಲವಿ
+ಧರಣಿಜಾ ರಮಣ ನೀ ಮಹಿಮ ವರ್ಣಿಂಪನಾ
+ತರಮು ಗಾದು ನೇ ಪರುಲನು ವೇಡನು
+= ಚರಣ
+ಓ ಕಮಲಾಸನಾದಿ ವಿನುತ ಸುಚರಿತ
+ಶ್ರೀಕರ ತಾರಕ ಮಂತ್ರ ರೂಪಾಶ್ರಿತ
+ಲೋಕ ರಕ್ಷಕ ವಾಸುದೇವ ದಯಾನ್ವಿತ
+ನೀ ಕೃಪ ಗಲ್ಗನಿ ಕಾರಣ ಮೇಮಯ್ಯ
+%page 17
+# ಪಲ್ಲವಿ
+|| . . . m=ವ r=ರ m=ಮು P=ಲೊ P=ಸ P=ಗಿ d=ಬ್ರೋ p {m p d p} | D=ಚೇ . {d=ಬಿ s' D=ರು} p=ದು M=ನೀ | {m=ಕುಂ P m} r r s r=ಡ M=ಗ ||
+--
+|| . . . m=ವ r=ರ m=ಮು P=ಲೊ P=ಸ P=ಗಿ {p=ಬ್ರೋ m p d} {p d r' s'} | D=ಚೇ . {d=ಬಿ s' r'=ರು s' D=ದು} {P=ನಿ . m} | {r=ಕುಂ m p m} {p m R} s r=ಡ M=ಗ ||
+--
+|| . . . m=ವ r=ರ m=ಮು P=ಲೊ D=ಸ D=ಗಿ {s'=ಬ್ರೋ d p m} {p d s' d} | S'=ಚೇ . d=ಬಿ r'=ರು s'=ದು {r'=ನೀ s' D} | {s'=ಕುಂ d P} {p m R} s r=ಡ M=ಗ ||
+--
+|| . . . m=ವ r=ರ m=ಮು {p=ಲೋ m p d} {p=ಸ d r' s'} D=ಗಿ {p=ಬ್ರೋ d S'} {d s' r' s'} | r'=ಚೇ . . {s'=ಬಿ r' M'=ರು R'=ದು} S'=ನೀ | {r'=ಕುಂ S' d} {d P m} {r s R=ಡ} M=ಗ ||
+|| . . . p=ಸ d=ರ s'=ಗು D=ನ {m=ನ p d p} {p m m r} R=ನ್ನು {s=ಪಾ r M} | {R r=ಲಿಂ m P M=ಪ} {m=ರಾ p d p D=ದಾ . .} | . . {s'=ರಾ d r' s'} {s' d d p} {p=ಮ m d p} ||
+--
+|| {p m m r r s} p=ಸ d=ರ s'=ಗು D=ನ {m=ನ p d p} {p m m r} R=ನ್ನು {s=ಪಾ r m r} | {M r=ಲಿಂ m p m P=ಪ} {m=ರಾ p d p} D=ದ | . . {s'=ರಾ r' m' r'} {d s' r' s'} {m=ಮ p d p} ||
+* ಮೊದಲ ಆರು ಸ್ವರದ ನಂತರ «ಸರಗುನ ನನ್ನು» ಸ್ವರ ಮೇಲಿನ ಸಾಲಿನದು («”» ಗುರುತು) / after the first six notes the print has ditto marks for «saraguna nannu»
+|| {r m p m r s} || ; ವರಮುಲೊಸಗಿ
+%page 18
+# ಅನುಪಲ್ಲವಿ
+|| . . . p=ಧ m=ರ p=ಣಿ D=ಜಾ S'=ರ {s'=ಮ d p m} {p=ಣು d s' d} S'=ನೀ | . . . {s'=ಮ r' M'=ಹಿ R'=ಮ} S'=ವ | {S'=ರ್ಣಿಂ . d r' S' d} d p=ಪ {m=ನಾ p d p} ||
+--
+|| D . p=ಧ m=ರ p=ಣಿ D=ಜಾ {s'=ರ d p m} {p=ಮ d S'} {d=ಣು s' r' s'} R'=ನೀ | . . . {s'=ಮ r' m'=ಹಿ r' M'=ಮ} {m'=ವ r' S'} | {r'=ರ್ಣಿಂ s' D} {s' d P} {d p M=ಪ} {p=ನಾ m d p} ||
+|| D . {D=ತ d=ರ r' S'=ಮು} s'=ಗಾ d d p P=ದು {d=ನೇ d p m} {p d s' d} | S' . . {d=ಪ s' d=ರು s' d=ಲ P=ನು .} | {p=ವೇ d s' d} {m p d p} {p m m=ಡ r r=ನು m r s} ||
+* ಎರಡನೆಯ ಅರ್ಧದಲ್ಲಿ 1 ಅಕ್ಷರ ಕಡಿಮೆ; «ಸಾ» ನಂತರ ಒಂದು «.» ಸೇರಿಸಿದೆ / the second half is one unit short; a «.» is added after its first saa
+--
+|| D . {D=ತ d=ರ r' S'=ಮು} s'=ಗಾ d d p P=ದು {d=ನೇ d p m} {p d s' d} | S' . . {d=ಪ s' d=ರು s' d=ಲ P=ನು .} | {r=ವೇ m p d s' r' m' r'} {r'=ಡ s' s' d} {d=ನು p p m} ||
+* «ತರಮುಗಾದು ನೇ ಪರುಲನು» ಮುದ್ರಣದಲ್ಲಿ ಮಾತು ಮಾತ್ರ; ಸ್ವರ ಮೇಲಿನ ಸಾಲಿನದು / the print gives only the words «taramugaadu ne parulanu»; the notes are from the line above
+|| {r m p m r s} || ; ವರಮುಲೊಸಗಿ
+# ಚರಣ
+|| . . . D=ಓ d=ಕ D=ಮ {d=ಲಾ s' D} {d s' D} d=ಸ p P=ನ | {m p d p D} d=ದಿ s'=ವಿ d=ನು P=ತ | {d=ಸು p M} {p=ಚ m R} r=ರಿ s R=ತ ||
+|| . . . {r=ಶ್ರೀ m P M=ಕ} R=ರ {s=ತಾ r m r} {r s s d,} S=ರ S=ಕ | . . . s=ಮಂ r m=ತ್ರ {r=ರೂ m P} | {p=ಪಾ m p d} {p d r' s' D} p=ಶ್ರಿ P=ತ || ; ಲೋಕ ರಕ್ಷಕ ವಾಸುದೇವ ದಯಾನ್ವಿತ, ನೀ ಕೃಪಗಲ್ಗನಿ ಕಾರಣ ಮೇಮಯ್ಯ (ಅನುಪಲ್ಲವಿಯಂತೆ)

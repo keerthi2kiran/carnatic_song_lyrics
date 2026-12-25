@@ -1,0 +1,29 @@
+title: ಶ್ರೀ ರಾಘವೇಂದ್ರಾಯ ನಮಸ್ತುಭ್ಯಂ
+by: ಆರ್. ಕೆ. ಸೂರ್ಯನಾರಾಯಣ
+raga: ಜಂಜೂಟಿ
+tala: ಮಿಶ್ರ ಏಕ
+pages: 34-36
+aro: d,2 s r2 g3 m1 p d2 N2
+ava: d2 p m1 g3 r2 s n,2 d,2 p, d,2 s
+book: 28 ನೇ ಹರಿಕಾಂಭೋಜಿ ಜನ್ಯ, ಭಾಷಾಂಗ (ಗ2 ನಿ3)
+= ಪಲ್ಲವಿ
+ಶ್ರೀ ರಾಘವೇಂದ್ರಾಯ ನಮಸ್ತುಭ್ಯಂ
+= ಅನುಪಲ್ಲವಿ
+ಶ್ರೀರಾಮ ಪೂಜಿತ ದಿವ್ಯಹಸ್ತಸುಶೋಭಿತ
+= ಚರಣ
+ಕಲಿಯುಗ ಕಲ್ಪವೃಕ್ಷ ಫಲದಾಯಕ
+ಕರುಣಾಪಾಂಗ ಸರ್ವಧರ್ಮಜನ ಸಂಪೂಜಿತ
+ಕಾಮಕ್ರೋಧವಿವರ್ಜಿತ ಹರಪುರೀಶವಂದಿತ
+%page 35
+# ಪಲ್ಲವಿ
+|| x x M=ಶ್ರೀ | M m=ರಾ g | r g m=ಘ g | r=ವೇಂ r {m=ದ್ರಾ g R | m g g r} S=ಯ | {S=ನ s=ಮ n, n, d, P,} | d,=ಸ್ತು s r=ಭ್ಯಂ m ||
+* ಐದನೆಯ ಭಾಗದ ನಂತರ ಮುದ್ರಿಸಿದ || ಅನ್ನು | ಮಾಡಿದೆ / a double bar printed after the fifth bar was made single
+|| G n=ಶ್ರೀ d | p m {p=ರಾ m G} | {m g R g=ಘ r S} | r=ವೇಂ r {g=ದ್ರಾ m p d} | {n d p m g=ಯ r S} | {g=ನ r s=ಮ n, n, d, P,} | D,=ಸ್ತು S=ಭ್ಯಂ ||
+# ಅನುಪಲ್ಲವಿ
+|| x x S=ಶ್ರೀ | r=ರಾ g M=ಮ | g=ಪೂ m P | m=ಜಿ p D=ತ | p=ದಿ d {n=ವ್ಯ d d p} | {p=ಹ m G=ಸ್ತ m=ಸು g2 g2=ಶೋ r | r s s=ಭಿ n, d,=ತ p, D,} ||
+|| {s r G p=ಶ್ರೀ m g r | s=ರಾ r g m} P=ಮ | {m=ಪೂ p m d p p m g} | M=ಜಿ P=ತ | {m=ದಿ p} {{D n d}} {p=ವ್ಯ m G} | {m=ಹ g2 g2=ಸ್ತ r=ಸು s r=ಶೋ s s | n, d,=ಭಿ p, d,=ತ s r g m} || G ; ಶ್ರೀ ರಾಘವೇಂದ್ರಾಯ
+# ಚರಣ
+|| x x r=ಕ g=ಲಿ | . m=ಯು G=ಗ | {m=ಕ p M p d P | p=ಲ್ಪ m G m=ವೃ g3 r m} | {g2 r S=ಕ್ಷ} s=ಫ s=ಲ | {s=ದಾ n, D,} P, | d,=ಯ s {r=ಕ p M} ||
+* «ದಾಯ» ದ ನಿ ಧಾ ಪಾ ಧ (ಮಂದ್ರ): ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+|| G m=ಕ n=ರು | d d=ಣಾ p d=ಪಾಂ | m g=ಗ r=ಸ r | g=ರ್ವ {m=ಧ g2 g2 r S=ರ್ಮ | s=ಜ d, r s n,=ನ d, P,} | p,=ಸಂ d,=ಪೂ S | {s=ಜಿ r g m p=ತ m m g} ||
+|| G {m=ಕಾ g r g | r=ಮ s r=ಕ್ರೋ g m p D=ಧ} | {d=ವಿ p m p D=ವ P} | d=ರ್ಜಿ n {n=ತ d D | m=ಹ g m=ರ n d=ಪು p n=ರೀ d | p m G=ಶ p=ವಂ m g r | S=ದಿ} {n,=ತ d, p, d, s r || g m G} ; ಶ್ರೀ ರಾಘವೇಂದ್ರಾಯ

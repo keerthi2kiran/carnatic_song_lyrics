@@ -1,0 +1,50 @@
+title: ದಾಶರಥೇ
+by: ಮೈಸೂರು ವಾಸುದೇವಾಚಾರ್ಯ
+raga: ಬಿಲಹರಿ
+tala: ತಿಸ್ರ ತ್ರಿಪುಟ
+pages: 13-14
+aro: s r2 g3 p d2 s'
+ava: s' n d p m1 d r s
+book: ಧೀರ ಶಂಕರಾಭರಣದಲ್ಲಿ ಜನ್ಯ. ಅವರೋಹಣದಲ್ಲಿ «ಮ ಧ ರಿ» ಎಂದು ಮುದ್ರಣದಲ್ಲಿ ಇದೆ («ಮ ಗ ರಿ» ಇರಬೇಕು)
+= ಪಲ್ಲವಿ
+ದಾಶರಥೇ ಪಾಹಿಮಾಂ ದಯಾ ಪಯೋನಿಧೇ ಸುಗುಣನಿಧೇ
+= ಅನುಪಲ್ಲವಿ
+ಈಶವಿನುತ ಚರಣಾರವಿಂದ ಇನಕುಲಾಂಬುಧಿ ಚಂದ್ರ
+ಈಶಚಾಪ ಮದ ಖಂಡನ ಧುರೀಣ
+ಸುರಮುನಿ ಗಣ ವಿನುತ ಚರಣ
+= ಚರಣ
+ಕುಶಲವ ಗಾನ ಲೋಲ ಕುಶಿಕಾತ್ಮಜ ಸವಪಾಲ
+ವಿಶದೀಕೃತ ಜಗಲ್ಲೀಲ ದಶರಥ ವರಬಾಲ
+ಪ್ರಶಮಿತ ಸುರಗಣ ವೈರಿ ಜಾಲ ಭೃಶಮಾನತಾರ್ತಿಹರಣ ಶೀಲ
+ಶಶಿನಿಭಮುಖ ಹಿರಣ್ಮಯ ಚೇಲ ಶ್ರೀಶ ವಾಸುದೇವ
+ದಯಾಲವಾಲ
+%page 13
+# ಪಲ್ಲವಿ
+|| S'=ದಾ {s'=ಶ n d=ರ n} P=ಥೇ || . {p m g r} g=ಪಾ p d=ಹಿ S'=ಮಾಂ ||
+--
+|| { s'=ದಾ r' {s' r' g' r'}} {s'=ಶ n d=ರ n} P=ಥೇ || . {d m g r} g=ಪಾ p d=ಹಿ {s'=ಮಾಂ n d p} ||
+! «ದಾ» ಮುದ್ರಣದಲ್ಲಿ «ೀ», ಒಂದು ಗೆರೆಯ «ಸ ರಿ», ದಪ್ಪ ಗೆರೆಯ «ಸ ರಿ ಗ ರಿ»; 2 ಅಕ್ಷರಕ್ಕೆ ಹೊಂದಲು ಎಲ್ಲಾ ಸ್ವರಗಳನ್ನೂ ಕಾಲು ಅಕ್ಷರ ಮಾಡಿದೆ / on «daa» the print has «.», sa ri with one underline and sa ri ga ri with a thick one; all made quarter notes to fit the two units
+|| {d r'} {s'=ದ r' s'=ಯಾ n D} {s'=ಪ n {d=ಯೋ p P}} || {. d=ನಿ p m=ಧೇ g R .} {s=ಸು r G=ಗು} {d=ಣ p} {m=ನಿ g} ||
+|| {p=ಧೇ d} || ; ದಾಶರಥೇ
+# ಅನುಪಲ್ಲವಿ
+|| . {s'=ಈ n D D=ಶ} {d=ವಿ r' s'=ನು n} || {d=ತ P} {m=ಚ G=ರ} {P=ಣಾ . D=ರ .} {S'=ವಿಂ . r'} ||
+* «ನು» ಸ (ತಾರ): ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+--
+|| {g'=ದ r'} {s'=ಈ n D D=ಶ} {d=ವಿ r' s'=ನು n} || {d=ತ P} {m=ಚ G=ರ} {P=ಣಾ . D=ರ .} s'=ವಿಂ r' ||
+* ಮುದ್ರಣದಲ್ಲಿ ಬದಲಾದ ಸ್ವರಗಳು ಮಾತ್ರ; ಉಳಿದವು ಮೇಲಿನ ಸಾಲಿನಂತೆ («”» ಗುರುತು) / the print gives only the changed notes, with ditto marks for the rest
+|| g'=ದ m'=ಇ g'=ನ g'=ಕು {g'=ಲಾಂ r' g' r'} || {s' n} {d=ಬು r' S'=ಧಿ} {s'=ಚಂ n d p m g} {p d S'=ದ್ರ} ||
+* «ದ್ರ» ಸಾ (ತಾರ): ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+|| {g'=ಈ r' s'=ಶ} {s'=ಚಾ n d=ಪ} {d=ಮ r'=ದ s'=ಖಂ n d=ಡ p=ನ} || {d=ಧು p=ರೀ m g r=ಣ} {s=ಸು r=ರ} {g=ಮು p=ನಿ m=ಗ g=ಣ} {p=ವಿ p=ನು d=ತ} {s'=ಚ n=ರ d=ಣ} || ; ದಾಶರಥೇ
+! ಕೊನೆಯ «ಪ ಪ ಧ», «ಸ ನಿ ಧ» ಮುದ್ರಣದಲ್ಲಿ ಒಂದೇ ಗೆರೆ, 1 ಅಕ್ಷರ ಹೆಚ್ಚಾಗುತ್ತದೆ; ಮೊದಲ ಎರಡು ಸ್ವರಗಳನ್ನು ಕಾಲು ಅಕ್ಷರ ಮಾಡಿದೆ (ಮೂರರ ಗುಂಪೂ ಇರಬಹುದು) / the last «pa pa da», «sa ni da» have one underline in the print, one unit too much; the first two of each are made quarter notes (they may be meant as threes)
+# ಚರಣ
+|| . {g=ಕು p m m=ಶ g r} {S=ಲ .} {s=ವ} || {n, d,} {s=ಗಾ r G G=ನ} P=ಲೋ P=ಲಾ ||
+|| . m=ಕು g=ಶಿ P=ಕಾ d=ತ್ಮ || d=ಜ {d=ಸ r' S'=ವ} {s'=ಪಾ n n d} S' s'=ಲ ||
+|| . m'=ವಿ g'=ಶ {g'=ದೀ r' g' r' S'=ಕೃ} || s'=ತ {S'=ಜ r' S'=ಗ .} {s'=ಲ್ಲೀ n d p} {m g p d=ಲ} ||
+%page 14
+|| {D=ದ r'} {S'=ಶ r'} {s'=ರ n D} d=ಥ || p {d=ವ n} P=ರ {d=ಬಾ p m g} r=ಲ . ||
+* «ಶ» ನಂತರದ ರಿ (ತಾರ): ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+|| {s=ಪ್ರ r=ಶ g=ಮಿ p=ತ} {m=ಸು g=ರ r=ಗ s=ಣ} {R=ವೈ g=ರಿ p=ಬಾ} || {. p=ಲ} {m=ಭೃ g=ಶ P=ಮಾ d=ನ s'=ತಾ} {. r'=ರ್ತಿ} {s'=ಹ n=ರ d=ಣ S'=ಶೀ s'=ಲ} ||
+|| {s'=ಶ r'=ಶಿ g'=ನಿ r'=ಭ g'=ಮು r'=ಖ} {m'=ಹಿ g'=ರ r'=ಣ್ಮ s' n=ಯಿ} || {d=ಚೇ p d=ಲ} {g'=ಶ್ರೀ r' g'=ಶ g'=ವಾ s' r'=ಸು} {s'=ದೇ n d=ವ} {p=ದ d=ಯಾ m g=ಲ P=ವಾ} ||
+! ಮೊದಲ ಭಾಗದಲ್ಲಿ ಅರ್ಧ ಅಕ್ಷರ ಕಡಿಮೆ («ಮು» ನಂತರ «.» ಸೇರಿಸಿದೆ); ಎರಡನೆಯದರಲ್ಲಿ 1 ಅಕ್ಷರ ಹೆಚ್ಚು («ರಿ ಗ ಗ ಸ» ಕಾಲು ಅಕ್ಷರ ಮಾಡಿದೆ) / the first half is half a unit short («.» added after «mu»); the second is one unit too long (ri ga ga sa made quarter notes)
+|| {d r'=ಲ} s'=ದಾ {s'=ಶ n d=ರ n} P=ಥೇ ||
+* «ಲ ದಾಶ» ರಿ ಸ ಸ (ತಾರ): ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added

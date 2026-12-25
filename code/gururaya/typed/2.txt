@@ -1,0 +1,44 @@
+title: ಶ್ರೀ ಗುರು ರಾಘವೇಂದ್ರ (ವರ್ಣ)
+by: ಆರ್. ಕೆ. ಸೂರ್ಯನಾರಾಯಣ
+raga: ಶಂಕರಾಭರಣ
+tala: ಮಿಶ್ರ ಝಂಪೆ
+pages: 6-8
+aro: s r2 g3 m1 p d2 n3 s'
+ava: s' n3 d2 p m1 g3 r2 s
+book: 29 ನೇ ಮೇಳಕರ್ತ
+= ಪಲ್ಲವಿ
+ಶ್ರೀ ಗುರು ರಾಘವೇಂದ್ರ ಅಜ್ಞಾನ ಭಂಜಕಂ
+ಗತಿ ಪ್ರಜ್ಞಾನಪ್ರದಂ ಕೃಪಾಮಹೋದಧಿಂ
+= ಅನುಪಲ್ಲವಿ
+ಶ್ರೀ ಗೌತಮಶಾಸ್ತ್ರಜ್ಞ ಚಿತ್ತರಂಜನಕರಂ
+ಗಂಧರ್ವ ವಿಧ್ಯಾಧರಂ ಭುಕ್ತಿ ಮುಕ್ತಿ ಫಲಪ್ರದಾಯಕಂ
+= ಚರಣ
+ಗುರು ರಾಜಂ ಹರಪುರೀಶನುತಂ ಭಕ್ತಾಶ್ರಿತ ವತ್ಸಲಂ
+%page 6
+# ಪಲ್ಲವಿ
+|| S=ಶ್ರೀ . . | r=ಗು m G=ರು | g=ರಾ m g r=ಘ | S=ವೇಂ s n, | d,=ದ್ರ n, P, | M,=ಅ P, | D,=ಜ್ಞಾ n,=ನ . | S=ಭಂ . . | r=ಜ . . . | M=ಕಂ G ||
+%page 7
+|| g=ಗ m d=ತಿ p | g=ಪ್ರ m g r | g r S=ಜ್ಞಾ | n, p, d,=ನ n, | s=ಪ್ರ s r s=ದಂ | r=ಕೃ r g r | g=ಪಾ m P | m=ಮ p s'=ಹೋ n | d p m=ದ g | r=ಧಿಂ g M ||
+# ಅನುಪಲ್ಲವಿ
+|| d=ಶ್ರೀ n d p | p=ಗೌ r R | r=ತ g m=ಮ p | d=ಶಾ n d p | d=ಸ್ತ್ರ n S'=ಜ್ಞ | S'=ಚಿ s' n | s' r' r'=ತ್ತ s' | s'=ರಂ r' g' r' | s'=ಜ n d=ನ p | m=ಕ p d=ರಂ n ||
+|| S'=ಗಂ s' d | d=ಧ n n p=ರ್ವ | p=ವಿ m g r=ದ್ಯಾ | G=ಧ M=ರಂ | d=ಭು P m=ಕ್ತಿ | p=ಮು M g=ಕ್ತಿ | g=ಫ r S=ಲ | s=ಪ್ರ n, s r | r=ದಾ s r g=ಯ | M=ಕಂ . . ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| M d p | m g r g | M p m | g s r g | M p m | g r s n, | s P, d, | n, s r g | m d p g | M . . ||
+|| m p s' p | . d n s' | R' . . | s' r' g' m' | . g' r' g' | . R' s' | n d N | S' n d | p M g | . r s n, || ; ಶ್ರೀ ಗುರು
+! ಮೂರನೆಯ ಭಾಗದಲ್ಲಿ ಮುದ್ರಣದಲ್ಲಿ ರೀ ಮಾತ್ರ ಇದೆ, ಎರಡು ಅಕ್ಷರ ಕಡಿಮೆ; ದೀರ್ಘ ಮಾಡಿ ಪೂರ್ತಿ ಮಾಡಿದೆ / the third bar has only a long ri in the print, two units short; filled by holding it
+# ಚರಣ
+|| S=ಗು P=ರು | p=ರಾ m g r | g=ಜಂ m P | p=ಹ m p=ರ s'=ಪು | s'=ರೀ n d p=ಶ | d=ನು n S'=ತಂ | S'=ಭ s'=ಕ್ತಾ n | s'=ಶ್ರಿ r' r'=ತ s' | s'=ವ n d p=ತ್ಸ | m=ಲಂ g m r ||
+# ಎತ್ತುಗಡೆಸ್ವರ ೧
+|| S . . | . . R | . . G | M P | . . M | G R | . . G | R S | . . R | S N, || ; ಗುರು ರಾಜಂ
+# ಎತ್ತುಗಡೆಸ್ವರ ೨
+|| g m p m | . g r g | m G r | g r s n, | S s r | . r G | g M m | P p m | g R m | g r s n, || ; ಗುರು ರಾಜಂ
+%page 8
+# ಎತ್ತುಗಡೆಸ್ವರ ೩
+|| s s r s | . n, p, d, | n, s g m, | p, d, n, s | . r s n, | s R g | . m p d | n s' r' g' | m' g' r' s' | . n d n ||
+* «ಸಗಮ»ದ ಗ ಮುದ್ರಣದಲ್ಲಿ ಮಂದ್ರ; ಮಧ್ಯ ಸ್ಥಾಯಿ ಮಾಡಿದೆ / the ಗ of «ಸಗಮ» is mandra in the print; made the middle octave
+|| s' g m p | d n s' r | g m p d | n s' s r | g m p d | n s' n, s | r g m p | d n S' | n d p m | g r s n, || ; ಗುರು ರಾಜಂ
+# ಎತ್ತುಗಡೆಸ್ವರ ೪
+|| s r r g | . m p m | g R g | m p d n | S' s' n | s' r' s' n | . r' s' n | . g' r' s' | N r' s' | N s' n ||
+|| . m' g' g' | r' s' N | g' r' s' n | s' p d n | s' P m | g m p d | n s' r' g' | n s' r' d | n s' p d | n m p d ||
+|| g m p r | g m s r | g m p d | n s' r' g' | m' P' m' | g' r' s' n | s' d m d | n r' n p | g r g d | m r s g ||
+|| p r g m | d D d | n N n | r' R' r' | S' s' p | S' p r' | S' s' n | . d p m | d p m g | . r s n, || ; ಗುರು ರಾಜಂ

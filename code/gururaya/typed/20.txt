@@ -1,0 +1,38 @@
+title: ಗುರು ರಾಘವೇಂದ್ರ ಭಜೇಹಂ
+by: ಆರ್. ಕೆ. ಸೂರ್ಯನಾರಾಯಣ
+raga: ಜಂಜೂಟಿ
+tala: ಆದಿ
+pages: 36-37
+aro: d,2 s r2 g3 m1 p d2 n
+ava: d2 p m1 g3 r2 s n,2 d,2 p, d,2 s
+book: 28 ನೇ ಹರಿಕಾಂಭೋಜಿ ಜನ್ಯ, ಭಾಷಾಂಗ (ಗ2 ನಿ3)
+= ಪಲ್ಲವಿ
+ಗುರು ರಾಘವೇಂದ್ರ ಭಜೇಹಂ
+= ಅನುಪಲ್ಲವಿ
+ತುಂಗಾ ತೀರಂ ವಿಹಾರಂ ಭಕ್ತಜನಾಶ್ರಿತ ಪಾವನ ಚರಿತಂ
+= ಚರಣ
+ತಾಪತ್ರಯ ಹರಣ ನಿಪುಣಂ ಜಾನಕಿ ರಮಣ
+ಭಜನ ಧುರೀಣಂ ಸಂಗೀತ ಸಾಹಿತ್ಯ ಪ್ರವೀಣಂ
+%page 36
+# ಪಲ್ಲವಿ
+|| x x | x m=ಗು | g=ರು {m=ರಾ g | g r S=ಘ} | S=ವೇಂ | s=ದ್ರ {s=ಭ r | s=ಜೇ n, P,} | D, ||
+* ಮೊದಲ ಎರಡು x ನಂತರ ಗೆರೆ ಸೇರಿಸಿದೆ / a bar line was added after the first two rests
+|| S=ಹಂ | . m=ಗು | g=ರು {s=ರಾ r | r p m=ಘ g} | {m=ವೇಂ g g r | S=ದ್ರ g=ಭ r | s=ಜೇ n, P,} | D, ||
+|| {{S=ಹಂ r s}} {S} | . m=ಗು | g=ರು {s=ರಾ r | g m p=ಘ d} | {n=ವೇಂ d p m | g=ದ್ರ r g=ಭ r | s=ಜೇ n, P,} | D, ||
+|| {r=ಹಂ s S} | . . | S | S | S | S | S | S ||
+# ಅನುಪಲ್ಲವಿ
+|| . p=ತುಂ | P=ಗಾ | p=ತೀ d | {d=ರಂ p M} | . {m=ವಿ g} | r=ಹಾ s | g=ರಂ m | P ||
+--
+|| . {p=ತುಂ d | n d=ಗಾ P} | {p=ತೀ n d p | m=ರಂ g g s} | . {g=ವಿ m} | P=ಹಾ | {g=ರಂ m} {{p d N}} | d p ||
+|| . {M=ಭ | . m=ಕ್ತ M=ಜ} | M=ನಾ | {p=ಶ್ರಿ d M=ತ} | . {r=ಪಾ m | . g=ವ S=ನ | s=ಚ d, r=ರಿ s | n,=ತಂ d, P,} ||
+* «ಚ» ನಂತರದ ಧ (ಮಂದ್ರ): ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+%page 37
+# ಚಿಟ್ಟೆಸ್ವರ
+|| {d, S n, | . d, p, d, | s r g s | r g p m | r p m g | r s n, d, | p, d, d, s | . d, s r} ||
+* ಮೊದಲ ಸಾಲಿನ «ಧ ಪ ಧ» (ಮಂದ್ರ): ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+|| {d, s r m | g g r s | r p m g | r s r g | r n d p | n d p d | m d p g | p m g r || m g r s | r g} ; ಗುರು
+* ಮೊದಲ ಧ (ಮಂದ್ರ): ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+# ಚರಣ
+|| . {s=ತಾ r | . g=ಪ M} | p=ತ್ರ p=ಯ | p=ಹ p=ರ | p=ಣ {g=ನಿ m | p=ಪು d N} | d=ಣಂ p | P ||
+|| . {M=ಜಾ | . m=ನ M=ಕಿ} | g=ರ m=ಮ | P=ಣ | . {g=ಭ m | . p=ಜ D=ನ | n=ಧು d d p | m=ರೀ g r s} ||
+|| {r=ಣಂ g s=ಸಂ r | . M=ಗೀ m=ತ} | M=ಸಾ | {g=ಹಿ m P=ತ್ಯ} | . {g=ಪ್ರ m | . p=ವೀ D | n=ಣಂ d d p | m g r s} || ; ಗುರು

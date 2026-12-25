@@ -1,0 +1,43 @@
+title: ಗುರು ರಾಘವೇಂದ್ರಂ ಸ್ಮರಾಮಿ
+by: ಆರ್. ಕೆ. ಸೂರ್ಯನಾರಾಯಣ
+raga: ಶ್ರೀರಂಜನಿ
+tala: ಮಿಶ್ರ ಛಾಪು
+pages: 25-26
+aro: s r2 g2 m1 d2 n2 s'
+ava: s' n2 d2 m1 g2 r2 s
+book: 22 ನೇ ಖರಹರಪ್ರಿಯ ಜನ್ಯ
+= ಪಲ್ಲವಿ
+ಗುರು ರಾಘವೇಂದ್ರಂ ಸ್ಮರಾಮಿ ಸದಾಶ್ರೀ
+= ಅನುಪಲ್ಲವಿ
+ಗುರು ಸೇವಾ ಸಕಲ ಕ್ಲೇಶ ಪರಿಹಾರಕಂ ಗುಣಾತೀತ
+ಪ್ರಸಿದ್ಧ ಬೃಂದಾವನಸ್ಥಿತಂ ಶ್ರೀ
+= ಚರಣ
+ಪರಿ ಶುದ್ಧ ತುಳಸಿ ಮಾಲಾಧರಂ ಪರಿಮಳಪತ್ರಪುಷ್ಪಾಲಂಕೃತಂ
+ಪರಿ ಪರಿ ವಿಧ ವರದಾಯಕಂ ಪರಿಪೂರ್ಣ ಹರಪುರೀಶನುತಂ ಶ್ರೀ
+%page 25
+# ಪಲ್ಲವಿ
+|| . d=ಗು n=ರು | {n=ರಾ d D} M=ಘ || {m=ವೇಂ g R} . | {g r R} S=ದ್ರಂ ||
+* «ವೇಂ» ದ ಕೊನೆಯ ೀ ಮುದ್ರಣದಲ್ಲಿ ಅಡಿಗೆರೆಯ ಒಳಗಿದೆ; ತಾಳಕ್ಕೆ ಹೊರಗೆ ಇಟ್ಟಿದೆ / the hold is printed inside the underline; taken out to fit the tala
+|| {g=ಸ್ಮ r s=ರಾ n, D,} | N, S=ಮಿ || {r=ಸ g M=ದಾ} . | {m=ಶ್ರೀ g r s n, s r g} ||
+* «ದಾ» ದ ೀ ಮುದ್ರಣದಲ್ಲಿ ಅಡಿಗೆರೆಯ ಒಳಗಿದೆ; ತಾಳಕ್ಕೆ ಹೊರಗೆ ಇಟ್ಟಿದೆ / the hold is printed inside the underline; taken out to fit the tala
+--
+|| {M m=ಗು g M=ರು | d=ರಾ n n d M=ಘ . .} || {m=ವೇಂ g g r R | g r s n,} S=ದ್ರಂ ||
+* ಕೊನೆಯ ಸಾ ಮುದ್ರಣದಲ್ಲಿ ಅಡಿಗೆರೆಯ ಒಳಗಿದೆ; ತಾಳಕ್ಕೆ ಹೊರಗೆ ಇಟ್ಟಿದೆ / the last sa is printed inside the underline; taken out to fit the tala
+|| {r=ಸ್ಮ g m=ರಾ g r s} | {r g m g} M=ಮಿ || {d=ಸ n n=ದಾ S' . | s'=ಶ್ರೀ n n d m g g r} ||
+--
+|| {g m s=ಗು r g=ರು m | d=ರಾ n s' r' S'=ಘ . .} || {r'=ವೇಂ g' m' g' g' r' | s' n n d M D=ದ್ರಂ} ||
+|| {d=ಸ್ಮ n} {{S'=ರಾ r' s'}} {n d} | {r' s' n d} M=ಮಿ || {m=ಸ g g=ದಾ r S | s=ಶ್ರೀ r g m d n s' n} ||
+|| {d m M=ಗು d=ರು m | m=ರಾ g G} R=ಘ || {g=ವೇಂ r g r S | s n, d, m,} d,=ದ್ರಂ n, || S . | S . . ||
+# ಅನುಪಲ್ಲವಿ
+|| . d=ಗು n=ರು | {n=ಸೇ d d m} D=ವಾ || m=ಸ d=ಕ n=ಲ | {n=ಕ್ಲೇ d D} M=ಶ ||
+|| {r=ಪ g M=ರಿ G} | {R=ಹಾ m g g=ರ r S=ಕಂ} || {g=ಗು r s=ಣಾ n, D, | n,=ತೀ s r g} M=ತ ||
+%page 26
+|| {m=ಪ್ರ g g=ಸಿ r S=ದ್ಧ | r=ಬೃಂ g m=ದಾ n d=ವ m D=ನ} || {g=ಸ್ಥಿ m d=ತಂ n S' | s'=ಶ್ರೀ n d m g r s r || g m} ; ಗುರು
+# ಚರಣ
+|| r=ಪ G=ರಿ | {g=ಶು r R} S=ದ್ಧ || {g=ತು r g=ಳ s R=ಸಿ | R=ಮಾ G g=ಲಾ r R} ||
+|| {g=ಧ r . S .} | r=ರಂ g M || {m=ಪ g M=ರಿ} . | d=ಮ n {n=ಳ d D} ||
+* «ರಿ» ಯ ೀ ಮುದ್ರಣದಲ್ಲಿ ಅಡಿಗೆರೆಯ ಒಳಗಿದೆ; ತಾಳಕ್ಕೆ ಹೊರಗೆ ಇಟ್ಟಿದೆ / the hold is printed inside the underline; taken out to fit the tala
+|| {n=ಪ d m g M=ತ್ರ} | {d=ಪು n s' r' S'=ಷ್ಪಾ . .} || r'=ಲಂ G' | {g'=ಕೃ r' R'} S'=ತಂ ||
+|| {d=ಪ n s'=ರಿ r' S' | s'=ಪ n r'=ರಿ s' n=ವಿ d M=ಧ} || g=ವ R=ರ | {r=ದಾ m g=ಯ r s=ಕಂ n, S} ||
+|| {s=ಪ r m=ರಿ g R | s=ಪೂ r g m d n s'=ರ್ಣ r'} || {m'=ಹ g' g'=ರ r' r'=ಪು s' | s'=ರೀ n n d m=ಶ g g r} ||
+|| {s=ನು r g=ತಂ m d n | s'=ಶ್ರೀ n d m g r s r || g m} ; ಗುರು

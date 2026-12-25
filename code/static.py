@@ -15,6 +15,7 @@ from urllib.parse import quote
 
 import checking
 from raga_scales import fold as raga_key
+from books import site as books
 from shataka import site as shataka
 from ssp import site as ssp
 
@@ -57,7 +58,8 @@ TYPES = {"Krithis": "ಕೃತಿಗಳು", "Keerthanas": "ಕೀರ್ತನ�
          "Nottuswaras": "ನೋಟ್ಟುಸ್ವರಗಳು", "Swarajathis": "ಸ್ವರಜತಿಗಳು", "Geethams": "ಗೀತೆಗಳು",
          "Pasurams": "ಪಾಶುರಗಳು", "Thillanas": "ತಿಲ್ಲಾನಗಳು", "Bhajans": "ಭಜನೆಗಳು", "Tarangas": "ತರಂಗಗಳು",
          "Jathiswarams": "ಜತಿಸ್ವರಗಳು", "Padams": "ಪದಗಳು", "Javalis": "ಜಾವಳಿಗಳು", "Vachanas": "ವಚನಗಳು",
-         "Darus": "ದರುಗಳು", "Prabandhas": "ಪ್ರಬಂಧಗಳು", "Suladis": "ಸೂಳಾದಿಗಳು"}
+         "Darus": "ದರುಗಳು", "Prabandhas": "ಪ್ರಬಂಧಗಳು", "Suladis": "ಸೂಳಾದಿಗಳು",
+         "Ugabhogas": "ಉಗಾಭೋಗಗಳು"}
 COMPOSER_TYPES = {
     "Purandara Dasa": "Keerthanas", "Kanaka Dasa": "Keerthanas", "Annamacharya": "Keerthanas",
     "Bhadrachala Ramadasu": "Keerthanas", "Mira Bai": "Bhajans", "Surdas": "Bhajans",
@@ -125,7 +127,7 @@ def assign_filenames(songs):
     for song in songs:
         groups[sanitize_filename(song["Name"]).lower() or "song"].append(song)
     reserved = {"index", "credits", "composers", "compositions", "ragas", "languages", "notation", "ssp", "ssp_songs",
-                "pap", "shataka"}
+                "pap", "shataka"} | books.INDEXES
     if reserved & set(groups):
         raise SystemExit("A song name clashes with a site page")
     used = set(groups) | reserved
@@ -228,6 +230,8 @@ def load_songs():
     songs += ssp.songs(songs[0], [clean(s["Raga"]) for s in songs], COMPOSER_TYPES)
     # Purandara Dasara Kriti Shataka songs that no song page has.
     songs += shataka.songs(songs[0])
+    # Songs of the other books typed from scans that no song page has.
+    songs += books.songs(songs[0])
     merge_spellings(songs, "Raga")
     merge_spellings(songs, "Tala")
     for song in songs:
@@ -247,7 +251,7 @@ def load_songs():
         if "added" in song:
             song.update(file=song["added"]["file"], type=song["added"]["type"])
             if song["file"].lower() in used:
-                raise SystemExit(f"notations.json, ssp or shataka: {song['file']} is already another song's page")
+                raise SystemExit(f"notations.json, ssp, shataka or books: {song['file']} is already another song's page")
             used.add(song["file"].lower())
         by_file[song["file"]] = song
     for name in MEANINGS:
@@ -260,6 +264,7 @@ def load_songs():
             by_file[notation["song"]].setdefault("notations", []).append(notation)
     ssp.attach(by_file)
     shataka.attach(by_file)
+    books.attach(by_file)
     return songs
 
 
@@ -274,7 +279,7 @@ def common_ragas(songs):
 
 def add_ragas(songs):
     """song["ragas"]: every raga the page gives, [(name, Kannada name)]. The page's
-    own comes first, then the Kriti Shataka's, then those added by hand (curation.json,
+    own comes first, then the Kriti Shataka's and the other books', then those added by hand (curation.json,
     "ragas"): dasara padas are sung in many ragas, and the first one is not known."""
     given = json.loads((CODE / "curation.json").read_text(encoding="utf-8")).get("ragas", {})
     by_file = {song["file"]: song for song in songs}
@@ -284,7 +289,10 @@ def add_ragas(songs):
     known = common_ragas(songs)
     for song in songs:
         ragas = [(song["raga"], song["raga_kn"])] if song["raga"] else []
-        for name, kannada in ([shataka.raga(d) for d in song.get("shataka", [])]
+        # "Pantuvarali - Kama Vardhani" is Pantuvarali too.
+        own = {raga_key(part) for r, _ in ragas for part in r.split(" - ")}
+        for name, kannada in ([r for r in books.ragas(song) if raga_key(r[0]) not in own]
+                              + [shataka.raga(d) for d in song.get("shataka", [])]
                               + [(r["name"], r["name_kn"]) for r in given.get(song["file"], [])]):
             entry = known.setdefault(raga_key(name), (name, kannada))
             if raga_key(entry[0]) not in {raga_key(r) for r, _ in ragas}:
@@ -380,6 +388,11 @@ def scale_notes(notes):
     return " ".join(out)
 
 
+def scale_below(song):
+    """The scale is given only above the notation, not above the lyrics too."""
+    return bool(song.get("shataka") or (song.get("books") and not song.get("ssp")))
+
+
 def scale_block(song):
     """Arohanam and avarohanam under the facts (code/ragas.json); for a song
     with SSP notation, the mūrcchana SSP gives (code/ssp/murcchana.json)."""
@@ -388,9 +401,10 @@ def scale_block(song):
         if given:
             return given
     ragas = song["ragas"]
-    if song.get("shataka"):
-        # The Kriti Shataka section gives the scale of its own raga; this is for the others.
-        own = {raga_key(shataka.raga(d)[0]) for d in song["shataka"]}
+    if song.get("shataka") or song.get("books"):
+        # The sections of the Kriti Shataka and the other books give the scale of their own raga; this is for the others.
+        own = {raga_key(shataka.raga(d)[0]) for d in song.get("shataka", [])}
+        own |= {raga_key(books.raga(d)[0]) for d in song.get("books", []) if d["arohana"]}
         ragas = [r for r in ragas if raga_key(r[0]) not in own]
     elif len(ragas) < 2:
         return raga_scale(song["raga"])
@@ -610,8 +624,8 @@ def notation_block(song):
 
 
 def has_notation(song):
-    """Shivkumar's notation, SSP's or the Kriti Shataka's."""
-    return bool(song.get("notations") or song.get("ssp") or song.get("shataka"))
+    """Shivkumar's notation, SSP's, the Kriti Shataka's or another book's."""
+    return bool(song.get("notations") or song.get("ssp") or song.get("shataka") or song.get("books"))
 
 
 def is_checked(song):
@@ -639,6 +653,7 @@ def notation_section(listed):
 <p class="hint"><a href="ssp_songs.html"><span lang="kn">ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿಯ {sum(1 for s in listed if from_book(s, "SSP"))} ರಚನೆಗಳು</span>, with gamakas: search &rsaquo;</a></p>
 <p class="hint"><a href="pap.html"><span lang="kn">ಪ್ರಥಮಾಭ್ಯಾಸ ಪುಸ್ತಕಮು: {pieces_from(listed, "PAP")} ರಚನೆಗಳು</span>: gitams, nottuswarams, kirtanams for beginners &rsaquo;</a></p>
 <p class="hint"><a href="shataka.html"><span lang="kn">{shataka.BOOK_KN}: {pieces_from_shataka(listed)} ದೇವರನಾಮಗಳು</span>, lyrics and notation &rsaquo;</a></p>
+<p class="hint"><a href="notation.html#books"><span lang="kn">ಇನ್ನೂ {len(books.BOOKS)} ಪುಸ್ತಕಗಳ {pieces_from_books(listed)} ರಚನೆಗಳು</span>, lyrics and notation &rsaquo;</a></p>
 </section>"""
 
 
@@ -657,7 +672,8 @@ def notation_page(listed):
 <p class="hint">{len(rows)} songs: {sum(1 for s in listed if s.get("notations"))} notated by <a href="https://www.shivkumar.org/music/">Shivkumar Kalyanaraman</a>,
 {sum(1 for s in listed if from_book(s, "SSP"))} from <a href="ssp.html"><i>Sangita Sampradaya Pradarshini</i></a>,
 {sum(1 for s in listed if from_book(s, "PAP"))} from <a href="pap.html"><i>Prathamabhyasa Pustakamu</i></a>,
-{sum(1 for s in listed if s.get("shataka"))} from <a href="shataka.html"><i>{shataka.BOOK_EN}</i></a>.</p>
+{sum(1 for s in listed if s.get("shataka"))} from <a href="shataka.html"><i>{shataka.BOOK_EN}</i></a>,
+{sum(1 for s in listed if s.get("books"))} from <a href="#books">other books</a>.</p>
 <div class="search"><input id="nq" type="search" placeholder="Search title, raga or lyrics" aria-label="Search songs with notation" autocomplete="off" enterkeyhint="search"></div>
 <p class="hint" id="nstatus" aria-live="polite"></p>
 <ul class="notated">{"".join(rows)}</ul></section>
@@ -665,6 +681,7 @@ def notation_page(listed):
 <section><h2 lang="kn">{shataka.BOOK_KN}</h2>
 <p><a href="shataka.html">{pieces_from_shataka(listed)} songs of Purandara Dasa from {shataka.AUTHOR_EN}'s
 <i>{shataka.BOOK_EN}</i> (1964), lyrics and notation &rsaquo;</a></p></section>
+{books.list_html()}
 <section><h2 lang="kn">ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ</h2>
 <p><a href="ssp.html">{pieces_from(listed, "SSP")} compositions from Subbarama Dikshitar's
 <i>Sangita Sampradaya Pradarshini</i> (1904), with gamakas &rsaquo;</a></p>
@@ -787,7 +804,7 @@ def song_page(song):
     kannada = lyrics_block(song, "kn")
     english = lyrics_block(song, "en")
     title_kn = f'<p class="title-kn" lang="kn">{html.escape(song["title_kn"])}</p>' if song["title_kn"] else ""
-    content = "\n".join(b for b in [kannada, english] if b) or ("" if song.get("notations") or song.get("ssp") or song.get("shataka") else "<p>The lyrics for this song have not been added yet.</p>")
+    content = "\n".join(b for b in [kannada, english] if b) or ("" if has_notation(song) else "<p>The lyrics for this song have not been added yet.</p>")
     alternates = []
     for other in song.get("alternates", []):
         heading_kn, heading = other.get("headings", ("ಪರ್ಯಾಯ ಸಾಹಿತ್ಯ", "Alternate lyrics"))
@@ -811,14 +828,14 @@ def song_page(song):
 <h1>{html.escape(song["title"])}</h1>
 {title_kn}
 <dl class="facts">{"".join(facts)}</dl>
-{"" if song.get("shataka") else scale_block(song)}
+{"" if scale_below(song) else scale_block(song)}
 <div class="columns">
 {content}
 </div>
 {alternates}
 {ssp.block(song)}
-{scale_block(song) if song.get("shataka") else ""}
-{shataka.block(song)}
+{scale_block(song) if scale_below(song) else ""}
+{(shataka.block(song) + chr(10) + books.block(song)).strip()}
 {notation_block(song)}
 {meaning_block(song)}
 {recordings_block(song) if SHOW_RECORDINGS else ""}
@@ -992,6 +1009,17 @@ def pieces_from_shataka(songs):
     return sum(len(s.get("shataka", [])) for s in songs)
 
 
+def pieces_from_books(songs):
+    return sum(len(s.get("books", [])) for s in songs)
+
+
+def book_page(name, songs):
+    places = {data["key"]: song["file"] for song in songs for data in song.get("books", [])}
+    return page(f"{books.BOOKS[name]['kn']} – {SITE_TITLE}",
+                f'{site_header("notation.html")}\n<main class="home browse ssp-index">\n{books.index_body(name, places)}\n</main>',
+                [], "menu-page")
+
+
 def shataka_page(songs):
     places = {data["number"]: song["file"] for song in songs for data in song.get("shataka", [])}
     return page(f"{shataka.BOOK_KN} – {SITE_TITLE}",
@@ -1159,8 +1187,8 @@ def prepare():
             if "redirect" in target:
                 raise SystemExit(f"{song['file']}: its SSP notation would go to a redirect")
             target.setdefault("ssp", []).extend(song.pop("ssp"))
-        if song.get("shataka") and "redirect" in song:
-            raise SystemExit(f"shataka/matches.json: {song['file']} is a redirect")
+        if (song.get("shataka") or song.get("books")) and "redirect" in song:
+            raise SystemExit(f"shataka or books/matches.json: {song['file']} is a redirect")
     add_ragas(songs)
     for song in songs:
         song["type_kn"] = TYPES[song["type"]]
@@ -1199,6 +1227,8 @@ def main():
     write(DOCS / "ssp_songs.html", ssp_songs_page(listed))
     write(DOCS / "pap.html", pap_page(songs))
     write(DOCS / "shataka.html", shataka_page(songs))
+    for name, book in books.BOOKS.items():
+        write(DOCS / f"{book['index']}.html", book_page(name, songs))
     print(f"Built {len(songs)} song pages ({len(listed)} listed) and the home page in {DOCS}")
 
 

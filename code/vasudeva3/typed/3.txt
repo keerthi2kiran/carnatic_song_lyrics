@@ -1,0 +1,46 @@
+title: ಸತತಂ ಶ್ರೀ ವಿಷ್ಣುಂ
+by: ಮೈಸೂರು ವಾಸುದೇವಾಚಾರ್ಯ
+raga: ಕಲ್ಯಾಣಿ
+tala: ಆದಿ
+pages: 9-10
+book: 65 ನೇ ಮೇಳಕರ್ತ; ತಾಳ: ಆದಿ (2 ಕಳೆ)
+note: ಆವರ್ತನದ ನಡುವಿನ ಗೆರೆ (ದ್ರುತ) ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲದ ಸಾಲುಗಳಲ್ಲಿ ಸೇರಿಸಿದೆ
+= ಪಲ್ಲವಿ
+ಸತತಂ ಶ್ರೀ ವಿಷ್ಣುಂ ಪ್ರಣಮಾಮ್ಯಹಂ
+ನತದೇವಾರ್ಚಿತಂ ಕ್ಷಿತಿಜಾರ್ಚಿತ ವಿಗ್ರಹಂ
+= ಅನುಪಲ್ಲವಿ
+ಹತರಾವಣಾದಿ ಸಕಲರಿಪುಜಾಲಂ
+ಧೃತ ದಿವ್ಯರುಚಿರ ಕೌಸ್ತುಭ ವನಮಾಲಂ
+= ಚರಣ
+ವಾಸರಾಧೀಶ ವಿರಾಜಮಾನಂ
+ವಾಸವಾದಿ ಸುರಸೇವ್ಯಮಾನಂ
+ಭಾಸುರೇಂದ್ರ ಸಂಕಾಶ ವದನಂ
+ವಾಸುದೇವ ಮಂಭೋರುಹ ನಯನಂ
+%page 9
+# ಪಲ್ಲವಿ
+|| r=ಸ g=ತ {r=ತಂ s} S . g=ಶ್ರೀ r {g m g p} m r g=ವಿ r g m | P=ಷ್ಣುಂ . . {p=ಪ್ರ d P=ಣ} {p=ಮಾ m G} | g d p m=ಮ್ಯ g=ಹಂ r {g r s n,} ||
+--
+|| r=ಸ g=ತ {r=ತಂ s} S . g=ಶ್ರೀ r {g d p m} g r G=ವಿ {s' n D} | {d=ಷ್ಣುಂ p} P . p=ಪ್ರ p=ಣ {m=ಮಾ p D} | {d r' s' n} {d d p=ಮ್ಯ m g=ಹಂ d p m g r s n,} ||
+--
+|| r=ಸ g=ತ {r=ತಂ s} S . {g=ಶ್ರೀ r s n,} {d, n, s r} G {g=ವಿ m p d n r' s' n} | {d=ಷ್ಣುಂ p} P . {p=ಪ್ರ m g=ಣ r} {g=ಮಾ m p d} | {n s' r' g'} {r' s' n=ಮ್ಯ d} {n=ಹಂ d p m g r s r} ||
+--
+|| {g=ಸ d p=ತ m g=ತಂ R s} S g=ಶ್ರೀ r {g m g p} m r g=ವಿ r g m | P=ಷ್ಣುಂ . . {p=ಪ್ರ d P=ಣ p=ಮಾ m G} | g d p m=ಮ್ಯ {g=ಹಂ r g m} P ||
+* «ಷ್ಣುಂ» ಮುದ್ರಣದಲ್ಲಿ «ಪಾ ೀ»; ತಾಳಕ್ಕೆ ಇನ್ನೊಂದು «.» ಸೇರಿಸಿದೆ / one more «.» added after the long pa of «shnum» to fit the tala
+|| p=ನ p=ತ {m=ದೇ p D} D {s'=ವಾ n D} s' p {s'=ರ್ಚಿ d N} S'=ತಂ . . | {d=ಕ್ಷಿ r' s'=ತಿ n} {d=ಜಾ p P} {P p=ರ್ಚಿ m} {g=ತಂ m R} | {g=ವಿ m p d n r' s' n} {d d p=ಗ್ರ m g=ಹಂ r s n,} || ; ಸತತಂ
+# ಅನುಪಲ್ಲವಿ
+|| {s'=ಹ d N=ತ} S'=ರಾ . . {s'=ವಾ r' N} n=ಣಾ d n d P=ದಿ p=ಸ m | {P=ಕ d n} {d=ಲ p P} {p=ರಿ m P} d=ಪು n | s'=ಜಾ d N S'=ಲಂ . . ||
+%page 10
+--
+|| {s'=ಹ d N=ತ} S'=ರಾ . . {s'=ವಾ r' N} n=ಣಾ d {d n s' n} {d=ದಿ p P} p=ಸ m | {P=ಕ d n} {d=ಲ p P} {p=ರಿ m P} d=ಪು n | {s'=ಜಾ n d p} {m p d n} S'=ಲಂ . . ||
+--
+|| {s'=ಹ d N=ತ} S'=ರಾ . . S'=ವ {n=ಣಾ . . s'} R' R'=ದಿ g'=ಸ r' | m'=ಕ g' g'=ಲ r' {S'=ರಿ r' g'} {r'=ಪು s' S'} | {s'=ಜಾ n d p m p d n} S'=ಲಂ . . ||
+--
+|| {s'=ಹ d N=ತ} S'=ರಾ . . S'=ವ {s'=ಣಾ n d n} {s' r' g' r'} G'=ದಿ g'=ಸ r' | {g'=ಕ m' p' m'} g'=ಲ r' {S'=ರಿ r' g' r'=ಪು s' S'} | {s'=ಜಾ n D} {n s' r' s'} R'=ಲಂ . . ||
+|| {g'=ಧೃ r' G'=ತ} S'=ದಿ . . S'=ವ್ಯ {s'=ರು r' N} n=ಚಿ d d p=ರ G=ಕೌ | . n=ಸ್ತು D=ಭ {P=ವ d n} {d=ನ p P} | {g=ಮಾ m p d} {n s' n d p d p m} {g=ಲಂ r s n,} || ; ಸತತಂ
+# ಚರಣ
+|| P=ವಾ . . P=ಸ p=ರಾ m P {P=ಧೀ d n} {d n s' n} {d=ಶ p P} | p=ವಿ m G=ರಾ s' n D=ಜ | {P=ಮಾ d n d p p d p=ನಂ m} G . ||
+|| g=ವಾ r {r p p m} g=ಸ r {S=ವಾ r g} {r s S} S=ದಿ N,=ಸು R=ರ | R=ಸು g=ಸೇ r g m p=ವ್ಯ m | {P=ಮಾ d n} {d n s' n} {d=ನಂ p} P . ||
+|| {S'=ಭಾ . d} N S'=ಸು {n=ರೇಂ . . s'} R' R'=ದ್ರ g'=ಸಂ r' m' g' | g' r' {S'=ಕಾ r' g'} {r' s' S'} S'=ಶ | {s'=ವ n d=ದ p m=ನಂ p d n} S' . . ||
+* ಕೊನೆಯ «ಸಾ» ನಂತರ «;» ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ; ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / «;» after the last saa is missing in the print; added to fit the tala
+|| s'=ವಾ r' g' r' S'=ಸು {n=ದೇ r' s' n} {d p P} P=ವ m=ಮಂ p d n | s' r' n=ಭೋ s' d p=ರು p=ಹ m | {g=ನ m p d} {n=ಯ s' r' s'} {n=ನಂ d p m} {g r s n,} || ; ಸತತಂ
+* «ಯ» ನಂತರದ ಸ ರಿ ಸ (ತಾರ): ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added

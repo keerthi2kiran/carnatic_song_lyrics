@@ -96,8 +96,8 @@ def ragas_json(song):
 
 
 def fixed_ragas(song):
-    """Ragas that do not come from the raga box: the page's own and the Kriti Shataka's."""
-    out = [static.shataka.raga(d)[0] for d in song.get("shataka", [])]
+    """Ragas that do not come from the raga box: the page's own, the Kriti Shataka's and the other books'."""
+    out = [static.shataka.raga(d)[0] for d in song.get("shataka", [])] + [name for name, _ in static.books.ragas(song)]
     added = {static.raga_key(r["name"]) for r in added_ragas(song)}
     first = song["ragas"][:1]
     return out + [name for name, _ in first if static.raga_key(name) not in added]
