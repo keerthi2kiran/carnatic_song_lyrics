@@ -68,11 +68,21 @@ main { max-width: 760px; margin: 0 auto; padding: 16px; }
 #results .has-notation { display: inline-block; margin-top: 4px; padding: 1px 9px; font-size: 12px;
   color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 10px; }
 #results .has-notation::before { content: "\266A  "; }
+/* and those with a video, a small YouTube one. */
+#results .has-video { display: inline-block; margin: 4px 0 0 6px; font-size: 12px; color: var(--muted); }
+#results .meta + .has-video { margin-left: 0; }
+#results .has-video::before { content: ""; display: inline-block; width: 20px; height: 14px; margin-right: 5px; vertical-align: -2px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 20'%3E%3Crect width='28' height='20' rx='5' fill='red'/%3E%3Cpath d='M11 5.5v9l8-4.5z' fill='white'/%3E%3C/svg%3E") center / contain no-repeat; }
 #more { display: block; margin: 16px auto; }
 
 /* Song */
 .song h1 { margin: 8px 0 0; font-size: 1.6rem; line-height: 1.3; color: var(--accent); }
 .title-kn { margin: 4px 0 0; font-size: 1.25rem; }
+.videos { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+.videos a { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 4px 14px 4px 10px; color: inherit;
+  text-decoration: none; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; }
+.videos a:hover { border-color: var(--accent); background: var(--accent-soft); }
+.videos .yt { flex: none; width: 28px; height: 20px; }
 .facts { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 14px 0; padding: 10px 0; border-block: 1px solid var(--line); }
 .facts div { display: flex; gap: 6px; }
 .facts dt { color: var(--muted); }
@@ -81,8 +91,6 @@ h2 { font-size: 1.15rem; margin: 24px 0 8px; }
 h3 { font-size: .85rem; margin: 16px 0 4px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
 .lyrics p { margin: 0 0 8px; font-size: var(--lyric-size); line-height: 1.8; }
 .meaning p { font-size: calc(var(--lyric-size) - 1px); }
-:root[data-script="kn"] body:not(.one-script) .lyrics.en,
-:root[data-script="en"] body:not(.one-script) .lyrics.kn { display: none; }
 summary { cursor: pointer; color: var(--accent); }
 details dl { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 4px 16px; }
 details dt { font-weight: 600; }
@@ -91,14 +99,13 @@ details dd { margin: 0; }
 /* Both scripts side by side when there is room. */
 @media (min-width: 900px) {
   .song { max-width: 1100px; }
-  :root[data-script="both"] body:not(.one-script) .columns { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 }
 @media (max-width: 600px) {
   .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   main { padding: 12px; }
 }
 @media print {
-  .bar, .recordings { display: none; }
+  .bar, .recordings, .videos { display: none; }
   body { background: #fff; color: #000; }
 }
 
@@ -144,14 +151,11 @@ details dd { margin: 0; }
 @media (max-width: 600px) { .languages { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* Rasarnava logo, painted in the theme colour through its transparency. */
-.brand { display: flex; align-items: center; gap: 12px; min-width: 0; font-size: 1.15rem; flex: 1; }
-.brand + .tools { margin-left: 0; }
 .logo {
-  flex: none; height: 80px; aspect-ratio: 257 / 320; background: var(--accent);
+  display: block; flex: none; height: 56px; aspect-ratio: 257 / 320; background: var(--accent);
   -webkit-mask: url("img/rasarnava.png") center / contain no-repeat;
   mask: url("img/rasarnava.png") center / contain no-repeat;
 }
-@media (max-width: 420px) { .logo { height: 68px; } .brand { font-size: 1rem; } }
 @media print { .logo { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }
 
 /* Composer panel: a card above the list on phones, a side column on desktop. */
@@ -301,6 +305,18 @@ details dd { margin: 0; }
 .sl .mk b { padding-bottom: 0; }
 .sl .vn i { color: var(--muted); }
 .sl .icon.hook { width: .5em; height: 1.1em; }
+/* The 72 mela ragamalika: twelve ragas at a time, opened and closed. */
+.mela-malika .twelve { margin: 12px 0; border: 1px solid var(--line); border-radius: 10px; padding: 0 14px; }
+.mela-malika .twelve > summary { padding: 12px 0; font-size: 1.05em; }
+.mela-malika .melas { list-style: none; margin: 4px 0 16px; padding: 0; }
+.mela-malika .melas a { padding: 4px 10px; font-size: .85em; }
+.mela-malika h4.mela { margin-top: 30px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 1.15em; color: var(--accent); }
+.mela-malika .written > h4.mela:first-child { margin-top: 8px; border-top: 0; }
+.mela-malika .sl .k { margin: 0 .14em; }
+.mela-malika .sl .k .k { margin: 0; }
+.mela-malika .sl .raga b { color: var(--accent); font-size: .85em; }
+.mela-malika .sl .beat { margin-left: .9em; }
+.mela-malika .again { font-weight: 600; }
 .ssp .errata { font-size: .85em; color: var(--muted); }
 .ssp-note { font-size: .9em; color: var(--muted); margin: .6em 0; }
 .sl .icon.segno { width: 1em; height: 1.2em; }
@@ -353,3 +369,41 @@ details dd { margin: 0; }
 /* A song with several ragas */
 .facts .several a { display: inline-block; margin-right: 14px; }
 .scale-raga { margin: 0 0 8px; font-size: 1em; }
+/* The tabs of a song page: one language and source at a time. */
+.versions { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 16px; padding-bottom: 12px; border-bottom: 2px solid var(--accent); }
+.versions button { min-height: 44px; padding: 6px 16px; border: 1px solid var(--accent); border-radius: 8px; background: none; color: var(--accent); font: inherit; cursor: pointer; }
+.versions button[aria-selected="true"] { background: var(--accent); color: var(--bg); }
+.version[hidden], .versions[hidden] { display: none; }
+@media print { .versions { display: none; } }
+
+/* The frame of every page: top bar that stays, path back up, footer. */
+html { scroll-padding-top: 90px; }
+.bar { position: sticky; top: 0; z-index: 30; gap: 12px; padding: 8px 16px; justify-content: flex-start; }
+.brand { font-size: 1.2rem; white-space: nowrap; }
+.find { position: relative; flex: 1 1 200px; max-width: 440px; margin-left: auto; }
+.find input { width: 100%; min-height: 40px; padding: 6px 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 20px; }
+.find + .tools { margin-left: 0; }
+.suggest { position: absolute; top: calc(100% + 4px); left: 0; right: 0; margin: 0; padding: 4px 0; list-style: none;
+  max-height: 70vh; overflow-y: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .18); }
+.suggest a { display: block; padding: 8px 14px; color: inherit; text-decoration: none; }
+.suggest a small { display: block; color: var(--muted); }
+.suggest a:hover, .suggest [aria-selected="true"] { background: var(--accent-soft); }
+.suggest .every { color: var(--accent); font-weight: 600; }
+.crumbs { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; max-width: 1100px;
+  margin: 0 auto; padding: 8px 16px 0; font-size: 14px; }
+.crumbs ol { display: flex; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; color: var(--muted); }
+.crumbs li + li::before { content: "\203A"; margin: 0 8px; }
+.foot { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; margin-top: 32px; padding: 20px 16px 28px;
+  border-top: 1px solid var(--line); background: var(--surface); font-size: 14px; }
+@media (min-width: 900px) { .with-panel .composer-panel { top: 84px; max-height: calc(100vh - 96px); } }
+@media (max-width: 600px) {
+  html { scroll-padding-top: 130px; }
+  .bar { gap: 8px; padding: 6px 10px; }
+  .logo { height: 44px; }
+  .brand { font-size: 1.05rem; }
+  .bar .tools { margin-left: auto; flex-wrap: nowrap; }
+  .find { order: 1; flex-basis: 100%; max-width: none; }
+}
+@media print { .menu, .crumbs, .foot { display: none; } .bar { position: static; } }
+@media (max-width: 420px) { .menu { padding: 0; } .menu a { padding: 10px 4px; font-size: 13.5px; } }

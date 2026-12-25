@@ -11,16 +11,18 @@ import sqlite3
 from collections import Counter, defaultdict
 from fractions import Fraction
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import parse_qs, quote, urlsplit
 
 import checking
 from raga_scales import fold as raga_key
 from shataka import site as shataka
+from ssp import melamalika
 from ssp import site as ssp
 
 CODE = Path(__file__).resolve().parent
 DOCS = CODE.parent / "docs"
 SITE_TITLE = "ಸ್ವರಸಾಹಿತ್ಯ"
+MAIN_SITE = "https://rasarnava.org/"
 
 # The stored recording links no longer reach their recordings (checked
 # December 2026). They stay in the database; set True once they are replaced.
@@ -292,6 +294,52 @@ def add_ragas(songs):
         song["ragas"] = ragas
         if ragas:
             song["raga"], song["raga_kn"] = ragas[0]
+
+
+def youtube_link(text):
+    """The plain address of a YouTube video, from any form of its link (a share
+    link, a short, a phone link); a start time is kept, the rest is dropped."""
+    text = text.strip()
+    url = urlsplit(text if "//" in text else "https://" + text)
+    host, query = (url.hostname or "").lower(), parse_qs(url.query)
+    parts = [p for p in url.path.split("/") if p]
+    video = ""
+    if host == "youtu.be" and parts:
+        video = parts[0]
+    elif host == "youtube.com" or host.endswith(".youtube.com"):
+        if parts == ["watch"]:
+            video = query.get("v", [""])[0]
+        elif len(parts) > 1 and parts[0] in ("shorts", "embed", "live"):
+            video = parts[1]
+    if not re.fullmatch(r"[A-Za-z0-9_-]{11}", video):
+        raise ValueError(f"not a link to a YouTube video: {text}")
+    start = (query.get("t") or query.get("start") or [""])[0]
+    return f"https://www.youtube.com/watch?v={video}" + (f"&t={start}" if re.fullmatch(r"[0-9hms]+", start) else "")
+
+
+def add_videos(songs):
+    """song["videos"]: its YouTube videos, [{url, by}], from curation.json ("videos")."""
+    given = json.loads((CODE / "curation.json").read_text(encoding="utf-8")).get("videos", {})
+    by_file = {song["file"]: song for song in songs}
+    for name, videos in given.items():
+        if name not in by_file or "redirect" in by_file[name]:
+            raise SystemExit(f"curation.json, videos: there is no page called {name}")
+        try:
+            by_file[name]["videos"] = [{"url": youtube_link(v["url"]), "by": clean(v.get("by"))} for v in videos]
+        except ValueError as error:
+            raise SystemExit(f"curation.json, videos: {name}: {error}")
+
+
+def add_audio(songs):
+    """song["audio"]: its page on sangeethapriya.org, from curation.json ("sangeethapriya")."""
+    given = json.loads((CODE / "curation.json").read_text(encoding="utf-8")).get("sangeethapriya", {})
+    by_file = {song["file"]: song for song in songs}
+    for name, url in given.items():
+        if name not in by_file or "redirect" in by_file[name]:
+            raise SystemExit(f"curation.json, sangeethapriya: there is no page called {name}")
+        if not re.fullmatch(r"https://www\.sangeethapriya\.org/kritis/\d+", url.strip()):
+            raise SystemExit(f"curation.json, sangeethapriya: {name}: not a composition page: {url}")
+        by_file[name]["audio"] = url.strip()
 
 
 def raga_names(song):
@@ -585,7 +633,8 @@ def notation_name(notation):
     return (notation["files"].get("htm") or notation["files"].get("pdf") or "").rsplit(".", 1)[0]
 
 
-def notation_block(song):
+def notation_block(song, kannada):
+    """Shivkumar's notation in one script, or "" if the song has none."""
     if not song.get("notations"):
         return ""
     out = []
@@ -593,8 +642,7 @@ def notation_block(song):
         name = notation_name(notation)
         written = name and (CODE / "kannada" / f"{name}.json").exists()
         if written:
-            out.append(f'<div class="written" lang="kn"><h3>ಕನ್ನಡ</h3>\n{written_notation(name, True)}</div>')
-            out.append(f'<div class="written" lang="en"><h3>English</h3>\n{written_notation(name, False)}</div>')
+            out.append(f'<div class="written" lang="{"kn" if kannada else "en"}">\n{written_notation(name, kannada)}</div>')
         audio = "".join(f' · <a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener">Audio</a>'
                         for url in notation["audio"][:1])
         if not notation["files"]:
@@ -603,10 +651,52 @@ def notation_block(song):
         out.append(f'<p>{"Original" if written else "English"}: {notation_links(notation)}{audio}</p>')
     out.append('<p class="hint">Notation by <a href="https://www.shivkumar.org/music/" target="_blank" '
                'rel="noopener">Shivkumar Kalyanaraman</a></p>')
-    # Below the SSP notation, Shivkumar's is a variant reading (ಪಾಠಾಂತರ).
-    heading = ('ಪಾಠಾಂತರ <span class="en">Variant notation</span>' if song.get("ssp")
-               else 'ಸ್ವರಲಿಪಿ <span class="en">Notation</span>')
+    # Beside the SSP notation, Shivkumar's is a variant reading (ಪಾಠಾಂತರ).
+    heading = (("ಪಾಠಾಂತರ" if kannada else "Variant notation") if song.get("ssp")
+               else ("ಸ್ವರಲಿಪಿ" if kannada else "Notation"))
     return f'<section class="notation">\n<h2>{heading}</h2>\n' + "\n".join(out) + "\n</section>"
+
+
+# Tab names for the sources of notation.
+SOURCE_NAMES = {"SSP": ("ಪ್ರದರ್ಶಿನಿ", "SSP"), "PAP": ("ಪ್ರಥಮಾಭ್ಯಾಸ", "PAP"),
+                "shataka": ("ಶತಕ", "Shataka"), "shivkumar": ("ಶಿವಕುಮಾರ್", "Shivkumar")}
+
+
+def version_tabs(song):
+    """One tab for each language and source of notation: the lyrics, then the notation.
+    All the Kannada tabs come first."""
+    tabs = []
+    for script, kannada in (("kn", True), ("en", False)):
+        def lyrics(of, heading=None):
+            return lyrics_block(of, script, heading)
+
+        def headed(other):
+            heading_kn, heading = other.get("headings", ("ಪರ್ಯಾಯ ಸಾಹಿತ್ಯ", "Alternate lyrics"))
+            return lyrics(other, heading_kn if kannada else heading)
+
+        others = [a for a in song.get("alternates", []) if not a.get("shataka")]
+        usual = "\n".join(b for b in [lyrics(song)] + [headed(a) for a in others] if b)
+        book_lyrics = "\n".join(b for b in [headed(a) for a in song.get("alternates", []) if a.get("shataka")] if b)
+        sources = [(book, kn_part if kannada else en_part, usual) for book, kn_part, en_part in ssp.parts(song)]
+        if song.get("shataka"):
+            sources.append(("shataka", shataka.part(song, kannada), book_lyrics or usual))
+        if song.get("notations"):
+            sources.append(("shivkumar", notation_block(song, kannada), usual))
+        for source, notes, words in sources or [("", "", usual)]:
+            if not (notes or words):
+                continue
+            label = "ಕನ್ನಡ" if kannada else "English"
+            if source:
+                label += " · " + SOURCE_NAMES[source][0 if kannada else 1]
+            tabs.append((f"{script}-{source.lower()}" if source else script, script, label,
+                         "\n".join(b for b in [words, notes] if b)))
+    if not tabs:
+        return "" if song.get("ssp") else "<p>The lyrics for this song have not been added yet.</p>"
+    buttons = "".join(f'<button type="button" role="tab" id="tab-{key}" aria-controls="v-{key}" data-lang="{script}" '
+                      f'lang="{script}">{label}</button>' for key, script, label, _ in tabs)
+    panels = "\n".join(f'<div class="version" role="tabpanel" id="v-{key}" aria-labelledby="tab-{key}" data-lang="{script}">\n'
+                       f'{content}\n</div>' for key, script, _, content in tabs)
+    return f'<div class="versions" role="tablist" aria-label="Language and source" hidden>{buttons}</div>\n{panels}'
 
 
 def has_notation(song):
@@ -639,6 +729,8 @@ def notation_section(listed):
 <p class="hint"><a href="ssp_songs.html"><span lang="kn">ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿಯ {sum(1 for s in listed if from_book(s, "SSP"))} ರಚನೆಗಳು</span>, with gamakas: search &rsaquo;</a></p>
 <p class="hint"><a href="pap.html"><span lang="kn">ಪ್ರಥಮಾಭ್ಯಾಸ ಪುಸ್ತಕಮು: {pieces_from(listed, "PAP")} ರಚನೆಗಳು</span>: gitams, nottuswarams, kirtanams for beginners &rsaquo;</a></p>
 <p class="hint"><a href="shataka.html"><span lang="kn">{shataka.BOOK_KN}: {pieces_from_shataka(listed)} ದೇವರನಾಮಗಳು</span>, lyrics and notation &rsaquo;</a></p>
+<p class="hint"><a href="{melamalika.WORKS["MRM"]["file"]}"><span lang="kn">72 ಮೇಳ ರಾಗಮಾಲಿಕೆ – ಮಹಾ ವೈದ್ಯನಾಥ ಅಯ್ಯರ್</span>, notation of all 72 melas &rsaquo;</a></p>
+<p class="hint"><a href="{melamalika.WORKS["BMK"]["file"]}"><span lang="kn">ಬಾಹತ್ತರ ಮೇಳಕರ್ತಾ – ಲಾವಣಿ ವೆಂಕಟ ರಾವ್ (ಮರಾಠಿ)</span>, notation of all 72 melas &rsaquo;</a></p>
 </section>"""
 
 
@@ -665,6 +757,9 @@ def notation_page(listed):
 <section><h2 lang="kn">{shataka.BOOK_KN}</h2>
 <p><a href="shataka.html">{pieces_from_shataka(listed)} songs of Purandara Dasa from {shataka.AUTHOR_EN}'s
 <i>{shataka.BOOK_EN}</i> (1964), lyrics and notation &rsaquo;</a></p></section>
+<section><h2 lang="kn">72 ಮೇಳ ರಾಗಮಾಲಿಕೆ</h2>
+<p><a href="{melamalika.WORKS["MRM"]["file"]}">Maha Vaidyanatha Iyer's ragamalika in all 72 mela ragas, lyrics and notation &rsaquo;</a></p>
+<p><a href="{melamalika.WORKS["BMK"]["file"]}">Lavani Venkata Rao's Bahattara Melakarta, the Marathi ragamalika before it &rsaquo;</a></p></section>
 <section><h2 lang="kn">ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ</h2>
 <p><a href="ssp.html">{pieces_from(listed, "SSP")} compositions from Subbarama Dikshitar's
 <i>Sangita Sampradaya Pradarshini</i> (1904), with gamakas &rsaquo;</a></p>
@@ -748,6 +843,32 @@ def recordings_block(song):
     return '<section class="recordings">\n<h2>Recordings</h2>\n<ul>' + "".join(items) + "</ul>\n</section>"
 
 
+YOUTUBE_ICON = ('<svg class="yt" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#f00"/>'
+                '<path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>')
+
+
+# Haridasa songs are sung in many tunes, so a video's raga is often not the one printed.
+DASA_COMPOSERS = {"Purandara Dasa", "Kanaka Dasa", "Lalita Dasar"}
+RAGA_NOTE = ('<p class="hint"><span lang="kn">ದಾಸರ ಪದಗಳನ್ನು ಬೇರೆ ಬೇರೆ ರಾಗಗಳಲ್ಲಿ ಹಾಡುವ ರೂಢಿಯಿದೆ: ವೀಡಿಯೊದ ರಾಗವು ಇಲ್ಲಿ ಕೊಟ್ಟಿರುವ ರಾಗಕ್ಕಿಂತ ಬೇರೆಯಾಗಿರಬಹುದು.</span><br>'
+             'Dasara padagalu are sung in various ragas: the raga in the video may differ from the one given here.</p>')
+
+
+def videos_block(song):
+    """A YouTube icon for each video, with the singer's name where it is given."""
+    links = []
+    for video in song.get("videos", []):
+        by = html.escape(video["by"], quote=True)
+        label = f"<span>{by}</span>" if by else '<span lang="kn">ವೀಡಿಯೊ</span>'
+        title = "Watch on YouTube" + (f": {by}" if by else "")
+        links.append(f'<a href="{html.escape(video["url"], quote=True)}" target="_blank" rel="noopener" '
+                     f'title="{title}">{YOUTUBE_ICON}{label}</a>')
+    if song.get("audio"):
+        links.append(f'<a href="{html.escape(song["audio"], quote=True)}" target="_blank" rel="noopener" '
+                     'title="Listen on Sangeethapriya">&#9835;<span><span lang="kn">ಆಡಿಯೋ</span> · Sangeethapriya</span></a>')
+    note = RAGA_NOTE if song.get("videos") and song["composer"] in DASA_COMPOSERS else ""
+    return f'<p class="videos">{"".join(links)}</p>{note}' if links else ""
+
+
 def versioned(name):
     """Address of a file in static/ that changes when its contents do, so that
     browsers never run a cached old copy against a new page."""
@@ -756,6 +877,7 @@ def versioned(name):
 
 
 def page(title, body, scripts, body_class):
+    scripts = ["search.js", "header.js"] + [name for name in scripts if name != "search.js"]
     tags = "".join(f'<script src="{versioned(name)}" defer></script>\n' for name in scripts)
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -768,6 +890,7 @@ def page(title, body, scripts, body_class):
 {tags}</head>
 <body class="{body_class}">
 {body}
+{site_footer()}
 </body>
 </html>
 """
@@ -784,42 +907,19 @@ def song_page(song):
         elif song[key]:
             facts.append(f'<div><dt>{label}</dt><dd><a href="index.html?{filter_name}='
                          f'{html.escape(quote(song[key], safe=""))}">{both_names(song.get(key + "_kn", ""), song[key])}</a></dd></div>')
-    kannada = lyrics_block(song, "kn")
-    english = lyrics_block(song, "en")
     title_kn = f'<p class="title-kn" lang="kn">{html.escape(song["title_kn"])}</p>' if song["title_kn"] else ""
-    content = "\n".join(b for b in [kannada, english] if b) or ("" if song.get("notations") or song.get("ssp") or song.get("shataka") else "<p>The lyrics for this song have not been added yet.</p>")
-    alternates = []
-    for other in song.get("alternates", []):
-        heading_kn, heading = other.get("headings", ("ಪರ್ಯಾಯ ಸಾಹಿತ್ಯ", "Alternate lyrics"))
-        blocks = [lyrics_block(other, "kn", heading_kn), lyrics_block(other, "en", heading)]
-        alternates.append('<div class="columns alternate">\n' + "\n".join(b for b in blocks if b) + "\n</div>")
-    alternates = "\n".join(alternates)
-    body = f"""<header class="bar">
-<a class="back" href="index.html">&larr; All songs</a>
-<div class="tools">
-<div class="scripts" role="group" aria-label="Script">
-<button type="button" data-script="kn">ಕನ್ನಡ</button>
-<button type="button" data-script="en">English</button>
-<button type="button" data-script="both">Both</button>
-</div>
-<button type="button" data-size="-1" aria-label="Smaller text">A&minus;</button>
-<button type="button" data-size="1" aria-label="Larger text">A+</button>
-<button type="button" data-theme-toggle aria-label="Light or dark">&#9680;</button>
-</div>
-</header>
+    crumbs = [(browse_link("composer", song["composer"]), both_names(song.get("composer_kn", ""), song["composer"])),
+              (None, html.escape(song["title_kn"] or song["title"]))]
+    body = f"""{site_header("", crumbs, sizes=True)}
 <main class="song">
 <h1>{html.escape(song["title"])}</h1>
 {title_kn}
+{videos_block(song)}
 <dl class="facts">{"".join(facts)}</dl>
 {"" if song.get("shataka") else scale_block(song)}
-<div class="columns">
-{content}
-</div>
-{alternates}
+{version_tabs(song)}
 {ssp.block(song)}
 {scale_block(song) if song.get("shataka") else ""}
-{shataka.block(song)}
-{notation_block(song)}
 {meaning_block(song)}
 {recordings_block(song) if SHOW_RECORDINGS else ""}
 </main>"""
@@ -923,15 +1023,41 @@ MENU = [("index.html", "ಮುಖಪುಟ"), ("composers.html", "ವಾಗ್�
         ("ragas.html", "ರಾಗಗಳು"), ("languages.html", "ಭಾಷೆಗಳು"), ("notation.html", "ಸ್ವರಲಿಪಿ")]
 
 
-def site_header(current):
+def site_header(current, crumbs=(), sizes=False, search=True):
+    """The same top of every page: Rasarnava logo, site name, search, menu and,
+    below them, the path back up. crumbs: (address, or None for this page; html)."""
     links = "".join(
         f'<a href="{name}"' + (' aria-current="page"' if name == current else "") + f'>{label}</a>'
         for name, label in MENU)
+    find = """<form class="find" action="index.html" role="search">
+<input name="q" type="search" placeholder="ಹುಡುಕಿ / Search songs" aria-label="Search all songs" autocomplete="off" enterkeyhint="search">
+<ul class="suggest" hidden></ul>
+</form>""" if search else ""
+    size = """<button type="button" data-size="-1" aria-label="Smaller text">A&minus;</button>
+<button type="button" data-size="1" aria-label="Larger text">A+</button>
+""" if sizes else ""
+    path = ""
+    if crumbs:
+        steps = "".join(f'<li><a href="{address}">{text}</a></li>' if address else f'<li aria-current="page">{text}</li>'
+                        for address, text in [("index.html", "ಮುಖಪುಟ")] + list(crumbs))
+        path = f"""
+<nav class="crumbs" aria-label="You are here"><ol>{steps}</ol><a class="back" href="index.html" hidden>&larr; ಫಲಿತಾಂಶ</a></nav>"""
     return f"""<header class="bar">
-<a class="brand" href="index.html"><span class="logo" role="img" aria-label="ರಸಾರ್ಣವ"></span><span lang="kn">{SITE_TITLE}</span></a>
-<div class="tools"><button type="button" data-theme-toggle aria-label="Light or dark">&#9680;</button></div>
+<a class="main-site" href="{MAIN_SITE}" title="rasarnava.org"><span class="logo" role="img" aria-label="ರಸಾರ್ಣವ, rasarnava.org"></span></a>
+<a class="brand" href="index.html" lang="kn">{SITE_TITLE}</a>
+{find}
+<div class="tools">{size}<button type="button" data-theme-toggle aria-label="Light or dark">&#9680;</button></div>
 </header>
-<nav class="menu" lang="kn">{links}</nav>"""
+<nav class="menu" lang="kn">{links}</nav>{path}"""
+
+
+def site_footer():
+    return f"""<footer class="foot">
+<a href="index.html" lang="kn">{SITE_TITLE}</a>
+<a href="{MAIN_SITE}">rasarnava.org</a>
+<a href="https://www.youtube.com/@rasarnav">YouTube</a>
+<a href="credits.html">Picture credits</a>
+</footer>"""
 
 
 def menu_pages(listed):
@@ -972,10 +1098,10 @@ def menu_pages(listed):
         "notation.html": notation_page(listed),
     }
     labels = dict(MENU)
-    scripts = {"notation.html": ["search.js", "notation.js"]}
+    scripts = {"notation.html": ["notation.js"]}
     for name, body in bodies.items():
         yield name, page(f"{labels[name]} – {SITE_TITLE}",
-                         f'{site_header(name)}\n<main class="home browse">\n{body}\n</main>',
+                         f'{site_header(name, [(None, labels[name])])}\n<main class="home browse">\n{body}\n</main>',
                          scripts.get(name, []), "menu-page")
 
 
@@ -992,10 +1118,15 @@ def pieces_from_shataka(songs):
     return sum(len(s.get("shataka", [])) for s in songs)
 
 
+def book_header(name):
+    """Header of a book's own page, which sits under the notation page."""
+    return site_header("notation.html", [("notation.html", "ಸ್ವರಲಿಪಿ"), (None, name)])
+
+
 def shataka_page(songs):
     places = {data["number"]: song["file"] for song in songs for data in song.get("shataka", [])}
     return page(f"{shataka.BOOK_KN} – {SITE_TITLE}",
-                f'{site_header("notation.html")}\n<main class="home browse ssp-index">\n{shataka.index_body(places)}\n</main>',
+                f'{book_header(shataka.BOOK_KN)}\n<main class="home browse ssp-index">\n{shataka.index_body(places)}\n</main>',
                 [], "menu-page")
 
 
@@ -1005,7 +1136,7 @@ def pap_page(songs):
         for data in song.get("ssp", []):
             pieces[data["id"]] = (song["file"], song["title_kn"], song["title"])
     return page(f"ಪ್ರಥಮಾಭ್ಯಾಸ ಪುಸ್ತಕಮು – {SITE_TITLE}",
-                f'{site_header("notation.html")}\n<main class="home browse ssp-index">\n{ssp.pap_index_body(pieces)}\n</main>',
+                f'{book_header("ಪ್ರಥಮಾಭ್ಯಾಸ ಪುಸ್ತಕಮು")}\n<main class="home browse ssp-index">\n{ssp.pap_index_body(pieces)}\n</main>',
                 [], "menu-page")
 
 
@@ -1016,7 +1147,7 @@ def ssp_page(songs):
             pieces[data["id"]] = (song["file"], song["title_kn"], song["title"])
     body = ssp.index_body(pieces)
     return page(f"ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ – {SITE_TITLE}",
-                f'{site_header("notation.html")}\n<main class="home browse ssp-index">\n{body}\n</main>', [], "menu-page")
+                f'{book_header("ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ")}\n<main class="home browse ssp-index">\n{body}\n</main>', [], "menu-page")
 
 
 def ssp_songs_page(listed):
@@ -1034,7 +1165,7 @@ def ssp_songs_page(listed):
 <ul class="notated" data-one="composition" data-many="compositions">{"".join(rows)}</ul>
 <p class="hint"><a href="ssp.html">ಮೇಳಗಳ ಪ್ರಕಾರ ಪಟ್ಟಿ ಮತ್ತು ಚಿಹ್ನೆಗಳು <span class="en">By mela, and the key to the symbols</span> &rsaquo;</a></p></section>"""
     return page(f"ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿಯ ರಚನೆಗಳು – {SITE_TITLE}",
-                f'{site_header("notation.html")}\n<main class="home browse">\n{body}\n</main>',
+                f'{book_header("ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿಯ ರಚನೆಗಳು")}\n<main class="home browse">\n{body}\n</main>',
                 ["search.js", "notation.js"], "menu-page")
 
 
@@ -1101,14 +1232,14 @@ def credits_page():
             rows.append(f'<li><b>{html.escape(name)}</b>: {html.escape(image["author"])}, {licence}, '
                         f'{image["change"]}. <a href="{html.escape(image["source"], quote=True)}">'
                         'Source</a>.</li>')
-    body = f"""<header class="bar"><a class="back" href="index.html">&larr; Home</a></header>
+    body = f"""{site_header("", [(None, "Picture credits")])}
 <main><h1>Picture credits</h1><ul>{"".join(rows)}</ul></main>"""
     return page("Picture credits", body, [], "credits-page")
 
 
 def index_page(listed):
     count = len(listed)
-    body = f"""{site_header("index.html")}
+    body = f"""{site_header("index.html", search=False)}
 <main class="home">
 <div class="search">
 <h1 lang="kn">ಕರ್ನಾಟಕ ಸಂಗೀತ ರಚನೆಗಳ ಸಾಹಿತ್ಯ</h1>
@@ -1162,6 +1293,8 @@ def prepare():
         if song.get("shataka") and "redirect" in song:
             raise SystemExit(f"shataka/matches.json: {song['file']} is a redirect")
     add_ragas(songs)
+    add_videos(songs)
+    add_audio(songs)
     for song in songs:
         song["type_kn"] = TYPES[song["type"]]
     return songs, listed
@@ -1183,7 +1316,8 @@ def main():
     write_json(DOCS / "static" / "songs.json", [
         {"f": s["file"], "t": s["title"], "k": s["title_kn"], "a": clean(s["Name"]),
          "c": s["composer"], "ck": s["composer_kn"], "ty": s["type"], "tk": s["type_kn"], "r": s["raga"], "rk": s["raga_kn"], "tl": s["tala"], "l": s["language"],
-         **({"rs": s["ragas"]} if len(s["ragas"]) > 1 else {}), **({"n": 1} if has_notation(s) else {})}
+         **({"rs": s["ragas"]} if len(s["ragas"]) > 1 else {}), **({"n": 1} if has_notation(s) else {}),
+         **({"v": 1} if s.get("videos") else {})}
         for s in ordered])
     # Lyrics are a separate, larger file, fetched after the list is usable.
     write_json(DOCS / "static" / "lyrics.json", [

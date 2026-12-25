@@ -28,8 +28,8 @@ BY = {"ಬಿ.ಕೆ.ಪ.": "B. K. Padmanabha Rao", "ಟಿ.ಕ.ರಾ.": "T. Ka
       "ಎಂ.ಎಲ್.ವಿ.": "M. L. Vasanthakumari", "ಎಲ್.ರಾ.ರಾ.": "L. Raja Rao",
       "ಬೆ.ವ.ಐ.": "Belakavadi Varadaraja Iyengar", "ರಾಜಶ್ರೀ": "K. Srinivasa Iyengar (Rajashri)"}
 
-SWARAS = {"s": "ಸ", "r": "ರಿ", "g": "ಗ", "m": "ಮ", "p": "ಪ", "d": "ಧ", "n": "ನಿ",
-          "S": "ಸಾ", "R": "ರೀ", "G": "ಗಾ", "M": "ಮಾ", "P": "ಪಾ", "D": "ಧಾ", "N": "ನೀ"}
+SWARAS = {"s": "ಸ", "r": "ರಿ", "g": "ಗ", "m": "ಮ", "p": "ಪ", "d": "ದ", "n": "ನಿ",
+          "S": "ಸಾ", "R": "ರೀ", "G": "ಗಾ", "M": "ಮಾ", "P": "ಪಾ", "D": "ದಾ", "N": "ನೀ"}
 SUBSCRIPTS = str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")
 COLUMNS = {"ಪಲ್ಲವಿ": "Pallavi", "ಅನುಪಲ್ಲವಿ": "Anupallavi", "ಚರಣ": "Charanam", "ಸಾಹಿತ್ಯ": "Charanam"}
 HEADINGS_EN = {"ಪಲ್ಲವಿ": "Pallavi", "ಅನುಪಲ್ಲವಿ": "Anupallavi", "ಚರಣ": "Charanam", "ಸಾಹಿತ್ಯ": "Sahitya",
@@ -247,7 +247,7 @@ def attach(by_file):
         song["tala"] = song["tala"] or TALAS[data["tala"]]
         columns = dict.fromkeys(f"{c}{s}" for c in ("Pallavi", "Anupallavi", "Charanam") for s in ("", "_kannada"))
         song.setdefault("alternates", []).append(
-            {**columns, **lyrics(data), "file": "", "headings": (f"ಸಾಹಿತ್ಯ: {BOOK_KN}", f"Lyrics: {BOOK_EN}")})
+            {**columns, **lyrics(data), "file": "", "headings": (f"ಸಾಹಿತ್ಯ: {BOOK_KN}", f"Lyrics: {BOOK_EN}"), "shataka": True})
 
 
 def pages_text(data):
@@ -259,40 +259,44 @@ def scale(notes, kn):
     return "".join(cell(n, kn) for n in notes)
 
 
-def block(song):
-    """The book's section of a song page."""
-    out = []
-    for data in song.get("shataka", []):
-        name, name_kn = raga(data)
-        short, by_kn = data["notation_by"]
-        pages, several = pages_text(data)
-        scales = "".join(f'<div class="book-scale"><span class="lbl" lang="kn">{label}</span>'
-                         f'<div class="sl ns">{scale(data[key], True)}</div></div>'
-                         for label, key in (("ಆರೋಹಣ", "arohana"), ("ಅವರೋಹಣ", "avarohana")) if data[key])
-        out.append(f"""<section class="notation ssp shataka" id="shataka-{data['number']}">
-<h2>{BOOK_KN} <span class="en">{BOOK_EN}</span></h2>
-<p class="ssp-facts" lang="kn">ರಾಗ {esc(name_kn)} · {esc(data["tala"])} ತಾಳ · ಸ್ವರಲಿಪಿ: {esc(by_kn)}</p>
-<p class="ssp-facts en" lang="en">{data['number']} · rāga {esc(name)} · {esc(TALAS[data["tala"]])} · notation: {esc(BY.get(short, ""))}</p>
+def section(data, kannada_script):
+    """One song of the book in one script."""
+    name, name_kn = raga(data)
+    short, by_kn = data["notation_by"]
+    pages, several = pages_text(data)
+    scales = "".join(f'<div class="book-scale"><span class="lbl">{label}</span>'
+                     f'<div class="sl ns">{scale(data[key], kannada_script)}</div></div>'
+                     for label, key in ((("ಆರೋಹಣ", "arohana"), ("ಅವರೋಹಣ", "avarohana")) if kannada_script
+                                        else (("Ascent", "arohana"), ("Descent", "avarohana"))) if data[key])
+    if kannada_script:
+        head = (f'<h2>{BOOK_KN}</h2>\n<p class="ssp-facts" lang="kn">ರಾಗ {esc(name_kn)} · {esc(data["tala"])} ತಾಳ · '
+                f'ಸ್ವರಲಿಪಿ: {esc(by_kn)}</p>')
+    else:
+        head = (f'<h2>{BOOK_EN}</h2>\n<p class="ssp-facts" lang="en">{data["number"]} · rāga {esc(name)} · '
+                f'{esc(TALAS[data["tala"]])} · notation: {esc(BY.get(short, ""))}</p>')
+    anchor = f"shataka-{data['number']}" + ("" if kannada_script else "-en")
+    return f"""<section class="notation ssp shataka" id="{anchor}">
+{head}
 {scales}
-<div class="written" lang="kn">
-{notation(data, True)}
+<div class="written" lang="{"kn" if kannada_script else "en"}">
+{notation(data, kannada_script)}
 </div>
-<details class="printed" lang="en"><summary>In English letters</summary>
-<div class="written">
-{notation(data, False)}
-</div></details>
 <p class="hint">From <i>{BOOK_EN}</i> by {AUTHOR_EN} (1964), page{"s" if several else ""} {pages}, number {data['number']}.
 Obvious slips of the print are corrected. <a href="{INDEX}#key">Symbols</a> · <a href="{INDEX}">All 100 songs</a></p>
-</section>""")
-    return "\n".join(out)
+</section>"""
+
+
+def part(song, kannada_script):
+    """The book's notation on a song page, or ""."""
+    return "\n".join(section(data, kannada_script) for data in song.get("shataka", []))
 
 
 # ---- shataka.html ----------------------------------------------------------
 
 def key_html():
     rows = [
-        ("ಸ ರಿ ಗ ಮ ಪ ಧ ನಿ", "s r g m p d n", "ಒಂದು ಮಾತ್ರೆ", "one unit"),
-        ("ಸಾ ರೀ ಗಾ ಮಾ ಪಾ ಧಾ ನೀ", "S R G M P D N", "ಎರಡು ಮಾತ್ರೆ", "two units"),
+        ("ಸ ರಿ ಗ ಮ ಪ ದ ನಿ", "s r g m p d n", "ಒಂದು ಮಾತ್ರೆ", "one unit"),
+        ("ಸಾ ರೀ ಗಾ ಮಾ ಪಾ ದಾ ನೀ", "S R G M P D N", "ಎರಡು ಮಾತ್ರೆ", "two units"),
         (".", ".", "ಹಿಂದಿನ ಸ್ವರ ಇನ್ನೊಂದು ಮಾತ್ರೆ", "the swara before it held one more unit"),
         ("×", "×", "ಒಂದು ಮಾತ್ರೆ ವಿರಾಮ", "a rest of one unit"),
         ("ಕೆಳಗೆ ಗೆರೆ", "line below", "ಅರ್ಧ ಕಾಲ", "half the time"),

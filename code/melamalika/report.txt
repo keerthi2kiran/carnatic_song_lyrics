@@ -1,0 +1,180 @@
+mela 0 pallavi, PDF page 103: 8|4.25|4.5 counts, not 8|4|4: = R M m r M - P ; N ; | Ṙ Ṡ , Ṙ ṡ n P | p m R g R S |
+mela 0 svaram/jati, PDF page 104: 8.5|4|4 counts, not 8|4|4: r g r , r g r s ṇ s r s s r s ṇ p̣ | ṇ ṣ ṇ p̣ ṃ p̣ ṇ s | r r g r S ; |
+mela 0 svaram/jati, PDF page 104: 6|5|4 counts, not 8|4|4: P P m m m m M M m m m m m m p p p p p p | R R G R s s s s | ṇ ṇ ṇ p̣ n n n n S ; |
+mela 0 svaram/jati, PDF page 104: 7.75|8 counts, not 8|4|4: R m m m m P p p p p P p P P p p P P N p m P | ṙ ṙ ṙ ṙ s s s s ṙ ṙ ṙ ṙ n n N |
+mela 0 svaram/jati, PDF page 104: 8 counts, not 8|4|4: ṡ Ṡ n P p m m m r r g r S |
+mela 1 sahitya, PDF page 105: 8.5|4|4 counts, not 8|4|4: g r S = g g M , P ; D M | P ; ; ; | P ; P d p |
+mela 1 sahitya, PDF page 105: 8.5|5|4 counts, not 8|4|4: p m = g G m M , P D p m m g | M P P ; ; | P ; P P |
+mela 1 sahitya, PDF page 105: 8|4|4.5 counts, not 8|4|4: ; = p D D , P D P D | m p d d P M | M ; /d p m G |
+mela 1 sahitya, PDF page 105: 7.5|3.5|4 counts, not 8|4|4: ; = p d D · P D P D | m p d d P m | M , d p m G |
+mela 1 sahitya, PDF page 105: 7.5|4.5|4 counts, not 8|4|4: ; r R R R - ; S N | N , S ; ; | R ; R R |
+mela 2 svaram, PDF page 106: 8|4.5|4.5 counts, not 8|4|4: p d n d p m g m - p g p m p d P | (3. gānamūrti) d N ṡ r ṡ n R | , r s N s N d |
+    section 5.2 has 8|4|4.5|1: p d n d p m g m p d p m p d P | d N ṡ r ṡ n ṙ | , ṙ s N ṡ N d | p m
+mela 3 sahitya, PDF page 106: 7.5|4|4 counts, not 8|4|4: p m = p D n N , ṡ r ṡ n Ṡ | ; n d D p d | n ṡ n n d p P |
+mela 4 sahitya, PDF page 107: 8|4|3.5 counts, not 8|4|4: G , m G M P P D D | d n Ṡ N D | d P m p m M ; |
+mela 4 sahitya, PDF page 107: 8.5|4|4 counts, not 8|4|4: ; = m P m g G R ; S ; | N D N ; | S ; ; ; |
+mela 4 sahitya, PDF page 107: 8|4|3.5 counts, not 8|4|4: G , m G M P P D D | n d p d n ṡ n d | p n d p p m M ; |
+mela 4 sahitya, PDF page 107: 8.5|4|4 counts, not 8|4|4: ; m P m g G R ; S ; | N D N ; | S ; ; ; |
+mela 6 sahitya, PDF page 109: 8.75|4|4 counts, not 8|4|4: ; ; N n N S S n s n ṡ R | ; s N ṡ R | S ; ; ; |
+mela 7 sahitya, PDF page 109: 8|3.5|4 counts, not 8|4|4: g m = D D D D , p P P | d p - m p m G | g r s r g m g g |
+mela 7 svaram, PDF page 109: 8|3.5|4 counts, not 8|4|4: N ṡ r s r Ġ r ġ ṁ Ġ r S | (8. hanumatōḍi) ṡ N d p m n | d p m G m p d |
+mela 8 sahitya, PDF page 110: 7.5|4.5|4 counts, not 8|4|4: n n d n D d m P d N S | s N s n d p M | p g M d p D |
+mela 8 sahitya, PDF page 110: 8.5|4|3 counts, not 8|4|4: ; D N D - d N Ṡ N Ṡ | ṡ n r s n d d n | Ṡ ṡ n Ṡ |
+mela 8 sahitya, PDF page 110: 7.5|4|3.5 counts, not 8|4|4: ; d N d d n Ṡ n Ṡ ; | N s r s r s n D d n | Ṡ ṡ n ṡ ; |
+mela 9 sahitya, PDF page 110: 7.25|4|4 counts, not 8|4|4: p d N N S S n s n s Ṙ | ; s N s R | S ; ; S |
+mela 9 sahitya, PDF page 110: 8.5|4|4 counts, not 8|4|4: ; · Ġ Ġ ġ ṁ ġ ġ R S , r | N - n Ġ r S | n s r s n d p m |
+mela 9 sahitya, PDF page 110: 8|4.5|4 counts, not 8|4|4: ; = Ġ Ġ ġ ṁ ġ ġ R S , r | N · n Ġ r S | n s r s n d p d |
+mela 10 sahitya, PDF page 111: 8|4|5 counts, not 8|4|4: ; n d N D - D N Ṡ Ṡ | ; n D n Ṡ | s ṡ n d p ; d M |
+mela 10 sahitya, PDF page 111: 9|4|3.5 counts, not 8|4|4: ; M M m n n d p m G , r S | ; g m P M | P , P P |
+mela 11 sahitya, PDF page 112: 7.5|4|4 counts, not 8|4|4: p D p p m G ; r S ; | M /G /P M | /P ; ; P |
+mela 12 sahitya, PDF page 112: 8|5.5|4 counts, not 8|4|4: ; = ġ Ġ Ġ , G ; ġ ṙ ṁ ṁ | g g - s R r s s N , | S ; Ṡ Ṡ |
+mela 12 sahitya, PDF page 112: 7.5|4|4 counts, not 8|4|4: ; g m P · M P D D | ; p D p M | P ; ; ; |
+mela 12 sahitya, PDF page 113: 8|3.5|4 counts, not 8|4|4: ; g M P · M P D D | ; p D p m | P ; ; ; |
+mela 13 svaram, PDF page 113: 8.5|4|4 counts, not 8|4|4: N n S r s r · g r g m g r s r | G m P m g m | d d p - p m g r s |
+    section 5.2 has 8|4|4|0: Ṇ ṇ S r s r g r g m g r s r | G m P m g m | d d p p m g r s |
+mela 14 sahitya, PDF page 114: 7|4|4 counts, not 8|4|4: r g = m g M P , d P P | ; p D n S | n d ṡ n D P |
+mela 14 sahitya, PDF page 114: 8|4|4.75 counts, not 8|4|4: ; M G M P · d P P | ; g M p M | P d p ; d m P , ; |
+mela 14 sahitya, PDF page 114: 8|4|7 counts, not 8|4|4: ; M G M P , d P P | ; p D n Ṡ | n d N ṡ R Ṡ N d P |
+mela 14 sahitya, PDF page 114: 8|4|5 counts, not 8|4|4: ; M G M P , d P P | ; g M p M | m n n d d p m P , |
+mela 15 sahitya, PDF page 114: 8|4|5 counts, not 8|4|4: ; = r r R ; r s N S R | G M P , m | p d p d m P , ; |
+mela 16 sahitya, PDF page 115: 8|3.5|3 counts, not 8|4|4: ; , n d n P ; D N S | , r - G r G | p m g r S |
+mela 16 sahitya, PDF page 115: 9.5|5.25|4 counts, not 8|4|4: ; , = M g M P D n Ṡ n d P | , m G m p M , p m g R | S ; ; ; |
+mela 16 svaram, PDF page 115: 9|4|4 counts, not 8|4|4: s n n d p d n s n s n s r s r g m - g | m p d n p d n s | n n d d p m g m |
+    section 5.2 has 8|4|4|0: s ṇ ṇ ḍ p̣ ḍ ṇ s ṇ ṣ r s r g m g | m p d n p d n ṡ | n n d d p m g m |
+mela 17 sahitya, PDF page 116: 8|4|3 counts, not 8|4|4: ; - p m d p p m g m g r g m P | ; P d ; n Ṡ | n d n d P |
+mela 17 svaram, PDF page 116: 7|4|4 counts, not 8|4|4: m g m g r s n s n d n s r s | r g m p m p d n | ṡ n d n d d p d |
+    section 5.2 has 8|4|4|0: m g m g r s r s ṇ s ṇ ḍ ṇ s r s | r g m p m p d n | ṡ n d n d d p d |
+mela 18 sahitya, PDF page 116: 8.5|3.5|4 counts, not 8|4|4: ; g G g G M P M g G | , s R r s n | S ; ; ; |
+mela 19 sahitya, PDF page 117: 8|4.5|4 counts, not 8|4|4: r s = r N S , R ; R R | ; r G M ; | R G g r S |
+mela 19 sahitya, PDF page 117: 8|3.5|4 counts, not 8|4|4: ; r G M , P ; P P | d p - m G p m G | N ; ; ; |
+mela 19 sahitya, PDF page 117: 8|4.5|4 counts, not 8|4|4: ; r s N S ; R G R | ; r G M ; | R G g r S |
+mela 19 sahitya, PDF page 117: 8|4.5|4 counts, not 8|4|4: ; r g M , P ; P p n d | d p - m G - G p m m g | R ; ; ; |
+mela 19 svaram, PDF page 117: 7.5|4|4 counts, not 8|4|4: g g r m p d p p d p ṡ N Ṡ | (20. naṭabhairavi) n ġ r ṡ N d p | m n d p m g r n |
+    section 5.2 has 8|4|4|0: g g r g m p d p p d p d N Ṡ | n ġ ṙ ṡ N d p | m n d p m g r s |
+mela 20 sahitya, PDF page 118: 8|4|3 counts, not 8|4|4: = S G ; R - G M P p m | N , d D P | p m G R |
+mela 20 sahitya, PDF page 118: 7.5|6|4 counts, not 8|4|4: S g r R n S R G g r r s | R G M p d P , d | p m G R ; |
+mela 20 svaram, PDF page 118: 8.5|4|4 counts, not 8|4|4: m g r - d p m g r n d p m p d n Ṡ | (21. kīravāṇi) r ġ r ṡ N d n | d p M p m g r |
+    section 5.2 has 8|4|4|1.5: m g r d p m g r n d p m p d n ṡ | ṙ ġ ṙ ṡ N d n | d p M p m G | r S
+mela 21 sahitya, PDF page 118: 7.5|4|4 counts, not 8|4|4: S = r N S , r ; s r g r | G r G r s n | S S S ; |
+mela 21 sahitya, PDF page 118: 8|4|5 counts, not 8|4|4: ; p D p D - n ṡ n d p m P | d d p p m g G | m g M m g G R |
+mela 21 sahitya, PDF page 118: 8|4|5 counts, not 8|4|4: ; p D p D - n s n d p m P | d d p p m g G | m g m p m g R R |
+mela 22 sahitya, PDF page 119: 8|5|4 counts, not 8|4|4: ; = r R r m g p m g r S ; | s n g r S r g r s | N D /N ; |
+mela 22 svaram, PDF page 119: 7.5|4|4 counts, not 8|4|4: m p m n d n p d - n s r G r ṡ | (23. gaurimanōhari) s n d p m p d n | S n d p m g r |
+    section 5.2 has 8|4|4|1.5: m p m n d n p d n ṡ ṙ Ġ ṙ Ṡ | ṡ n d p m p d n | Ṡ n d p m g r | g M
+mela 23 sahitya, PDF page 120: 7.5|4|4 counts, not 8|4|4: g m = P m P /R G M P | n s R s r G | r g M g m P |
+mela 24 svaram, PDF page 120: 8.5|4|4 counts, not 8|4|4: p d p d m p D n ṡ r ġ R ṡ N | ġ ṙ ġ ṁ ġ ṙ Ṡ | s n D P ; |
+    section 5.2 has 8|4|4|0: p d p d m p D n ṡ ṙ ġ ṙ ṡ N | ġ ṙ ġ ṁ ġ ṙ Ṡ | ṡ n D P ; |
+mela 25 sahitya, PDF page 121: 7.5|3.5|4 counts, not 8|4|4: ; = N , R G G G M | G - r G m g | r g m g g r S |
+mela 25 svaram, PDF page 121: 7.5|4|4 counts, not 8|4|4: n s r g m g m g r g m g g r s | m p D d p M | p m G m g g r |
+    section 5.2 has 8|4|4|0: ṇ s r g m g m g r g m g g r S | m p D d p M | p m G m g g r |
+mela 25 svaram, PDF page 121: 8|4|4.5 counts, not 8|4|4: p m g r s r g m p d p d N Ṡ | (26. cārukēśi) ṡ n d p d N d | p m G g g r s r |
+    section 5.2 has 8|4|4|1.5: p m g r s r g m p d p d N Ṡ | ṡ n d p d n n d | p m G g r s r | g M
+mela 27 sahitya, PDF page 122: 8|4|3 counts, not 8|4|4: P p m m g g r p m m g g r S | s r G r g M | g m P P |
+mela 28 sahitya, PDF page 123: 8|4.5|4 counts, not 8|4|4: P P d n Ṡ n d p m g r S | ; R G m , p | D P P ; |
+mela 28 sahitya, PDF page 123: 7.5|4|5 counts, not 8|4|4: p d n d n S r g m g g r Ṡ | ; n R s N | d n S r ṡ n d p m |
+mela 28 sahitya, PDF page 123: 9|3.5|4 counts, not 8|4|4: P p d n Ṡ r ṡ n d p m g R S | ; r G m p | D P P ; |
+mela 29 svaram, PDF page 124: 8|4|4.5 counts, not 8|4|4: p m d p n d ṡ n r ṡ n d p m G | (30. nagānandini) m p D p d p m | g m g r S n S |
+    section 5.2 has 8|4|4|0: p m d p n d ṡ n ṙ ṡ n d p m G | m p D p d p m | g m g r s ṇ S |
+mela 30 sahitya, PDF page 124: 7.75|4.5|4 counts, not 8|4|4: r p m g r s R g m g ; m R ; s n | S M G , M | P P P ; |
+mela 30 sahitya, PDF page 124: 8|4.5|4 counts, not 8|4|4: ; m p D D p d p p m p m m | G - r G r s n n | S ; ; ; |
+mela 31 sahitya, PDF page 125: 7|4|4 counts, not 8|4|4: p d p m g m P ; P P | ; D D D | d p p m P D |
+mela 31 svaram, PDF page 125: 8|5|4 counts, not 8|4|4: d d p d p m G r r s r s ṇ S | n Ṇ s s r s r R | g m p d p d p d |
+    section 5.2 has 8|4|4|0: d d p d p m G r r s r s ṇ S | ṇ s s r s r R | g m p m p d p d |
+mela 32 sahitya, PDF page 125: 8|3.5|4 counts, not 8|4|4: N Ṡ /D N /P d n d p M | ; P d N | Ṡ N Ṡ ; |
+mela 32 sahitya, PDF page 125: 8.5|4|4 counts, not 8|4|4: N Ṡ r R Ṡ Ṡ n d n n d p | d d p m G M | P ; P P |
+mela 32 sahitya, PDF page 125: 4 counts, not 8|4|4: ( P n d d d · P P ) |
+mela 33 sahitya, PDF page 126: 8.75|4|4 counts, not 8|4|4: ; p D p p m m M ; m g d p D | ; p D p M | p m m g /R S |
+mela 33 svaram, PDF page 126: 8.5|4|4.5 counts, not 8|4|4: s r r s s n s R g m p G m p m | g m p d p m p d | n ṡ n n n d d p p |
+    section 5.2 has 8|4|4|0: s r r s ṇ s R g m p G m p m | g m p d p m p d | n ṡ n n d d P |
+mela 34 sahitya, PDF page 126: 8|4|5 counts, not 8|4|4: s n = r s s d s n n p D N S | N s r R S | N D N S ; |
+mela 35 svaram, PDF page 127: 7.5|4|4 counts, not 8|4|4: p D p m g m p d N p d n ṡ | s R r ṡ r s n | d n ṡ n d n P |
+    section 5.2 has 7.5|4|4|0: p D p m g m p d N p d n ṡ | ṡ Ṙ ṙ ṡ ṙ ṡ n | d n ṡ n d d P |
+mela 35 svaram, PDF page 127: 8|3.5|4 counts, not 8|4|4: D p m g m p d n Ṡ n d d P | (36. calanāṭa) ṡ n ṡ R r ṡ | s n D p m P |
+    section 5.2 has 8|4|4|1: D p m g m p d n Ṡ n d d P | ṡ n ṡ Ṙ ṙ Ṡ | ṡ n D p m P | d n
+mela 36 sahitya, PDF page 128: 8|4.5|3 counts, not 8|4|4: ; R R r r ṡ n D P P | ; m - g M p M | p m g m P |
+mela 37 sahitya, PDF page 128: 8.5|4|4.5 counts, not 8|4|4: g r S = ; g G m M P P , p p | ; p D p p m | G , g g r r S |
+mela 38 sahitya, PDF page 129: 8.5|4|4 counts, not 8|4|4: d n = Ṡ r ṡ d N Ṡ Ṡ ; r n | Ṡ ; ; P | , d n N S , |
+mela 38 sahitya, PDF page 129: 8.5|4|4 counts, not 8|4|4: ; s n r ṡ , d d P ; P m d | p m G , g R | S ; ; ; |
+mela 38 svaram, PDF page 129: 8.5|4|4 counts, not 8|4|4: s n s n d n S s R g M p d p | M , d p d p d | n n s r s n d n |
+    section 5.2 has 8|4|4|0: s ṇ s ṇ ḍ ṇ S s r g M p d p | M , d p d p d | n n ṡ ṙ ṡ n d n |
+mela 38 svaram, PDF page 129: 8.5|4|4 counts, not 8|4|4: p d n D · r ṡ n D p m g m P | (39. jhālavarāḷi) p M P d n ṡ | r N d p m G |
+    section 5.2 has 8|4|4|1: p d n D ṙ ṡ n D p m g m P | p M P d n ṡ | ṙ N d p m G | r s
+mela 39 sahitya, PDF page 129: 9|4|4 counts, not 8|4|4: ; = p D n Ṡ ṡ n ṡ r N D P | ; g g p m g r | R S ; ; |
+mela 40 sahitya, PDF page 130: 8.5|4|4 counts, not 8|4|4: ; p m = d p D , D N P D | N ; Ṡ Ṡ | n ṡ n d P ; |
+mela 40 sahitya, PDF page 130: 8.5|4|4 counts, not 8|4|4: ; p P p m G g r R S ; | ; G P p m | P ; ; ; |
+mela 40 svaram, PDF page 130: 8.5|4|4 counts, not 8|4|4: g M G R S p M g g p m p | d P d n ṡ n ṡ | d n n ṡ ṡ n n d |
+    section 5.2 has 8.5|4|4|0: g M G g r S p M g g p m p | d P d n ṡ n ṡ | d n n ṡ ṡ n n d |
+mela 41 sahitya, PDF page 130: 8|3.5|4 counts, not 8|4|4: ; = D P p m G R R S | P P D p | p d n ṡ n d P |
+mela 41 svaram, PDF page 130: 8|4|4.5 counts, not 8|4|4: P ; ; m p D p d N d n | Ṡ ; ; r r | Ṡ Ṡ n D n d |
+    section 5.2 has 8|4|4|0: P ; ; m p D p d N d n | Ṡ ; ; ṙ ṙ | Ṡ ṡ n D n d |
+mela 41 svaram, PDF page 130: 8|3.5|4 counts, not 8|4|4: p m G m p D p d n s R S | (42. raghupriya) r ṡ n D p m | D p m G p m |
+    section 5.2 has 8|4|4|1: p m G m p D p d n ṡ ṙ ṙ Ṡ | ṙ ṡ n D p m p | D p m G p m | , ,
+mela 42 sahitya, PDF page 131: 8|5|4 counts, not 8|4|4: P P ; P m p d d p m P | ; P , P , p m | p m g r S S |
+mela 42 svaram, PDF page 131: 7.5|4|4 counts, not 8|4|4: p d d p - m p d d p m g g r r s | r s r n S s r | g M p m d p d |
+    section 5.2 has 7.5|4|4|0: p d d p m p d d p m g g r r s | r s r ṇ S s r | g M p m d p d |
+mela 43 svaram, PDF page 132: 7.5|4|4 counts, not 8|4|4: G r s n s r G p m d d P | (44. bhavapriya) N d n ṡ r G | r ṡ n d n d p m |
+    section 5.2 has 8|4|4|0: G r s Ṇ s r G p m d d P | N d n ṡ ṙ Ġ | ṙ ṡ n d n d p m |
+mela 44 sahitya, PDF page 132: 9.5|4|4 counts, not 8|4|4: p d N d N D P ; d n d p P | ; p M g M | P D d p P |
+mela 44 sahitya, PDF page 132: 7|4|3 counts, not 8|4|4: p d n d N d n D N Ṡ | ; d N d p m | p m g m P |
+mela 44 sahitya, PDF page 132: 7|4|4 counts, not 8|4|4: p d n d ṡ n D P d n d n d p P | ; p M g M | P D d p P |
+mela 44 sahitya, PDF page 132: 8|4|3 counts, not 8|4|4: p d n d N d n D N S ; | ; d N d p m | p m g m P |
+mela 46 sahitya, PDF page 133: 8|4|2.5 counts, not 8|4|4: ; p P p M D D P ; | , m p m G R | - s ; ; |
+mela 46 svaram, PDF page 134: 8|5|4 counts, not 8|4|4: p d n d N d n ṡ n Ṡ n ṡ n d | p , N d p M p m | g r S g r g m |
+    section 5.2 has 8|4|4|0: p d n d N d n ṡ n Ṡ n ṡ n d | p n d p M p m | g r S s r g m |
+mela 47 sahitya, PDF page 134: 7.5|4|4 counts, not 8|4|4: ṡ r ġ ġ r Ṡ ; n Ṡ n D | ; d P Ṡ n | d p P ; ; |
+mela 49 sahitya, PDF page 135: 8|4.5|4 counts, not 8|4|4: ; = s N S , R G G ; | p m g m , G R | S r n S S |
+mela 51 sahitya, PDF page 136: 8|4|4.5 counts, not 8|4|4: p m = g m R G ; M P d m | D N ; D | P , D /P ; |
+mela 51 svaram, PDF page 137: 8.5|4|4 counts, not 8|4|4: g p m g g m r G m d p m n d p m | (52. rāmapriya) n n D p n D | ṡ n D m p D |
+    section 5.2 has 8|4|4|1: g p m g g m r g m d p m n d p m | n n D p n D | ṡ n D m p D | p d
+mela 53 sahitya, PDF page 137: 8.5|4|4 counts, not 8|4|4: D d M P p m G p m g r R | R , G , p m | g r R S ; |
+mela 54 sahitya, PDF page 138: 7|4|4 counts, not 8|4|4: ; = p m G p m g r S ; | s r G ; G | p m g m P ; | ( s r ) g m
+mela 55 sahitya, PDF page 139: 8|4|3 counts, not 8|4|4: r s = N S R g r S R , g R | ; s r g r G | g r R S |
+mela 55 svaram, PDF page 139: 8|4.5|4 counts, not 8|4|4: n s n S r s r g R g m p d m | , d p d d p P m | d p m G r g r |
+    section 5.2 has 8|4.5|4|0: ṇ s ṇ S r s r g R g m p d m | , d p d d p P m | d p m G r g r |
+mela 55 svaram, PDF page 139: 7.5|4|4 counts, not 8|4|4: p m p d p m g g r r s N S | (56. ṣaṇmukhapriya) r g r g m p d n | s N d p m G |
+    section 5.2 has 8|4|4|1.5: p m p d p m g g r r s ṇ S ; | r g r g m p d n | ṡ N d p m G | r S
+mela 56 sahitya, PDF page 139: 7.5|4|4 counts, not 8|4|4: n s r g R s , n r s n d P | ; p m g g r s | R ; ; ; |
+mela 56 svaram, PDF page 139: 8|3.5|4 counts, not 8|4|4: R , g r s n s R , s r g r s | R , p m g g | R , d p m g r |
+    section 5.2 has 8|4|4|0: R , g r s ṇ s R , s r g r s | R , p M g g | R , d p m g r |
+mela 57 sahitya, PDF page 140: 8|4|2 counts, not 8|4|4: ; r G R , R G r s N | ; s r G R | r s S |
+mela 57 svaram, PDF page 140: 6.5|4|4 counts, not 8|4|4: p m g g r S p m p d p m | p m p d n s n d | p m p d n n d d |
+    section 5.2 has 8|4|4|0: p m g g r r S p m p d p m P | p m p d n ṡ n d | p m p d n n d d |
+mela 57 svaram, PDF page 140: 8|4|3.5 counts, not 8|4|4: d n p d n s r s r g r s n d N | (58. hēmavati) G r ṡ n d r s | n d - ṡ n d - n d |
+    section 5.2 has 8|4|4|1: d n p d n ṡ ṙ ṡ ṙ ġ ṙ ṡ n d N | Ġ ṙ ṡ n d ṙ ṡ | n d ṡ n d n d d | p m
+mela 58 svaram, PDF page 140: 8|4|4.5 counts, not 8|4|4: d d p M p d p M g r g m P | (59. dharmavati) d p m n d p m ṡ | n d p m r s n D |
+    section 5.2 has 8|4|4|1: d d p M p d p M g r g p M | d p m n d p m ṡ | n d p m ṙ ṡ n d | p m
+mela 59 sahitya, PDF page 141: 8|3.5|5 counts, not 8|4|4: p m = d D d D p m p d p m P | ; m p d D | p d N d p P ; |
+mela 59 svaram, PDF page 141: 8|4.5|4 counts, not 8|4|4: p m g r d d p m n n d p d n D | (60. nītimati) N s r g r s n d | , n P p m G |
+    section 5.2 has 8|4|4|1.5: p m g r d d p m n n d p d n D | n ṡ ṙ ġ ṙ ṡ n d | , d P p m G | r S
+mela 61 sahitya, PDF page 142: 7.5|4|4 counts, not 8|4|4: N S , R G ; G ; | G G M R | G g r S ; |
+mela 62 sahitya, PDF page 142: 5.5|4|4 counts, not 8|4|4: p N S ; N Ṡ | d n S ; s n | d n s n D P |
+mela 62 sahitya, PDF page 142: 7.5|4|5 counts, not 8|4|4: ; P P p m G r r s R | ; G P M | P ; ; P d m |
+mela 62 svaram, PDF page 143: 7.5|4|4 counts, not 8|4|4: p m g R r g r S r g m P | d n D d n s r | , d n n Ṡ n d |
+    section 5.2 has 8|4|4|0: p m g R r g r S r g m P p | d n D d n ṡ n | , d n n Ṡ n d |
+mela 62 svaram, PDF page 143: 8|4.5|4 counts, not 8|4|4: p m g r g m P n n d n s n D | (63. latāṅgi) g g r S n d N | ṡ n d p n d p m |
+    section 5.2 has 8|4|4|1: p m g r g m P d n ṡ n d n D | ġ ġ ṙ ṡ n d N | ṡ n d p n d p m | g r
+mela 63 sahitya, PDF page 143: 7|4|4 counts, not 8|4|4: g r = g M p D N S ; | d n Ṡ ṡ n D | P p m G R |
+mela 63 sahitya, PDF page 143: 8|4|3 counts, not 8|4|4: ; = g G g G ; g r N R | G , r g d p m | g R s S |
+mela 64 svaram, PDF page 144: 8|4|4.5 counts, not 8|4|4: g r g m p n d p n d p s n d P | (65. mēcakalyāṇi) s n d n p d n r | s n d p m g m P |
+    section 5.2 has 8|4|4|1.5: g r g m p d n d p d n ṡ n d N | ṡ n d n p d n ṙ | ṡ n d p m g m p | d N
+mela 65 sahitya, PDF page 144: 8|4|5 counts, not 8|4|4: ; R Ṡ Ṡ ṡ ṡ n d p d N | S ; ; p m | g m m p D P ( d n ) |
+mela 65 svaram, PDF page 144: 8|4|4.5 counts, not 8|4|4: n d p m g m p d m g r s n d R | S ; ; g r | G m p P d P |
+    section 5.2 has 8|4|4|0: n d p m g m p d m g r s ṇ ḍ R | S ; ; g r | G p m P d p |
+mela 67 sahitya, PDF page 145: 7|4.5|4 counts, not 8|4|4: r s = s n N S S S ; | ; · R S R | s r s s R ; |
+mela 67 sahitya, PDF page 145: 8.5|3.5|4 counts, not 8|4|4: ; g G M ; d d p m P ; | ; p m G , | R ; S ; |
+mela 67 svaram, PDF page 145: 7.5|4|4 counts, not 8|4|4: s n s n S n s r s r s r R | g m p m P m p | d d p m G r r |
+    section 5.2 has 8|4|4|0: s ṇ s ṇ S ṇ s r s r s R R | g m p m P m p | d d p m G r r |
+mela 67 svaram, PDF page 145: 8.5|4|4 counts, not 8|4|4: N s R r g M p d p m g m P | (68. jyōtisvarūpiṇi) d n n S n ṡ r | r Ṡ n d n n d |
+    section 5.2 has 8|4|4|1: ṇ s R r g M p d p m g m P | d n n Ṡ n ṡ ṙ | ṙ Ṡ n d n n d | p m
+mela 69 sahitya, PDF page 146: 8|5|4 counts, not 8|4|4: D ; p m P ; D N ; | d N d p P , p m | G ; M P |
+mela 71 sahitya, PDF page 148: 9|5|4 counts, not 8|4|4: ; = ṡ n D P p d N ṡ r ṡ r ṡ n d p M | G M P D P | ṡ n d n S ; |
+mela 71 sahitya, PDF page 148: two syllables under one swara: kō sa
+mela 71 svaram, PDF page 148: 8|4.5|4 counts, not 8|4|4: ṡ n ṡ n d p d p m g m p d n Ṡ | ṡ R R ṡ r s n | d n ṡ n d p m p |
+    section 5.2 has 8|4|4|0: ṡ n ṡ n d p d p m g m p d n Ṡ | ṡ Ṙ ṙ ṡ ṙ ṡ n | d n ṡ n d p M |
+mela 71 svaram, PDF page 148: 8|4.5|4 counts, not 8|4|4: ṡ r r ṡ n s s n d n n d p m P | (72. rasikapriya) p D n ṡ R R | s r ṡ n D p d |
+    section 5.2 has 8|4|4|1: ṡ ṙ ṙ ṡ n ṡ ṡ n d n n d p m P | p D d n ṡ Ṙ | ṡ ṙ ṡ n D p d | p m
+mela 72 sahitya, PDF page 148: 8|3.5|4 counts, not 8|4|4: ; m P d N S R s n S | ; n d n s n | D ; P ; |
+mela 72 svaram, PDF page 148: 8|3.5|4 counts, not 8|4|4: P , p m p g m P , d p d p m | P g m p g m | P , s s n d d |
+    section 5.2 has 8|4|4|0: P , p m p g m P , d p d p m | P , g m p g m | P , ṡ ṡ n D |
+mela 72 svaram, PDF page 148: 8|2|4 counts, not 8|4|4: n ṡ R s N s s n D p M p | (śrī) r m P n S n | p m R g R s |
+    section 5.2 has 8|4|4|0: n ṡ Ṙ ṡ N ṡ ṡ n D p M p | r m P n Ṡ n | p m R g R s |

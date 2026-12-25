@@ -90,6 +90,11 @@
         badge.title = "Notation available";
         link.appendChild(badge);
       }
+      if (s.v) {
+        var video = element("span", "has-video", "ವೀಡಿಯೊ");
+        video.title = "Video available";
+        link.appendChild(video);
+      }
       if (hit.inLyrics) link.appendChild(element("span", "tag", "found in lyrics"));
       var item = element("li");
       item.appendChild(link);

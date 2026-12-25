@@ -100,6 +100,7 @@ def word(text):
 WORDS = {
     "jatisvaram": "ಜತಿಸ್ವರ", "jatīsvaram": "ಜತಿಸ್ವರ", "kālas": "ಕಾಲಗಳು", "svarams": "ಸ್ವರಗಳು", "sāhityas": "ಸಾಹಿತ್ಯಗಳು",
     "sāhiytams": "ಸಾಹಿತ್ಯಗಳು", "caraṇams": "ಚರಣಗಳು", "caraṇanm": "ಚರಣಮ್",
+    "tumhī": "ತುಮ್ಹೀ",                  # Marathi mh is no nasal before h
     "nōṭṭusvaram": "ನೋಟ್ಟುಸ್ವರ", "caturaśram": "ಚತುರಶ್ರ", "tiśram": "ತಿಶ್ರ",
 }
 

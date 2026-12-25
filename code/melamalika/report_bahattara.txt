@@ -1,0 +1,209 @@
+dhrupada, PDF page 183: 14 units, not 16: Sani,Sa---,Ri---,Ri-Ri-
+dhrupada, PDF page 183: R1 not in the scale S R2 G2 M1 P D2 N2: Ri---,Ri-ri-SaRiga-,Ri-Sa-
+dhrupada, PDF page 183: 6 | 8 units, not 8 | 8: ni-Sani,ma-Ri-ga-,Ri-Sa-
+dhrupada, PDF page 184: 8 | 9 units, not 8 | 8: Ri-Pama,Ri-gaRiSa----,----
+mela 1, PDF page 184: 9 | 8 units, not 8 | 8: Pa----,----Pa-Pa-,Pa-dhaPa
+mela 2, PDF page 184: 17 units, not 16: --g,a-,ma---,ma---,ma----,
+mela 2, PDF page 184: 8 | 7 units, not 8 | 8: dha-niSa,ninidha-Pa---,---
+mela 4, PDF page 185: 'pha' has no swara above it
+mela 4, PDF page 185: 14 units, not 16: PaPa,mag,ag,a-,ri-ri-,Sa-Sa-
+mela 4, PDF page 185: 'ba' has no swara above it
+mela 5, PDF page 185: 18 units, not 16: --DhaPa,Pa---,ma-Pamama-,g,a---
+mela 6, PDF page 185: 15 units, not 16: --NiNi,Ni-Ni-,Sa-Sa-,NiSari
+mela 8, PDF page 186: 'nii' read as ni: nii-Sani,dhaPama-ga-ma-,Pa-dha-
+mela 10, PDF page 187: a full stop in ni-Dha-,ni-Sa-niSaniDha,Pa-ma.-
+mela 10, PDF page 187: 7 | 8 units, not 8 | 8: -rigama,Pa,ma-Pa---,----
+mela 11, PDF page 187: a full stop in Pa---.ma-ga-,ga-ri-,Sa---
+mela 11, PDF page 187: 8 | 9 units, not 8 | 8: Ni-Sa-,Ni-Dha-NiSaNiDha,Pa----
+mela 12, PDF page 187: a full stop in --gari,ga---.ga-ga-,ri-gama
+mela 12, PDF page 187: 'rī' has no swara above it
+mela 12, PDF page 188: 7 | 8 units, not 8 | 8: --D’ha,-Pama-Pa---,----
+mela 13, PDF page 188: 8 | 9 units, not 8 | 8: --Gama,Pa-ma-Pa----,Pa---
+mela 13, PDF page 188: 'P' read as Pa: --dha-,Pa-dha-,Pa-dha-,dhaPma-
+mela 13, PDF page 188: 'ya' has no swara above it
+mela 14, PDF page 188: 14 units, not 16: --ma-,Ga-ma-,Pa-,Pa-Pa-
+mela 14, PDF page 188: 'pa' read as Pa: --dha-,Pa-dha-,pa-dha-,Pa-ma-
+mela 15, PDF page 188: 'rii' read as ri: Sa-ri-,SariiGa-ma-Ga-,riSaSa-
+mela 16, PDF page 189: 'm,a' read as ma: PamaGaPa,m,aGari-Sa---,----
+mela 16, PDF page 189: 'la' has no swara above it
+mela 17, PDF page 189: 'nē' has no swara above it
+mela 17, PDF page 189: 7 | 8 units, not 8 | 8: -SaNiSaNiSa-Dha-Dha-,NiDhaPa-
+mela 19, PDF page 190: 'pa' read as Pa: dhaPamaga,‘ma-pama’ga-ga---,Ri---
+mela 20, PDF page 190: the book doubts ट(?)
+mela 20, PDF page 190: 'bhai' has no swara above it
+mela 21, PDF page 191: 15 units, not 16: --PadhaPadha-,NiSaNidha,PamaPa-
+mela 21, PDF page 191: 'g' read as ga: dhadhaPaPa,g---‘ga-ma-gamaPa-’PamagaRi
+mela 22, PDF page 191: 8 | 7.5 units, not 8 | 8: niDhaPama,-Pani-‘Dha-niDha’‘PaDhaPa,’magaRiSa
+mela 23, PDF page 191: 'ṅga' has no swara above it
+mela 25, PDF page 192: 'ti' has no swara above it
+mela 25, PDF page 192: 'Ra' read as Ri: Ga-RaRi,-SaRi-Ga---.----
+mela 25, PDF page 192: a full stop in Ga-RaRi,-SaRi-Ga---.----
+mela 26, PDF page 192: a full stop in --Pa-,dha-ni-,Sa-ni-,.Sa---
+mela 26, PDF page 192: 'kē' has no swara above it
+mela 27, PDF page 192: 14 units, not 16: Pa-ma-,maGaRi,PamamaGa,GaRiSa
+mela 27, PDF page 193: G2 not in the scale S R2 G3 M1 P D1 N3: SaRiGa-,Rigama-GamaPa-,Pa---
+mela 28, PDF page 193: a full stop in ni-Ri-,Sa-ni-‘Dha-ni-Sa-Ri.Sa’,ni
+mela 28, PDF page 193: 8 | 5 units, not 8 | 8: ni-Ri-,Sa-ni-‘Dha-ni-Sa-Ri.Sa’,ni
+mela 29, PDF page 193: 17 units, not 16: --DhaPa,PamamaGa,GaGaRiGaRi,Sa---
+mela 29, PDF page 193: 'rū' has no swara above it
+mela 29, PDF page 193: 8 | 6 units, not 8 | 8: --NiSa,-RiGa-Ga-ma‘-,GaRiGa’-
+mela 29, PDF page 193: N2 not in the scale S R2 G3 M1 P D2 N3: --Ga-,ma-Pa-,Pa-Pa-,Dha-ni-
+mela 29, PDF page 193: 8 | 7 units, not 8 | 8: Sa---SaNiNiDhaPa--,----
+mela 30, PDF page 194: * in Sa-ma-,Ga-ma-Pa-Pa-,ma-,*ma---
+mela 30, PDF page 194: 8 | 10 units, not 8 | 8: Sa-ma-,Ga-ma-Pa-Pa-,ma-,*ma---
+mela 31, PDF page 194: 'ma' has no swara above it
+mela 31, PDF page 194: 'R’ii' read as R’i: --n,iSa,-n,iSa-,R’ii---,SaR’iSasa
+mela 31, PDF page 194: 'sa' read as Sa: --n,iSa,-n,iSa-,R’ii---,SaR’iSasa
+mela 32, PDF page 194: a full stop in ni-SaR’i,R’i-Sa-,SaSanidha,ni.nidhaPa
+mela 32, PDF page 194: a full stop in dhadhaPama,Ga-ma.-Pa---,----
+mela 33, PDF page 195: 'Nio' read as Ni: --dha,-Padha-Ni-Sa-,NiodhaPa-
+mela 33, PDF page 195: 7 | 8 units, not 8 | 8: --dha,-Padha-Ni-Sa-,NiodhaPa-
+mela 34, PDF page 195: 15 units, not 16: --Sa-,Dha-ni-,Pa-Dha-,ni-Sa
+mela 34, PDF page 195: 'R’s' read as R’i: niDhaDhaPa,-Pama-PamamaGa,R’s-Sa-
+mela 35, PDF page 195: M2 not in the scale S R3 G3 M1 P D2 N3: --Dha-,Pa-DhaPa,MaGama-,Pa-Pa-
+mela 36, PDF page 196: 'S’ha' read as D’ha: --Sa-,R’iGa-maPa--S’ha,Ni-Sa-
+mela 36, PDF page 196: 'pa' read as Pa: --R’i-,R’i-R’i-,SaNiD’ha-,Pa-pa-
+mela 38, PDF page 196: a full stop in --Sari.Sanidhani,Sa-Sa-,--Sa-
+mela 38, PDF page 196: N3 not in the scale S R1 G1 M2 P D1 N2: --Sa-,Ni-dha-,Pa---,Pa-‘Pa-dhaPa’
+mela 39, PDF page 197: a full stop in --g,ag,a.PaMag,ariSa---,----
+mela 40, PDF page 197: 'ra' has no swara above it
+mela 41, PDF page 197: 15 units, not 16: -Dha-,Dha-Dha-,--Dha-,Dha-Dha-
+mela 43, PDF page 198: 15 units, not 16: –Pa-,Pa---,‘PaMaPadha----’,PaMaPa
+mela 43, PDF page 198: a full stop in --MaPa,dhadhaPaMaga---,ri-Sa.-
+mela 45, PDF page 199: 'ja' has no swara above it
+mela 46, PDF page 199: 9 | 6 units, not 8 | 8: --Pa-Dha-nini-Dha-,DhaPaMaPa
+mela 46, PDF page 199: a full stop in --Pama,ga-ri-Sa.---,----
+mela 46, PDF page 199: M1 not in the scale S R1 G2 M2 P D2 N2: --Pama,ga-ri-Sa.---,----
+mela 47, PDF page 199: a full stop in PaMaDhaPa,SaNiDha-,--PaDha,.PaMaPa-
+mela 47, PDF page 199: 7 | 8 units, not 8 | 8: --MaPa,DhaPa-SaNiDhaDha,Ni-Sa-
+mela 47, PDF page 199: 'tē' has no swara above it
+mela 49, PDF page 200: 8 | 7 units, not 8 | 8: Ma-ri-,--Sa-Sarin,i,Sa-Sa-
+mela 50, PDF page 201: G2 not in the scale S R1 G3 M2 P D1 N2: --‘dha-niSa,ni-’dhaPaMaGarigaMa,Pa---
+mela 52, PDF page 201: 17 units, not 16: --ni-ni,Dha-Dha-,DhaPanini,Dha-Dha-
+mela 52, PDF page 201: 'va' has no swara above it
+mela 53, PDF page 201: 8 | 7 units, not 8 | 8: Ga-Ma-,--GaMaGa-ri,Sa-Sa-
+mela 53, PDF page 202: 14 units, not 16: --DhaDha,Sa-Ni-,NiDhaNiDha,DhaPa
+mela 53, PDF page 202: 'vā' has no swara above it
+mela 53, PDF page 202: G2 not in the scale S R1 G3 M2 P D2 N3: --GaGa,DhaDhaPaMaGa---,Gariga-
+mela 54, PDF page 202: G2 not in the scale S R1 G3 M2 P D3 N3: SariGa-,-GaGa-PaMagaMa,Pa---
+mela 55, PDF page 202: 15 units, not 16: --Pa-,Pa-Pa-,‘PaMaPadha----’,PaMaPa
+mela 56, PDF page 202: M1 not in the scale S R2 G2 M2 P D1 N2: --gaga,Pa-ma-Pa-Pa-,Pa-Padha
+mela 58, PDF page 203: 19 units, not 16: --DhaDha,Dha-Dha-,PaDhaPaMa,Pa-Pa-MaRi-
+mela 58, PDF page 203: 'P' read as Pa: --PM,-PaDha-,ni---,Sa-Ri-
+mela 58, PDF page 203: 'M' read as Ma: --PM,-PaDha-,ni---,Sa-Ri-
+mela 60, PDF page 204: 17 units, not 16: --Ri-,Ri-Ri-,Ri---,Ri----
+mela 62, PDF page 205: 17 units, not 16: ---Pa-,Pa-Ma-,Ga-GaRi,Sa-Ri-
+mela 65, PDF page 205: a ‘ with no ’ (or the other way round): -SaNi,Dha-Pa-,‘Ma-PaDhaPa-DhaPaMaGaMa
+mela 65, PDF page 205: 14.5 units, not 16: -SaNi,Dha-Pa-,‘Ma-PaDhaPa-DhaPaMaGaMa
+mela 65, PDF page 206: N2 not in the scale S R2 G3 M2 P D2 N3: Ga-MaPa,-Dhani-Sa-Sa-Sa----
+mela 65, PDF page 206: 8 | 9 units, not 8 | 8: Ga-MaPa,-Dhani-Sa-Sa-Sa----
+mela 66, PDF page 206: a full stop in Pa-.D’ha-,Pa-D’ha-,Pa-PaMa,Ga-Ri
+mela 66, PDF page 206: 'rci' has no swara above it
+mela 66, PDF page 206: 15 units, not 16: Pa-.D’ha-,Pa-D’ha-,Pa-PaMa,Ga-Ri
+mela 66, PDF page 206: 'NI' read as Ni: D’haNiSaNi,DhaNiSaNID’ha----,Pa---
+mela 66, PDF page 206: D2 not in the scale S R2 G3 M2 P D3 N3: D’haNiSaNi,DhaNiSaNID’ha----,Pa---
+mela 66, PDF page 206: 8 | 9 units, not 8 | 8: D’haNiSaNi,DhaNiSaNID’ha----,Pa---
+mela 67, PDF page 206: a full stop in --R’i-,Sa-R’i-SaR’iSaSa,R’i.---–
+mela 67, PDF page 206: 8 | 10 units, not 8 | 8: --R’i-,Sa-R’i-SaR’iSaSa,R’i.---–
+mela 68, PDF page 207: 'PaA' read as Pa: dhadhPaAMa,Ga-PaMaPa.---,----
+mela 68, PDF page 207: a full stop in dhadhPaAMa,Ga-PaMaPa.---,----
+mela 69, PDF page 207: 'a' has no swara above it
+mela 69, PDF page 207: D2 not in the scale S R3 G3 M2 P D1 N3: dhaNiDha-,--PaMaGa-PaMa,Pa---
+mela 70, PDF page 207: 18 units, not 16: --R’i--Sa,--ni-,Dha-ni-,Sa---
+mela 70, PDF page 207: 8 | 9 units, not 8 | 8: ‘Dha-ni-DhaniSa-’,‘Sanini-Dha---’niDhaDhaPa,-PaMaMa,Ga
+mela 71, PDF page 208: 'nēṃ' has no swara above it
+mela 71, PDF page 208: 'R’io' read as R’i: --R’i-,R’i-R’io-,Sa-Sa-,SaNiDhaPa
+mela 72, PDF page 208: 'bā' has no swara above it
+mela 72, PDF page 208: 'ra' has no swara above it
+mela 72, PDF page 208: D2 not in the scale S R3 G3 M2 P D3 N3: --Pa-D’ha,-PaDha-PaD’haPaMa,Pa---
+mela 72, PDF page 208: 9 | 8 units, not 8 | 8: --Pa-D’ha,-PaDha-PaD’haPaMa,Pa---
+mela 72, PDF page 208: D2 not in the scale S R3 G3 M2 P D3 N3: --MaPa,-DhaNiSa,R’i---,SaR’iSa-
+mela 72, PDF page 208: 'vā' has no swara above it
+mela 72, PDF page 208: D2 not in the scale S R3 G3 M2 P D3 N3: --Sa-Ni,DhaNiSaNiD’ha---,Pa---
+mela 72, PDF page 208: 9 | 8 units, not 8 | 8: --Sa-Ni,DhaNiSaNiD’ha---,Pa---
+mela 22: rva read as va, as in the verse
+mela 24: rkī read as kī, as in the verse
+mela 25: rna read as na, as in the verse
+mela 26: rtī read as tī, as in the verse
+mela 27: rrā read as rā, as in the verse
+mela 28: rri read as ri, as in the verse
+mela 30: rhā read as hā, as in the verse
+mela 31: rpu read as pu, as in the verse
+mela 32: rsē read as sē, as in the verse
+mela 32: rddhi read as ddhi, as in the verse
+mela 33: rṅgē read as ṅgē, as in the verse
+mela 35: rni read as ni, as in the verse
+mela 36: rhō read as hō, as in the verse
+mela 37: rta read as ta, as in the verse
+mela 37: rdhya read as dhya, as in the verse
+mela 40: rna read as na, as in the verse
+mela 45: rbha read as bha, as in the verse
+mela 46: rkī read as kī, as in the verse
+mela 49: rhu read as hu, as in the verse
+mela 55: rma read as ma, as in the verse
+mela 56: rsa read as sa, as in the verse
+mela 61: rcī read as cī, as in the verse
+mela 63: rlā read as lā, as in the verse
+mela 64: rdvāṃ read as dvāṃ, as in the verse
+mela 66: rci read as ci, as in the verse
+mela 66: rcī read as cī, as in the verse
+mela 66: rpē read as pē, as in the verse
+mela 67: rmi read as mi, as in the verse
+mela 68: rci read as ci, as in the verse
+mela 69: rtu read as tu, as in the verse
+mela 70: rkī read as kī, as in the verse
+mela 71: rsa read as sa, as in the verse
+dhrupada: under the swaras śrīmānjōkarirājyaviṣṇusamacavhānavaṃśajabhūpamaṇīraghuvarasukṛpākaṭākṣalabdhatridaśādhipasamavibhavaṇī, in the text śrīmān jō karī rājya viṣṇusama cavhānavaṃśaja bhūpamaṇī raghuvara sukṛpākaṭākṣalabdha tridaśādhipasama vibhavadhaṇī
+mela 2: under the swaras śratnāṅgīsīāṃgīlēunidivyakirīṭāhiṃlasēśirīṃ, in the text ratnāṅgīsī āṃgī lēuni divyakirīṭahiṃ lasē śirīṃ
+mela 3: under the swaras sakalanagānamūrtiśībhavidhanadavibhaviyāpṛthvivarīṃ, in the text gānamūrti śōbhavī dhanada vibhavi yā pṛthvivarī
+mela 4: under the swaras vanaspalatīcīsarasaphaḷēṃbahuāṇuniṭhēvitinajarabarīṃ, in the text vanaspatīcī sarasa phaḷēṃ bahu āṇuni ṭhēviti najara barī
+mela 5: under the swaras mānavatīhēpāhunisarvahiṃkaritīślāghāparōparīṃ, in the text mānavatī hē pāhuni sarvahiṃ karitī ślāghā parōparī
+mela 6: under the swaras lasēśrutīsaṃtānarūpibahuphaḷaasēhōnirantarīṃ, in the text lasē śrutī saṃtānarūpi bahu phaḷē asē hō nirantarī
+mela 7: under the swaras sēnāpatihāsiddhacipuḍhatīlakṣadētasēājñēvarīṃ, in the text sēnāpati hā siddhaci puḍhatī lakṣa dētasē ājñēvarī
+mela 8: under the swaras lōkihanumatōlīnarāmapadapadmīṃalisādinarātrīṃ, in the text lōkī hanumatō līna rāmapada padmīṃ alisā dinarātrīṃ
+mela 9: under the swaras savatsadhēnukāsālaṃkṛtahēgajōṣṭrahayayugahēbhārīṃ, in the text savatsadhēnukā sālaṃkṛta hē gajōṣṭra haya yuga hē bhārī
+mela 10: under the swaras nāṭakapriyagaṇikāhyākīṃgānakaritibahususvarīṃ, in the text nāṭakapriyā gaṇikā hyā kīṃ gāna kariti bahu susvarīṃ
+mela 11: under the swaras kōkilapriyāpahalīsājērambhēhunihēsukumārī, in the text kōkilapriyā pahilī sājē rambhēhunī hē sukumārī
+mela 12: under the swaras rūpāvatihiurvaśīparībharatāgamanipuṇādusarī, in the text rūpāvatī hī urvaśīparī bharatāgama nipuṇā dusarī
+mela 13: under the swaras gāyakapriyāgītīgātīnaṭanābhinayadāvītī, in the text gāyakapriyā gītī gātī naṭanābhinayā dāvītī
+mela 14: under the swaras vakulābharaṇaśōbhitayāṃsacipāhunijanathakkitahōtī, in the text vakulābharaṇa śōbhati yāṃsaci pāhuni jana thakkita hōtī
+mela 15: under the swaras karitīmayāmāḷavagauḷācyāhyābaravyāhōmaṇatī, in the text karitī māyāmāḷavagauḷācyā hyā baravyā hō mhaṇatī
+mela 16: under the swaras cakravākasamasustaniyāṃpratinirakuniviṭajanamanibhulatī, in the text cakravākasama sustani yāṃprati nirakhuni viṭajana mani bhulatī
+mela 17: under the swaras sūryakāntasumanānēlasavitikarṇaaṇikatigabahulētī, in the text sūryakānta sumanānē lasaviti karṇa aṇika naga bahulē tī
+mela 18: under the swaras hāṭakāmbarīpaiṭhaṇinēsunikārcuṃbikañcukijhaḷakavitī, in the text hāṭakāmbarī paiṭhaṇi nēsunī kārcuṃbi kañcuki jhaḷakavitī
+mela 21: under the swaras kīravāṇīkaḷavāṃtiṇisusvarasatālalayayutahyāgatī, in the text kīravāṇi kaḷavāṃtiṇi susvara satāla layayuta hyā gātī
+mela 22: under the swaras hēcikharaharapriyātigaṅgāśivaśiriṃcaḍhunipāhētī, in the text hēci kharaharapriyāti gaṅgā śivaśiriṃ caḍhunī pāhē tī
+mela 23: under the swaras gaurimanōhariśivāṅgabasunipāhāyāśīkarivinatī, in the text gaurimanōhari śivāṅgī basunī pāhāyāśī kari vinatī
+mela 24: under the swaras jēkīvaruṇapriyāhisukhavīhimanīrācyāmisēṃsatī, in the text jē kīṃ varuṇapriyāhī sukhavī himanīrācyā misēṃ satī
+mela 25: under the swaras mārarañjaniratibhulunimaṇētianaṅgapatianukūlabarēṃ, in the text mārarañjanī rati bhuluni mhaṇē anaṅgapati anukūla barēṃ
+mela 26: under the swaras cārukēśikēcāmaravijhitāṃhōtīkaṅkaṇajhaṇatkāra, in the text cārukēśi hē cāmara vijhitāṃ hōtī kaṅkaṇa jhaṇatkāra
+mela 27: under the swaras sarasāṅgīhēdāsīghāḷīvārāhaḷuhaḷusukhakara, in the text sarasāṅgī hē dāsī ghālī vārā haḷuhaḷu sukhakara
+mela 28: under the swaras harikāmbhōdhīnācalakṣmiśībōdhilarāhanirantara, in the text harikāmbhōjī nāca lakṣmiśī bōdhila rāhā nirantara
+mela 29: under the swaras dhīrśaṃkarābharaṇarūparaghurājapādayugadāsavara, in the text dhīraśaṅkarābharaṇarūpa raghurājapādayuga dāsavara
+mela 30: under the swaras nagānandinīsamābaḍōdāmahārāṇicajanakabarēṃ, in the text nāgānandinīsamā baḍōdā mahārāṇicā janaka barēṃ
+mela 31: under the swaras ripupaśuyāgapriyabamatihōjyācīmaṇatījēśūra, in the text ripu paśu yāgapriyā mati hō jyācī mhaṇatī jē śūra
+mela 32: under the swaras svasēvakīṃanurāgabardhanibuddhiasēkiṃnirantara, in the text svasēvakīṃ anurāgavardhanī buddhi asē kīṃ nirantara
+mela 35: under the swaras śūlinītiparinītidjayācīmānitinayavidrājavara, in the text śūlinī tī parinīti jayācī māniti naya vidrājavara
+mela 37: under the swaras śritasurasālagānāvinṛpāṃpratimadhyamauttamanivaḍitasē, in the text śrita sura sālagā vinṛpāṃ prati madhyama uttama nivaḍitasē
+mela 38: under the swaras jalārṇavacigambhīrapaṇīṃjōhamādrisamadhairyiasē, in the text jalārṇavaci gambhīrapaṇīṃ jō hēmādrisama dhairyiṃ asē
+mela 39: under the swaras jhālavarāḷīyācēṃśulabhabahuaikasucaritāmaṇatiasēṃ, in the text jhālavarāḷī yācēṃ śubha bahu aika sucaritā mhaṇati asēṃ
+mela 40: under the swaras śrīnavanītāpahāriyaduvarasācalayugīṃbhāsatasē, in the text śrī navanītāpahāri yaduvara sāca kaliyugīṃ bhāsatasē
+mela 42: under the swaras radhupriyādṛḍhabhaktijyācītēṇēṃiṣṭacisādhitasē, in the text raghupriyā dṛḍha bhaktī jyācī tēṇēṃ iṣṭaci sādhitasē
+mela 43: under the swaras svīyagadhīsacāndrasāullāsatēṃdētaasē, in the text svīya gavāmbōdhīsa candrasā ullāsātēṃ dēta asē
+mela 44: under the swaras bhavapriyāḷuaṇikakṛpāḷuyāsamahācīvāṭatasē, in the text bhavapriyāḷu aṇika kṛpāḷū yāsama hācī vāṭatasē
+mela 45: under the swaras śubhapantuvarāḷīsahatūlābhamaṇitīdvijasaṃtōṣēṃ, in the text śubhāpanta varāḷīsaha tū lābha mhaṇatī dvija saṃtōṣēṃ
+mela 47: under the swaras suvarṇāṅgīvijayaśrīyēunimāḷaghāḷitēbahuhausēṃ, in the text suvarṇāṅgī vijayaśrī yēuni māḷa ghālitē bahu hausēṃ
+mela 48: under the swaras divyamaṇīcāhārahityāvarīghālīśacīpatisamabhāsē, in the text divyamaṇīcā hārahī tyāvarī ghālī śacīpatisama bhāsē
+mela 49: under the swaras bahuyaśadhavaḷāmbarīhivyāpunigājatasēdēśōdēśīṃ, in the text bahuyaśadhavalāmbarīhi vyāpunī gājatasē dēśōdēśīṃ
+mela 55: under the swaras śyāmaḷāṅgiṣāsuramardaniprasannajyālāaharniśī, in the text śyāmalāṅgi mahiṣāsuramardani prasanna jyālā aharniśī
+mela 56: under the swaras ṣaṇmukhapriyāparinēpāladhipāsadidhalāsvasuthēśī, in the text ṣaṇmukhapriyāpari nēpālādhipāsa didhalā svasutēśī
+mela 57: under the swaras paṭṭarāṇisiṃhēndramadhyamāaricīśaraṇācaraṇaśī, in the text paṭṭarāṇi siṃhēndra madhyamā aricī śaraṇā caraṇāśī
+mela 58: under the swaras haimavantinīdusarīgatējyācēsadguṇakīrtīśī, in the text haimavantinī dusarī gātē jyācē sadguṇa kīrtīśī
+mela 59: under the swaras dharmavatībahusūkṣmabuddhicāmaṇatiasāvāviṣṇvaṃśī, in the text dharmavatī bahu sūkṣmabuddhicā mhaṇati asāvā viṣṇvaṃśī
+mela 60: under the swaras nītimatīcarājyacālavījanasaukhyavībahuhauśī, in the text nītimatīcā rājya cālavī janāṃ saukhyavī bahu hauśī
+mela 61: under the swaras jyācīkāntāmaṇiśivēndranṛpaputrirājyakaricatuṇīṇī, in the text jyācī kāntā maṇiśivēndranṛpaputrī rājya kari catura guṇī
+mela 64: under the swaras vācaspatisamamavaktājōkīṃvidvāṃsāṃsīsanmānī, in the text vācaspatisama vaktā jō kīṃ vidvāṃsāṃsī sanmānī
+mela 67: under the swaras amitasucaritrācaritāsīgatīkavijanakṛtikarunī, in the text amita sucaritrā caritāsī gātī kavijana kṛti karunī
+mela 68: under the swaras mukhakarajyōtiḥsvarūpiṇītanukāntijayācilasēdharaṇī, in the text sukhakara jyōtiḥsvarūpiṇī tanukānti jayācī lasē dharaṇī
+mela 70: under the swaras śukīnāsikābhūṣaṇabhūṣitaśakunaghaṭavikariārtijhaṇī, in the text śukī nāsikā bhūṣaṇi bhūṣita śakuna ghaḍavi kari ārti jhaṇī
+mela 72: under the swaras rasikapriyābāhattaṣṭaramēḷākhyāśrīvēṅkaṭaśubhaṣṭavāṇī, in the text rasikapriyā bāhattaramēḷākhyā śrīvēṅkaṭa śubhavāṇī

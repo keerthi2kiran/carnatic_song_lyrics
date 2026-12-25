@@ -4,6 +4,7 @@ Kaala is shown as written: each kaala line of the book is drawn under the
 same swaras, nested for second and third speed. Gamaka symbols stay as they
 are, above the swara; the tara dot sits above, the mandra dot below.
 """
+import copy
 import html
 import json
 import re
@@ -160,6 +161,67 @@ def join_nasals(data):
             item["_k" + key] = " ".join("·" if w == "·" else kannada.text(w) for w in cell if w)
 
 
+def by_capitals(data):
+    """A copy of a notation whose kaala is in its letters ("kaala": "capital", the
+    72 mela ragamalika), as Kannada shows it: a capital is the first kaala (no line
+    under it), a small letter the second (one line), a small letter under a line the
+    third (two). A capital under a line is a long letter there (ಪಾ). Where a part of
+    the tala adds up (8 | 4 | 4 counts), the lines break at each beat, every two counts.
+    Consonants printed on their own join the syllable after them ("t nā" ತ್ನಾ)."""
+    data = copy.deepcopy(data)
+    for block in data["blocks"]:
+        # "as_written": a line corrected by hand, already in the usual notation (S = ಸಾ, u = lines).
+        if "heading" in block or block.get("as_written"):
+            continue
+        part, number = [], 0
+        for item in block.get("line", []) + [{"bar": "|"}]:
+            if "bar" in item:
+                join_consonants(part)
+                break_at_beats(part, 8 if number == 0 else 4)
+                part, number = [], number + 1
+                continue
+            part.append(item)
+            level = item.get("u", 0)
+            if "s" in item:
+                item["_len"] = (2 if item["s"].isupper() else 1) / 2 / 2 ** level
+                if item["s"].islower() or level:
+                    item["u"] = level + 1
+                else:
+                    item["s"] = item["s"].lower()
+            elif "dot" in item:
+                item["_len"] = (2 if item["dot"] == ";" else 1) / 2 / 2 ** level
+                item["u"] = level + (item["dot"] != ";" or level > 0)
+            for key in [k for k in item if re.fullmatch(r"w\d*", k)]:
+                item[key] = item[key].replace("ḣ", "ḥ")
+    return data
+
+
+def break_at_beats(part, counts):
+    if sum(it.get("_len", 0) for it in part) != counts:
+        return
+    at = 0
+    for it in part:
+        if "_len" in it:
+            if at % 2 == 0:
+                it["sp"] = 1
+            at += it["_len"]
+
+
+def join_consonants(part):
+    waiting = None                  # the item whose syllable is only consonants
+    for it in part:
+        word = it.get("w", "")
+        if not word or word in HELD:
+            continue
+        units = list(kannada.units(unicodedata.normalize("NFC", word.lower()).replace("ṙ", "ṛ")))
+        if waiting and (units[0] in kannada.CONSONANTS or units[0] in kannada.VOWELS):
+            before = waiting["w"]
+            if not (before[-1] in kannada.NASALS and units[0][0] in kannada.STOPS + "śṣsh"):
+                it["w"] = before + word
+                del waiting["w"]
+        waiting = it if all(u in kannada.CONSONANTS for u in units) and word not in ("m", "ṁ") else None
+
+
 def syllables(item, kn, verses):
     out = []
     for n in range(verses):
@@ -190,7 +252,7 @@ def cell(item, kn, verses=1):
             pre += f"<sub>{kannada.SWARAS[jh] if kn else jh}</sub>"
         body = pre + letter
     elif "dot" in item:
-        body = "·"
+        body = item["dot"] if isinstance(item["dot"], str) else "·"     # ";" and "," in the mela ragamalika
     elif "tie" in item:
         body, classes = "⁐", classes + ["tie"]
     elif "brace" in item:
@@ -206,8 +268,11 @@ def cell(item, kn, verses=1):
         body, classes = MARKS[item["mark"]], classes + ["mk"]
         return f'<span class="{" ".join(classes)}"><b>{body}</b>{"<i></i>" * verses}</span>'
     else:
-        body = item.get("x", "")
-        classes.append("x")
+        # "xk": the Kannada of a text (the raga that begins there).
+        body = item.get("xk", item.get("x", "")) if kn else item.get("x", "")
+        classes += ["x", "raga"] if "xk" in item else ["x"]
+    if item.get("beat"):
+        classes.append("beat")          # a beat of the tala begins (the Bahattara Melakarta)
     syllable = syllables(item, kn, verses)
     above = gamaka(item["g"]) if item.get("g") else ""
     if body is not SEGNO and "s" not in item:
@@ -227,7 +292,7 @@ def runs(items, kn, verses, level=1):
         if timed(it) and it.get("u", 0) >= level:
             j = i + 1
             while j < len(items) and timed(items[j]) and items[j].get("u", 0) >= level \
-                    and not (0 < items[j].get("sp", 99) <= level):
+                    and not (0 < items[j].get("sp", 99) <= level) and not items[j].get("beat"):
                 j += 1
             out.append(f'<span class="k">{runs(items[i:j], kn, verses, level + 1)}</span>')
             i = j
@@ -264,6 +329,8 @@ def blocks(data, kn):
     """The HTML of each block ("" for none), with a tick beside each section
     checked by hand."""
     if kn:
+        if data.get("kaala") == "capital":
+            data = by_capitals(data)
         join_nasals(data)
     ticks = checking.section_ticks(data["blocks"], data.get("checks"))
     out = []
@@ -272,7 +339,11 @@ def blocks(data, kn):
         if "heading" in block:
             text = block["heading"]
             # "lang": "en": an English line of the book (a dedication), shown as printed.
-            if block.get("lang") == "en":
+            # "mela": a raga of the mela ragamalika; its number is the link to it.
+            if block.get("mela"):
+                out.append(f'<h4 class="mela" id="mela-{block["mela"]}{"" if kn else "-en"}">'
+                           f'{esc(kannada.name(text) if kn else text)}{tick}</h4>')
+            elif block.get("lang") == "en":
                 out.append(f'<h4 lang="en">{esc(text)}{tick}</h4>')
             else:
                 out.append(f"<h4>{esc(kannada.text(text) if kn else text)}{tick}</h4>")

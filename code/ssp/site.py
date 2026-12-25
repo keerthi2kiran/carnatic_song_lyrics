@@ -13,10 +13,11 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 try:
-    from . import kannada, render
+    from . import kannada, melamalika, render
     from .match import skeleton
 except ImportError:
     import kannada
+    import melamalika
     import render
     from match import skeleton
 
@@ -59,8 +60,8 @@ BOOKS = {
 
 
 def book_of(data):
-    """"PAP" for Prathamabhyasa Pustakamu, else "SSP"."""
-    return "PAP" if data["source"]["book"] == "PAP" else "SSP"
+    """"PAP" for Prathamabhyasa Pustakamu, "MRM" and "BMK" for the two mela ragamalikas, else "SSP"."""
+    return data["source"]["book"] if data["source"]["book"] in ("PAP", *melamalika.WORKS) else "SSP"
 
 
 # Prathamabhyasa Pustakamu's sections, as they are named on pap.html.
@@ -96,7 +97,7 @@ def composer_of(data):
 
 def raga_of(data):
     """(IAST name, mela number)."""
-    if book_of(data) == "PAP":
+    if book_of(data) != "SSP":
         return data["raga"], 0
     mela = data.get("mela") or [0, ""]
     if data.get("janya") and data["id"].split(".")[1] != "0":
@@ -112,7 +113,7 @@ def tala_of(data):
 def ready(data):
     """A piece as read from its file, with what the pages need worked out."""
     data["raga_iast"], data["mela_number"] = raga_of(data)
-    data["order"] = [book_of(data) == "PAP"] + [int(x) for x in re.findall(r"\d+", data["id"])]
+    data["order"] = [["SSP", "PAP", *melamalika.WORKS].index(book_of(data))] + [int(x) for x in re.findall(r"\d+", data["id"])]
     return data
 
 
@@ -146,7 +147,7 @@ def songs(template, known_ragas, composer_types=None):
     taken = matches()
     out = []
     for data in load():
-        if data["id"] in taken:
+        if data["id"] in taken or book_of(data) in melamalika.WORKS:
             continue
         # Prathamabhyasa Pustakamu often leaves off the final m ("mōhana" is Mohanam).
         raga = (by_skeleton.get(skeleton(data["raga_iast"])) or by_skeleton.get(skeleton(data["raga_iast"] + "m"))
@@ -165,6 +166,8 @@ def songs(template, known_ragas, composer_types=None):
                     Tala_kannada=kannada.name(data["tala"]), Lang="", Lang_kannada="",
                     added={"file": page_name(data), "type": kind}, ssp=[data])
         out.append(song)
+    for book in melamalika.WORKS:
+        out.append(melamalika.song(template, [d for d in load() if book_of(d) == book]))
     return out
 
 
@@ -207,7 +210,7 @@ BOOK_PDF = {"I": "ssp_cakram1-4.pdf", "II": "ssp_cakram5-6.pdf", "III": "ssp_7to
 def raga_key(data):
     """"29.9" for a janya raga, "29" for a mela raga: the keys of murcchana.json
     (None for Prathamabhyasa Pustakamu, which gives no mūrcchana)."""
-    if book_of(data) == "PAP":
+    if book_of(data) != "SSP":
         return None
     return data["janya"][0] if data.get("janya") else str(data["mela"][0])
 
@@ -250,31 +253,43 @@ def murcchana_html(keys):
 
 
 def block(song):
-    """The SSP section of a song page."""
-    out = []
-    for data in song.get("ssp", []):
-        kn, en = facts(data)
-        book = BOOKS[book_of(data)]
-        checked = data.get("checked")
-        note_kn = "" if checked else ('<p class="hint" lang="kn">ಈ ಸ್ವರಲಿಪಿಯನ್ನು PDF ಇಂದ ಯಂತ್ರದ ಮೂಲಕ ಓದಲಾಗಿದೆ; '
-                                      'ಇನ್ನೂ ಕೈಯಿಂದ ಪರಿಶೀಲಿಸಿಲ್ಲ.</p>')
-        note_en = "" if checked else ' Read from the PDF by program; not yet checked by hand.'
-        out.append(f"""<section class="notation ssp" id="ssp-{data['id']}">
-<h2>{book["kn"]} <span class="en">{book["en"]}</span></h2>
-<p class="ssp-facts" lang="kn">{kn}</p>
-<p class="ssp-facts en" lang="en">{data['id']} · {en}</p>
-{note_kn}
-<div class="written" lang="kn">
-{render.notation(data, True)}
+    """The 72-mēla ragamalika, which has its own layout; other pieces go into the page's tabs (parts)."""
+    mela = [d for d in song.get("ssp", []) if book_of(d) in melamalika.WORKS]
+    return melamalika.block(mela) if mela else ""
+
+
+def section(data, kannada_script):
+    """One piece in one script."""
+    kn, en = facts(data)
+    book = BOOKS[book_of(data)]
+    checked = data.get("checked")
+    if kannada_script:
+        head = f'<h2>{book["kn"]}</h2>\n<p class="ssp-facts" lang="kn">{kn}</p>'
+        if not checked:
+            head += ('\n<p class="hint" lang="kn">ಈ ಸ್ವರಲಿಪಿಯನ್ನು PDF ಇಂದ ಯಂತ್ರದ ಮೂಲಕ ಓದಲಾಗಿದೆ; '
+                     'ಇನ್ನೂ ಕೈಯಿಂದ ಪರಿಶೀಲಿಸಿಲ್ಲ.</p>')
+    else:
+        head = f'<h2>{book["en"]}</h2>\n<p class="ssp-facts" lang="en">{data["id"]} · {en}</p>'
+    note_en = "" if checked else ' Read from the PDF by program; not yet checked by hand.'
+    anchor = f"ssp-{data['id']}" + ("" if kannada_script else "-en")
+    return f"""<section class="notation ssp" id="{anchor}">
+{head}
+<div class="written" lang="{"kn" if kannada_script else "en"}">
+{render.notation(data, kannada_script)}
 </div>
-<details class="printed" lang="en"><summary>As printed in the English edition (IAST)</summary>
-<div class="written">
-{render.notation(data, False)}
-</div></details>
 <p class="hint">{book["credit"]}, {pages_text(data)}.{note_en} <a href="ssp.html#key">Symbols</a> ·
 <a href="{book["index"]}">All {"SSP" if book_of(data) == "SSP" else book["en"]} compositions</a></p>
-</section>""")
-    return "\n".join(out)
+</section>"""
+
+
+def parts(song):
+    """[(book, Kannada notation, English notation)] for the books this song is in."""
+    books = {}
+    for data in song.get("ssp", []):
+        if book_of(data) not in melamalika.WORKS:
+            books.setdefault(book_of(data), []).append(data)
+    return [(book, "\n".join(section(d, True) for d in found), "\n".join(section(d, False) for d in found))
+            for book, found in books.items()]
 
 
 def index_body(pieces_pages):
@@ -283,7 +298,7 @@ def index_body(pieces_pages):
     by_mela = defaultdict(list)
     mela_names = {}
     for data in load():
-        if book_of(data) == "PAP":
+        if book_of(data) != "SSP":
             continue
         n = data["mela_number"]
         by_mela[n].append(data)
@@ -303,7 +318,7 @@ def index_body(pieces_pages):
         name = mela_names.get(n, "")
         sections.append(f'<h3 id="mela-{n}">{n}. <span lang="kn">{esc(kannada.name(name))}</span> '
                         f'<span class="en">{esc(name)}</span></h3><ul class="notated">{"".join(rows)}</ul>')
-    count = sum(1 for k in pieces_pages if not k.startswith("P"))
+    count = sum(1 for k in pieces_pages if not k.startswith(("P", "M", "B")))
     return f"""<section><h2>ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ <span class="en">Sangita Sampradaya Pradarshini</span></h2>
 <p lang="kn">ಸುಬ್ಬರಾಮ ದೀಕ್ಷಿತರ ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿಯ (1904) {count} ರಚನೆಗಳ ಸ್ವರಲಿಪಿ, ಗಮಕ ಚಿಹ್ನೆಗಳ ಸಹಿತ, ಕನ್ನಡ ಲಿಪಿಯಲ್ಲಿ.
 ಕಾಲ (ವೇಗ) ಪುಸ್ತಕದಲ್ಲಿ ಇರುವಂತೆಯೇ ಇದೆ. ಗೀತೆ, ತಾನ, ಸಂಚಾರಿಗಳು ಇನ್ನೂ ಸೇರಿಲ್ಲ.</p>
