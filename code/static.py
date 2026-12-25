@@ -1269,9 +1269,31 @@ def index_page(listed):
     return page(SITE_TITLE, body, ["search.js", "app.js"], "home-page")
 
 
+# A nasal letter before a stop of its own class, or ಮ್ before any stop or
+# sibilant, is written ಂ. Not ನ್ನ or ಮ್ಮ, not ಕಣ್ಗಳು or ತುಮ್ಹೀ.
+NASAL = ("(?:(?<!್)ಙ್(?=[ಕ-ಘ])|(?<!್)ಞ್(?=[ಚ-ಝ])|(?<!್)ಣ್(?=[ಟ-ಢ])|(?<!್)ನ್(?=[ತ-ಧ])"
+         "|(?<!್)ಮ್(?=[ಕ-ಘಚ-ಝಟ-ಢತ-ಧಪ-ಭಶಷಸ]))")
+# In a notation the two letters may lie under different swaras: the ಂ then
+# closes the syllable before. Between two syllable cells there is only markup.
+NEXT_CELL = r"</i>(?:(?!<i[ >]|</p>|</div>).){0,900}?<i(?: [^>]*)?>"
+NASAL_OPENS_CELL = re.compile(r"([\u0c85-\u0cb9\u0cbe-\u0ccc])(" + NEXT_CELL + ")" + NASAL)
+NASAL_CLOSES_CELL = re.compile(r"(?<!್)([ಙಞಣನಮ])್(?=" + NEXT_CELL + r"([ಕ-ಭಶಷಸ]))")
+
+
+def anusvaras(text):
+    text = NASAL_OPENS_CELL.sub(r"\1ಂ\2", text)
+
+    def closing(match):
+        pair = match[1] + "್" + match[2]
+        return "ಂ" if re.match(NASAL, pair) else match[1] + "್"
+
+    text = NASAL_CLOSES_CELL.sub(closing, text)
+    return re.sub(NASAL, "ಂ", text)
+
+
 def write(path, text):
     with open(path, "w", encoding="utf-8", newline="\n") as handle:
-        handle.write(text)
+        handle.write(anusvaras(text))
 
 
 def write_json(path, data):
