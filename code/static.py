@@ -659,7 +659,7 @@ def notation_block(song, kannada):
 
 # Tab names for the sources of notation.
 SOURCE_NAMES = {"SSP": ("ಪ್ರದರ್ಶಿನಿ", "SSP"), "PAP": ("ಪ್ರಥಮಾಭ್ಯಾಸ", "PAP"),
-                "shataka": ("ಶತಕ", "Shataka"), "shivkumar": ("ಶಿವಕುಮಾರ್", "Shivkumar")}
+                "shataka": ("ಶತಕ", "Shataka")}
 
 
 def version_tabs(song):
@@ -686,7 +686,7 @@ def version_tabs(song):
             if not (notes or words):
                 continue
             label = "ಕನ್ನಡ" if kannada else "English"
-            if source:
+            if source and source != "shivkumar":   # that tab is named by language only
                 label += " · " + SOURCE_NAMES[source][0 if kannada else 1]
             tabs.append((f"{script}-{source.lower()}" if source else script, script, label,
                          "\n".join(b for b in [words, notes] if b)))
