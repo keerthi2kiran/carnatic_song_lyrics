@@ -20,7 +20,7 @@ from ssp import site as ssp
 
 CODE = Path(__file__).resolve().parent
 DOCS = CODE.parent / "docs"
-SITE_TITLE = "ಕರ್ನಾಟಕ ಸಂಗೀತ ಸಾಹಿತ್ಯ ಮಾಲೆ"
+SITE_TITLE = "ಸ್ವರಸಾಹಿತ್ಯ"
 
 # The stored recording links no longer reach their recordings (checked
 # December 2026). They stay in the database; set True once they are replaced.
