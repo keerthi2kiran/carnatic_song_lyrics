@@ -1,0 +1,45 @@
+title: ಸುನಾದ ವಿನೋದಿನಿ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ಸುನಾದವಿನೋದಿನಿ
+tala: ಆದಿ
+pages: 75-77
+upbeat: yes
+aro: s g3 m2 d2 n3 s'
+ava: s' n3 d2 m2 g3 s
+note: ಕೃತಿ ೧೪. ೬೫ನೇ ಮೇಳಕರ್ತ ಮೇಚಕಲ್ಯಾಣಿಯಲ್ಲಿ ಜನ್ಯ / kriti 14. Derived from the 65th mela, Mechakalyani
+= ಪಲ್ಲವಿ
+ಸುನಾದ ವಿನೋದಿನಿ ಸುಖ ಸಂಗೀತ ಸಾಹಿತ್ಯ ಶಾಸ್ತ್ರ ಪ್ರವಾಹಿನಿ ||
+= ಅನುಪಲ್ಲವಿ
+ಸುನಾದ ಸುಂದರ ಸಪ್ತಸ್ವರ ರೂಪಿಣಿ ಸುಜನಾನಂದಮಯ ಸಕಲಕಲಾವಾಣಿ ||
+= ಚರಣ
+ಶ್ರುತಿಗತಿ ಲಯಸ್ವರ ತಾಳ ನಿರೂಪಿಣಿ ಆತ್ಮಾನಂದಾಮೃತ ಗಾನವರ್ಷಿಣಿ ||
+= ಅನುಪಲ್ಲವಿಯಂತೆ
+ಅಮರಾದಿವಿನುತೆ ಹಂಸಗಾಮಿನಿ ರಾಮದಾಸ ಪರಿಪಾಲಿನಿ ಪಾವನಿ || ಸುನಾದವಿನೋದಿನಿ ||
+%page 75
+# ಪಲ್ಲವಿ
+|| {S=ಸು . G=ನಾ . G=ದ} {M=ವಿ . D=ನೋ . N=ದಿ} | S'=ನಿ . . | S' s'=ಸು s'=ಖ ||
+* ಸಾಹಿತ್ಯದ ಚುಕ್ಕೆ ಹಾಗೂ ಮುಂದಿನ ಸಂಗತಿಗಳಂತೆ «ಗಾ» ನಂತರ «,» ಸೇರಿಸಿದೆ, «ನಿ» ದೀರ್ಘ ಮಾಡಿದೆ, ಎರಡನೆಯ ಭಾಗದ «ಸಾ» ತಾರಸ್ಥಾಯಿಗೆ ತಿದ್ದಿದೆ / following the dot in the words and the later sangatis, a comma is added after gaa, ni is made long, and the saa of the second bar is put in the upper octave
+|| {S'=ಸಂ . S'=ಗೀ . S'=ತ} {n=ಸಾ S'} {D=ಹಿ . D=ತ್ಯ} | {s'=ಶಾ N D=ಸ್ತ್ರ . D=ಪ್ರ} | {s'=ವಾ n d m} {G=ಹಿ s=ನಿ n,} ||
+--
+%page 76
+|| {S=ಸು} {{G=ನಾ m g}} g g=ದ {M=ವಿ} {{D=ನೋ d n}} {D G'=ದಿ} | S'=ನಿ . . | S' {s'=ಸು n} {S'=ಖ} ||
+|| {s'=ಸಂ g' s'} {n=ಗೀ s' n d=ತ n} {s'=ಸಾ n d} {m=ಹಿ d m g=ತ್ಯ m} | {S'=ಶಾ . D=ಸ್ತ್ರ .} {d=ಪ್ರ n} | {s'=ವಾ n d m G=ಹಿ s=ನಿ n,} ||
+--
+|| {S=ಸು . G=ನಾ . M=ದ} {d=ವಿ M} {D=ನೋ .} {n=ದಿ g'} | S'=ನಿ . . | S' . . ||
+# ಅನುಪಲ್ಲವಿ
+|| . {n=ಸು S'=ನಾ d N=ದ} S'=ಸುಂ {s'=ದ n S'=ರ} | {D=ಸ . N=ಪ್ತ .} {S'=ಸ್ವ} | {S'=ರ} {S'=ರೂ . n} {g'=ಪಿ s'} ||
+* «ಸುನಾದ ಸುಂದರ»: ಪುಸ್ತಕದ ತಪ್ಪು-ಒಪ್ಪು ಪಟ್ಟಿಯಂತೆ (ಮೊದಲು «ಸುಮಧುರ ಸುಂದರ»); ಮುಂದಿನ ಸಂಗತಿಯಲ್ಲಿ ಹಳೆಯ ಮಾತು ಹಾಗೇ ಇದೆ / ಸುನಾದ ಸುಂದರ as in the book's list of corrections (first printed ಸುಮಧುರ ಸುಂದರ); the next sangati keeps the old word
+--
+|| {N=ಣಿ} {n=ಸು S'=ಮ} {d=ಧು N=ರ} s'=ಸುಂ g' g'=ದ g'=ರ | {s'=ಸ G' M'=ಪ್ತ . G'=ಸ್ವ} | {G'=ರ g'=ರೂ m' G'} s'=ಪಿ ||
+|| s'=ಣಿ {s'=ಸು G'=ಜ S'=ನಾ .} {S'=ನಂ . n=ದ} {d=ಮ m} d=ಯ | . {s'=ಸ N=ಕ d=ಲ D=ಕ} | {s'=ಲಾ n d} {m=ವಾ g g s n,=ಣಿ} ||
+%page 77
+# ಚಿಟ್ಟೆಸ್ವರ
+|| {s g m D} {g m d N} {m d n} s' {.} | {.} {N s' n d} {n .} | {d m g} {M g s n,} ||
+* ಕೆಲವು ಕಡೆ ಸ್ವರಗಳು ಭಾಗದ ಗೆರೆಯನ್ನು ಅರ್ಧ ಅಕ್ಷರ ದಾಟುತ್ತವೆ; ಆವರ್ತದ ಒಟ್ಟು ಅಕ್ಷರ ಸರಿಯಿದೆ. ಕೊನೆಯ ಸಾಲಿನಲ್ಲಿ ಬಿಟ್ಟಿರುವ «|» ಸೇರಿಸಿದೆ / in places the notes run half a unit over the bar line; the avartas are full. A missing bar line is added in the last row
+|| {s g m} {d m g m d} {m d n} {s' n d n s'} | {n s' g' m' g' s' g' s'} | {n s' n d n d m g} ||
+|| {m D n S'} {D n S'} {D n S'} | {D n} S' {m} | {. d N} {M d n} ||
+|| {.} {M d} N {G m D} {G m} | {D} {G m D .} | {.} {n d} {s' n d m g} || ; ಸುನಾದವಿನೋದಿನಿ
+# ಚರಣ
+|| . {d=ಶ್ರು D=ತಿ d=ಗ D=ತಿ} m=ಲ g=ಯ m=ಸ್ವ d=ರ | . {n=ತಾ S' n=ಳ D=ನಿ} | m=ರೂ g s=ಪಿ s=ಣಿ ||
+|| . {s=ಆ G S=ತ್ಮಾ .} {S=ನಂ D,=ದಾ . n,=ಮೃ} s=ತ | . {g=ಗಾ m D N=ನ} | {s'=ವ n d m G=ರ್ಷಿ} s=ಣಿ ||
+! «ನಂದಾ» ಜಾಗದ ಸ್ವರ ಮುದ್ರಣದಲ್ಲಿ ಅಳಿಸಿದೆ; ಮಂದ್ರ «ದಾ» ಎಂದು ಓದಿದೆ (ಅಥವಾ «ಗಾ») / the note at ದಾ of ನಂದಾ is damaged in print; read as low daa (or else gaa)

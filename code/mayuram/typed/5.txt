@@ -1,0 +1,65 @@
+title: ಮಹಾಸಾಮ್ರಾಜ್ಯ ಶಾಲಿನೀ
+by: ಮಾಯೂರಂ ವಿಶ್ವನಾಥ ಶಾಸ್ತ್ರಿ
+raga: ಉದಯರವಿಚಂದ್ರಿಕಾ
+tala: ಆದಿ
+pages: 18-20
+aro: s g2 m1 p n2 s'
+ava: s' n2 p m1 g2 s
+note: ಸಾಹಿತ್ಯದಲ್ಲಿ «ಮಹಾಸಾಮ್ರಾಜ್ಯ», «ಸರಸಿಜ», «ಮಹಿಷಾಸುರ» ಪುಸ್ತಕದ ತಪ್ಪು-ಒಪ್ಪು ಪಟ್ಟಿಯಂತೆ / «ಮಹಾಸಾಮ್ರಾಜ್ಯ», «ಸರಸಿಜ», «ಮಹಿಷಾಸುರ» follow the errata list of the book
+= ಪಲ್ಲವಿ
+ಮಹಾಸಾಮ್ರಾಜ್ಯ ಶಾಲಿನೀ-ಮಾಮವತು ಭಗಮಾಲಿನೀ
+= ಅನುಪಲ್ಲವಿ
+ಮಹಾದೇವಿ ಮದಶಾಲಿನೀ ಮಾತಂಗೀ ತ್ರಿಪುರ ಮಾಲಿನೀ
+= ಚರಣ
+ನಿರವಧಿ ಮಹಿತ ಗುಣಾನ್ವಿತಾ-ನಿಖಿಲ ಮಹಾಜನ ಮಾನಿತಾ
+ಸರಸಿಜ ಲೋಚನಾ ಜಗನ್ಮಾತಾ-ಸೌಭಾಗ್ಯದಾ ವಿಶ್ವ ಸಂಗೀತಾ
+ಮಾರಜನಕ ಭಗಿನೀ ಮನೋನ್ಮಣೀ-ಮಹಿಷಾಸುರ ಮರ್ದಿನೀ ಮೃಡಾನೀ
+ಚಾರುಹಾಸಿನೀ ಸೌಖ್ಯೋದಯ ರವಿ ಚಂದ್ರಿಕಾಗ್ನಿ ಲೋಚನಾತಿಧನಿನೀ
+%page 18
+# ಪಲ್ಲವಿ
+|| m=ಮ G=ಹಾ {N,=ಸಾಂ S=ರಾ s g} m m=ಜ್ಯ | {g=ಶಾ m} P m=ಲಿ | P=ನೀ {p m G} ||
+* «ನೀಸಾ»: ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / underline missing in the print, added to fit the tala
+|| M=ಮಾ . {g=ಮ m P=ವ M=ತು . g=ಭ M=ಗ} | {p=ಮಾ n s' n p m n=ಲಿ p} | {p=ನೀ m m g s=ಅಂ n, s=ಬ g} ||
+--
+|| m=ಮ G=ಹಾ {m=ಸಾಂ g S n,=ರಾ s} g m=ಜ್ಯ | {g=ಶಾ m P p n=ಲಿ S'} | {g'=ನೀ s' N} . . ||
+* ಮಂದ್ರ ನಿ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+|| S'=ಮಾ . {s'=ಮ n s'=ವ n P=ತು . g=ಭ M=ಗ} | {p=ಮಾ n S' n n p=ಲಿ m} | {p=ನೀ n p m G=ಅಂ s=ಬ g} ||
+--
+|| m=ಮ {g=ಹಾ m P m=ಸಾಂ g p m g=ರಾ s n, s g=ಜ್ಯ m} | {g=ಶಾ m p n p n S'=ಲಿ} | {S'=ನೀ g' s' N . .} ||
+* ಕೊನೆಯ «;» ಅಡಿಗೆರೆಯೊಳಗೆ ಸೇರಿಸಿದೆ (೪ನೇ ಸಂಗತಿಯಂತೆ) / the last «;» is taken under the underline, as in the 4th sangati
+|| s'=ಮಾ G' {s'=ಮ n s'=ವ n P=ತು . g=ಭ M=ಗ} | {p=ಮಾ n s' g' n s'=ಲಿ p n} | {m=ನೀ n p m g=ಅಂ n, s=ಬ g} ||
+* ಮಂದ್ರ ನಿ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+--
+|| {m=ಮ g g=ಹಾ m p n p=ಸಾಂ m g m g=ರಾ s n, s g=ಜ್ಯ m} | {p=ಶಾ m n p s' n g'=ಲಿ s'} | {S'=ನೀ g' s' N . .} ||
+* ಮುದ್ರಣದಲ್ಲಿ «ಮಗಗಮದನಿ»; ಈ ರಾಗದಲ್ಲಿ ದ ಇಲ್ಲ, «ಪನಿ» ಎಂದು ತಿದ್ದಿದೆ / the print has «ಮಗಗಮದನಿ»; the raga has no da, corrected to «ಪನಿ»
+|| {S'=ಮಾ G' s' n s'=ಮ p n=ವ m P . g=ಭ M=ಗ} | {p=ಮಾ n {S' g' s' N s' n P=ಲಿ n p}} | {m=ನೀ M {g m p m} g=ಅಂ s=ಬ g} || ; ಮಹಾ
+! ಕೊನೆಯ ಎರಡು ಭಾಗ ಮುದ್ರಣದಲ್ಲಿ ತಾಳಕ್ಕೆ ಹೆಚ್ಚು; ಎರಡನೇ ಅಡಿಗೆರೆ ಸೇರಿಸಿದೆ / the last two parts are too long for the tala in the print; a second underline is added
+%page 19
+# ಅನುಪಲ್ಲವಿ
+|| s'=ಮ S'=ಹಾ {s'=ದೇ n s' n P=ವಿ . m=ಮ p=ದ n} | S'=ಶಾ . {s'=ಲಿ n} | S'=ನೀ {g=ಅಂ m p=ಬ n} ||
+--
+|| {S'=ಮ n=ಹಾ s' G' {s'=ದೇ n g' s'} n p=ವಿ n p m=ಮ g M=ದ} | {p=ಶಾ n {S' g' s'} s' n N=ಲಿ} | {S'=ನೀ . s=ಅಂ g m p=ಬ n} ||
+! ಎರಡನೇ ಅಡಿಗೆರೆ ಎಲ್ಲಿಂದ ಎಲ್ಲಿಯವರೆಗೆ ಎಂಬುದು ಮುದ್ರಣದಲ್ಲಿ ಸ್ಪಷ್ಟವಿಲ್ಲ; ತಾಳಕ್ಕೆ ಹೊಂದಿಸಿದೆ / the reach of the second underline is not clear in the print; fitted to the tala
+--
+|| {S'=ಮ p=ಹಾ n s' g' {s'=ದೇ n g' s'} n p=ವಿ n p m=ಮ g M=ದ} | {p=ಶಾ n s' g' s' g' m'=ಲಿ g'} | S'=ನೀ s'=ಅಂ g'=ಬ ||
+--
+|| M'=ಮಾ g'=ತಂ s' {S'=ಗೀ . n=ತ್ರಿ P=ಪು N=ರ} | {p=ಮಾ n s' g' s' s' n=ಲಿ n} | {p=ನೀ m p m} G ||
+--
+|| {s'=ಮಾ g' m' g' p'=ತಂ m' g' s' s'=ಗೀ g' s' n=ತ್ರಿ P=ಪು N=ರ} | {s'=ಮಾ g' m' g' s' n p=ಲಿ m} | {g=ನೀ m n p m g=ಅಂ s=ಬ g} || ; ಮಹಾ
+* «ಸಗಮಗ»: ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / underline missing in the print, added to fit the tala
+# ಚರಣ
+|| . {n,=ನಿ S=ರ g=ವ M=ಧಿ} p=ಮ p=ಹಿ {m=ತ g M=ಗು} | P=ಣಾ {p n s'=ನ್ವಿ n} | P=ತಾ {. p=ಅಂ m g} ||
+* ಮಂದ್ರ ನಿ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+--
+|| s=ಬ {n,=ನಿ S=ರ g=ವ M=ಧಿ} {p=ಮ n P=ಹಿ m=ತ g M=ಗು} | {p=ಣಾ n p n} s' s'=ನ್ವಿ | {s'=ತಾ n P} . . ||
+|| . {n=ನಿ S'=ಖಿ n=ಲ P=ಮ M=ಹಾ p m} g=ಜ m=ನ | {g=ಮಾ m p n s' n P=ನಿ} | {m=ತಾ g p m} g s ||
+--
+|| . {s'=ಸ S'=ರ s'=ಸಿ S'=ಜ n=ಲೋ g' s' n P=ಚ p=ನ m} | {g m p=ಜ P=ಗ s'=ನ್ಮಾ N} | {S'=ತಾ . . . n=ಅಂ p m} ||
+--
+|| {p=ಬ n s'=ಸ S'=ರ s'=ಸಿ S'=ಜ {N=ಲೋ s' g'} n s' n=ಚ p p=ನ m} | {g m p=ಜ N=ಗ s'=ನ್ಮಾ g' m'} | {G'=ತಾ S' s'=ಸೌ n s' g'} ||
+* «ಗಾಸಾ» ಆದ ಮೇಲಿನ «,» ತಾಳಕ್ಕೆ ಹೆಚ್ಚು, ಬಿಟ್ಟಿದೆ / the «,» after «ಗಾಸಾ» is too much for the tala, left out
+%page 20
+|| {s' g' g'=ಭಾ M' g'=ಗ್ಯ S'=ದಾ n=ಅ n s' n p=ವಿ m p=ಶ್ವ n} | {S' s'=ಸಂ G' g'=ಗೀ s' n} | {p=ತಾ m n n p m G} ||
+|| {M=ಮಾ m=ರ g=ಜ g=ನ s=ಕ n,=ಭ s=ಗಿ G=ನೀ s=ಮ G=ನೋ m=ನ್ಮ P=ಣೀ} | {m=ಮ g=ಹಿ p=ಷಾ m n=ಸು p=ರ s'=ಮ n} | {g'=ರ್ದಿ S'=ನೀ p=ಮೃ N=ಡಾ S'=ನೀ} ||
+|| {n=ಚಾ s' n=ರು S'=ಹಾ m'=ಸಿ G'=ನೀ s'=ಸೌ g'=ಖ್ಯೋ n s' n=ದ p=ಯ p=ರ n=ವಿ} | {s'=ಚಂ g' s'=ದ್ರಿ n=ಕಾ s' n=ಗ್ನಿ p=ಲೋ n} | {p=ಚ m=ನಾ p m=ತಿ g=ಧ n, s=ನಿ g=ನೀ} || ; ಮಹಾ
+* ಮಂದ್ರ ನಿ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added

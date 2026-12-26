@@ -1,0 +1,44 @@
+title: ಏಕಾಂಮ್ರೇಶ್ವರ ಮನೋಲ್ಲಾಸಿನಿ
+by: ವಿ. ರಾಮರತ್ನಂ
+raga: ಅಭೇರಿ
+tala: ಆದಿ
+pages: 16-17
+aro: s r g m p n s'
+ava: s' n d p m g r s
+book: 20ನೇ ಮೇಳವಾದ ನಠಭೈರವಿಯಲ್ಲಿ ಜನ್ಯ; ಷಾಡವ ಸಂಪೂರ್ಣ ರಾಗ
+= ಪಲ್ಲವಿ
+ಏಕಾಂಮ್ರೇಶ್ವರ ಮನೋಲ್ಲಾಸಿನಿ ರಾಕಾ ಶಶಿ ವದನೆ ಪಾಹಿ ಜಗಜ್ಜನನಿ
+= ಅನುಪಲ್ಲವಿ
+ಸಕಲಾಗಮ ಮಂತ್ರ ತಂತ್ರ ಸ್ವರೂಪಿಣಿ ಚಿದ್ರೂಪ ವಿಲಾಸಿನಿ ವಿಶ್ವಜನನಿ
+= ಚರಣ
+ಸ್ಥೂಲ ಸೂಕ್ಷ್ಮ ಓಂಕಾರ ರೂಪಿಣಿ ಫಾಲಲೋಚನಿ ಧರ್ಮಸಂವರ್ಧಿನಿ
+ವರಪ್ರದಾಯಿನಿ ಮಧುರ ಭಾಷಿಣಿ ರಾಮಕರಾರ್ಚಿತ ಕಾಂಚೀಪುರವಾಸಿನಿ
+%page 16
+# ಪಲ್ಲವಿ
+|| {. . p=ಏ n s'=ಕಾಂ n d p m=ಮ್ರೇ n p m g=ಶ್ವ s g=ರ m | . . g=ಮ m p G=ನೋ . | g=ಲ್ಲಾ r s n, g=ಸಿ r S=ನಿ} ||
+* ಎರಡನೆಯ ಭಾಗ 1 ಅಕ್ಷರ ಹೆಚ್ಚು; ಒಂದು «ೀ» ತೆಗೆದಿದೆ / the second part is one unit too long; one hold is dropped
+%page 17
+--
+|| {. . p=ಏ n s'=ಕಾಂ n . . p=ಮ್ರೇ n {S' r' s'} n d=ಶ್ವ P=ರ | . . g=ಮ m p=ನೋ n S' | n=ಲ್ಲಾ d p m g=ಸಿ r S=ನಿ} ||
+--
+|| {. . p=ಏ n . s'=ಕಾಂ m' g' g'=ಮ್ರೇ r' s' n . d=ಶ್ವ P=ರ | m=ಮ g p m=ನೋ n p S' | n=ಲ್ಲಾ d p m g=ಸಿ r S=ನಿ} ||
+|| {. . S=ರಾ . M=ಕಾ m=ಶ M=ಶಿ p=ವ m g=ದ r S=ನೆ | . . g=ಪಾ m p n=ಹಿ S'=ಜ | n=ಗ d p=ಜ್ಜ m g r=ನ S=ನಿ} || ; ಏಕಾಂಮ್ರೇಶ್ವರ
+# ಅನುಪಲ್ಲವಿ
+|| {. . n=ನಿ n=ಖಿ . S'=ಲಾ {n=ಗ d p=ಮ m} p=ಮಂ S' n=ತ್ರ . . . | . . p=ತಂ n . s'=ತ್ರ G'=ಸ್ವ | g'=ರೂ r' s' n r'=ಪಿ . S'=ಣಿ} ||
+* ಮೊದಲ ಭಾಗ 1 ಅಕ್ಷರ ಕಡಿಮೆ; ಕೊನೆಗೆ «ೀ» ಸೇರಿಸಿದೆ / the first part is one unit short; a hold is added at the end
+--
+|| {. . g'=ನಿ r' s' r'=ಖಿ n=ಲಾ . {n=ಗ d p m=ಮ p=ಮಂ n s' r'} . n=ತ್ರ . . | . . p=ತಂ n . s'=ತ್ರ m'=ಸ್ವ g' | p'=ರೂ m' g' r' s'=ಪಿ n S'=ಣಿ} ||
+|| {. . s'=ಚಿ m' g' g'=ದ್ರೂ r'=ಪ s' n=ವಿ S' n=ಲಾ . d=ಸಿ P=ನಿ | . . g=ವಿ M p=ಶ್ವ n s' | n=ಜ d p=ನ m g r S=ನಿ} ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| {n, S g m p G m p s' n n d P | m P G m P | m n p G r S} ||
+|| {g r s m g r S m g p m n p S' | n, s r s m g p m | n p s' n r' n S'} ||
+! «ನಿ ಸ» ನಂತರದ ಅಕ್ಷರವನ್ನು ಶಾಯಿಯಿಂದ ಅಳಿಸಿದೆ; ತಾಳಕ್ಕೆ ಒಂದು ಅಕ್ಷರ ಬೇಕು, «ೀ» ಹಾಕಿದೆ / the letter after «ni sa» is inked out in the scan; the tala needs one unit there, written as a hold
+|| {n n s' p p n m m p g m p g' r' S' | n s' g' m' p' G' r' | n S' m' g' r' s' r'} ||
+|| {S' . . . . m P s' n d p d P | . . . . n, S m | g r s r S . .} || ; ಏಕಾಂಮ್ರೇಶ್ವರ
+# ಚರಣ
+|| {. . G=ಸ್ಥೂ . m=ಲ P=ಸೂ} . m=ಕ್ಷ್ಮ P=ಓಂ | {. . g=ಕಾ m g M p=ರ | g=ರೂ m p m g=ಪಿ r S=ಣಿ} ||
+--
+|| {. . . m=ಸ್ಥೂ g m=ಲ P=ಸೂ . . P=ಕ್ಷ್ಮ g=ಓಂ m p n | S'=ಕಾ n r' s'=ರ n d p | g=ರೂ m p p=ಪಿ m g r=ಣಿ s} ||
+* ಎರಡನೆಯ ಭಾಗದ «ದ» ಪುಸ್ತಕದಲ್ಲಿ ಕೈಬರಹದ ತಿದ್ದುಪಡಿ (ಮುದ್ರಣದಲ್ಲಿ «ಪ») / «da» in the second part is a handwritten correction in the scanned copy (printed «pa»)
+|| {. . S=ಫಾ . . S=ಲ M=ಲೋ . . p=ಚ m G=ನಿ | . . g=ಧ M p=ರ್ಮ S'=ಸಂ | n=ವ s' n d p=ರ್ಧಿ d P=ನಿ} ||
+* «ವರಪ್ರದಾಯಿನಿ … ಕಾಂಚೀಪುರವಾಸಿನಿ» ಅನುಪಲ್ಲವಿಯಂತೆ / the rest of the charana is sung like the anupallavi

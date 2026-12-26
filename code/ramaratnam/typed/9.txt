@@ -1,0 +1,43 @@
+title: ಪರಾತ್ಪರ ಪರಮ ದಯಾಕರ
+by: ವಿ. ರಾಮರತ್ನಂ
+raga: ಅಠಾಣ
+tala: ಆದಿ
+pages: 26-28
+aro: s r m p n s'
+ava: s' n D p m G r s
+note: ರಾಗದ ಸ್ವರಗಳು ಪುಸ್ತಕದ ಕೊನೆಯ ರಾಗಗಳ ಪಟ್ಟಿಯಿಂದ (29 ರಲ್ಲಿ ಜನ್ಯ) / the scale is from the raga table at the end of the book (from mela 29)
+= ಪಲ್ಲವಿ
+ಪರಾತ್ಪರ ಪರಮ ದಯಾಕರ ಪರಾಂಬರಿಸಿ ನೀ ಸಲಹಯ್ಯ ದೊರೆಯೆ
+= ಅನುಪಲ್ಲವಿ
+ಸರಸಿಜ ನೇತ್ರ ಪರಮ ಪವಿತ್ರ ನಾರದ ಸೇವಿತ್ರ ಸದ್ಗುಣ ಸಾಂದ್ರ
+= ಚರಣ
+ಪರಿಪರಿ ವಿಧದಲಿ ಕರಿ ಮೊರೆಯಿಡುತಿರೆ ತ್ವರಿತದಿ ಬಂದು ನೀ ಕರುಣಿಸಲಿಲ್ಲವೆ
+ಕ್ಷೀರಸಾಗರಶಯನ ಶರದಿಂದು ನಿಭ ವದನ ಶರಣಾಗತವತ್ಸಲ ರಾಮ ಕರಾರ್ಚಿತ
+%page 26
+# ಪಲ್ಲವಿ
+|| p=ಪ G=ರಾ m=ತ್ಪ P=ರಾ . . | {. . n=ಪ P=ರ n=ಮ P=ದ} | P=ಯಾ {n=ಕ n P=ರ} ||
+--
+|| {P=ಪ {m=ರಾ p n p} m g M=ತ್ಪ} P=ರಾ . . | {. . m=ಪ p=ರ . s'=ಮ P=ದ | p=ಯಾ d {n . . s' D=ಕ . n} P=ರ} ||
+--
+|| {M=ಪ {P=ರಾ n p} m g M=ತ್ಪ P=ರಾ r' s' n s' P | . . p=ಪ D=ರ n=ಮ S'=ದ | {R'=ಯಾ m' r' S' r' s'} n=ಕ s' D=ರ} ||
+%page 27
+|| {p=ಪ n p=ರಾಂ m r . r=ಬ m} s=ರಿ r=ಸಿ S=ನೀ | {. . s=ಸ r=ಲ . m=ಹೆ P=ನ್ನ | p=ದೊ d {n=ರೆ . s' n D=ಯೇ n d P d p}} || ; ಪರಾತ್ಪರ
+# ಅನುಪಲ್ಲವಿ
+|| {. . m=ಸ p=ರ . n=ಸಿ P=ಜ S'=ನೇ . n r' . S'=ತ್ರ | . . n=ಪ S'=ರ s'=ಮ S'=ಪ | s'=ವಿ n r' s'=ತ್ರ n s' D} ||
+--
+|| {. . m=ಸ p=ರ . n=ಸಿ P=ಜ S'=ನೇ . n {m' r'=ತ್ರ r' s'} S' | . . g'=ಪ M'=ರ r'=ಮ S'=ಪ | n=ವಿ s' {R' g' r'} s' n D=ತ್ರ} ||
+! ಮೊದಲ ಭಾಗ 2 ಅಕ್ಷರ ಹೆಚ್ಚು; «ಮರಿರಿಸ» ಗೆ ಎರಡು ಗೆರೆ ಎಂದು ತಿಳಿದಿದೆ / the first part is two units too long; a double underline is taken for «ma ri ri sa»
+--
+|| {. . m=ಸ p=ರ . n=ಸಿ P=ಜ S'=ನೇ . n {m' r'=ತ್ರ r' s'} S' | . . r'=ಪ M'=ರ r'=ಮ S'=ಪ | n=ವಿ s' {R' m' r' S' r' s'} n=ತ್ರ d} ||
+* ಮೊದಲ ಭಾಗ ಮೇಲಿನಂತೆ, ಮುದ್ರಣದಲ್ಲಿ ಖಾಲಿ / the first part is as above, left blank in the print
+|| {. . d=ನಾ d . d=ರ D=ದ} D=ಸೇ {p=ವಿ d n=ತ s' | {R' m' r'} s'=ಸ D=ದ್ಗು n P=ಣ | n=ಸಾಂ p m p r'=ದ್ರ s' D} ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| {s' D n p m n p m P G m r s | n, S n, s r m p | m p r' s' D . .} ||
+|| {d d n p d p d s' p d n s' r' s' n s' | n S' G' m' r' s' | n r' s' n S' . .} ||
+|| {n r' s' D . r' s' D . g' r' s' D | . p d n s' r' m' r' | . S' r' m' r' s' n} ||
+|| {S' . . r' S' n . s' r' s' n s' D | . . d d . n . p | m r s n, S . .} || ; ಪರಾತ್ಪರ
+# ಚರಣ
+|| {. . d=ಪ D=ರಿ d=ಪ D=ರಿ} d=ವಿ d=ಧ d=ದ d=ಲಿ | {. . p=ಕ D=ರಿ n=ಮೊ S'=ರೆ | s'=ಯಿ n r'=ಡು s' n=ತಿ p P=ರೆ} ||
+* ಮೂರನೆಯ ಭಾಗದ ಮೊದಲು ಮುದ್ರಣದಲ್ಲಿರುವ «;» ವನ್ನು «|» ಎಂದು ತಿಳಿದಿದೆ / the «;» printed before the third part is read as «|»
+|| {. . p=ತ್ವ D=ರಿ n=ತ P=ದಿ p=ಬಂ m r m r . S=ದು | . . r=ಕ M=ರು p=ಣಿ P=ಸ | m=ಲಿ p r' s' n=ಲ್ಲ s' D=ವೇ} ||
+* «ಕ್ಷೀರಸಾಗರಶಯನ … ರಾಮ ಕರಾರ್ಚಿತ» ಅನುಪಲ್ಲವಿಯಂತೆ / the rest of the charana is sung like the anupallavi

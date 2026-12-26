@@ -1,0 +1,51 @@
+title: ಕೌಮಾರಿ ಕಲಿಕಲ್ಮಷ ನಾಶಿನಿ
+by: ವಿ. ರಾಮರತ್ನಂ
+raga: ಪೂರ್ವಿಕಲ್ಯಾಣಿ
+tala: ಮಿಶ್ರ ಛಾಪು
+pages: 28-29
+aro: s r g m p d n d p s'
+ava: s' d p m g r s
+note: ರಾಗದ ಸ್ವರಗಳು ಪುಸ್ತಕದ ಕೊನೆಯ ರಾಗಗಳ ಪಟ್ಟಿಯಿಂದ («ಪೂರ್ವಕಲ್ಯಾಣಿ», 53 ರಲ್ಲಿ ಜನ್ಯ) / the scale is from the raga table at the end of the book («Purvakalyani», from mela 53)
+= ಪಲ್ಲವಿ
+ಕೌಮಾರಿ ಕಲಿಕಲ್ಮಷ ನಾಶಿನಿ
+ಕನಕಾದ್ರಿವಾಸಿನಿ ಪಾಹಿ ಜನನಿ
+= ಅನುಪಲ್ಲವಿ
+ಬ್ರಹ್ಮವಿದ್ಯಾದಾಯಿನಿ ಕೌಲಿನಿ
+ಭವಬಂಧ ವಿನಾಶಿನಿ ಪಾಪಶಮನಿ
+ಸಾಮ್ರಾಜ್ಯದಾಯಿನಿ ಸೃಷ್ಟ್ಯಾದಿಕಾರಿಣಿ
+ಸರ್ವಮಂತ್ರರೂಪಿಣಿ ವಿದ್ರುಮಪಾಶಿನಿ
+= ಚರಣ
+ಪಂಚದಶಾಕ್ಷರಿ ಪಾಂಡ್ಯಕುಮಾರಿ
+ಪರಮ ಕಲ್ಯಾಣಿ ಮಂದಗಮನಿ
+ತತಕಿಟ ತಕಧಿಮಿ ತಾಳ ವಿನೋದಿನಿ
+ರಾಮ ಕರಾರ್ಚಿತ ಪ್ರಕಟ ಯೋಗಿನಿ
+%page 28
+# ಪಲ್ಲವಿ
+|| {. . p=ಕೌ m g=ಮಾ r . . S=ರಿ . r=ಕ S=ಲಿ || r=ಕ S r=ಲ್ಮ S=ಷ S=ನಾ . r} g=ಶಿ g=ನಿ ||
+--
+|| {. s'=ಕೌ n . {d=ಮಾ p M} g=ರಿ r . . S r=ಕ d,=ಲಿ || S=ಕ g=ಲ್ಮ r s=ಷ d, s=ನಾ r g r} g=ಶಿ g=ನಿ ||
+--
+|| {. . g=ಕೌ r s n, {D,=ಮಾ m G=ರಿ r S} . r=ಕ D,=ಲಿ || {p=ಕ m g r} s=ಲ್ಮ n, D,=ಷ . . s=ನಾ r . g=ಶಿ G=ನಿ} ||
+! ಮೊದಲ ಭಾಗದ ಕೊನೆಯ «ೀರಿಧಾ» ದ ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ. ಎರಡನೆಯ ಭಾಗ 2 ಅಕ್ಷರ ಹೆಚ್ಚು; «ಪಮಗರಿ» ಗೆ ಎರಡು ಗೆರೆ ಎಂದು ತಿಳಿದಿದೆ / the end of the first part has no underline in the print. The second part is two units too long; a double underline is taken for «pa ma ga ri»
+|| {. . g=ಕ M=ನ d=ಕಾ M=ದ್ರಿ d=ವಾ s' . s'=ಸಿ S'=ನಿ} || . {{S'=ಪಾ . n d=ಹಿ p P} d=ಜ d p=ನ m g=ನಿ r s r} ||
+|| {g m} || ; ಕೌಮಾರಿ
+# ಅನುಪಲ್ಲವಿ
+|| {. . n=ಬ್ರ d M=ಹ್ಮ P=ವಿ . p=ದ್ಯಾ . . P=ಪ್ರ || P=ದಾ . m n=ಯಿ d p=ನಿ m=ಕೌ g d p m g=ಲಿ r} ||
+|| {G=ನಿ g=ಭ M=ವ g=ಬಂ r=ಧ . s=ವಿ s=ನಾ . r=ಶಿ D,=ನಿ || . . s=ಪಾ r G G=ಪ g=ಶ d p=ಮ m g=ನಿ r} ||
+! «ಪಮಗರಿ» ಮುದ್ರಣದಲ್ಲಿ «ಸಮಗರಿ» / «pa ma ga ri» is printed «sa ma ga ri»
+|| {G d=ಸಾ n . m=ಮ್ರಾ . d=ಜ್ಯ S'=ದಾ . r'=ಯಿ S'=ನಿ || . . S'=ಸೃ . s'=ಷ್ಟ್ಯಾ . r'=ದಿ S'=ಕಾ . r'=ರಿ S'=ಣಿ} ||
+%page 29
+|| {. d=ಸ S'=ರ್ವ r'=ಮಂ s'=ತ್ರ r'=ರೂ r' s' n d=ಪಿ m D=ಣಿ || n=ವಿ . . d=ದ್ರು p=ಮ m d=ಪಾ d p m g=ಶಿ r S=ನಿ} ||
+* ಎರಡನೆಯ ಭಾಗ 1 ಅಕ್ಷರ ಕಡಿಮೆ; «ನಿ» ನಂತರ «ೀ» ಸೇರಿಸಿದೆ / the second part is one unit short; a hold is added after «ni»
+# ಚಿಟ್ಟೆಸ್ವರ
+|| {g m p g p m g r p m g r S || r s r d, s r g r p m g r G} ||
+|| {g m d d m d S' r' s' g' r' s' n || d d s' s' r' d s' m d s' r' r' g' r'} ||
+|| {M' g' r' s' n d s' r' g' m d s' r' || g' r' s' n d r' s' n d m g m d s'} ||
+|| {r' G' r' . g' r' s' n d m D s' || . r' s' n d m d n . d . s' n d} ||
+|| p m || ; ಕೌಮಾರಿ
+# ಚರಣ
+|| {. s=ಪಂ r g=ಚ G=ದ p=ಶಾ m g r . s=ಕ್ಷ S=ರಿ || . s=ಪಾಂ g=ಡ್ಯ r=ಕು S S=ಮಾ . r g r G=ರಿ} ||
+* ಮೊದಲ ಭಾಗ 1 ಅಕ್ಷರ ಹೆಚ್ಚು; «ರಿ» ನಂತರದ «ೀ» ತೆಗೆದಿದೆ / the first part is one unit too long; the hold after «ri» is dropped
+|| {. g=ಪ G=ರ g=ಮ g=ಕ s'=ಲ್ಯಾ n d m g r S=ಣಿ || . S=ಮಂ r=ದ G p=ಗ m g=ಮ r S=ನಿ . .} ||
+|| {. . d=ತ n=ತ . m=ಕಿ . d=ಟ s'=ತ s'=ಕ . r'=ಧಿ S'=ಮಿ || . . s'=ತಾ S' r'=ಳ S'=ವಿ S'=ನೋ . r'=ದಿ S'=ನಿ} ||
+|| {. r'=ರಾ . r'=ಮ r'=ಕ . r'=ರಾ r' s' n d=ರ್ಚಿ m D=ತ || . . {s'=ಪ್ರ n D=ಕ} p=ಟ m d=ಯೋ d p m g r G} ||

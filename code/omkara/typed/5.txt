@@ -1,0 +1,56 @@
+title: ಸಾರ್ವಭೌಮ ಶ್ರೀರಾಮ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ವಾಚಸ್ಪತಿ
+tala: ಖಂಡ ಅಟ್ಟ
+pages: 31-34
+aro: s r2 g3 m2 p d2 n2 s'
+ava: s' n2 d2 p m2 g3 r2 s
+upbeat: yes
+note: ಅಟತಾಳ ವರ್ಣ ೫. ೬೪ನೇ ಮೇಳಕರ್ತ / ata tala varna 5. The 64th mela
+note: ಸಾಹಿತ್ಯ ತಾಳದ ಆರಂಭದಿಂದ ಎಂಟು ಅಕ್ಷರ ತಳ್ಳಿ ಬರುತ್ತದೆ; ಪುಸ್ತಕದಲ್ಲಿ ಅಲ್ಲಿ * ಗುರುತಿದೆ / the words begin eight units after the start of the tala, where the book has a *
+= ಪಲ್ಲವಿ
+ಸಾರ್ವಭೌಮ ಶ್ರೀರಾಮ ನಿನ್ನ ಮಹಿಮೆಯ
+ಪಾಡಿ ಧನ್ಯನಾಗುವ ಸೌಭಾಗ್ಯವ ಕರುಣಿಸಿ
+ಭವಾಬ್ಧಿಯ ದಾಟಿಸು ಕಾರುಣ್ಯಮೂರ್ತೆ ||
+= ಅನುಪಲ್ಲವಿ
+ನೀನೇ ಗತಿಯೆಂದು ನಂಬಿಹೆನೊ
+ನಿನ್ನ ದಾಸಾನುದಾಸ ರಾಮದಾಸನ
+ಕಾಪಾಡೊ ಸೀತಾಪತಿ ರಾಮ ||
+= ಚರಣ
+ನಿನ್ನ ಸಮಾನ ಬೇರೆ ದೇವರ ನಾ ಕಾಣೆನೊ ಸ್ವಾಮಿ ||
+%page 31
+# ಪಲ್ಲವಿ
+|| S n, s r g M g=ಸಾ m p d=ರ್ವ p=ಭೌ m G R=ಮ . . | g=ಶ್ರೀ m p M=ರಾ p=ಮ g=ನಿ p m G=ನ್ನ p=ಮ m g=ಹಿ r s=ಮೆ n, s=ಯ r g | M=ಪಾ p D n P=ಡಿ | d N=ಧ d p m P=ನ್ಯ ||
+%page 32
+|| m g r s=ನಾ r g=ಗು M=ವ s=ಸೌ p m G=ಭಾ r=ಗ್ಯ g=ವ m p D m=ಕ | n=ರು d=ಣಿ p=ಸಿ m p=ಭ m g R g=ವಾ r s n, s=ಬ್ಧಿ r g m p=ಯ d n | S'=ದಾ . n d p=ಟಿ M=ಸು | . p=ಕಾ m g R=ರು . g=ಣ್ಯ ||
+|| r s N,=ಮೂ . s=ರ್ತೆ r g ||
+# ಅನುಪಲ್ಲವಿ
+|| m=ಸ p d=ರ್ವ N=ದಾ d m=ನೀ p d P=ನೇ m | g=ಗ r s m=ತಿ g r p=ಯೆಂ m g d=ದು p m n=ನಂ d p m=ಬಿ p d=ಹೆ n s'=ನೊ | n=ನಿ s' r' N=ನ್ನ s' d=ದಾ n | s' D=ಸಾ n=ನು d=ದಾ p m g=ಸ ||
+* ಮೊದಲ ಭಾಗದ ಸಾಹಿತ್ಯ ಪುಸ್ತಕದ ತಪ್ಪು-ಒಪ್ಪು ಪಟ್ಟಿಯಂತೆ «ಸರ್ವದಾ ನೀನೇ» (ಮೊದಲು «ನೀನೇ») / the words of the first bar as in the book's list of corrections: ಸರ್ವದಾ ನೀನೇ (first printed as ನೀನೇ)
+|| . p=ರಾ m g r g=ಮ m p d=ದಾ p d n s' d=ಸ n s' r' s'=ನ r' g' | m'=ಕಾ g' r' S' n s' r' g'=ಪಾ r' r' s' s' n r'=ಡೋ s' s' n n d | s'=ಸೀ n n d p=ತಾ m g r | S . n=ಪ d p m g=ತಿ ||
+|| r s n, s=ರಾ r g m p=ಮ ||
+%page 33
+# ಮುಕ್ತಾಯ ಸ್ವರ
+|| m p d P d g p m G r | s n, s R g s r g M p m g r g m n d p | D n S' p d n | S' n D m p d ||
+|| P m G m r g m g m p p m p d d p d n | n d n s' s' n s' r' n s' r' s' g' R' S' N d | S' . . r' S' n | . D p M . . ||
+|| g R N, S r || ; ಸಾರ್ವಭೌಮ
+# ಚರಣ
+|| P=ನಿ . M=ನ್ನ . P=ಸ D=ಮಾ . . | d=ನ n s' N=ಬೇ . D P=ರೆ . . p=ದೇ m g r S s=ವ r | g m P=ರ m=ನಾ p d n | S'=ಕಾ . d n d=ಣೆ p=ನೊ m ||
+|| P=ಸ್ವಾ . M r=ಮಿ g m ||
+%page 34
+# ಚರಣದ ಕೊನೆ (ಎತ್ತುಗಡೆ ಸ್ವರಕ್ಕೆ ಮೊದಲು)
+|| S'=ಕಾ . d n d=ಣೆ p=ನೊ m ||
+* «ಡಿ.» (ಡಿಟ್ಟೊ) ಎಂದು ಮುದ್ರಿತವಾಗಿದೆ: ಚರಣದ ಸಾಲು ಮತ್ತೆ ಹಾಡಿ ಹೀಗೆ ಮುಗಿಸಬೇಕು / the book prints ಡಿ. (ditto): the line of the charana is sung again with this ending
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೧
+|| P . D . N . . D P D M . p | . . D . . P M P G . M . R | . . G S R | N, . D, . N, ||
+|| . S R G m || ; ನಿನ್ನ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೨
+|| D . N d p m G . . M . D p m g | R . . G . P m g r S . . r g m p | d P m p d n s' | N s' r' s' n d p ||
+|| . m n d p m g m || ; ನಿನ್ನ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೩
+|| n d p M p g m d P m g r s N, d, n, s | r g r G m g m p M p m p d N d p m | P d N s' M | p D n G m p ||
+|| . d N d P m || ; ನಿನ್ನ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೪
+|| s' n d p m g r s R . g m p D n d p m | g r s r G . r g m p g m p d n d p d n | s' r' r' n s' s' d n | n p d d n n s' r' ||
+|| s' N d p m g r G m g r s n, d, n, s r g | m P m g r g m p d n s' r' S' n d p d n | S' r' g' m' p' m' g' | r' S' n d p m g ||
+|| r S n, s r g m || ; ನಿನ್ನ

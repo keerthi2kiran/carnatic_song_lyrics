@@ -1,0 +1,48 @@
+title: ನಿನ್ನೆ ನಮ್ಮಿಯುನ್ನಾನುರಾ (ತಾನವರ್ಣ)
+by: ಮಾಯೂರಂ ವಿಶ್ವನಾಥ ಶಾಸ್ತ್ರಿ
+raga: ರೀತಿಗೌಳ
+tala: ಆದಿ
+pages: 10-11
+aro: s g2 r2 g2 m1 n2 n2 s'
+ava: s' n2 d2 m1 g2 m1 p m1 g2 r2 s
+= ಪಲ್ಲವಿ
+ನಿನ್ನೆ ನಮ್ಮಿಯುನ್ನಾನುರಾ
+ನಿಖಿಲಲೋಕಾಧಾರಾ
+= ಅನುಪಲ್ಲವಿ
+ನನ್ನೇಲುಕೋ ಶ್ರೀಷಣ್ಮುಖದೇವಾ
+ನಿರ್ಮಲಾಂಗ ನಿರ್ವಿಕಲ್ಪವಿಶ್ವಭಾವ
+= ಚರಣ
+ವರದಾಯಕ ಶ್ರೀ ವೇದಪುರ ನಾಯಕ
+%page 10
+# ಪಲ್ಲವಿ
+|| P=ನಿ . . M=ನ್ನೇ p m g=ನ r S n, s g r=ಮ್ಮಿ | S=ಯು n, n, P,=ನ್ನಾ n, n, | S s=ನು g r G=ರಾ m ||
+|| p=ನಿ m g r g m p=ಖಿ n d m g=ಲ r g M=ಲೋ m | n=ಕಾ n S' n n d m=ಧಾ | . g g r n,=ರ s g m ||
+%page 11
+# ಅನುಪಲ್ಲವಿ
+|| n=ನ n d m g m P=ನ್ನೇ d m g m=ಲು g r S=ಕೋ | s=ಶ್ರೀ g r G=ಷಣ್ m=ಮು n n | d=ಖ m n=ದೇ n s' n S'=ವಾ ||
+|| n=ನಿ s' g' g' M'=ರ್ಮ g'=ಲಾಂ r' G'=ಗ g'=ನಿ r' n=ರ್ವಿ s' g' r' | s'=ಕ n d m g=ಲ್ಪ m p=ವಿ n | d=ಶ್ವ m g r n,=ಭಾ s g=ವ m ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| P d d m g m p n d m g r g m g | r s n, n, p, n, n, s | n, s g r g g M ||
+|| g m n n d m n n S' g' g' M' g' r' | S' n d M p n | d m g r n, s g m || ; ನಿನ್ನೇ
+# ಚರಣ
+|| N=ವ N=ರ S'=ದಾ . . n=ಯ d M=ಕ g=ಶ್ರೀ m p=ವೇ n | d m g=ದ m g=ಪು r S=ರ | N,=ನಾ s=ಯ g r G=ಕ m ||
+--
+|| P . M . G . . R . . N, | S . N, . S | G R G M || ; ವರ
+* «ನೀ» ಆದ ಮೇಲೆ «,» ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / the «,» after «ನೀ» is missing in the print, added to fit the tala
+--
+|| P n d m g M p d M g r s n, | S s n, n, P, s | n, S s g r g m || ; ವರ
+* ಕೆಲವು ನಿ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+--
+|| G g m g m g g r r s s n, n, p, p, | n, n, S g g M | n n S' n d M ||
+--
+|| p m g r S n, s g r S n, p, n, n, | S g m g r S | g m n n S' g' m' ||
+* ಮೊದಲ ನಿ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+|| g' r' S' n n S' m n n s' n s' g' r' | s' n s' n d m p n | d m g r n, s g m || ; ವರ
+* ಕೊನೆಯ ನಿ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+--
+|| N . . . . d n s' n d m g r g m | P . . . . p n | d m g r n, s g m ||
+|| N d M m p d M d M p m g | r s n, S g g m | g r g m G . . ||
+|| m g g m g g r s n, s g r s n, P, | n, S n, s g r s | m g g m g M m ||
+* ಮೊದಲ ನಿ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+|| n n d m n n S' g' r' G' . m' g' r' | S' n d M p n | d m g r n, s g m || ; ವರ
+* ಕೊನೆಯ ನಿ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added

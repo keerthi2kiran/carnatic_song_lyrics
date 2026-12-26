@@ -1,0 +1,54 @@
+title: ನಾದ ಬ್ರಹ್ಮಾನಂದ ಗಣಪತೇ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ಕದನ ಕುತೂಹಲ
+tala: ಆದಿ
+pages: 197-200
+upbeat: yes
+aro: s r2 m1 d2 n2 g3 p s'
+ava: s' n2 d2 p m1 g3 r2 s
+note: ಕೃತಿ ೫೧. ೨೮ನೇ ಮೇಳಕರ್ತ ಹರಿಕಾಂಬೋಜಿಯಲ್ಲಿ ಜನ್ಯ / kriti 51. Derived from the 28th mela, Harikambhoji
+= ಪಲ್ಲವಿ
+ನಾದ ಬ್ರಂಹ್ಮಾನಂದ ಗಣಪತೇ ವೇದಾದಿ ಸಕಲ ವಿದ್ಯಾಧಿಪತೇ ||
+= ಅನುಪಲ್ಲವಿ
+ಮಾಧವನುತ ಮಹಾದೇವ ಪ್ರಿಯಸುತ ಆದಿದೈವ ಮಹಿತ ಆದಿಪೂಜಿತ ||
+= ಚರಣ
+ಸರ್ವಲೋಕಾಧಾರ ಸರ್ವಜೀವೇಶ್ವರ ಸರ್ವಮಂತ್ರಸಾರ ಸರ್ವೇಶ್ವರ ||
+= ಅನುಪಲ್ಲವಿಯಂತೆ
+ಸರ್ವಾಭೀಷ್ಟವರ ಸಿದ್ಧಿ ಬುದ್ಧೀಶ್ವರ ಸರ್ವದಾ ರಾಮದಾಸವಂದಿತ ಸದಾ ||
+%page 197
+# ಪಲ್ಲವಿ
+|| . {s=ನಾ R M=ದ . d=ಬ್ರಂ n g p} S'=ಹ್ಮಾ | . {S'=ನಂ . n D=ದ} | {s'=ಗ n d=ಣ p m=ಪ g} r=ತೆ ||
+--
+|| . {r=ನಾ m s r} M=ದ {d=ಬ್ರಂ n g p} s'=ಹ್ಮಾ | . {s'=ನಂ r' s' n D=ದ} | {s'=ಗ n d=ಣ p m=ಪ g g=ತೆ r} ||
+%page 198
+|| {r s} {r=ವೇ R M=ದಾ . d=ದಿ n g=ಸ p=ಕ} S'=ಲ | . {g=ವಿ P S'=ದ್ಯಾ .} | {s'=ಧಿ n d=ಪ p m=ತೆ g g r} ||
+--
+|| {S} {{R=ನಾ m r}} {s r} M=ದ {{D=ಬ್ರಂ n d}} {g p} s'=ಹ್ಮಾ | . {s'=ನಂ r' s' n D=ದ} | {s'=ಗ n d=ಣ p m=ಪ g g=ತೆ r} ||
+|| {r s} {r=ವೇ R M=ದಾ . d=ದಿ n g=ಸ p} s'=ಕ r'=ಲ | {s'=ವಿ r' p' m' m'=ದ್ಯಾ g' g' r'} | {s'=ಧಿ n d=ಪ d m=ತೆ g g r} ||
+--
+|| {S} {r=ನಾ R M=ದ . d=ಬ್ರಂ n g p} S'=ಹ್ಮಾ | . S'=ನಂ s'=ದ | S' . . ||
+# ಅನುಪಲ್ಲವಿ
+|| . {d=ಮಾ N g=ಧ P=ವ} s'=ನು S'=ತ {P=ಮ} | {S'=ಹಾ . S'=ದೇ . S'=ವ} | s'=ಪ್ರಿ s'=ಯ s'=ಸು s'=ತ ||
+--
+|| . {d=ಮಾ N g=ಧ P=ವ} s'=ನು S'=ತ {P=ಮ} | {S'=ಹಾ . S'=ದೇ . S'=ವ} | {s'=ಪ್ರಿ n n=ಯ d p=ಸು d p=ತ d} ||
+* ಎರಡನೆಯ, ಮೂರನೆಯ ಸಂಗತಿಗಳ ಆರಂಭದಲ್ಲಿ «ಡಿ—» (ಡಿಟ್ಟೊ) ಎಂದಿದೆ; ಮೊದಲ ಸಂಗತಿಯ ಸ್ವರಗಳನ್ನೇ ಬರೆದಿದೆ / the second and third sangatis begin with ಡಿ— (ditto) in the book; the notes of the first sangati are written out
+--
+%page 199
+|| {. p} {d=ಮಾ N g=ಧ P=ವ} s'=ನು S'=ತ {P=ಮ} | {S'=ಹಾ . R'=ದೇ . M'=ವ} | {m'=ಪ್ರಿ g' g'=ಯ r'} s'=ಸು s'=ತ ||
+|| . {p=ಆ R' s'=ದಿ s'=ದೈ n d p M=ವ} m=ಮ d=ಹಿ | n=ತ g=ಆ p s'=ದಿ | {s'=ಪೂ n d p m=ಜಿ g R=ತ} ||
+--
+|| . {p=ಆ R' s'=ದಿ s'=ದೈ n d p M=ವ m=ಮ d d=ಹಿ n} | {s'=ತ r' m'=ಆ g' r' s'=ದಿ n d} | {s'=ಪೂ n d p=ಜಿ m g m=ತ g} ||
+--
+|| {r s} {p=ಆ R' s'=ದಿ s'=ದೈ n d p M=ವ m=ಮ d d=ಹಿ n} | {s'=ತ r' m'=ಆ g' r' s'=ದಿ n d} | {r'=ಪೂ s' n d=ಜಿ p m m=ತ g} ||
+|| {r s} ||
+%page 200
+# ಚಿಟ್ಟೆ ಸ್ವರ
+|| {r s} {M . D N G p S' . .} | {. r' s' n d P s'} | {n d p M d p m} ||
+* ಎರಡು, ಮೂರನೆಯ ಸಾಲುಗಳನ್ನು ಪುಸ್ತಕದ ತಪ್ಪು-ಒಪ್ಪು ಪಟ್ಟಿಯಂತೆ ತಿದ್ದಿದೆ; ಮೊದಲ ಸಾಲಿನ «,»ಗಳು ಮತ್ತು ಎರಡನೆಯ ಸಾಲಿನ «ಗಪ» ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು ಗೆರೆಯ ಒಳಗೆ ಬರಬೇಕು / rows 2 and 3 are corrected as in the book's list of corrections; the commas of row 1 and the ga pa of row 2 have to be under the line to fit the tala
+|| {g r} {s r m g r s} R {r m d n} | {g p} S' {s' r'} | {s' n d p m g p m} ||
+|| {g r} {m D n g p S' p S' r' m' g'} | {R' m' G' r' s' n} | {d p m G r s r} ||
+|| {S} {r r r m m m d d d n n n g p} | {S' r' r' r' s' s' s'} | {n n n d d p m g} ||
+|| {r s} || ; ನಾದಬ್ರಹ್ಮಾನಂದ
+# ಚರಣ
+|| {. . . S=ಸ r=ರ್ವ M=ಲೋ D=ಕಾ . N=ಧಾ g P=ರ} | {. . . S'=ಸ n=ರ್ವ D=ಜೀ} | {s'=ವೇ n d p m=ಶ್ವ g R=ರ} ||
+|| {. . . S=ಸ r=ರ್ವ M=ಮಂ m=ತ್ರಾ g r m=ಸಾ g r} s=ರ | . {s=ಸ R m=ರ್ವೇ D} | n g=ಶ್ವ P=ರ ||

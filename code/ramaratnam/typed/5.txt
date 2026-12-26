@@ -1,0 +1,51 @@
+title: ಪರಿಪಾಲಿಸೌ ಜನನೀ
+by: ವಿ. ರಾಮರತ್ನಂ
+raga: ಅಭೋಗಿ
+tala: ಆದಿ
+pages: 18-19
+aro: s r g m d s'
+ava: s' d m g r s
+book: 22ನೇ ಮೇಳವಾದ ಖರಹರಪ್ರಿಯ ರಾಗದಲ್ಲಿ ಜನ್ಯ; ಶುದ್ಧ ಔಡವರಾಗ
+= ಪಲ್ಲವಿ
+ಪರಿಪಾಲಿಸೌ ಜನನೀ ಪರಮೇಶ್ವರೀ
+ಜ್ಞಾನಾನಂದಮಯೇ ವೇದಾಗಮಸಾರೇ
+= ಅನುಪಲ್ಲವಿ
+ಪರಮಕೃಪಾ ಸಾಗರಿ ಪಾಪವಿಮೋಚನಿ
+ಪರಮಾರ್ಥವನು ಪಡೆಯಲನುಗ್ರಹಿಸಿ
+= ಚರಣ
+ಸಾಮಗಾನಪ್ರಿಯೇ ಶಿವಕಾಮಿನಿ
+ಕಾಮಕಾಮ್ಯಪ್ರದೇ ಶಬ್ದಾರ್ಥರೂಪಿಣೀ
+ರಾಮಕರಾರ್ಚಿತ ಚರಣಾರವಿಂದೆ
+ಪದ್ಮಾಂಕುಶಧರೆ ಚಾಮುಂಡಾಂಬಿಕೆ
+%page 18
+# ಪಲ್ಲವಿ
+|| {d=ಪ S'=ರಿ d=ಪಾ} . m=ಲಿ {G=ಸೌ . g=ಜ} r=ನ s=ನಿ | {r=ಪ D,=ರ s=ಮೇ . . r=ಶ್ವ g | M=ರೀ . m=ಅಂ g r g=ಬ m} ||
+--
+|| {d=ಪ s'=ರಿ {r'=ಪಾ . g' r'}} s' d=ಲಿ {m=ಸೌ d m g=ಜ} r=ನ s=ನಿ | {r=ಪ D,=ರ s=ಮೇ . . r=ಶ್ವ g | M=ರೀ . m=ಅಂ g r g=ಬ m} ||
+* ಉಳಿದ ಭಾಗಗಳು ಮೇಲಿನಂತೆ, ಮುದ್ರಣದಲ್ಲಿ ಖಾಲಿ ಬಿಟ್ಟಿದೆ / the other parts are as above, left blank in the print
+--
+|| {d=ಪ S'=ರಿ r'=ಪಾ g' m' g'=ಲಿ r' s'=ಸೌ D m=ಜ g=ನ r S=ನಿ | r=ಪ D,=ರ s=ಮೇ r g M=ಶ್ವ | m=ರೀ d m g r=ಅಂ g M=ಬ} ||
+|| {. . g=ಜ್ಞಾ m . D=ನಾ .} d=ನಂ m d=ದ s'=ಮ | D=ಯೆ {. . r'=ವೇ s'} | {d=ದಾ s' d=ಗ m=ಮ g=ಸಾ r g=ರೇ m} || ; ಪರಿಪಾಲಿಸೌ
+# ಅನುಪಲ್ಲವಿ
+|| {. . d=ಪ S'=ರ d=ಮ M=ಕೃ g=ಪಾ M d=ಸಾ} . d=ಗ | S'=ರೀ . . | {d s' {R' g' r' S' g' r'} r' s'} ||
+%page 19
+--
+|| {D r'=ಪ S'=ರ d=ಮ M=ಕೃ g=ಪಾ m g m=ಸಾ} d d=ಗ | S'=ರೀ {. . d s' | r' g' m' g' r' s' g' r'} ||
+--
+|| {s' d r'=ಪ S'=ರ d=ಮ M=ಕೃ g=ಪಾ m g=ಸಾ m d m D=ಗ | S'=ರೀ d=ಪಾ S' r'=ಪ G'=ವಿ | g'=ಮೋ r' s' D s'=ಚ r'=ನೀ .} ||
+|| {. . r'=ಪ S'=ರ d=ಮ M=ಕೃ {D=ಪಾ . r'} S'=ಸಾ d d=ಗ S'=ರೀ | . . d=ಪಾ S' r'=ಪ G'=ವಿ | s'=ಮೋ r' g' M' g'=ಚ r'=ನಿ .} ||
+! ಮೊದಲ ಭಾಗ 1 ಅಕ್ಷರ ಹೆಚ್ಚು; «ಸಾದಾ ದಸಾ» ವನ್ನು «ಸಾ ದದ ಸಾ» ಎಂದು ಮಾಡಿದೆ / the first part is one unit too long; «saa daa da saa» is read as «saa da da saa»
+--
+|| {. . g'=ಪ r'=ರ . S'=ಮಾ . . . r'=ರ್ಥ s' d=ವ m D=ನು | . . s'=ಪ D=ಡೆ m=ಯ G=ಲ | r=ನು . . g=ಗ್ರ} m=ಹಿ d=ಸಿ ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| {d S' m d s' d m g m g r s d, s r | G . m g g r s | r g m g r G m} ||
+|| {d s' d r' . s' d s' r' r' g' r' g' m' g' r' | g' m' g' g' M' g' r' | G' r' s' r' . s' d} ||
+|| {s' r' g' s' r' d S' r' s' g' r' s' d r' s' | d m g m d S' r' | g' m' r' g' m' g' r' .} ||
+! ಕೊನೆಯ ಭಾಗ 1 ಅಕ್ಷರ ಕಡಿಮೆ; ಕೊನೆಗೆ «ೀ» ಸೇರಿಸಿದೆ / the last part is one unit short; a hold is added at the end
+|| {S' . . d S' m d s' d m G . . | g M r g m g r | S . d, s r g m} || ; ಪರಿಪಾಲಿಸೌ
+# ಚರಣ
+|| {. . S=ಸಾ . m=ಮ G=ಗಾ . . g=ನ r S r=ಪ್ರಿ g} | M=ಯೇ {. d=ಶಿ M=ವ | d=ಕಾ m g r} g=ಮಿ m=ನಿ ||
+--
+|| {. . S=ಸಾ . m=ಮ G=ಗಾ m d m G=ನ s r=ಪ್ರಿ g} | M=ಯೇ {. d=ಶಿ M=ವ | D=ಕಾ {S' r' s'} s' d=ಮಿ M=ನೀ} ||
+|| {. . S'=ಕಾ . d=ಮ M=ಕಾ r=ಮ್ಯ . m g g r r=ಪ್ರ . | S=ದೇ r=ಶ g m g=ಬ್ದಾ r s=ರ್ಥ | r=ರೂ s r g} m=ಪಿ m=ಣಿ ||
+* «ರಾಮಕರಾರ್ಚಿತ … ಚಾಮುಂಡಾಂಬಿಕೆ» ಅನುಪಲ್ಲವಿಯಂತೆ / the rest of the charana is sung like the anupallavi

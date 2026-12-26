@@ -1,0 +1,48 @@
+title: ರಾಜುವೆಡಲೆ
+by: ತ್ಯಾಗರಾಜ
+raga: ತೋಡಿ
+tala: ರೂಪಕ
+pages: 63-65
+aro: s r1 g2 m1 p d1 n2 s'
+ava: s' n d p m g r s
+book: 8 ನೇ ಮೇಳ
+= ಪಲ್ಲವಿ
+ರಾಜು ವೆಡಲೆ ಜೂತಾಮುರಾರೇ! ಕಸ್ತೂರಿ ರಂಗ
+= ಅನುಪಲ್ಲವಿ
+ತೇಜಿ ನೆಕ್ಕಿ ಸಮಸ್ತ ರಾಜುಲೂಡಿಗಮು ಸೇಯ
+ತೇಜ ರಿಲ್ಲು ನವರತ್ನಪು ದಿವ್ಯಭೂಷಣಮುಲಿಡಿ ರಂಗ
+= ಚರಣ
+ಕಾವೇರಿ ತೀರಮುನನು - ಪಾವನಮಗು ರಂಗ ಪುರಿನಿ
+ಶ್ರೀವೆಲಯು ಚಿತ್ರವೀಧಿಲೋ - ವೇಡ್ಕ ಗರಾಗ
+ಸೇವನುಗನಿ ಸುರುಲು ವಿರುಲಚೇ ಪ್ರೇಮನು ಪೂಜಿಂಚಗ
+ಭಾವಿಂಚು ತ್ಯಾಗರಾಜು - ಪಾಡಗ ವೈಭೋಗ ರಂಗ
+%page 64
+# ಪಲ್ಲವಿ
+|| S=ರಾ r=ಜು g=ವೆ g=ಡ m=ಲೆ || P=ಜೂ . {d=ತಾ p m} {g M=ಮು} || {p=ರಾ m g m} P=ರೇ g=ಕ m || {p=ಸ್ತು d n d=ರಿ} {p m} {g=ರಂ m g} {r=ಗ s n,} ||
+--
+|| S=ರಾ r=ಜು g=ವೆ g=ಡ m=ಲೆ || d=ಜೂ m {m=ತಾ d N} d=ಮು m || {D s' n} {g'=ರೇ r' S'} {. . p=ಕ d} || {n=ಸ್ತೂ s' n d} {p m} {g m g r s n,} ||
+--
+|| S=ರಾ r=ಜು g=ವೆ g=ಡ m=ಲೆ || {g=ಜೂ m p d} {N d=ತಾ} {p d n=ಮು S'} || {s' r' g' s'} {r' n} S' {d=ಕ n} || {{S'=ಸ್ತೂ r' s'}} {n d} {p m} {p m g r s n,} ||
+* ಕೊನೆಯ «ಸ ನಿ» ಸ್ಕ್ಯಾನಿನಲ್ಲಿ ಕತ್ತರಿಸಿದೆ, ಮೇಲಿನ ಸಾಲಿನಂತೆ / the last s n is cut off in the scan, taken from the line above
+! ಈ ಪುಟದಲ್ಲಿ ಹಲವು ಅಕ್ಷರಗಳು ಮಾಸಿವೆ; ಕಾಣುವ ಸಾಹಿತ್ಯ ಮಾತ್ರ ಸ್ವರದ ಕೆಳಗೆ ಹಾಕಿದೆ / much of this page is faded; only the words that can be seen are put under the notes
+--
+|| S=ರಾ p=ಜು {p=ವೆ m g=ಡ r S=ಲೇ} || {s=ಜೂ r p m} G=ತಾ r s=ಮು || {s=ರಾ n, d, n,} S=ರೇ . . || . . . . . . ||
+%page 64
+# ಅನುಪಲ್ಲವಿ
+|| {. . . s'} {. s' n s' n d p m} || {p=ಸ d n n} {D d n S' S'} || {. . . d} n S' s' || {S'=ಗ . .} . {. r' r' s'} {d p} ||
+! ಕೊನೆಯ ಎರಡು ಆವರ್ತನಗಳು ಮಾಸಿವೆ; ವಿಸ್ತರಣೆಗಳು ಅಂದಾಜು / the last two avartanas are faded; their rests and holds are a guess
+--
+|| {d N s'} {. s'} {{n s' r' s'}} {n d p m} || {p=ಸ d n n} {D d=ಮ n} s' s'=ಸ್ತ || {. . . d} n S' s' || {S'=ಗ . .} . {. r' r' s'} {d p} ||
+* «ನಿ ಸ ರಿ ಸ»: ತಾಳಕ್ಕೆ ಎರಡು ಅಡಿಗೆರೆ ಪೂರ್ತಿ ತೆಗೆದುಕೊಂಡಿದೆ / the double line taken under all of n s r s to fit the tala
+|| D d {d n s' r'} {g' r'} || {S' . r'=ನ} {s' n} {d N s'=ತ್ನ S'} || S' s'=ವ್ಯ {s'=ಭೂ n d} {m D} || {n=ಮು s' n d=ಲಿ} {p m} {g m g r s n,} ||
+! ಮೊದಲ ಆವರ್ತನದಲ್ಲಿ ಒಂದು ಅಕ್ಷರ ಹೆಚ್ಚು: ಕೊನೆಯ «ಗ ರಿ» ಗೆ ಅಡಿಗೆರೆ ಸೇರಿಸಿದೆ / the first avartana is one unit too long: a line added under the last g r
+--
+|| . d {{N s' r'}} {s' r'} g' r'=ಲು || {n=ನ g' r'=ವ r'} {s' n} {d N s' S'=ಪು} || S' s'=ವ್ಯ {s' n d} {m=ಷ D} || {n=ಮು s' n d=ಲಿ} {p m} {p=ರಂ m g=ಗ r s n,} || ; ರಾಜು
+%page 65
+# ಚರಣ
+|| . n=ಕಾ {. D=ವೇ .} P=ರೀ || {. . . m=ತೀ} {d p=ರ} {p=ಮು m m=ನ g G=ನು} || . {g=ಪಾ m} {. g=ವ R=ನ} s=ಮ s=ಗು || . {s=ರಂ r} {. g=ಗ M=ಪು} p=ರಿ p=ನಿ ||
+* «ಕಾ» ಮತ್ತು «ರಂ» ಮೊದಲಿನ ವಿಸ್ತರಣೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / the rests before ಕಾ and ರಂ are not printed, added to fit the tala
+|| {. . s=ಶ್ರೀ} {R g=ವೆ G=ಲ} M=ಯು || {d=ಚಿ n s' n} {d=ತ್ರ m} {p=ವೀ m g=ಧಿ r S=ಲೊ} || {d=ವೇ p m g} r=ಡ್ಕ s=ಗ {s=ರಾ n, d, n,} || S=ದಾ . . . . ||
+|| {. . . s'=ಸೇ} {. s'=ವ S'=ನು s'=ಗ n} {{d=ನಿ p M}} || . {p=ಸು d=ರು} {. n=ಲು d n=ವಿ} s'=ರು s'=ಲ || {. . d=ಚೇ n} S'=ಪ್ರೇ s'=ಮ s'=ನು || S'=ಪೂ {. n r'=ಜಿಂ s' n} {d=ಚ D=ಗ} ||
+* «ಸುರು» ಮೊದಲಿನ ವಿಸ್ತರಣೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ / the rest before ಸುರು is not printed, added to fit the tala
+|| . d=ಭಾ {d=ವಿಂ n s' r'} g' r'=ಚು || {s'=ತ್ಯಾ n g' r'} {s'=ಗ n d=ರಾ n S'} {S'=ಜು} || S'=ಪಾ s'=ಡ {n=ಗ s' n d} {m=ವೈ d} || {N=ಭೋ . d=ಗ} {p m} {p=ರಂ m g r s=ಗ n,} || ; ರಾಜು

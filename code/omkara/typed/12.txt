@@ -1,0 +1,43 @@
+title: ಸಾಮಗಾನಲೋಲ ಶಂಕರ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ಕುಂತಲವರಾಳಿ
+tala: ಆದಿ
+pages: 52-54
+upbeat: yes
+aro: s m1 p d2 n2 d2 s'
+ava: s' n2 d2 p m1 s
+note: ಕೃತಿ ೭. ೨೮ನೇ ಮೇಳಕರ್ತ ಹರಿಕಾಂಬೋಜಿಯಲ್ಲಿ ಜನ್ಯ / kriti 7. Derived from the 28th mela, Harikambhoji
+= ಪಲ್ಲವಿ
+ಸಾಮಗಾನಲೋಲ ಶಂಕರ ಸೋಮಶೇಖರ ಶೂಲಾಯುಧಧರ ||
+= ಅನುಪಲ್ಲವಿ
+ಕಾಮದಹನ ಶಿವ ಕಾಲಭೈರವ ಕಮಲಾಸನ ಹರಿ ಸನ್ನುತ ವಿಭವ ||
+= ಚರಣ
+ಷಣ್ಮುಖಪಿತ ಶಿವ ಭವಸಂತರಣ ಬಾಣಾಸುರನುತ ಭಕ್ತರಕ್ಷಣ ||
+= ಅನುಪಲ್ಲವಿಯಂತೆ
+ಶರಣಾಗತ ರಾಮದಾಸಪೋಷಣ ಸುರಗಣಸೇವಿತ ಸುಂದರ ಚರಣ || ಸಾಮಗಾನ ||
+%page 52
+# ಪಲ್ಲವಿ
+|| S=ಸಾ m=ಮ P=ಗಾ n=ನ {n=ಲೋ d d p} | M=ಲ . {n=ಶಂ d} | {P} {d=ಕ p} M=ರ ||
+--
+|| {m=ಸಾ p m s M=ಮ} P=ಗಾ {s'=ನ n n=ಲೋ d} {d p} | M=ಲ . {s'=ಶಂ n} | {n d d=ಕ p} M=ರ ||
+%page 53
+|| m=ಸೋ n d=ಮ S'=ಶೇ s'=ಖ S'=ರ | {d=ಶೂ S' N=ಲಾ .} {n=ಯು d} | {P=ಧ} {d=ಧ p} M=ರ ||
+* ನಾಲ್ಕನೆಯ ಸ್ವರ «ಸಾ» ಮೇಲಿನ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ; ಸಂದರ್ಭದಂತೆ ತಾರಸ್ಥಾಯಿ / the dot over the fourth note, sa, is missing in print; taken as the upper octave from its place
+--
+|| S=ಸಾ m=ಮ P=ಗಾ n=ನ {n=ಲೋ d d p} | M=ಲ . . | P . . ||
+# ಅನುಪಲ್ಲವಿ
+|| . {p=ಕಾ N d=ಮ D=ದ} {S'=ಹ S'=ನ S'=ಶಿ} s'=ವ | . {s'=ಕಾ N d=ಲ} s'=ಭೈ | . s'=ರ S'=ವ ||
+|| . {d=ಕ S'=ಮ N=ಲಾ .} n=ಸ n=ನ n=ಹ n=ರಿ | {d=ಸ n d n} d=ನ್ನು p=ತ | {n=ವಿ d d=ಭ p} M=ವ ||
+--
+|| . {p=ಕಾ N d=ಮ D=ದ} {S'=ಹ S'=ನ S'=ಶಿ} s'=ವ | . {s'=ಕಾ N d=ಲ} s'=ಭೈ | . s'=ರ M'=ವ ||
+|| . {m'=ಕ M'=ಮ S'=ಲಾ .} n=ಸ n=ನ n=ಹ n=ರಿ | . {d=ಸ N d=ನ್ನು P=ತ} | {s'=ವಿ n d=ಭ p} M=ವ ||
+%page 54
+# ಚಿಟ್ಟೆಸ್ವರ
+|| {S m P} {n D .} {s' n d} {p d M} | {S' . d} {N . p} | {D .} {n d p M} ||
+|| {m n d S' s'} {d s' d N} {n d p M} | {P p D d} {S'} | {s' N} {n d p D} ||
+|| {S' n d S'} {d s' M} {s' n d p M} | {p d n d S'} {n d} | {S'} {n d} S' ||
+|| {M' s' M' m' S'} {N d P n D} | {M s} {M m S} | {. m} {p d n d} {p m} || ; ಸಾಮಗಾನ
+# ಚರಣ
+|| . {D=ಷ . d=ಣ್ಮು D=ಖ} n=ಪಿ d=ತ d=ಶಿ d=ವ | . {d=ಭ S'=ವ N=ಸಂ .} | {n=ತ d P=ರ} {p=ಣ d} m ||
+* ಕೊನೆಯಲ್ಲಿ: ಚಿಟ್ಟೆಸ್ವರ ಹಾಡಿಕೊಂಡು ಪಲ್ಲವಿ ಹಾಡಬೇಕು / the book adds at the end: sing the chittesvara and then the pallavi
+|| . {M=ಬಾ . S=ಣಾ .} m=ಸು m=ರ p=ನು p=ತ | . {s'=ಭ N d=ಕ್ತ} p=ರ | . {d=ಕ್ಷ p} M=ಣ ||

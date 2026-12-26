@@ -1,0 +1,42 @@
+title: ಶಿವಶಂಕರ ಗುರು ಚಿನ್ಮಯ ರೂಪಾ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ಶಂಕರಾಭರಣ
+tala: ಆದಿ
+pages: 120-122
+upbeat: yes
+aro: s r2 g3 m1 p d2 n3 s'
+ava: s' n3 d2 p m1 g3 r2 s
+note: ಕೃತಿ ೨೮. ೨೯ನೇ ಮೇಳಕರ್ತ / kriti 28. The 29th mela
+= ಪಲ್ಲವಿ
+ಶಿವಶಂಕರ ಗುರು ಚಿನ್ಮಯ ರೂಪಾ ಭವದೂರ ಸದಾನಂದ ಪ್ರದೀಪ ||
+= ಅನುಪಲ್ಲವಿ
+ತವಪದ ಭಕ್ತಿಜ್ಞಾನಜ್ಯೋತಿಯೆ ಶಿವತಾಂಡವ ನೃತ್ಯ ಕಲಾಮೂರ್ತಿಯೇ ||
+= ಚರಣ
+ರಾಮನಾಮಾಮೃತ ಪಾನಾನಂದಾ ಕಾಮಿತಾರ್ಥ ವೀವಕರು ಸಾಂದ್ರ ||
+= ಅನುಪಲ್ಲವಿಯಂತೆ
+ಸೋಮಶೇಖರ ಉಮಾಮಹೇಶ್ವರ ರಾಮದಾಸನುತ ಶ್ರೀ ಶಶಾಂಕಧರ || ಶಿವಶಂಕರ ಗುರು ||
+%page 120
+# ಪಲ್ಲವಿ
+|| . {s'=ಶಿ D=ವ P=ಶಂ .} {G=ಕ m=ರ p} {g=ಗು r} s=ರು | . {r=ಚಿ R g=ನ್ಮ M=ಯ} | P=ರೂ P=ಪಾ ||
+|| . {m=ಭ P=ವ g=ದೂ M} {P=ರ d=ಸ n} S'=ದಾ | . {p=ನಂ s' n d=ದ P=ಪ್ರ} | {p=ದೀ m g r} {g=ಪ m p d} ||
+--
+%page 121
+|| {N} {{s'=ಶಿ r' s'=ವ n}} {d=ಶಂ P .} {g=ಕ m d=ರ p} {g=ಗು r} s=ರು | . {r=ಚಿ g r g=ನ್ಮ M=ಯ} | {g=ರೂ m p d} {n d} p=ಪ ||
+* ಎರಡನೆಯ, ಮೂರನೆಯ ಸಂಗತಿಗಳ ಮೊದಲ ಭಾಗದ ಗೆರೆಗಳು ತಾಳಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ; ಮುದ್ರಿತ ಗೆರೆಗಳಿಗೆ ಅತಿ ಹತ್ತಿರದ ಓದು ಇಲ್ಲಿದೆ / the lines over the first bar of the second and third sangatis do not fit the tala; this is the reading nearest to the print
+|| . {s=ಭ M=ವ g=ದೂ M} {P=ರ d=ಸ n} S'=ದಾ | . {s'=ನಂ g' r' s'=ದ n=ಪ್ರ d} | {p=ದೀ m g r} {g=ಪ m p d} ||
+--
+|| {n s'} {s'=ಶಿ n d=ವ P=ಶಂ .} {g=ಕ m d=ರ p} {g=ಗು r} s=ರು | . {g=ಚಿ R g=ನ್ಮ M=ಯ} | {{g=ರೂ m}} {p d p} P=ಪ ||
+* ಮೊದಲ ಭಾಗದ ಮತ್ತು ಕೊನೆಯ ಭಾಗದ «ದಾ» ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು ಹ್ರಸ್ವ ಮಾಡಿದೆ / the daa of the first and of the last bar is made short to fit the tala
+# ಅನುಪಲ್ಲವಿ
+|| . {p=ತ M=ವ g=ಪ M=ದ} p=ಭ d n=ಕ್ತಿ s'=ಯೆ | . {n=ಜ್ಞಾ R' s'=ನ} d=ಜ್ಯೋ | . n S'=ತಿ ||
+--
+|| . {{P=ತ d p M=ವ}} {g=ಪ M=ದ} {P=ಭ d n=ಕ್ತಿ} S'=ಯೆ | {n=ಜ್ಞಾ s' r' g'} {m' g' r'=ನ s'} | {s'=ಜ್ಯೋ r' s' n} {d n} s'=ತೀ ||
+* ಮೊದಲ ಭಾಗದ ಕೊನೆಯ «ಸ» ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು ದೀರ್ಘ ಮಾಡಿದೆ / the last sa of the first bar is made long to fill the tala
+|| . {s'=ಶಿ R'=ವ S'=ತಾಂ .} {s'=ಡ r' s'=ವ n d=ನೃ p d n} | S'=ತ್ಯ {n=ಕ d} p=ಲಾ | {p=ಮೂ m g r} {g=ರ್ತಿ m p=ಯೇ d} ||
+* ಎರಡನೆಯ ಭಾಗದ «ಪಾ» ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು ಹ್ರಸ್ವ ಮಾಡಿದೆ / the paa of the second bar is made short to fit the tala
+|| {N} || ; ಶಿವಶಂಕರ ಗುರು
+%page 122
+# ಚರಣ
+|| . {m=ರಾ G} {m=ಮ P=ನಾ} P=ಮಾಂ p=ಮೃ p=ತ | . {s'=ಪಾ N d P=ನಾ} | {g=ನಂ m p m} {g m g r} ||
+|| {G=ದಾ} {P=ಕಾ . m=ಮಿ} {G=ತಾ . r g=ರ್ಥ r} S=ದ | . {r=ಕ R=ರು g=ಣಾ M} | P=ಸಾಂ P=ದ್ರ ||
+* ಮೊದಲ ಭಾಗದ ಕೊನೆಯ «,» ಮುಂದಿನ ಭಾಗದ ಮೊದಲ ಅಕ್ಷರವೆಂದು ತೆಗೆದುಕೊಂಡಿದೆ / the comma at the end of the first bar is taken as the first unit of the next bar

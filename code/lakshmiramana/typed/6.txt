@@ -1,0 +1,61 @@
+title: ಕಮಲಾಕ್ಷಿ ನೀಪೈ
+by: ಆರ್. ಎನ್. ದೊರೆಸ್ವಾಮಿ
+raga: ವರಾಳಿ
+tala: ಆದಿ
+pages: 7-8
+aro: s g1 r1 g1 m2 p d1 n3 s'
+ava: s' n3 d1 p m2 G1 r1 s
+book: ತಾನ ವರ್ಣ. 39ನೇ ಮೇಳ ಝಾಲವರಾಳಿ ಜನ್ಯ
+note: ಎರಡು ಸಾಲು ಸೇರಿ ಒಂದು ಆವರ್ತ (2 ಕಳೆ). ಪದಗಳನ್ನು ಬಿಡಿಸುವ ಚುಕ್ಕೆಗಳನ್ನು ಬಿಟ್ಟಿದೆ / two lines make one avarta (2 kalai). The dots that only separate phrases are left out
+= ಪಲ್ಲವಿ
+ಕಮಲಾಕ್ಷಿ ನೀಪೈ ಚಾಲ
+ವಲಚಿ ವಚ್ಚಿಯುನ್ನದಿರಾ
+= ಅನುಪಲ್ಲವಿ
+ಕಾಮಿಂಚಿ ನೀ ಚೆಲಿಮಿ
+ಕೋರಿಯುನ್ನದಿರಾ
+= ಚರಣ
+ಕೃಪ ಜೂಡರಾ ಲಕ್ಷ್ಮೀರಮಣ
+%page 7
+# ಪಲ್ಲವಿ
+|| P=ಕ M=ಮ | G=ಲಾ . . | g r r . | S=ಕ್ಷಿ . . ||
+|| n,=ನೀ s n, g | . r s=ಪೈ n, | d, n, . s=ಚಾ | g r g=ಲ m ||
+|| p=ವ m p d=ಲ | . p p=ಚಿ m | g M d=ವ | m p=ಚ್ಚಿ d n ||
+|| r'=ಯು s' n d | p m G=ನ್ನ | r=ದಿ s n, s=ರಾ | g r g m ||
+# ಅನುಪಲ್ಲವಿ
+|| p=ಕಾ m n d=ಮಿಂ | p m d p | m G g=ಚಿ | r s n, s ||
+|| g=ನೀ g r g | m=ಚೆ m g m | n=ಲಿ n d n | S'=ಮಿ . . ||
+|| s'=ಕೋ n d g' | . r' g' r' | r'=ರಿ S' n=ಯು | d p m d ||
+%page 8
+|| r'=ನ್ನ s' n d | p m d=ದಿ d | p m g g=ರಾ | . g r s ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| G r g | . r s r | G r s | n, d, n, . ||
+|| s n, G | r G m | p m p d | P . . ||
+|| P d m | . p G | m G m | p d p m ||
+|| g r g m | d p n d | s' n s' r' | S' . . ||
+|| n d p m | . d p m | G g r | s n, d, n, ||
+|| s n, r s | g r g m | p d m p | d n S' ||
+|| s' n d g' | . r' s' n | d n . d | p m d n ||
+|| r' s' n d | p m d p | m g r s | g r g m || ; ಕಮಲಾಕ್ಷಿ
+# ಚರಣ
+|| S'=ಕೃ n=ಪ d | p=ಜೂ m G | g r s r | . g M=ಡ ||
+|| P=ರಾ . . | . . s'=ಲ n | d=ಕ್ಷ್ಮೀ p m g=ರ | m p=ಮ d n=ಣ ||
+# ಎತ್ತುಗಡೆ ಸ್ವರ 1
+|| S' . n | . . D | . P . | M D ||
+|| P . m | . . G | . M p | . D n || ; ಕೃಪ ಜೂಡರಾ
+# ಎತ್ತುಗಡೆ ಸ್ವರ 2
+|| S' n d | p m D | d p m g | . r s n, ||
+|| d, d, G | r G m | d M g | m p d n || ; ಕೃಪ ಜೂಡರಾ
+# ಎತ್ತುಗಡೆ ಸ್ವರ 3
+|| d d n m | . d m m | p G m | p d m g ||
+|| r G r | s g r g | m p d m | P . . ||
+|| n d p d | . s' n d | n . r' s' | n S' r' ||
+|| s' n d n | . d p d | m P g | m p d n || ; ಕೃಪ ಜೂಡರಾ
+# ಎತ್ತುಗಡೆ ಸ್ವರ 4
+|| S' . r' | s' n d p | m g r s | g r g m ||
+|| P . n | d p M | . n d m | . p d n ||
+|| s' r' n s' | . n d n | d P m | g r s n, ||
+|| s g r g | . m p m | d p n d | n . . . ||
+|| s' s' r' n | n s' d d | n p p d | m d p m ||
+|| p m d m | G r s | n, s g r | g m p d ||
+|| n s' n g' | . r' s' n | d n g' r' | . s' n d ||
+|| n . r' s' | . n d p | D g m | . p d n || ; ಕೃಪ ಜೂಡರಾ

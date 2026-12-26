@@ -1,0 +1,42 @@
+title: ನಾಗಶಯನ ಶ್ರೀಮನ್ನಾರಾಯಣ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ಬೇಗಡೆ
+tala: ಮಿಶ್ರ ಛಾಪು
+pages: 96-98
+upbeat: yes
+aro: s g3 r2 g3 m1 p d2 n3 d2 p s'
+ava: s' n3 d2 p m1 g3 r2 s
+note: ಕೃತಿ ೨೧. ೨೯ನೇ ಮೇಳಕರ್ತ ಶಂಕರಾಭರಣದಲ್ಲಿ ಜನ್ಯ / kriti 21. Derived from the 29th mela, Shankarabharana
+= ಪಲ್ಲವಿ
+ನಾಗಶಯನ ಶ್ರೀಮನ್ನಾರಾಯಣ — ಕ್ಷೀರಸಾಗರಸುತೆ ಲಕ್ಷ್ಮೀರಮಣ ನತಚರಣ ||
+= ಅನುಪಲ್ಲವಿ
+ರಾಗಭೋಗ ಮಾನವಾಸಕ್ತಿ ಹರಣ ತ್ಯಾಗಸುಶೀಲ ಸುಜ್ಞಾನಾನುಗ್ರಹ ನಿಪುಣ ||
+= ಚರಣ
+ಭಕ್ತಪರಾಧೀನ ಭವರೋಗ ನಿವಾರಣ ರತ್ನಕಿರೀಟ ಕುಂಡಲಾಲಂಕೃತ ವದನ ||
+= ಅನುಪಲ್ಲವಿಯಂತೆ
+ಸತ್ಯಾನ್ವೇಷಣ ಸಾಧುಜನ ಸಂರಕ್ಷಣ ಭೃತ್ಯ ರಾಮದಾಸ ವಂದ್ಯ ಪದ್ಮಚರಣ ||
+%page 96
+# ಪಲ್ಲವಿ
+|| . M=ನಾ G=ಗ M=ಶ | p=ಯ P=ನ D=ಶ್ರೀ P=ಮ | {{P=ನ್ನಾ d p}} M {p=ರಾ d} N d=ಯ | P=ಣ . d=ಕ್ಷೀ p S'=ರ ||
+|| . r'=ಸಾ s' N=ಗ d=ರ p | m=ಸು G=ತೆ g=ಲ m R | {{G=ಕ್ಷ್ಮೀ d p}} M . . d=ರ p=ಮ | g=ಣ R p=ನ m=ತ g=ಚ m=ರ ||
+--
+%page 97
+|| r=ಣ P=ನಾ G=ಗ M=ಶ | {p=ಯ D P=ನ .} p=ಶ್ರೀ d {d=ಮ p M} | {p=ನ್ನಾ m} g m {g=ರಾ m p d} n d=ಯ | P=ಣ . . {n=ಮ s'} {{G'=ಹಾ m' g'}} {R'} ||
+|| {S'} {S'=ಸಾ r' s'} N=ಗ d=ರ p | m=ಸು G=ತೆ {G=ಶ್ರೀ . m=ಲ} R | {g=ಕ್ಷ್ಮೀ m p d N} G {M=ರ d=ಮ p} | g=ಣ R p=ನ m=ತ g=ಚ m=ರ ||
+--
+|| r=ಣ {M=ನಾ p d} {p=ಗ m G} M=ಶ | p=ಯ P=ನ d=ಶ್ರೀ d P=ಮ | {{P=ನ್ನಾ d p}} M {g=ರಾ m p d} n d=ಯ | P=ಣ . . . . . ||
+# ಅನುಪಲ್ಲವಿ
+|| . g=ರಾ m P=ಗ d=ಭೋ p | s' S'=ಗ s'=ಮಾ r' {{S' r' s'}} {N} | {s'=ನ s'} G'=ವಾ G'=ಸ g'=ಕ್ತಿ r' | {{G'=ಹ m' p'}} R'=ರ S'=ಣ . . ||
+* ಎರಡನೆಯ ಆವರ್ತದ ಕೊನೆಯ «ನೀ» ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು ಅರ್ಧ ಕಾಲದಲ್ಲಿ ತೆಗೆದುಕೊಂಡಿದೆ / the last nii of the second avarta is taken at half its length to fit the tala
+|| . n=ತ್ಯಾ r' S'=ಗ s'=ಸು n | {S'=ಶೀ r' s'} {n s'} {p=ಲ D p} P=ಸು | {p=ಜ್ಞಾ d} N D=ನಾ P=ನು | {p=ಗ್ರ m d=ಹ P m} g=ನಿ m=ಪು {m=ಣ g p m} ||
+* ಎರಡನೆಯ ಆವರ್ತದ «ಸಾರಿಸ» ಮತ್ತು ಮೂರನೆಯದರ «ಪದನೀ» ಮೇಲ್ಗೆರೆ ತಾಳಕ್ಕೆ ಸರಿಯಾಗುವಂತೆ ಓದಿದೆ / the lines over saa ri sa in the second avarta and pa da nii in the third are read so as to fit the tala
+--
+%page 98
+|| {g'=ಹ m' d'=ರ p' m' p'} g'=ಣ r' S' | . {s'=ತ್ಯಾ n S'} {m'=ಗ g' R'} S'=ಸು | {n=ಶೀ n} {{S' r' s'}} {n s'} {p=ಲ D p} P=ಸು ||
+* ಇಲ್ಲಿಂದ «ಡಿ...» (ಡಿಟ್ಟೊ): ಮೊದಲ ಸಾಲಿನ ಮೂರು ಆವರ್ತ ಹಾಗೇ ಹಾಡಿ ನಾಲ್ಕನೆಯದನ್ನು ಹೀಗೆ ಬದಲಿಸಬೇಕು / the book has ಡಿ... (ditto): the first three avartas of the first row are repeated and the fourth changed to this
+|| {p=ಜ್ಞಾ d p d N} D=ನಾ P=ನು | {g=ಗ್ರ m p=ಹ d m p} g=ನಿ m=ಪು {m=ಣ g p m} ||
+|| {g r} || ; ನಾಗಶಯನ
+# ಚರಣ
+|| . m=ಭ g m=ಕ್ತ p P=ಪ | d=ರಾ P p=ಧೀ d {d=ನ p M} | . m=ಭ m=ವ {p=ರೋ d N} d=ಗ p=ನಿ | {m=ವಾ g m P m} {G=ರ m p} g=ಣ m ||
+|| r g=ರ m {p=ತ್ನ d N} d=ಕಿ p | {G=ರೀ m d} P r=ಟ S=ಕುಂ | s=ಡ g=ಲ r G=ಅ M=ಲಂ | p=ಕೃ P=ತಾ m=ವ d=ದ P=ನ ||
+* ಎರಡನೆಯ ಆವರ್ತದ «ಪಾ» ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು ಪೂರ್ಣ ಕಾಲದಲ್ಲಿ ತೆಗೆದುಕೊಂಡಿದೆ / the paa of the second avarta is taken at full length to fit the tala

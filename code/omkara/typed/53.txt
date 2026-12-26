@@ -1,0 +1,44 @@
+title: ದಶರಥ ಕುಮಾರ ಶ್ರೀರಾಮ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ಖರಹರಪ್ರಿಯ
+tala: ಖಂಡ ತ್ರಿಪುಟ
+pages: 187-190
+upbeat: yes
+aro: s r2 g2 m1 p d2 n2 s'
+ava: s' n2 d2 p m1 g2 r2 s
+note: ಕೃತಿ ೪೮. ೨೨ನೇ ಮೇಳಕರ್ತ; ಖಂಡಜಾತಿ ತ್ರಿಪುಟತಾಳ / kriti 48. The 22nd mela; khanda jati triputa tala
+= ಪಲ್ಲವಿ
+ದಶರಥ ಕುಮಾರ ಶ್ರೀರಾಮ ರಘುವಂಶೋದ್ಧಾರ ದಶಮುಖ ಪ್ರಚಂಡರಾವಣ ಸಂಹಾರ ರಣಧೀರ ಗಂಭೀರ ||
+= ಅನುಪಲ್ಲವಿ
+ಶಶಿಧರ ಶಂಕರ ಸನ್ನುತ ಸೀತಾರಾಮ ಶಬರೀ ಸೇವಾ ತೋಷಿತ ದನುಜವಿರಾಮ ||
+= ಚರಣ
+ಸರ್ವಲೋಕ ಶರಣ್ಯಾ ಶ್ರಿತಗಣ್ಯಾ ಸರ್ವ ಜೀವಾರ್ತಿ ಭಂಜನ ವೀರವರೇಣ್ಯಾ ||
+= ಅನುಪಲ್ಲವಿಯಂತೆ
+ರಾಮದಾಸ ಭಜನಾನಂದ ವಿಭೂಷಣ ವಾನರ ಪ್ರಭು ಸುಗ್ರೀವ ಪೂಜಿತ ಚರಣಾ ||
+%page 187
+# ಪಲ್ಲವಿ
+|| . . r=ದ s=ಶ n, s=ರ R=ಥ r=ಕು g M=ಮಾ . m=ರ r=ಶ್ರೀ S r=ರಾ G | M=ಮಾ . . . . p=ರ d=ಘು | n=ವಂ d p M=ಶೋ p=ದ್ಧಾ m g ||
+--
+%page 188
+|| r=ರ s {r=ದ r s=ಶ n, S} n,=ರ S=ಥ r=ಕು g m=ಮಾ P p=ರ {m=ಶ್ರೀ p m g r s r=ರಾ G m M} | P=ಮಾ . . . . d=ರ n=ಘು | s'=ವಂ r' s' N=ಶೋ {p=ದ್ಧಾ s' n d p m} ||
+--
+|| {g=ರ r s n,} {r=ದ g r g=ಶ m g} m=ರ P=ಥ M=ಕು {n=ಮಾ d p m G=ರ m=ಶ್ರೀ p d p m g r s r=ರಾ G m M} | P=ಮಾ . . . . {d=ರ n s'=ಘು r'} | {g'=ವಂ m' g' r' S' n=ಶೋ s' n d P s'=ದ್ಧಾ n d p} ||
+|| {m=ರ g r s} r=ದ G=ಶ m=ಮು P=ಖ m=ಪ್ರ g p=ಚಂ m g=ಡ {g=ರಾ r R s=ವ n,} S=ಣ . . | . r'=ಸಂ s' n=ಹಾ d P=ರ p=ರ | s'=ಣ {n=ಧೀ d p m} G=ರ {g=ಗಂ m p d p=ಭೀ m} ||
+--
+%page 189
+|| {g r S=ರ} {s=ದ R N,=ಶ .} s=ರ R=ಥ r=ಕು g M=ಮಾ . m=ರ {d=ಶ್ರೀ p m g r s n,=ರಾ S r G} | M=ಮಾ . . . . . . | . . . . . . . . ||
+# ಅನುಪಲ್ಲವಿ
+|| . . m=ಶ P=ಶಿ d=ಧ N=ರ S'=ಶಂ . r'=ಕ S'=ರ D=ಸ . n=ನ್ನು S'=ತ | . . R'=ಸೀ . S'=ತಾ . | s'=ರಾ n d n S'=ಮಾ . . ||
+* ಮೊದಲ ಆವರ್ತ ಪುಸ್ತಕದ ತಪ್ಪು-ಒಪ್ಪು ಪಟ್ಟಿಯಂತೆ; ಮೊದಲ ಎರಡು ಆವರ್ತಗಳ ಕೊನೆಯ ಭಾಗಕ್ಕೆ ತಾಳ ತುಂಬಲು «,» ಸೇರಿಸಿದೆ / the first avarta is as in the book's list of corrections; commas are added at the end of the last bar of the first two avartas to fill the tala
+--
+|| . . {{S'=ಶ r' s'}} N=ಶಿ d=ಧ N=ರ {d=ಶಂ n s' r'} g' r'=ಕ S'=ರ . {s'=ಸ r' g' r' s' n d=ನ್ನು n S'=ತ} | . . R'=ಸೀ . S'=ತಾ . | n=ರಾ d n s' {{R'=ಮಾ g' r'}} R' . ||
+* ಮೊದಲ ಭಾಗದಲ್ಲಿ «ರ» ಮೇಲಿನ «ಸಾ» ನಂತರ ತಾಳ ತುಂಬಲು «,» ಸೇರಿಸಿದೆ / a comma is added after the saa over ರ in the first bar to fill the tala
+|| . . d=ಶ N=ಬ r'=ರೀ S' n=ಸೇ r' s' D=ವ . d=ತೋ N p=ಷಿ D=ತ | . . d=ದ N=ನು d=ಜ P=ವಿ | m=ರಾ g r g {m=ಮ p d n s' n d p} ||
+|| {m g r s} || ; ದಶರಥಕುಮಾರ
+%page 190
+# ಚರಣ
+|| . . P=ಸ . d=ರ್ವ n=ಲೋ d d p m=ಕ g g r S=ಶ R=ರ G | M=ಣ್ಯಾ . . . g=ಶ್ರಿ r=ತ s | g=ಗ r G M=ಣ್ಯಾ . . ||
+|| . . g=ಸ M p=ರ್ವ M=ಜೀ p=ವಾ m G R=ರ್ತಿ g=ಭಂ R n,=ಜ S=ನ | r=ವೀ G M=ರಾ . P=ಗ್ರ | d=ಗ s' n d P=ಣ್ಯ . . ||
+|| . . m=ರಾ P d=ಮ N=ದಾ S' S'=ಸ . r'=ಭ S'=ಜ S'=ನ S'=ಆ | . . r'=ನಂ G' r'=ದ S'=ವಿ | s'=ಭೂ n D . n=ಷ S'=ಣಾ ||
+|| . . d=ವಾ N r'=ನ S'=ರ N=ಪ್ರ D=ಭು d=ಸು N P=ಗ್ರೀ . D=ವ | . . d=ಪೂ N d=ಜಿ P=ತ | m=ಚ g r=ರ g {m=ಣ p d n s' n d p} ||
+|| {m g r s} || ; ದಶರಥಕುಮಾರ ಶ್ರೀರಾಮಾ

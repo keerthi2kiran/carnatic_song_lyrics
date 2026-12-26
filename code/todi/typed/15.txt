@@ -1,0 +1,61 @@
+title: ನೀದಯರಾವಲೇ
+by: ತ್ಯಾಗರಾಜ
+raga: ತೋಡಿ
+tala: ಆದಿ
+pages: 48-51
+aro: s r1 g2 m1 p d1 n2 s'
+ava: s' n d p m g r s
+book: 8 ನೇ ಮೇಳ
+note: 2 ಕಳೆ
+= ಪಲ್ಲವಿ
+ನೀದಯ ರಾವಲೇ ಗಾಕ - ನೇ ನೆಂತವಾಡನು ರಾಮ
+= ಅನುಪಲ್ಲವಿ
+ವೇದ ಶಾಸ್ತ್ರ ಪುರಾಣಮುಲನ್ನಿ ನೀ - ವೇಗತಿಯುನುಚು ಮೊರಬೆಟ್ಟುಗನುಕ
+= ಚರಣ ೧
+ಸಾರಾಸಾರ ಕಾಂತಾರ ಚರ ಮದವಿ - ದಾರ ಸುಂದರಾಕಾರ ಸುಗುಣ ಸುಕು
+ಮಾರ ಮಾರಮಣ ನೀರ ಜಾಪ್ತಕುಲ - ಪಾರಾವಾರಾ ಸುಧಾರಸ ಪೂರ್ಣ
+= ಚರಣ ೨
+ಶ್ರೀಹರೀ ವಿರವಿದೇಹ ಜಾಧಿಪ ವಿ - ವಾಹ ದಳಿತ ರಿಪುದೇಹ ಶೇಷಸಮ
+ಬಾಹ ಸಜ್ಜನ ಸಮೂಹ ವೈರಿ ಮದ - ದಾಹ ಮೌನಿ ಹೃದ್ಗೇಹ ನಾದುಪೈ
+= ಚರಣ ೩
+ಆದಿ ದೇವ ದೇವಾದಿ ಮೃಗ್ಯ ಸನ - ಕಾದಿ ವಿನುತ ಕಾಮಾದಿ ಷಡ್ಗುಣ ಹ -
+ರಾದಿ ಮಧ್ಯ ರಹಿತಾದಿ ತ್ಯಾಗರಾ - ಜಾದಿ ವಂದಿತ ವಿವಾದಿ ಮದಹರಣ
+%page 49
+# ಪಲ್ಲವಿ
+|| N=ನೀ . . n d s' n d p D d=ದ n s'=ಯ r' | S'=ರಾ . . {s'=ವ n D} P=ಲೇ | {M=ಗಾ p m} G g=ಕ m p d ||
+* ಮೊದಲ «ನೀ» ತಾಳಕ್ಕೆ ನಾಲ್ಕು ಅಕ್ಷರ; ಕೆಳಗಿನ ಚುಕ್ಕೆ ಅಚ್ಚಿನ ಕಲೆ ಎಂದು ತೆಗೆದಿದೆ / the first ni held for four units to fit the tala; the dot under it taken as a stain
+--
+|| n=ನೀ s' d n S' {d n s' n} d p D d=ದ n s'=ಯ r' | S'=ರಾ . . {s'=ವ n D} P=ಲೇ | {M=ಗಾ p m} G g=ಕ m p d ||
+--
+|| {N=ನೀ s' r'} s' n {D n s'} n d P D d=ದ n s'=ಯ r' | S'=ರಾ . . {s'=ವ n D} P=ಲೇ | {M=ಗಾ p m} G g=ಕ m p d ||
+--
+|| {n=ನೀ s' r' s'} {r' r' s' n} {d n s' r'} {s' n D} P D d=ದ n s'=ಯ r' | S'=ರಾ . . {s'=ವ n D} P=ಲೇ | {M=ಗಾ p m} G g=ಕ m p d ||
+--
+|| {n=ನೀ s' r' s'} {r' r' s' n} {d n s' r'} {s' n D} P D d=ದ n {d=ಯ n s' r'} | S'=ರಾ . . {s'=ವ n D} P=ಲೇ | {M=ಗಾ p m} G g=ಕ m p d ||
+--
+|| {n=ನೀ s' r' s'} {r' r' s' n} {d n s' r'} {s' n D} P D {n=ದ s' r' s'} {r'=ಯ r' s' n} | {d=ರಾ n s' r'} S' {s'=ವ n D} P=ಲೇ | {M=ಗಾ p m} G g=ಕ m {g m p d} ||
+* ಎರಡನೆಯ ಭಾಗದ «ಸಾ» ಕೆಳಗಿನ ಅಡಿಗೆರೆ ತಾಳಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ, ತೆಗೆದಿದೆ / the line under the long sa of the second part left out to fit the tala
+--
+%page 50
+|| {p=ನೀ d N} {d p M} {p d n s'} {n d D} n s' r' s' {g'=ದ g' R'} {g'=ಯ g' S'} | {r'=ರಾ s' N} {s' n D} {n=ವ d P} {d=ಲೇ p M} | {m=ಗಾ p d p p m m g g=ಕ m p m p d p d} ||
+--
+|| {n=ನೀ n d p m g r s} {g m p d} N {d p d n} S' {d=ದ n s' r'} G'=ಯ | {m'=ರಾ g' r' s'} {g' r' s' n} {r'=ವ s' n d} {s'=ಲೇ n d p} | {m=ಗಾ p d p p m m g g=ಕ m p m p d p d} ||
+|| {n=ನೇ s' N} d m G {M=ನೆಂ p m} G {g=ತ r R} {s=ವಾ r g r} {n, s r s} | {s n, D,} N,=ಡ S=ನು . . | . . . . g=ರಾ m p=ಮ d ||
+--
+|| {n=ನೇ s' r' s'} {s' n D} P {m=ನೆಂ p d p} {p m G} {g=ತ r R} {s=ವಾ r g r} {n, s r s} | {s n, D,} N,=ಡ S=ನು . . | . . . . {d,=ರಾ n, s r g m=ಮ p d} ||
+--
+|| {n=ನೇ s' r' r' s' n} {d n s' s' n d} {p=ನೆಂ d n n d p} {m=ತ p d d p m} g=ವಾ m n d | m g {M=ಡ p m} G=ನು {g r R} | S . . . . . . ||
+# ಅನುಪಲ್ಲವಿ
+|| {P=ವೇ . d} N {n=ದ d D} {M=ಶಾ d p} m p {p=ಸ್ತ್ರ m m g} M=ಪು . . | p=ರಾ d {d=ಣ p p m} P=ಮು . . | d=ಲ n d n S'=ನ್ನಿ . . ||
+--
+|| {P=ವೇ . d} N {n=ದ d D} {p=ಶಾ d n s'} {s' n d p} {m p d p} {p=ಸ್ತ್ರ m G} M=ಪು | p=ರಾ d {d=ಣ p p m} P=ಮು . . | d=ಲ n d n S'=ನ್ನಿ . . ||
+--
+|| {P=ವೇ . d} N {n=ದ d D} {p=ಶಾ d n s'} {s' n d p} {m p d p} {p=ಸ್ತ್ರ m G} M=ಪು | p=ರಾ d {d=ಣ p p m} P=ಮು . . | d=ಲ n d n {d=ನ್ನಿ n s' n n d D} ||
+--
+|| {P=ವೇ . d} N {n=ದ d D} {p=ಶಾ d n s'} {s' n d p} {m p d p} {p=ಸ್ತ್ರ m G} M=ಪು | p=ರಾ d {d=ಣ p p m} P=ಮು . . | d=ಲ n d n d=ನ್ನಿ n s' r' ||
+%page 51
+|| G'=ವೇ {r' g' m' g'} {g' r' R'} S'=ಗ {n=ತಿ s' n r'} {s'=ಯ n D} d=ನು n s'=ಚು r' | S'=ಮೊ . . {s'=ರ n D} P=ಬೆ | m=ಟ್ಟು p {p=ಗ m m g} g=ನು m p=ಕ d || ; ನೀದಯ
+# ಚರಣ
+|| p=ಆ d n=ದಿ d=ದೇ p m=ವ g=ದೇ m p=ವಾ d n=ದಿ s'=ಮೃ n d=ಗ್ಯ p=ಸ m=ನ | p=ಕಾ d p=ದಿ m=ವಿ g=ನು r=ತ s=ಕಾ n, | s=ಮಾ r g=ದಿ m=ಷ p d=ಡ್ಗು n=ಣ s'=ಹ ||
+|| {s'=ರಾ n D N=ದಿ} s'=ಮ r' g'=ಧ್ಯ s'=ರ r'=ಹಿ s' {s'=ತಾ r' s' r' S'=ದಿ} {N=ತ್ಯಾ D N=ಗ S'=ರಾ} | {s'=ಜಾ r' s' r' S'=ದಿ} {n=ವಂ s' N} d=ದಿ p=ತ d=ವಿ | {D=ವಾ N d=ದಿ p} g=ಮ m=ದ d=ಹ p=ರ d=ಣ || ; ನೀದಯ
+* ಮೊದಲ ಭಾಗ «ನೀ ದ ನೀ ಸಾ» ಅರ್ಧ ಅಕ್ಷರ ಕಡಿಮೆ: «ದ» ದೀರ್ಘ ಮಾಡಿದೆ / N d N S is half a unit short, the dha made long

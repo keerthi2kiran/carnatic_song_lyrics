@@ -1,0 +1,46 @@
+title: ಪದ್ಮರಾಗಮಣಿ ಭೂಷಣಿ ಪಾವನಿ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ರಂಜಿನಿ
+tala: ಆದಿ
+pages: 208-210
+upbeat: yes
+aro: s r2 g2 m2 d2 s'
+ava: s' n3 d2 m2 g2 s r2 g2 s
+note: ಕೃತಿ ೫೪. ೫೯ನೇ ಮೇಳಕರ್ತ ಧರ್ಮವತಿಯಲ್ಲಿ ಜನ್ಯ / kriti 54. Derived from the 59th mela, Dharmavati
+= ಪಲ್ಲವಿ
+ಪದ್ಮರಾಗಮಣಿ ಭೂಷಣಿ ಪಾವನಿ ಪಾಹಿನಿರಂಜನಿ ರಂಜನಿ ||
+= ಅನುಪಲ್ಲವಿ
+ಪದ್ಮನಾಭಪ್ರಿಯ ಸೋದರಿ ಗೌರಿ ಪದ್ಮಪಾದಶಿವ ಕಾಮಸುಂದರಿ ||
+= ಚರಣ
+ಅಮರಾದಿ ವಿನುತೆ ಆದಿದೇವತೆ ಆಗಮಾದಿ ಸಕಲಾನಂದ ಗೀತೆ ||
+= ಅನುಪಲ್ಲವಿಯಂತೆ
+ವೇದದೇವತೆ ಓಂಕಾರ ಮಹಿತೆ ನಾದ ಬಿಂದುಯುತೆ ರಾಮದಾಸನುತೆ ||
+%page 208
+# ಪಲ್ಲವಿ
+|| . {s=ಪ R g=ದ್ಮ M=ರಾ} d d=ಗ s'=ಮ s'=ಣಿ | . {S'=ಭೂ . n=ಷ D=ಣಿ} | {s'=ಪಾ n d m g=ವ r} g=ನಿ ||
+|| . {r=ಪಾ G m=ಹಿ D=ನಿ s'=ರಂ n d m g=ಜ r} g=ನಿ | . s=ರಂ r g=ಜ | S=ನೀ . . ||
+--
+%page 209
+|| . {s=ಪ R g=ದ್ಮ M=ರಾ} d d=ಗ s'=ಮ s'=ಣಿ | {d=ಭೂ s' r' G' r'=ಷ S'=ಣಿ} | {s'=ಪಾ n d m g=ವ r} g=ನಿ ||
+* ಆರಂಭದಲ್ಲಿ «ಡಿ....» (ಡಿಟ್ಟೊ) ಎಂದಿದೆ; ಮೊದಲ ಸಂಗತಿಯ ಸ್ವರಗಳನ್ನೇ ಬರೆದಿದೆ / the book has ಡಿ.... (ditto) at the start; the notes of the first sangati are written out
+|| . {r=ಪಾ G m=ಹಿ D=ನಿ s'=ರಂ n d m g=ಜ r} g=ನಿ | . {n=ರಂ d m g r=ಜ g} | S=ನೀ . . ||
+--
+|| . {s=ಪ R g=ದ್ಮ M=ರಾ} d d=ಗ s'=ಮ s'=ಣಿ | {r'=ಭೂ r' s' n D} d=ಷ | S'=ಣಿ . . ||
+# ಅನುಪಲ್ಲವಿ
+|| . {d=ಪ D m=ದ್ಮ} d=ನಾ d s'=ಭ s'=ಪ್ರಿ s'=ಯ | . {s'=ಸೋ D s'=ದ R'=ರಿ} | {s'=ಗೌ r' G'} S'=ರೀ ||
+--
+|| . {d=ಪ D m=ದ್ಮ} d=ನಾ d s'=ಭ s'=ಪ್ರಿ s'=ಯ | {s'=ಸೋ r' g' M' r'=ದ G'=ರಿ} | {s'=ಗೌ r' G'} S'=ರೀ ||
+* ಆರಂಭದಲ್ಲಿ «ಡಿ....» (ಡಿಟ್ಟೊ) ಎಂದಿದೆ; ಮೊದಲ ಸಂಗತಿಯ ಸ್ವರಗಳನ್ನೇ ಬರೆದಿದೆ / the book has ಡಿ.... (ditto) at the start; the notes of the first sangati are written out
+|| . {d=ಪ G' r'=ದ್ಮ} s'=ಪಾ n d=ದ m=ಶಿ d=ವ | . {s'=ಕಾ n} d d=ಮ | {n=ಸುಂ d m g r=ದ g} s=ರೀ ||
+--
+%page 210
+|| . {d=ಪ G' r'=ದ್ಮ} s'=ಪಾ n d=ದ m=ಶಿ d=ವ | {m=ಕಾ d S'} n d=ಮ | {n=ಸುಂ d m g r=ದ g} s=ರೀ ||
+* ಆರಂಭದಲ್ಲಿ «ಡಿ....» (ಡಿಟ್ಟೊ) ಎಂದಿದೆ; ಹಿಂದಿನ ಸಂಗತಿಯ ಸ್ವರಗಳನ್ನೇ ಬರೆದಿದೆ / the book has ಡಿ.... (ditto) at the start; the notes of the sangati before are written out
+# ಚಿಟ್ಟೆ ಸ್ವರ
+|| . {r g m D S' N d m g r s} | {r g S . r s d,} | {s r g m d s' n d} ||
+|| {m g} {r g m d s' g m d s' r' m d s' r'} | {g' m' g' s' r' G' s'} | {n d m D m g s} ||
+|| {r g} || ; ಪದ್ಮರಾಗಮಣಿ
+# ಚರಣ
+|| . {d=ಅ D=ಮ D=ರಾ .} m=ದಿ g=ವಿ m=ನು d=ತೇ | . {s'=ಆ n d=ದಿ m G=ದೇ} | {s r G=ವ} S=ತೇ ||
+|| . {s=ಆ R g=ಗ} S=ಮಾ {D,=ದಿ . s=ಸ S=ಕ} | {r=ಲಾ G M=ನಂ . D=ದ} | {m=ಗೀ d S'} D=ತೇ ||
+* ಕೊನೆಯ ಭಾಗದ «ಸಾ»ಗೆ ಪುಸ್ತಕದಲ್ಲಿ ಚುಕ್ಕೆ ಇಲ್ಲ; ದ-ದ ನಡುವೆ ತಾರ ಸ ಎಂದು ತೆಗೆದುಕೊಂಡಿದೆ / the saa of the last bar has no dot in the book; taken as upper sa, between da and da

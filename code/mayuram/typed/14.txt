@@ -1,0 +1,62 @@
+title: ಕಾಮಿತಾರ್ಥ ಫಲದಾಯಕಃ ಶ್ರೀಹರಿಃ
+by: ಮಾಯೂರಂ ವಿಶ್ವನಾಥ ಶಾಸ್ತ್ರಿ
+raga: ವರುಣಪ್ರಿಯ
+tala: ಆದಿ
+pages: 33-35
+aro: s r2 g2 m1 p d3 n3 s'
+ava: s' n3 d3 p d3 m1 g2 r2 s
+book: ಶ್ರೀ ಹರಿಯ ಮೇಲೆ ಕೃತಿ; ಆದಿತಾಳ (ವಿಳಂಬಕಾಲ)
+note: ಸಾಹಿತ್ಯದಲ್ಲಿ «ಫಲದಾಯಕಃ», «ಪಾತು», «ಹೃದಯಾಂತರ್ಯಾಮಿ», «ಭಕ್ತಮಣಿ» ಪುಸ್ತಕದ ತಪ್ಪು-ಒಪ್ಪು ಪಟ್ಟಿಯಂತೆ / «ಫಲದಾಯಕಃ», «ಪಾತು», «ಹೃದಯಾಂತರ್ಯಾಮಿ», «ಭಕ್ತಮಣಿ» follow the errata list of the book
+= ಪಲ್ಲವಿ
+ಕಾಮಿತಾರ್ಥ ಫಲದಾಯಕಃ ಶ್ರೀಹರಿ ಮಾಂ ಪಾತು ಶ್ರೀ ವಸುಧಾಧಿಪಃ ಶ್ರೀಹರಿಃ
+= ಅನುಪಲ್ಲವಿ
+ಸ್ವಾಮಿ ಸಾಧು ಹೃದಯಾಂತರ್ಯಾಮಿ ಕರಿವರಪ್ರದಃ ಶ್ರೀ ಹರಿಃ
+= ಚರಣ
+ಸೀತಾ ಲಕ್ಷ್ಮಣ ಭರತ ರಿಪುಘ್ನ ವರುಣಪ್ರಿಯ ವಾತಾತ್ಮಜ ಭಕ್ತಮಣಿ
+ಸಮೇತಃ ಶ್ರೀ ರಾಮನಾಥಸ್ಸದಾವಿಶ್ವ ಗೀತಃ ಸುಖಂ ಮಾಂ ಪಾತು ಶ್ರೀಹರಿಃ
+%page 34
+# ಪಲ್ಲವಿ
+|| . . G=ಕಾ . r=ಮಿ {r=ತಾ s N,} S S=ರ್ಥ r=ಫ g M=ಲ | . . p=ದಾ D . p=ಯ m | G=ಕಾ . . p=ಶ್ರೀ m g r ||
+--
+|| s=ಹ r=ರಿ G=ಕಾ . r=ಮಿ {r=ತಾ s N,} S S=ರ್ಥ r=ಫ g {g=ಲ p p m} | M {p=ದಾ D . n S' n D . .} | {d=ಕಾ d p m} G {m p=ಶ್ರೀ D p m g r} ||
+* ಮಂದ್ರ ನೀ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added; «ಗಾ,ಮ»ದ «,» ತಾಳಕ್ಕೆ ಹೆಚ್ಚು, ಬಿಟ್ಟಿದೆ / the «,» of «ಗಾ,ಮ» is too much for the tala, left out
+--
+|| {s=ಹ n, s=ರಿ r g=ಕಾ r m g G . r=ಮಿ s=ತಾ r g r r s N,} S=ರ್ಥ r=ಫ g {g=ಲ p p m} | M {p=ದಾ D . n s' R' {g' r' s' n} D=ಯ} | {d=ಕಾ d p m} G {g=ಶ್ರೀ m g m d d p m} ||
+! «ಮಗಗಾರಿ» ಕೆಳಗೆ ಮುದ್ರಣದಲ್ಲಿ ಎರಡನೇ ಅಡಿಗೆರೆ ಇದೆ; ತಾಳಕ್ಕೆ ಹೊಂದದ್ದರಿಂದ ಬಿಟ್ಟು, «ಗಾ»ವನ್ನು ಒಂದು ಮಾತ್ರೆ ಉದ್ದ ಮಾಡಿದೆ / the print has a second underline under «ಮಗಗಾರಿ»; left out because it does not fit the tala, and «ಗಾ» made one unit longer
+--
+|| {g=ಹ r=ರಿ S} {R=ಮಾಂ . g} M P=ಪಾ d m P=ತು D=ಶ್ರೀ N | S'=ವ R'=ಸು {g'=ಧಾ m' g' r' S'=ಧಿ . n} | {D=ಪ . d} P {s'=ಶ್ರೀ n d d p m g r} ||
+--
+|| {s=ಹ n, s=ರಿ r m=ಮಾಂ g r g p m g m d=ಪಾ p m p d d p d s'=ತು n d n s'=ಶ್ರೀ r' s' r' g' m' g' r'} | {s' n} s'=ವ R'=ಸು {g'=ಧಾ m' g' r' s'=ಧಿ r' s' n} | {d=ಪ n d d p d p m g=ಶ್ರೀ m p d p m g r} ||
+! «ಸರೀ» ಮುದ್ರಣದಲ್ಲಿ ಅಡಿಗೆರೆಯೊಳಗಿದೆ; ತಾಳಕ್ಕೆ ಹೊರಗೆ ತೆಗೆದಿದೆ / «ಸರೀ» is under the underline in the print; taken out of it to fit the tala
+|| {s=ಹ n, s=ರಿ r} || ; ಕಾಮಿತ
+# ಅನುಪಲ್ಲವಿ
+|| . . r=ಸ್ವಾ g M=ಮಿ . . P=ಸಾ D N S'=ಧು | s' r' g'=ಹೃ r'=ದ S'=ಯಾಂ . n | D . . {d P m} G=ತ ||
+--
+|| R=ರ್ r=ಯಾ G {p=ಮಿ m} M P=ಸಾ {{P n d} D {D s' n} N {N=ಧು r' s'} S'} | s' r' g'=ಹೃ r'=ದ {s'=ಯಾಂ r' g' r' r' s' N} | D P {d d p m} p=ತ d ||
+! «ಪಾನಿದದಾ ದಾಸನಿನೀ ನೀರಿಸಸಾ» ತಾಳಕ್ಕೆ ಹೆಚ್ಚು; ಎರಡನೇ ಅಡಿಗೆರೆಗಳನ್ನು ಊಹಿಸಿ ಸೇರಿಸಿದೆ / «ಪಾನಿದದಾ ದಾಸನಿನೀ ನೀರಿಸಸಾ» is too long for the tala; second underlines are added by guess
+%page 35
+--
+|| n s'=ರ್ {r'=ಯಾ g' r'} r'=ಮಿ {s' N} s' r' G'=ಕ {s'=ರಿ r' g' M' .} g'=ವ R'=ರ | . . {g'=ಪ್ರ r' s' n} S'=ದಾ . . | . . . . . . s'=ಅಂ r' ||
+! «ಗರೀ»ಯನ್ನು ಅಡಿಗೆರೆಯ ಹೊರಗೆ ತೆಗೆದುಕೊಂಡಿದೆ (ಮುಂದಿನ ಸಂಗತಿಯಂತೆ) / «ಗರೀ» is taken as outside the underline, as in the next sangati
+--
+|| n=ತ s'=ರ್ {r'=ಯಾ g' r' g' r'=ಮಿ s' {N . s'}} R' G'=ಕ {s'=ರಿ r' g' m' p' m'} g'=ವ R'=ರ | . . {g'=ಪ್ರ r' s' n} D=ದಾ d m | P . . {g=ಶ್ರೀ m p d p m g r} ||
+* «ಗರಿಸನಿ»ಯ ಮೊದಲಿನ «;» ಸಾಹಿತ್ಯದ ಸಾಲಿನಂತೆ ಸೇರಿಸಿದೆ / the «;» before «ಗರಿಸನಿ» is added from the word line
+|| {s=ಹ n, s=ರಿ r} || ; ಕಾಮಿತ
+# ಚಿಟ್ಟೆಸ್ವರ
+|| {s n, s r} G . . g m p d d p m p g m | P . . n s' n d | . p m d p m g r ||
+|| s r g M g m p m P d p D n | S' . . s' n d d | p m d P m g r ||
+|| s r g m p d d p n n s' r' g' r' g' m' | g' r' s' r' g' r' s' n | d p n n s' n S' ||
+|| . . r' g' r' m' g' r' s' n D p d n s' | g' R' S' n d p | . M g r S n, ||
+* «ಮಗ» ಮುದ್ರಣದಲ್ಲಿ ಮಸುಕು; ತಾಳಕ್ಕೆ «ಮಾಗ» ಮಾಡಿದೆ / «ಮಗ» is blurred in the print; made «ಮಾಗ» to fit the tala
+|| s r || ; ಕಾಮಿತ
+# ಚರಣ
+|| . . P=ಸೀ D=ತಾ {d=ಲ P m} p=ಕ್ಷ್ಮ m {g=ಣ m G} g=ಭ m P=ರ | P=ತ {p=ರಿ m G} g=ಪು m P=ಘ್ನ | D=ವ p=ರು d N=ಣ S'=ಪ್ರಿ ||
+* «ಪಮಗಾ»: ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / underline missing in the print, added to fit the tala
+|| S'=ಯ {p=ವಾ d P} D=ತಾ . . M=ತ್ಮ . . G=ಜ M | P=ಭ . . D=ಕ್ತ . . | M=ಮ . . N=ಣಿ . . ||
+|| . s'=ಸ r'=ಮೇ s' g' R'=ತಾ . {r'=ಶ್ರೀ g' M'} g' r'=ರಾ g' r'=ಮ {S'=ನಾ r' {g' r'}} | s' r' {r'=ಥ s' N} s'=ಸ n D=ದಾ | . . P=ವಿ {D d m} P=ಶ್ವ ||
+|| . . P=ಗೀ . . d=ತಾ D . p=ಸು m {m P m} G=ಖಂ | . . m=ಮಾಂ g M p=ಪಾ m | P d=ತು p D s'=ವಿ r' ||
+* ಮೊದಲ «ಪಾ,» ಒಂದು ಮಾತ್ರೆ ಕಡಿಮೆ; «ಪಾ;» ಮಾಡಿದೆ / the first «ಪಾ,» is one unit short; made «ಪಾ;»
+--
+|| g'=ಶ್ವ m' p=ಗೀ d P {p=ತ n n d d D .} p=ಸು m {m P m} G=ಖಂ | . . {m=ಮಾಂ p m g} M {d=ಪಾ d p m} | P {p=ತು d D p m P p=ಶ್ರೀ m g r} ||
+! ಮೊದಲ ಭಾಗ ತಾಳಕ್ಕೆ ಒಂದೂವರೆ ಮಾತ್ರೆ ಕಡಿಮೆ; «ಪದಪಾ {ಪನಿನಿದದಾ,}» ಮಾಡಿದೆ. «ಗಮ» ಯಾವ ಸ್ಥಾಯಿ ಎಂಬುದು ಸ್ಪಷ್ಟವಿಲ್ಲ / the first part is one and a half units short; made «ಪದಪಾ {ಪನಿನಿದದಾ,}». The octave of «ಗಮ» is not clear
+|| {s=ಹ n, s=ರಿ r} || ; ಕಾಮಿತ

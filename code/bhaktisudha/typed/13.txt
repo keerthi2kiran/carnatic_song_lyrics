@@ -1,0 +1,38 @@
+title: ಚಲಿಯೇ ಕುಂಜನ ಮೋ
+by: ಸ್ವಾತಿ ತಿರುನಾಳ್
+raga: ಬೃಂದಾವನ ಸಾರಂಗ
+tala: ಆದಿ
+pages: 26-27
+aro: s r m p n s'
+ava: s' n p m r s
+book: 22 ನೇ ಮೇಳದಲ್ಲಿ ಜನ್ಯ; ಆರೋಹಣದಲ್ಲಿ ನಿ₃, ಅವರೋಹಣದಲ್ಲಿ ನಿ₂; ಹಿಂದಿ ಭಜನೆ
+= ಪಲ್ಲವಿ
+ಚಲಿಯೇ ಕುಂಜನ ಮೋ ತುಂಹಂಮಿಲ ಶ್ಯಾಮಹರೀ
+= ಚರಣ
+ದೇಖೋ ಜಮುನಾರೇ ಬಹಿಸುಂದರ - ಅತಿ ನೀರಭರೀ
+
+ಛೋಡಿಯೇ ಕೈಸೇ ಮೋಕೂ ಮೈತೋ - ತೇರೋ ಹಾತಧರೀ
+
+ಸುನಿಯೇ ಕೋಯಲ ಕೇ ಬೋಲ್ ಪಿಯಾ ಕ್ಯಾಕಹರೀ
+# ಪಲ್ಲವಿ
+|| . {s'=ಚ S'=ಲಿ n=ಯೇ P .} {m=ಕುಂ R} {s=ಜ n, S=ನ} | R=ಮೋ . . | . {r=ತುಂ r s S .} ||
+* ಮೊದಲ ಭಾಗ ಅರ್ಧ ಅಕ್ಷರ ಕಡಿಮೆ, «ಸ ನಿ» ಗೆ ಒಂದು ಗೆರೆ ಮಾಡಿದೆ; ಕೊನೆಯ ಭಾಗದ «;» ಅನ್ನು ಮುಂದಿನ ಸಾಲುಗಳಂತೆ «,» ಮಾಡಿದೆ / the first part is half a unit short, so «sa ni» is given one underline; the «;» of the last part is made «,» as in the next lines
+--
+|| . {{s'=ಚ n r'=ಲಿ s'}} {n=ಯೇ P n p} {m=ಕುಂ R s=ಜ n, S=ನ} | {r=ಮೋ s m r p m R} | . {r=ತುಂ r s S .} ||
+! ಮೊದಲ ಭಾಗ ¾ ಅಕ್ಷರ ಹೆಚ್ಚು; «ಸ ನೀ ರೀ ಸಾ» ವನ್ನು «ಸ ನಿ ರಿ ಸ» ಮಾಡಿದೆ / the first part is three quarters of a unit too long; «sa nii rii saa» is made «sa ni ri sa»
+|| . {r=ಹ R=ಮ m=ಮಿ M=ಲ} P=ಶ್ಯಾ n=ಮ n=ಹ | S'=ರೀ . . | . . {p n m p} ||
+--
+|| . n=ಚ {{r'=ಲಿ s' S'}} {n=ಯೇ p n p} {m=ಕುಂ R} {{s=ಜ n,}} s=ನ | {m=ಮೋ r p m n p m r} | . {r=ತುಂ r s S .} ||
+* ಮೊದಲ ಭಾಗ ಅರ್ಧ ಅಕ್ಷರ ಹೆಚ್ಚು; «ನಿ ಪಾ ನಿ ಪ» ದ «ಪಾ» ವನ್ನು «ಪ» ಮಾಡಿದೆ / the first part is half a unit too long; the paa of «ni paa ni pa» is made pa
+%page 27
+|| . {r=ಹ R=ಮ m=ಮಿ M=ಲ p=ಶ್ಯಾ n m P n=ಮ N=ಹ} | {n=ರಿ s' r' m' s' R' .} | {s' n p n m P .} || ; ಚಲಿಯೇ
+# ಚರಣ
+|| . {R=ದೇ . M=ಖೋ .} p=ಜ p=ಮು P=ನಾ | {. . . P=ರೇ p=ಬ P=ಹ} | {m=ಸುಂ p m R n,=ದ S=ರ} ||
+--
+|| . {r=ದೇ r s s m=ಖೋ m r r p=ಜ p=ಮು n m=ನಾ P} | . {P=ರೇ . p=ಬ P=ಹ} | {s=ಸುಂ r p m r r=ದ S=ರಾ} ||
+|| . {n=ಅ M=ತಿ} P {. P=ನೀ . n=ರ N=ಭ} | S'=ರಿ . . | {n s' r' m' s' R' .} ||
+* ಮೊದಲ ಭಾಗ 1 ಅಕ್ಷರ ಕಡಿಮೆ; ಮೊದಲ «ಪಾ» ದ ಗೆರೆ ತೆಗೆದು «,» ಅನ್ನು ಗೆರೆಯಲ್ಲಿ ಸೇರಿಸಿದೆ; ಕೊನೆಯ ಭಾಗ 1 ಅಕ್ಷರ ಹೆಚ್ಚು, ಮೊದಲ «,» ತೆಗೆದಿದೆ / the first part is one unit short: the underline of the first paa is dropped and the «,» after it put under the next underline; the last part is one unit too long and its first «,» is dropped
+--
+|| . {r'=ಅ s' N} {m=ತಿ P .} {P=ನೀ . n=ರ N=ಭ} | S'=ರೀ n s' | {r' m' s' r' n s' p n} ||
+! ಮೊದಲ ಭಾಗ 1½ ಅಕ್ಷರ ಕಡಿಮೆ: «ರಿ ಸ ನೀ» ಗೆ ಒಂದು ಗೆರೆ ಮಾಡಿ, «ಮ ಪಾ» ನಂತರ «.» ಸೇರಿಸಿದೆ; ಎರಡನೆಯ ಭಾಗದ «ನಿ ಸ» ಗೆರೆ ತೆಗೆದಿದೆ / the first part is 1½ units short: «ri sa nii» is given one underline and a dot added after «ma paa»; the underline of «ni sa» in the second part is dropped
+|| {m p} || ; ಚಲಿ

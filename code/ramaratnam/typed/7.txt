@@ -1,0 +1,57 @@
+title: ಜ್ಯೋತಿರ್ಮಯ ರೂಪಾಯ
+by: ವಿ. ರಾಮರತ್ನಂ
+raga: ಸುರಟಿ
+tala: ಮಿಶ್ರ ಲಘು
+pages: 22-24
+aro: s r m p n s'
+ava: s' n d p m g m R s
+note: ರಾಗದ ಸ್ವರಗಳು ಪುಸ್ತಕದ ಕೊನೆಯ ರಾಗಗಳ ಪಟ್ಟಿಯಿಂದ (28 ರಲ್ಲಿ ಜನ್ಯ) / the scale is from the raga table at the end of the book (from mela 28)
+= ಪಲ್ಲವಿ
+ಜ್ಯೋತಿರ್ಮಯ ರೂಪಾಯ ಸಂಕೇರುಹ ಲೋಚನಾಯ
+ವಾರಿಜಭವ ವಂದಿತಾಯ ಚಿದಾನಂದ ಸ್ವರೂಪಾಯ
+= ಅನುಪಲ್ಲವಿ
+ಕಾರ್ತಿಕೇಯಾಯ ವರೇಣ್ಯಾಯ ಪ್ರಣತಾರ್ಥಿಹರಾಯ
+ರಾಗದ್ವೇಷ ವಿನಾಶಾಯ ಜಗತ್ಪೂಜ್ಯ ಚರಣಾಯ
+= ಚರಣ
+ಸನಕಾದಿ ವಂದಿತ ಷಟ್ಕರೀಟ ಧರಾಯ
+ಅನಾಥನಾಥಾಯ ಅಪ್ರಮೇಯಾಯ
+ಮನೋರಥ ಫಲಪ್ರದಾಯ ಪರಬ್ರಹ್ಮ ಸ್ವರೂಪಾಯ
+ರಾಮ ಕರಾರ್ಚಿತ ದೇವ ಸೇನೇಶಾಯ
+%page 22
+# ಪಲ್ಲವಿ
+|| {. . . . p=ಜ್ಯೋ m P=ತಿ . s' n=ರ್ಮ d P=ಯ || m=ರೂ g P . m r=ಪಾ . r m s r=ಯ . s} ||
+* ಎರಡನೆಯ ಭಾಗ 1 ಅಕ್ಷರ ಕಡಿಮೆ; «ಪಾ» ನಂತರ «ೀ» ಸೇರಿಸಿದೆ / the second part is one unit short; a hold is added after «paa»
+--
+|| {S . . r=ಜ್ಯೋ m p=ತಿ n S' n=ರ್ಮ d P=ಯ || m=ರೂ p n d p d M=ಪಾ . g r m S=ಯ} ||
+--
+|| {. . . . r=ಜ್ಯೋ m p=ತಿ n {S' r' s'} n=ರ್ಮ d P=ಯ || m=ರೂ p n d p d M=ಪಾ . g r s=ಯ n, s} ||
+|| {. . . . r=ಪಂ m s=ಕೇ r . s s=ರು n,=ಹ S} || R=ಲೋ m=ಚ P=ನಾ . p=ಯ ||
+|| {. . . . r=ವಾ m . p=ರಿ n=ಜ .} n=ಭ n=ವ || {s'=ವಂ n r' s'=ದಿ n r' s'=ತಾ n n d} p p=ಯ ||
+|| {r=ಚಿ m p=ದಾ n S' s'=ನಂ n n d} P=ದ || {n=ಸ್ವ . . d {p=ರೂ m M} m=ಪಾ g r g r s n,=ಯ s} || ; ಜ್ಯೋತಿರ್ಮಯ
+# ಅನುಪಲ್ಲವಿ
+|| {. . . P=ಕಾ p=ರ್ತಿ p=ಕೇ n . m=ಯಾ} . p=ಯ || {p=ವ r'=ರೇ s' n n . d n=ಣ್ಯಾ S'} . s'=ಯ ||
+* ಎರಡನೆಯ ಭಾಗ 1 ಅಕ್ಷರ ಹೆಚ್ಚು; ಒಂದು «ೀ» ತೆಗೆದಿದೆ / the second part is one unit too long; one hold is dropped
+%page 23
+|| {. . . n=ಪ್ರ D=ಣ n=ತಾ S' n r' . S'=ರ್ಥಿ || n=ಹ r' s' n=ರಾ . d} n S' s'=ಯ ||
+--
+|| {. . r'=ಕಾ s' n=ರ್ತಿ d p=ಕೇ n . m=ಯಾ} . p=ಯ || {P=ವ r'=ರೇ s' n d n=ಣ್ಯಾ s' r' m' s' r' S'=ಯ} ||
+|| {. . . n=ಪ್ರ D=ಣ n=ತಾ S' n r' . S'=ರ್ಥಿ || n=ಹ r' s' n=ರಾ . d} n S' s'=ಯ ||
+--
+|| {. . r'=ಕಾ s' n=ರ್ತಿ d p=ಕೇ n . m=ಯಾ} . p=ಯ || {P=ವ r'=ರೇ s' n d n=ಣ್ಯಾ s' r' m' s' r' S'=ಯ} ||
+|| . n=ಪ್ರ n=ಣ {S'=ತಾ r' m' s' r' n=ರ್ಥಿ s' || s'=ಹ r' m'=ರಾ r' s' n S' . n} s'=ಯ r' ||
+|| {r'=ರಾ . . r'=ಗ . . r'=ದ್ವೇ . r' m' s' r' . s'=ಷ || s'=ವಿ n r'=ನಾ s' n d} p=ಶಾ n s'=ಯ r' ||
+|| {n=ಜ . . r'=ಗ S' s'=ತ್ಪೂ s' n d P P=ಜ್ಯ || r=ಚ m p=ರ s' n d {p=ಣಾ p M} . g r m m=ಯ s} ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| {m P m p n d p m g p m r . || r m s r . s n, s r . p m P} ||
+|| {r m p n . m p n . m p s' n s' || p r' s' s' n d n s' r' s' n d P} ||
+|| {n n s' n . d n s' r' m' . g' p' m' || r' . . r' m' s' r' s' n d n S' r'} ||
+|| {. n r' s' n d n S' n . s' n n || d p n D p . n d p m g p m} ||
+! «ನಿೀಸನಿನಿ ‖ ದಪನಿದಾ» ಕೆಳಗಿನ ಗುರುತುಗಳು ಮುದ್ರಣದ ಕಲೆಗಳೆಂದು ತಿಳಿದಿದೆ (ಮಂದ್ರವಲ್ಲ) / the marks below «ni . sa ni ni ‖ da pa ni daa» are taken as smudges of the print, not as signs of the lower octave
+|| {. r . s} || ; ಜ್ಯೋತಿರ್ಮಯ
+# ಚರಣ
+|| {. . r=ಸ m r=ನ . r=ಕಾ P m} P=ದಿ || {m=ವಂ p n d P m=ದಿ g p m} r=ತ . ||
+|| {r=ಷ . . M=ಟ್ಕ .} r=ರೀ . S=ಟ || {n,=ಧ s r M=ರಾ . m g p m} r=ಯ . ||
+%page 24
+|| {. . . . r=ಅ . r=ನಾ P m} P=ಥ || {p=ನಾ n {S' r' s'} n r' s'=ಥಾ s' n d} P=ಯ ||
+|| {. . M=ಅ M p s' n d} P=ಪ್ರ || {p=ಮೇ m n d {p m M} m=ಯಾ g p m} r=ಯ . ||
+* «ಮನೋರಥ … ದೇವಸೇನೇಶಾಯ» ಅನುಪಲ್ಲವಿಯಂತೆ / the rest of the charana is sung like the anupallavi

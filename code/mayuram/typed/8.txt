@@ -1,0 +1,46 @@
+title: ಮಾತಾ ಸದಾ ಅವತುಮಾಂ
+by: ಮಾಯೂರಂ ವಿಶ್ವನಾಥ ಶಾಸ್ತ್ರಿ
+raga: ಆಭೋಗಿ
+tala: ರೂಪಕ
+pages: 22-24
+aro: s r2 g2 m1 d2 s'
+ava: s' d2 m1 g2 r2 s
+book: 22ನೇ ಮೇಳ ಜನ್ಯ
+note: ಸ್ವರಭೇದಗಳನ್ನು ಪುಸ್ತಕ ಕೊಟ್ಟ ಮೇಳದಿಂದ ಹಾಕಿದೆ / swara varieties are filled in from the mela named in the book
+= ಪಲ್ಲವಿ
+ಮಾತಾ ಸದಾ ಅವತುಮಾಮ್ ಮದಶಾಲಿನೀ ಜಗನ್ (ಮಾತಾ)
+= ಅನುಪಲ್ಲವಿ
+ಸಾ ದಾಸ ಕ್ಷೇಮಕರೀ ಸದಾಶಿವ ಮನೋಹರೀ ಶ್ರೀ (ಮಾತಾ)
+= ಚರಣ
+ಕಾಮಕೋಟಿ ಮಹಾಪದ್ಮ ಪೀಠಾಲಯೇ
+ಕಾಮೇಶ ಹೃನ್ನಿಲಯಾ ವಿಶ್ವಕಲ್ಪಿತ ಕರುಣಾಲಯಾ ಶ್ರೀ (ಮಾತಾ)
+%page 23
+# ಪಲ್ಲವಿ
+|| M=ಮಾ . D=ತಾ s'=ಸ | D=ದಾ m {g=ಅ r G=ವ} g=ತು || M=ಮಾಂ . . m=ಮ d=ದ | S'=ಶಾ d=ಲಿ {M=ನೀ g r=ಜ G=ಗನ್} ||
+! «ಗರಿಗಾಗ», «ಮಾ, ಗರಿಗಾ» ತಾಳಕ್ಕೆ ಹೆಚ್ಚು; ಅಡಿಗೆರೆ ಸೇರಿಸಿ, «,» ಬಿಟ್ಟು ಹೊಂದಿಸಿದೆ / «ಗರಿಗಾಗ» and «ಮಾ, ಗರಿಗಾ» are too long for the tala; fitted by adding an underline and dropping the «,»
+--
+|| m=ಮಾ d m D=ತಾ {r'=ಸ s'} | D=ದಾ m {G=ಅ r s=ವ r g=ತು} || M=ಮಾಂ . . m=ಮ d=ದ | {s'=ಶಾ d r' s' D=ಲಿ M=ನೀ . g=ಜ r=ಗ g=ನ್} ||
+--
+|| m=ಮಾ d m D=ತಾ s'=ಸ | {D=ದಾ r' s' d m G=ಅ r s=ವ r g=ತು} || M=ಮಾಂ . . m=ಮ d=ದ | {s'=ಶಾ d r' s' D=ಲಿ M=ನೀ . g=ಜ r=ಗ g=ನ್} ||
+* «ದಮ»: ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / underline missing in the print, added to fit the tala
+--
+|| m=ಮಾ d m D=ತಾ s'=ಸ | {d=ದಾ s' R' {g' r' r' s'} d=ಅ m g=ವ r G=ತು} || m=ಮಾಂ d M {m=ಮ d m=ದ d} | {s'=ಶಾ r' g' r' s'=ಲಿ d M=ನೀ g r=ಜ G=ಗನ್} || ; ಮಾತಾ
+! «ಗರಿರಿಸ» ಕೆಳಗೆ ಎರಡನೇ ಅಡಿಗೆರೆ ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / a second underline is added under «ಗರಿರಿಸ» to fit the tala
+# ಅನುಪಲ್ಲವಿ
+|| S'=ಸಾ . D=ದಾ s'=ಸ | R'=ಕ್ಷೇ s'=ಮ {r'=ಕ g'} R'=ರೀ || {S'=ಸ R'=ದಾ g' r' r'=ಶಿ s' D=ವ S'=ಮ} | {d=ನೋ s' D M=ಹ g=ರೀ R g=ಶ್ರೀ m d} ||
+* «ರಿಗ»: ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / underline missing in the print, added to fit the tala
+--
+|| {s'=ಸಾ r' r' s' D} S'=ದಾ s'=ಸ | {r'=ಕ್ಷೇ g' r' g'} m'=ಮ g'=ಕ R'=ರೀ || {S'=ಸ R'=ದಾ g' r' r'=ಶಿ s' D=ವ S'=ಮ} | {d=ನೋ s' D M=ಹ g=ರೀ R g=ಶ್ರೀ m d} ||
+--
+|| {s'=ಸಾ r' {s' r' g' r'} s' d} S'=ದಾ s'=ಸ | {d=ಕ್ಷೇ s' r' g'} m'=ಮ g'=ಕ R'=ರೀ || {r'=ಸ s' r'=ದಾ g' M'} g'=ಶಿ r'=ವ s'=ಮ | {g'=ನೋ r' r' s'=ಹ s' d=ರೀ M g g=ಶ್ರೀ r g} || ; ಮಾತಾ
+! ಮೊದಲ ಎರಡು ಭಾಗಗಳ ಅಡಿಗೆರೆಗಳು ಸ್ಪಷ್ಟವಿಲ್ಲ; ಹಿಂದಿನ ಸಂಗತಿಯಂತೆ ತಾಳಕ್ಕೆ ಹೊಂದಿಸಿದೆ («ಗಾರೀ» → «ಗರೀ») / the underlines of the first two parts are not clear; fitted to the tala after the sangati before («ಗಾರೀ» → «ಗರೀ»)
+# ಚರಣ
+|| G=ಕಾ m=ಮ D=ಕೋ d=ಟಿ | m=ಮ d s'=ಹಾ s'=ಪ d=ದ್ಮ m || {m=ಪೀ g g r S} R=ಠಾ g=ಲ | M=ಯೇ . . d=ಅಂ m=ಬ ||
+%page 24
+--
+|| {G=ಕಾ r g M=ಮ d=ಕೋ m D D=ಟಿ} | {m=ಮ d m=ಹಾ d r' s'} s'=ಪ d=ದ್ಮ m || {m=ಪೀ g G r s} R=ಠಾ g=ಲ | M=ಯೇ . {d=ಅಂ s' D=ಬ M} ||
+|| d=ಕಾ m d=ಮೇ s' p=ಶ s'=ಹೃ | {r'=ನ್ನಿ g' r'=ಲ g'} s'=ಯಾ r' s'=ವಿ r'=ಶ್ವ || g'=ಕ m' g'=ಲ್ಪಿ g'=ತ s'=ಕ r'=ರು | {s'=ಣಾ d r' s'} d=ಲ {M=ಯಾ . m=ಶ್ರೀ g m} ||
+! «ದಮದಸಪಸ»: ಈ ರಾಗದಲ್ಲಿ ಪ ಇಲ್ಲ; ಮುದ್ರಣದಂತೆ ಇಟ್ಟಿದೆ. ಕೊನೆಯಲ್ಲಿ «ಸ»ವನ್ನೂ ಅಡಿಗೆರೆಯೊಳಗೆ ತೆಗೆದುಕೊಂಡಿದೆ / the raga has no pa; kept as printed. In the last part «ಸ» too is taken under the underline
+--
+|| {{D=ಕಾ r' s'} d m} d=ಮೇ p d=ಶ s'=ಹೃ | {r'=ನ್ನಿ g' r'=ಲ g'} s'=ಯಾ r' {r'=ವಿ s' d=ಶ್ವ s'} || {r'=ಕ g' M'} r'=ಲ್ಪಿ g'=ತ s'=ಕ r'=ರು | {{R'=ಣಾ g' r' S' r' s' D=ಲ s' d M=ಯಾ d m g r} g=ಶ್ರೀ r g} || ; ಮಾತಾ
+! «ದಪದಸ»: ಪ ಮುದ್ರಣದಂತೆ. ಕೊನೆಯ ಭಾಗಕ್ಕೆ ಎರಡನೇ ಅಡಿಗೆರೆ, «ಗರಿಗ»ಕ್ಕೆ ಒಂದು ಅಡಿಗೆರೆ ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / pa as printed. In the last part a second underline, and one under «ಗರಿಗ», are added to fit the tala

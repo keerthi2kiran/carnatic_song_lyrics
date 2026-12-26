@@ -1,0 +1,98 @@
+title: ಕಾಮಿತೇ ಕರುಣಾನ್ವಿತೇ (ಭಾರತಮಾತೆಯ ಮೇಲೆ)
+by: ಮಾಯೂರಂ ವಿಶ್ವನಾಥ ಶಾಸ್ತ್ರಿ
+raga: ತೋಡಿ
+tala: ಆದಿ
+pages: 37-44
+aro: s r1 g2 m1 p d1 n2 s'
+ava: s' n2 d1 p m1 g2 r1 s
+book: ಅ: ಸ ನಿ ದ ಪ ದ ಮ ಗ ರಿ ಸ; ಆದಿತಾಳ (ವಿಳಂಬಕಾಲ); ಮದ್ರಾಸ್ ಮ್ಯೂಸಿಕ್ ಅಕಾಡಮಿ ಕೃತಿ ಸ್ಪರ್ಧೆಯಲ್ಲಿ ಬಹುಮಾನ ಪಡೆದ ಕೃತಿ
+note: ಸ್ವರಭೇದಗಳು ಪುಸ್ತಕದಲ್ಲಿ ಇಲ್ಲ; 8ನೇ ಮೇಳದಂತೆ ಹಾಕಿದೆ / the book gives no swara varieties; filled in as the 8th mela
+note: ಸಾಹಿತ್ಯದಲ್ಲಿ «ಬ್ರಹ್ಮಪುತ್ರ» ಪುಸ್ತಕದ ತಪ್ಪು-ಒಪ್ಪು ಪಟ್ಟಿಯಂತೆ / «ಬ್ರಹ್ಮಪುತ್ರ» follows the errata list of the book
+= ಪಲ್ಲವಿ
+ಕಾಮಿತೇ ಕರುಣಾನ್ವಿತೇ - ಕಮನೀಯ ಪೂರಿತೇ - ಭಾರತಿಹಿತೇ
+= ಅನುಪಲ್ಲವಿ
+ನೌಮಿತೇ ಹಿಮಸೇತು ಸುಸ್ಥಿತೇ - ಅಭಿರಾಮೇತೇ ಯಶಸ್ಸರ್ವತಃ ಶ್ರೂಯತೇ
+= ಚರಣ 1
+ಧ್ಯೇಯೇ ಸುಖನಿಲಯೇ - ಶ್ರೀಮತೋ ಜಾಯೇ ರಹಿತಲಯೇ - ದಿಶಿದಿಶಿ
+ಗೇಯೇ ಮಂತ್ರಾಲಯೇ - ಸಕಲರಸ ಕಾಯೇ ತ್ವಾಮಹಂ ಕಲಯೇ
+ಗಂಗಾದಿ ಸಿಂಧು ಗೋದಾವರೀ ಬ್ರಹ್ಮಪುತ್ರ ಕಾವೇರೀ ನರ್ಮದೋತ್
+ತುಂಗಾಚಲ ಹಿಮಾದ್ರಿ ಮೇರುವಿಂಧ್ಯಾದಿ ಶೋಭಿತೇ ವಿಶ್ವ ಕೀರ್ತಿತೇ-ಹೇ
+= ಚರಣ 2
+ಅಂಬ ಶರಣಾಗತ ರಕ್ಷಣೇ ಸುಮುಖಿ - ಸಕಲ ಮೂಲಿಕೌಷಧಿ ಸಹಿತೇ
+ಅಂಬ ಕನಕಮಣಿ ರಜತ ಕುಲಜನನೀ - ಕಲುಷರಹಿತ ಬುಧ ಜನವಿಹಿತೇ
+ಅಂಬ ದುರಿತ ಕ್ಷಯ ಕಾರಕೇ ಅನಂತ ಕ್ಷೇತ್ರ ವರ ನಗರ ಸಂಮಿಳಿತೇ ಜಗ
+ದಂಬ ರಾಮಾನುಜ ಮಧ್ವ ಶಂಕರ-ತ್ರಿಮತ ಸ್ಥಾಪಕಾರ್ಚಿತ ಪದೇ ನುತೇ
+ಯಾವದಿಹ ಪಂಚಭೂತಾವೇದಾ-ಯಾವದರ್ಕ ಚಂದ್ರಾರುಣ ದೇವಾ
+ಯಾವದನಘ ವಿಶ್ವಕೃತಗುಣ ಗೀತಾ ಸ್ಥಾವದಂಬ ಜನನೀ ಜಯಜಯ ಭಾರತಿ ಹೇ
+%page 38
+# ಪಲ್ಲವಿ
+|| . . G=ಕಾ . . r=ಮಿ s r=ತೇ g M . . g=ಕ m=ರು | P=ಣಾ . . d p m=ನ್ವಿ p | {p=ತೇ m G} . . m g r n, ||
+--
+|| s r G=ಕಾ . . r=ಮಿ s {r=ತೇ g m p d M .} . . g=ಕ m=ರು | P=ಣಾ p d p p m=ನ್ವಿ p | {p=ತೇ m G} . . {m p m g} r n, ||
+* ಅಡಿಗೆರೆಯೊಳಗಿನ «;» ಅದರ ಹೊರಗೆ ತೆಗೆದುಕೊಂಡಿದೆ; «ಮಾ» ಒಂದು ಮಾತ್ರೆ ಹೆಚ್ಚಿಸಿದೆ / the «;» under the underline is taken as outside it, and «ಮಾ» is made one unit longer, to fit the tala
+%page 39
+--
+|| s r G=ಕಾ . . r=ಮಿ s {r=ತೇ g M {g m P} m p M} . {p=ಕ g M=ರು} | P=ಣಾ d n d p {m=ನ್ವಿ p d p} | {p=ತೇ m G} . . . . g=ಕ m=ಮ ||
+! «ಮಾ;» ತಾಳಕ್ಕೆ ಹೆಚ್ಚು, «ಮಾ,» ಮಾಡಿದೆ; «ಮಪದಪ», «ಪಮಗಾ» ಕೆಳಗೆ ಅಡಿಗೆರೆ ಸೇರಿಸಿದೆ / «ಮಾ;» is too long for the tala, made «ಮಾ,»; underlines are added under «ಮಪದಪ» and «ಪಮಗಾ»
+|| {D=ನೀ . n} S' n n d=ಯ p m=ಪೂ g r S s d, n,=ರಿ | S=ತೇ . . . . S'=ಭಾ | . . s'=ರ n d=ತಿ m g=ಹಿ r ||
+--
+|| s=ತೇ r G=ಕಾ . r s=ಮಿ r {g=ತೇ m p d n d p m} G {p=ಕ g M=ರು} | P=ಣಾ {p d N} d p {m=ನ್ವಿ p m d} | {p=ತೇ m G} . . . . g=ಕ m=ಮ ||
+* «ಗಾ»ವನ್ನು ಅಡಿಗೆರೆಯ ಹೊರಗೆ ತೆಗೆದುಕೊಂಡಿದೆ (ಮುಂದಿನ ಸಂಗತಿಯಂತೆ) / «ಗಾ» is taken as outside the underline, as in the next sangati
+|| {D=ನೀ . n s' R' n} d=ಯ m g r=ಪೂ S s r n, s d, n,=ರಿ | S=ತೇ . . . . S'=ಭಾ | . . s'=ರ n d=ತಿ m g=ಹಿ r ||
+--
+|| s=ತೇ r G=ಕಾ . r {s=ಮಿ r s r} {g=ತೇ m p d p m p m} G {p=ಕ g M=ರು} | P=ಣಾ {d n s' n} d p {m=ನ್ವಿ p m d} | {p=ತೇ m G} . . . . g=ಕ m=ಮ ||
+|| {d=ನೀ n s' r'} S' {n n d m} G=ಯ {m=ಪೂ p m g} r S s d, n,=ರಿ | S=ತೇ . . . . S'=ಭಾ | P {d=ರ n s' n d p m=ತಿ p m g r=ಹಿ s} ||
+%page 40
+--
+|| {r=ತೇ n, s r} G=ಕಾ {g r s n, s=ಮಿ r g m d=ತೇ n {S' r' s'} r' s' n d p m G p=ಕ g M=ರು} | P=ಣಾ {d n {S' r' s'} n r' s' n d=ನ್ವಿ p p m} | G=ತೇ {g m n d d p p m} g=ಕ m=ಮ ||
+* ಮಂದ್ರ ನಿ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+|| {d=ನೀ n s' r' S' p d r' s' n d=ಯ p m d p m g=ಪೂ r s r g r s r n, s D, N,=ರಿ .} | {S=ತೇ . . d, n, s r g m p d n s' r' g'} | {m'=ಭಾ g' r' s' r'=ರ s' r' n s'=ತಿ p d m d=ಹಿ p m g} ||
+! ಈ ಸಾಲು ಮುದ್ರಣದಲ್ಲಿ ಅಲ್ಲಲ್ಲಿ ಅಳಿಸಿದೆ; «ದನಿಸರಿಸಾಪದ», «ರಿಗರಿಸರಿನಿ», «ಸಾ;» ಊಹೆ / this line is faded in places in the print; «ದನಿಸರಿಸಾಪದ», «ರಿಗರಿಸರಿನಿ» and «ಸಾ;» are guesses
+|| {r=ತೇ s r m} || ; ಕಾಮಿತೇ
+# ಅನುಪಲ್ಲವಿ
+|| . . P=ನೌ p g M=ಮಿ d=ತೇ p D . . d=ಹಿ n=ಮ | S'=ಸೇ . . S'=ತು {D=ಸು . n} | S' n=ಸ್ಥಿ n s'=ತೇ n d p ||
+--
+|| d m {p=ನೌ d n d m P . g=ಮಿ M . P=ತೇ d p D n s' N . d} d=ಹಿ n=ಮ | S'=ಸೇ . . S'=ತು n=ಸು s' | s' n n d n=ಸ್ಥಿ s' n=ತೇ d ||
+! ಮೊದಲ ಭಾಗ ಮಸುಕು, ಮತ್ತು ತಾಳಕ್ಕೆ ಒಂದು ಮಾತ್ರೆ ಕಡಿಮೆ; «ಪದನಿದ» ಊಹೆ, «ಮಪಾಗಮಾ» ಉದ್ದ ಮಾಡಿದೆ / the first part is faint and one unit short; «ಪದನಿದ» is a guess, and «ಮಪಾಗಮಾ» is lengthened
+%page 41
+--
+|| p m {p=ನೌ d n d d p p g} M=ಮಿ {p=ತೇ g P d n r' s'} D d=ಹಿ n=ಮ | {S'=ಸೇ d n} S' S'=ತು n=ಸು d | {s' n s' d} {N=ಸ್ಥಿ s' r'} s' n d=ತೇ s' ||
+* «ಸನಿಸದ»: ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / underline missing in the print, added to fit the tala
+--
+|| {n d p m p=ನೌ d n d D p p} M=ಮಿ {p=ತೇ g p m n d s' n r' s' D} d=ಹಿ n=ಮ | {S'=ಸೇ {g' r' R'}} n s' S'=ತು {g=ಸು m d n} | S' {d=ಸ್ಥಿ n} S' {d=ತೇ n S' . n} ||
+! ಆರಂಭದ ಸ್ವರಗಳು ಮಸುಕು; «ಪದನಿದ ದಾಪಪ», «ಪಗಪಮ» ಊಹೆ / the first swaras are faint; «ಪದನಿದ ದಾಪಪ» and «ಪಗಪಮ» are guesses
+--
+|| {n d p m p=ನೌ d n n d p=ಮಿ m p d d p m g=ತೇ m d m d n d n r' s' D} d=ಹಿ n=ಮ | {S'=ಸೇ {g' r' R'}} n s' S'=ತು {s'=ಸು r' s' n} | {d n g'=ಸ್ಥಿ g' r' r' n r' m'=ತೇ m' r' g' r' r' s' s'} ||
+* «ದನಿ»: ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / underline missing in the print, added to fit the tala
+--
+|| {p=ನೌ d p m g r s r g=ಮಿ m p d p=ತೇ d N s' n d n {S' r' s'} n r' s' n D} d=ಹಿ n=ಮ | {S'=ಸೇ {g' r' R'}} n s' S'=ತು {d=ಸು n S'} | . {n=ಸ್ಥಿ s'} r' s' {s'=ತೇ r' G' r' s' r' n} ||
+* «ಸಾರಿಸ» ಕೆಳಗೆ ಎರಡನೇ ಅಡಿಗೆರೆ ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / a second underline is added under «ಸಾರಿಸ» to fit the tala
+%page 42
+--
+|| s'=ಅ m'=ಭಿ G'=ರಾ r' r'=ಮೇ S' {S'=ತೇ r' g'} s' r' n s'=ಯ d=ಶ n | r'=ಸ್ಸ g' r' n p=ರ್ವ n r'=ಥ n | d m g=ಶ್ರೂ m d=ಯ m g=ತೇ r ||
+--
+|| {s'=ಅ r' g'=ಭಿ m'} G'=ರಾ r' r'=ಮೇ S' {s'=ತೇ r' g' r' r' s' n s' r'=ಯ s' s' n} d=ಶ n | r'=ಸ್ಸ g' r' n p=ರ್ವ n r'=ಥ n | d m g=ಶ್ರೂ m d=ಯ m g=ತೇ r ||
+--
+|| {r'=ಅ s' n=ಭಿ d p=ರಾ d n s' s' r' g' m'} g'=ಮೇ r' {s'=ತೇ r' g' r' r' s' n s' r'=ಯ s' s' n} d=ಶ n | {r'=ಸ್ಸ g' s' r' n s' d n S'=ರ್ವ . r' s'=ಥ n d p} | {p m g m S'=ಶ್ರೂ . n d=ಯ p m g r=ತೇ s r n,} ||
+|| {s r p m} || ; ಕಾಮಿತೇ
+! ಕೊನೆಯ ನಾಲ್ಕು ಸ್ವರಗಳಲ್ಲಿ ಎರಡನೆಯದು ಅಳಿಸಿದೆ; «ರಿ» ಊಹೆ / the second of the last four swaras is faded; «ರಿ» is a guess
+# ಚರಣ
+|| D=ಧ್ಯೇ . P=ಯೇ . P=ಸು d p m=ಖ p m p=ನಿ d m=ಲ | D=ಯೇ . . . . d=ಶ್ರೀ p | {D n s' N d=ಮ n D} p=ತೋ d m ||
+|| {P=ಜಾ d n d p M=ಯೇ p d p m G=ರ m p m g R=ಹಿ g m g r} n, s=ತ s=ಲ m | G=ಯೇ . . . . g=ದಿ m | P=ಶಿ d p M=ದಿ P=ಶಿ ||
+! «ಗರಿ?ನಿ ಸಸಮ»: «ನಿ»ಯ ಮೊದಲು ಒಂದು ಅಳಿಸಿದ ಗುರುತು ಇದೆ; ಅದು ತಾಳಕ್ಕೆ ಹೆಚ್ಚು, ಬಿಟ್ಟಿದೆ / there is a faded mark before «ನಿ»; it would be too much for the tala and is left out
+%page 43
+|| G=ಗೇ . M=ಯೇ . D=ಮಂ . . . . {D=ತ್ರಾ n d d n s'=ಲ n} | S'=ಯೇ . . . . {p=ಸ d P} | {d=ಕ n s' r' s'=ಲ n D} P=ರ g=ಸ m ||
+! ಮೊದಲ ಭಾಗ ತಾಳಕ್ಕೆ ಎರಡೂವರೆ ಮಾತ್ರೆ ಕಡಿಮೆ; «ದಾ;; {ದಾನಿದ» ಮಾಡಿದೆ. «ಪದಪಾ» ಕೆಳಗೆ ಅಡಿಗೆರೆ ಸೇರಿಸಿದೆ / the first part is two and a half units short; made «ದಾ;; {ದಾನಿದ». An underline is added under «ಪದಪಾ»
+|| m=ಕಾ N {d=ಯೇ n s' R' n} d=ತ್ವಾ m g=ಮ r {s=ಹಂ g r s r n, s=ಕ d,} N,=ಲ | S=ಯೇ . . . . {s r g m} | {d p p m} G R S ||
+|| P=ಗಂ {m=ಗಾ p m g r=ದಿ s} s=ಸಿಂ r=ಧು n, s=ಗೋ r G=ದಾ {r=ವ g M=ರೀ} g=ಬ್ರ m | p p=ಹ್ಮ g=ಪು m=ತ್ರ {g=ಕಾ m P m=ವೇ p D} | {D=ರಿ p=ನ d} n n=ರ್ಮ {d=ದೋ n {S' r' s'} n d p m} ||
+|| d=ತುಂ p n=ಗಾ d {n=ಚ s' N=ಲ s'=ಹಿ r' S' r' s' R'=ಮಾ g' m' g' r'=ದ್ರಿ} s'=ಮೇ n d=ರು n=ವಿಂ | n=ಧ್ಯಾ g' r'=ದಿ s'=ಶೋ n d=ಭಿ p d=ತೇ | n=ವಿ d m=ಶ್ವ g=ಕೀ g r=ರ್ತಿ s=ತೇ n, ||
+* «ನಿಸನಿ» ತಾಳಕ್ಕೆ ಅರ್ಧ ಮಾತ್ರೆ ಕಡಿಮೆ; «ನಿಸನೀ» ಮಾಡಿದೆ / «ನಿಸನಿ» is half a unit short; made «ನಿಸನೀ»
+|| s r || ; ಕಾಮಿತೇ
+%page 44
+# ಚರಣ 2
+|| M=ಅಂ m=ಬ g=ಶ m=ರ g=ಣಾ g r=ಗ s=ತ r=ರ g r=ಕ್ಷ g=ಣಿ m=ಸು m=ಮು m=ಖಿ | m=ಸ d=ಕ m=ಲ g=ಮೂ g r=ಲಿ s=ಕೌ n, | s=ಷ r=ಧಿ g=ಸ m=ಹಿ P=ತೇ . . ||
+|| d=ಅಂ p d=ಬ m=ಕ p=ನ p=ಕ g=ಮ m=ಣಿ d=ರ p=ಜ d=ತ m=ಕು p=ಲ p=ಜ g=ನ m=ನಿ | m=ಕ n=ಲು d=ಷ m=ರ g=ಹಿ r=ತ s=ಬು n,=ಧ | s=ಜ r=ನ g=ವಿ m=ಹಿ P=ತೇ {. d N} ||
+|| d=ಅಂ n d=ಬ n=ದು s'=ರಿ r'=ತ s'=ಕ್ಷ s'=ಯ n=ಕಾ g' r'=ರ S'=ಕೇ n=ಅ d=ನಂ n=ತ | S'=ಕ್ಷೇ s'=ತ್ರ n=ವ n=ರ d=ನ p=ಗ m=ರ | g=ಸಂ m d=ಮಿ n=ಳಿ S'=ತೇ d=ಜ d=ಗ ||
+|| d=ದಂ n d=ಬ n=ರಾ s' n {s'=ಮಾ r' S' R'=ನು g'=ಜ m'} g'=ಮ r'=ಧ್ವ s'=ಶಂ n d=ಕ n=ರ | n=ತ್ರಿ g'=ಮ r'=ತ s'=ಸ್ಥಾ n d=ಪ p=ಕಾ d | n=ರ್ಚಿ d=ತ p=ಪ m=ದೇ g r=ನು S=ತೇ ||
+|| {M=ಯಾ m=ವ g=ದಿ g=ಹ r=ಪಂ s n,=ಚ S=ಭೂ s=ತಾ r g=ವೇ g M=ದಾ m=ಯಾ g m=ವ D=ದ d=ರ್ಕ d m=ಚಂ d=ದ್ರಾ n s'=ರು n=ಣ S'=ದೇ S'=ವಾ} | {d=ಯಾ n d=ವ n=ದ s'=ನ r'=ಘ s'=ವಿ r'=ಶ್ವ g'=ಕೃ m'=ತ g'=ಗು r'=ಣ s'=ಗೀ n d=ತಾ n} | {d=ಸ್ಥಾ g' r'=ವ s'=ದಂ n=ಬ d=ಜ p=ನ d=ನಿ n=ಜ n=ಯ d=ಜ m=ಯ g=ಭಾ r s=ರ n,=ತಿ} ||
+|| {S=ಹೇ . r} || ; ಕಾಮಿತೇ

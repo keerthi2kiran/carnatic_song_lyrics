@@ -1,0 +1,139 @@
+title: ಓಂಕಾರಪಂಜರಶುಕೀಂ
+by: ಎಚ್. ಯೋಗನರಸಿಂಹಂ
+raga: ರಾಗಮಾಲಿಕೆ
+tala: ಆದಿ
+pages: 109-119
+upbeat: yes
+book: ಕೃತಿ (ನವರತ್ನಮಾಲಿಕಾ); ಒಂಬತ್ತು ರಾಗಗಳು: ಗೌಳ, ಆರಭಿ, ಆನಂದಭೈರವಿ, ಶಂಕರಾಭರಣ, ಬಿಲಹರಿ, ಸರಸ್ವತಿ, ತೋಡಿ, ಬೇಗಡೆ, ಮಧ್ಯಮಾವತಿ
+book: ಪುಸ್ತಕದಲ್ಲಿ ಅಂಟಿಸಿದ ಚೀಟಿ: ಶಂಕರಭಗವತ್ಪಾದ ರಚಿತವೆಂದು ಪ್ರಸಿದ್ಧವಾಗಿರುವ ಈ ಶ್ಯಾಮಲಾ ಸ್ತೋತ್ರಕ್ಕೆ ಯೋಗನರಸಿಂಹಂ ೧೯೨೪-೨೫ರಲ್ಲಿ ಸ್ವರಸಂಯೋಜನೆ ಮಾಡಿದರು / a slip pasted in the book: the words are the Shyamala stotra ascribed to Shankara; the tune is by Yoganarasimham, 1924-25
+note: ಪ್ರತಿ ರಾಗದ ಮೊದಲ ಸಾಲು ಹಿಂದಿನ ಸಾಹಿತ್ಯದ ಕೊನೆಯ ಭಾಗವನ್ನು ಹೊಸ ರಾಗದಲ್ಲಿ ಹಾಡುವುದು; ಆದ್ದರಿಂದ ಅದು ಆವರ್ತನದ ನಡುವೆ ಆರಂಭವಾಗುತ್ತದೆ / the first row in each raga sings the end of the words before it in the new raga, so it begins in the middle of an avartana
+note: ಈ ಹಾಡಿನ ರಾಗಗಳ ಆರೋಹಣ ಅವರೋಹಣ ಪುಸ್ತಕದಲ್ಲಿ ಇಲ್ಲಿ ಕೊಟ್ಟಿಲ್ಲ / the book gives no scales here
+= ಗೌಳ
+ಓಂಕಾರಪಂಜರಶುಕೀಮ್ ಉಪನಿಷದುದ್ಯಾನಕೇಲಿಕಲಕಂಠೀಮ್
+ಆಗಮವಿಪಿನಮಯೂರೀಮ್ ಆರ್ಯಾಮಂತರ್ವಿಭಾವಯೇ ಗೌರೀಮ್
+= ಆರಭಿ
+ದಯಮಾನದೀರ್ಘನಯನಾಂ ದೇಶಿಕರೂಪೇಣದರ್ಶಿತಾಭ್ಯುದಯಾಮ್
+ವಾಮಕುಚನಿಹಿತವೀಣಾಂ ವರದಾಂ ಸಂಗೀತಮಾತೃಕಾಂ ವಂದೇ
+= ಆನಂದಭೈರವಿ
+ಶ್ಯಾಮಲಿಮಸೌಕುಮಾರ್ಯಾಮ್ ಆನಂದಾಮಂದಸಂಪದುನ್ಮೇಷಾಮ್
+ತರುಣಿಮಕರುಣಾಪೂರಾಂ ಮದಜಲಕಲ್ಲೋಲಲೋಚನಾಂ ವಂದೇ
+= ಶಂಕರಾಭರಣ
+ಸರಿಗಮಪಧನಿರತಾಂ ತಾಂ ವೀಣಾಸಂಕ್ರಾಂತಕಾಂತಹಸ್ತಾಂತಾಮ್
+ಶಾಂತಾಂ ಮೃದುಲಸ್ವಾಂತಾಂ ಕುಚಭರತಾಂತಾಂ ನಮಾಮಿ ಶಿವಕಾಂತಾಮ್
+= ಬಿಲಹರಿ
+ನಖಮುಖಮುಖರಿತವೀಣಾನಾದರಸಾಸ್ವಾದ-ನವನವೋಲ್ಲಾಸಾಮ್
+ಮುಖಮಂಬ ಮೋದಯತು ಮೇ ಮುಕ್ತಾತಾಟಂಕಮುಗ್ಧಹಸಿತಂ ತೇ
+= ಸರಸ್ವತಿ
+ಅವಟುತಟಘಟಿತಚೂಲೀಪಾಲೀಂ ತಾಲೀಪಲಾಶತಾಟಂಕಾಮ್
+ವೀಣಾವಾದನವೇಲಾಕಂಪಿತಶಿರಸಂ ನಮಾಮಿ ಮಾತಂಗೀಮ್
+= ತೋಡಿ
+ವೀಣಾರವಾನುಷಂಗಂ ವಿಕಚಮದಾಮೋದಮಾಧುರೀಭೃಂಗಮ್
+ಕರುಣಾಪೂರತರಂಗಂ ಕಲಯೇ ಮಾತಂಗಕನ್ಯಕಾಪಾಂಗಮ್
+= ಬೇಗಡೆ
+ಮಣಿಭಂಗಮೇಚಕಾಂಗೀಂ ಮಾತಂಗೀಂ ನೌಮಿ ಸಿದ್ಧಮಾತಂಗೀಮ್
+ಯೌವನವನಸಾರಂಗೀಂ ಸಂಗೀತಾಂಭೋರುಹಾನುಭವಭೃಂಗೀಮ್
+= ಮಧ್ಯಮಾವತಿ
+ಮೇಚಕಮಾಸೇಚನಕಂ ಮಿಥ್ಯಾದೃಷ್ಟಾಂತಮಧ್ಯಭಾಗಂ ತಮ್
+ಮಾತಸ್ತವ ಸ್ವರೂಪಂ ಮಂಗಲಸಂಗೀತಸೌರಭಂ ಮನ್ಯೇ
+%page 111
+# ಗೌಳ
+|| S=ಓಂ S=ಕಾ r=ರ P=ಪಂ m=ಜ g=ರ m=ಶು R=ಕೀಂ r=ಉ m=ಪ p=ನಿ n=ಷ | S'=ದು {n=ದ್ಯಾ s' R' R'=ನ} {r'=ಕೇ s' n p=ಲಿ M} | {g=ಕ m=ಲ R} {r=ಕಂ m p n} {s' n p m} {r=ಠೀಂ s n, p,} ||
+|| R'=ಆ r'=ಗ r'=ಮ r'=ವಿ g'=ಪಿ m'=ನ r'=ಮ {s'=ಯೂ n P} {n s' r' s'} R'=ರೀಂ {r=ಆ m r m} | {p=ರ್ಯಾ n s' r'} {R'=ಮಂ R'} R=ತ r=ರ್ವಿ {r=ಭಾ m} | {p n p=ವ m} {g=ಯೇ m R} {g=ಗೌ M r} {r=ರೀಂ s S} ||
+* ಎರಡನೆಯ ಭಾಗದ ಮೊದಲ «ರಿ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+# ಚಿಟ್ಟೆಸ್ವರ (ಗೌಳ)
+|| {r s n, R s n, p,} {R s r} {n, r S} {p m g m r s} {n, S r s r N, S} | {n p m r} {m r r s} {n, s r m} {r r S} | {p m p s' n p} {r' s' r' m' r' r'} {s' n S'} ||
+|| {S' r' s' s' r' s' n} {r' s' r' m'} {r' s' R'} {m p r' r'} {s' r' s'} {s' n p} {s' n p m R} | {g m r s} {R' g' m' r' s'} {s' n p n} {m' r'} | {. s' n p} {r' S' n p m} {r R s n, p,} || ; ಓಂಕಾರಪಂಜರಶುಕೀಂ
+* ಮೊದಲ «ರಿ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+# ಆರಭಿ
+|| r=ಉ m=ಪ p=ನಿ d=ಷ | S'=ದು {s'=ದ್ಯಾ n} {{D n d}} {P=ನ} {{P=ಕೇ d p}} {m g R=ಲಿ} | {s=ಕ r m=ಲ g r=ಕಂ s n, d,} {r=ಠೀಂ s ~R} . . ||
+%page 112
+|| r=ದ s=ಯ {s=ಮಾ n, D,} s=ನ r=ದೀ s r=ರ್ಘ (2<rd=ನ p=ಯ P=ನಾಂ {{. . d p m g R}} {r=ದೇ m r m} | p=ಶಿ d=ಕ {r'=ರೂ s' s' n} {d=ಪೇ p p m P=ಣ m=ದ p} | {d r'=ರ್ಶಿ s' n} {{D=ತಾ n d}} {P} {{m=ಭ್ಯು p d p}} {m=ದ g r=ಯಾಂ s R} ||
+|| {p=ವಾ d d m P=ಮ D=ಕು} {S'=ಚ s'=ನಿ d S'=ಹಿ R'=ತ} {d=ವೀ s' r' p' m' g' r' s'} R'=ಣಾಂ {R'=ವ m'=ರ g'} | R'=ದಾಂ {(2r'=ಸಂ m' (2r' m'} {s'=ಗೀ r' (3d s'=ತ P} {m=ಮಾ p} | {d r'=ತೃ s' n} {{D=ಕಾಂ n d}} {P} {{P=ವಂ d p}} {m g r s=ದೇ R} ||
+* «ಣಾಂ»: ಗೆರೆ ಅದರ «ರೀ» ವರೆಗೂ ಇದೆ; ತಾಳಕ್ಕಾಗಿ «ರೀ»ಯನ್ನು ಪೂರ್ಣ ಕಾಲದಲ್ಲಿ ಇಟ್ಟಿದೆ / the printed underline reaches the ರೀ of ಣಾಂ; it is given full time to fit the tala
+# ಚಿಟ್ಟೆಸ್ವರ (ಆರಭಿ)
+|| {r s r D d} {p m g R r} {s n, d, r s R .} {s n, d, S .} {r s r M m} | {d p d S' s'} {d s' d p m g r s R} | {p m d S' r'} {d s' r' p' m' g' r' s' R'} ||
+|| {s' n d m' g' r'} {d m p} {r' S' s' n d} {m p d S' . .} {r m p d S'} {s r s r} | {m p d s'} {r' m' g' r'} {M' . R' s' n d} | {S' . D p m g} {R . S s n, d,} || ; ದಯಮಾನದೀರ್ಘನಯನಾಂ
+# ಆನಂದಭೈರವಿ
+|| {(2g=ದೇ m (2g m} | p=ಶಿ p=ಕ N=ರೂ S'=ಪೇ s'=ಣ {{R'=ದ g' r'}} | {S' S'=ರ್ಶಿ n d=ತಾ P} {(2p=ಭ್ಯು m (2p=ದ m} {g=ಯಾಂ r g m} ||
+|| P=ಶ್ಯಾ p=ಮ p=ಲಿ p=ಮ {{P=ಸೌ d n D N}} p=ಕು {(2p=ಮಾ m (2p m} {(3g=ರ್ಯಾಂ r G} {g=ಆ r g m} P=ನಂ | {n=ದಾ p m d p=ಮಂ m G} r=ದ s=ಸಂ s=ಪ n, | (2s=ದು m {m=ನ್ಮೇ g p m} {~g=ಷಾಂ ~r ~G . . . s} ||
+%page 113
+|| s'=ತ r'=ರು s'=ಣಿ {s'=ಮ m'} g'=ಕ r'=ರು S'=ಣಾ {S'=ಪೂ} {{s' n N}} S'=ರಾಂ p=ಮ n=ದ s'=ಜ s'=ಲ | S'=ಕ {s'=ಲ್ಲೋ n s' R' . . .} s'=ಲ {{S'=ಲೋ r' s'}} | {n d P=ಚ} {P=ನಾಂ . m} {g=ವಂ m p m} {g=ದೇ r g m} ||
+* «ಕರುಣಾ»ದ «ಗ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+# ಚಿಟ್ಟೆಸ್ವರ (ಆನಂದಭೈರವಿ)
+|| {P . . d d p p} {m g r G} {m p d P . .} {d p d P m g r} {g m p d} | {P . . g m p} {s' n d p m} {g m g r} | {S . .} {d d m g s g r G m p m} ||
+|| {p p s' n S' s'} {g' r' n s' R' g' r' s' N} {p n s' G' G' m' g' r'} {s' r' s' n} | {p s' s' n} {s' r' s'} {m' g' r' S'} {n d p m} | {g r S} {P S'} {n d p m} {g r g m} || ; ಶ್ಯಾಮಲಿಮಸೌಕುಮಾರ್ಯಾಂ
+# ಶಂಕರಾಭರಣ
+|| {m=ಆ g m p} d=ನಂ n | S'=ದಾ S'=ಮಂ s'=ದ {d=ಸಂ n s' r' s'=ಪ n} | {(3d=ದು P m} {m=ನ್ಮೇ g m r} {g=ಷಾಂ m P} . . ||
+|| s=ಸ r=ರಿ g=ಗ m=ಮ p=ಪ d=ಧ n=ನಿ r'=ರ S'=ತಾಂ S'=ತಾಂ {S'=ವೀ} {{d n S'}} {{s'=ಣಾ n D}} {P} | d=ಸಂ n S'=ಕ್ರಾಂ s'=ತ {d=ಕಾಂ n s' r' s'=ತ n} | {d=ಹ P m} {(2m=ಸ್ತಾಂ g (2m r} {g=ತಾಂ m P} . . ||
+|| {d=ಶಾಂ n S' S'=ತಾಂ . n} {p=ಮೃ d N=ದು} {(2s'=ಲ n (2s' d} {d=ಸ್ವಾಂ n s' r' g' r' s' n} S'=ತಾಂ m'=ಕು g'=ಚ | {g'=ಭ r'} {{R'=ರ m' g'}} {{r'=ತಾಂ s' (3S'}} {. n} {(3S'=ತಾಂ . p} {P=ನ d=ಮಾ n} | {s' r' s'=ಮಿ n} {d=ಶಿ p P=ವ g=ಕಾಂ r s n,} {s=ತಾಂ d, n, s} ||
+%page 114
+# ಚಿಟ್ಟೆಸ್ವರ (ಶಂಕರಾಭರಣ)
+|| {S r g} {s g r r s n,} {p, d, N,} {s m g r s n,} {s d, N,} {S . . . n, d, g} | {R g S} {n, s r g m} {G g m p g} | {m} {g p m g m} {R g S} {n, s r g m} ||
+|| {D M R} {s d, P,} {s s p m p} {g m r G} {d m p} {g m d P} {d n p} {d} | {n r' S'} {S' d d p} {g m n D} {R'} | {s' s' d} {p d g' R'} {s' d p m} {g r s n,} || ; ಸರಿಗಮಪಧನಿರತಾಂ ತಾಂ
+* ಮೂರನೆಯ ಭಾಗದ ಮೊದಲ «ಸಸ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+# ಬಿಲಹರಿ
+|| {s'=ವೀ n d d g'=ಣಾ r' G'} | <r'S'=ಸಂ {s'=ಕ್ರಾಂ n d d=ತ P} {{P=ಕಾಂ d n}} {d p m=ತ g} | {(2m=ಹ g (2g r} {s=ಸ್ತಾಂ n, D,} S=ತಾಂ . . ||
+|| ~g=ನ ~g=ಖ ~p=ಮು ~d=ಖ s'=ಮು r'=ಖ g'=ರಿ r'=ತ {S'=ವೀ . n d p=ಣಾ D} S'=ನಾ {{s'=ದ n D}} {d r'=ರ} | <s'R'=ಸಾ G'=ಸ್ವಾ r'=ದ {s'=ನ r' s'=ವ n d=ನ p} | {(3d=ವೋ n P} {{P=ಲ್ಲಾ d p}} {m g} {(3r=ಸಾಂ G r} {R . .} ||
+* «ದ»ದ «ರಿ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+|| {. . g'=ಮು g'=ಖ} G'=ಮಂ g'=ಬ {{R'=ಮೋ g' m' G' m' g'}} {R'=ದ} {{R'=ಯ m' g' r'=ತು s' S'}} {s'=ಮೇ n D . .} {g'=ಮು r'} S'=ಕ್ತಾ | {s'=ತಾ n d r'} {s'=ಟಂ n D P=ಕ} {{P=ಮು d n}} {D n=ಗ್ಧ p} | {{P=ಹ d p}} {m=ಸಿ g (3r=ತಂ G r} {g=ತೇ p d s' (3s' n D} ||
+# ಚಿಟ್ಟೆಸ್ವರ (ಬಿಲಹರಿ)
+|| {S' n d} {s' n d P} {m g r} {g p d M} {g r g} {D, s r} {g p D n} {p d p} | {d d R' r'} {p p D d} {r r G g} {d} | {n p m g} {D n d} {g p d s'} {s' n n d} ||
+* «ಧಾಸರಿ»ಯ «ಧಾ» ಮಧ್ಯಸ್ಥಾಯಿ ಎಂದು ಮುದ್ರಿತ; ಪುಸ್ತಕದ ಶೋಧನಪತ್ರದಂತೆ ಮಂದ್ರ ಮಾಡಿದೆ / the dha before sa ri is printed middle octave; made mandra, following the book's own list of corrections
+%page 115
+|| {S' r' n d p} {D s' R'} {g' s' R'} {g' s' R'} {g' g' r' n D} {g' g' m'} {r' g' s' n} | {D} {s' n d p} {m g p} {r g p D} {r' r'} | {. n d p} {d D p m g} {r R g s r} || ; ನಖಮುಖಮುಖರಿತವೀಣಾ
+# ಸರಸ್ವತಿ
+|| S'=ನಾ s'=ದ {n=ರ d} | {P=ಸಾ . m} {p=ಸ್ವಾ d N} {D=ದ p=ನ d p=ವ m r=ನ m} | {(3P=ವೋ . m} {r=ಲ್ಲಾ m p m} {(3R=ಸಾಂ . s} S ||
+|| s=ಅ s=ವ r=ಟು ~m=ತ ~m=ಟ {(2p=ಘ d (2p=ಟಿ m P=ತ} {(3P=ಚೂ . d N ~D=ಲೀ} {{D=ಪಾ n d}} {p m} P=ಲೀಂ | {n=ತಾ d D} S'=ಲೀ s'=ಪ {d=ಲಾ s' n d p=ಶ m} | {{P=ತಾ D p d n d}} {(4p=ಟಂ m r m} {r=ಕಾಂ s ~S} . . ||
+* ಕೊನೆಯ ಎರಡು ಭಾಗಗಳ ನಡುವಿನ ಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / the bar line between the last two parts is not printed, added
+|| {r'=ವೀ s' n d} ~S'=ಣಾ R'=ವಾ r'=ದ r'=ನ {r'=ವೇ s' d s'} R'=ಲಾ {{(3R'=ಕಂ . (3p' M' . p'}} r'=ಪಿ s'=ತ | {s'=ಶಿ n} {{n=ರ d D}} S'=ಸಂ . {p=ನ m} {p=ಮಾ d} {{s' n D}} | {. . <np m=ಮಿ} {p=ಮಾ d n d} {p=ತಂ m r s} {R=ಗೀಂ . .} ||
+# ಚಿಟ್ಟೆಸ್ವರ (ಸರಸ್ವತಿ)
+|| {r m r M} {d p} {r p p m} {r r s} {d r R .} {r m p d p} {D n d} {p n d d} | {p} {m p D p} {m P m} {r R s} {r r} | {m} {r r p} {m m d p m} {s r m p n D} ||
+! ಮೊದಲ ಭಾಗದ «ರಿರಿಸ ಧರಿರೀ»ಯ «ಧ» ಮಂದ್ರಸ್ಥಾಯಿ ಇರಬಹುದೇ? ಚುಕ್ಕೆ ಇಲ್ಲ / could the dha in ರಿರಿಸ ಧರಿರೀ (first part) be mandra? no dot is printed
+|| {d d n} {d d p} {M p d p R m p d} {d r' s' N d} {p d s' r' s'} {R' r'} {M'} | {m'} {R' r'} {S' s'} {d N d p} {m p d n} | {d} {r' s' n d N} {n d m p D} {p m r} || ; ಅವಟುತಟಘಟಿತಚೂಲೀಪಾಲೀಂ
+* «ಧರಿಸ»ದ «ರಿ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+%page 116
+# ತೋಡಿ
+|| {d=ತಾ p d n} S'=ಲೀ s'=ಪ {{S'=ಲಾ r' s'}} {~n ~d P=ಶ} | {(2m=ತಾ g} {(2m g} {m=ಟಂ p} {{m p d p}} {m=ಕಾಂ g R . . S} ||
+* «ಪ»ದ «ಸ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+|| {r=ವೀ G r} S=ಣಾ {s=ರ r} {(2r=ವಾ g} {(2m p} {(2p=ನು d} {(2d=ಷಂ p} {(2p m} ~G=ಗಂ {s=ವಿ r G=ಕ} r=ಚ s=ಮ | P=ದಾ {{M=ಮೋ P m p D}} {(3p=ದ m G=ಮಾ} . r=ಧು | {(3S=ರೀ . r} {g=ಭೃಂ m} {{p d p m}} {g=ಗಂ g R} S ||
+* ಸ್ವರದ ಕೆಳಗೆ «ಶಂ» ಎಂದು ಮುದ್ರಿತ, ಸಾಹಿತ್ಯದಂತೆ «ಷಂ» ಮಾಡಿದೆ / ಶಂ under the notes made ಷಂ as in the lyrics
+|| ~d=ಕ ~d=ರು ~D=ಣಾ {d=ಪೂ n} {{S' r' s'}} {~n=ರ d=ತ D} {<ns'=ರಂ n g' r'} S'=ಗಂ {S'=ಕ} {{n=ಲ d D}} <nS'=ಯೇ | {(4s'=ಮಾ r' g' r'} (2<r'S'=ತಂ s'=ಗ {d=ಕ n} {{S' r' s'}} {n=ನ್ಯ d} | (2P=ಕಾ <mG=ಪಾಂ (2r=ಗಂ S . ||
+# ಚಿಟ್ಟೆಸ್ವರ (ತೋಡಿ)
+|| {g g r g} {r r s n,} {d, d, p, m,} {d, n, s r} {S . . . .} {s n, d,} {g r g} {s r G} | {r g m p} {d p p m g r} {g g m p d} {m} | {N d m g} {m D m g r} {n, G r n,} ||
+|| {S r g} {r r s} {r g m} {r g m d m} {g m d} {g m d n d} {g' r' r' s' n} {d d n n} | {S' . .} {S' r' g'} {s' R' r'} {g' r' r' n} | {d} {G' r' r' s'} {S' n d p} {G r r s} || ; ವೀಣಾರವಾನುಷಂಗಂ
+# ಬೇಗಡೆ
+|| m=ವಿ p=ಕ d=ಚ p=ಮ | S'=ದಾ {g'=ಮೋ r' S'} s'=ದ {p=ಮಾ d N} {d=ಧು p} | {m=ರೀ g R .} {m=ಭೃಂ} {{(3g p M}} {g=ಗಂ r S . . . .} ||
+* «ಮೋ» ಆದಮೇಲಿನ «ರಿ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+%page 117
+|| d=ಮ p=ಣಿ {(3p=ಭಂ d s' n=ಗ d p} {(2m=ಮೇ g} {(2p m g=ಚ r} {(3G=ಕಾಂ m p} {(3m p D} {(3p=ಗೀಂ m P} (2<dp=ಮಾ s' | S'=ತಂ S'=ಗೀಂ {s'=ನೌ n s' r'} {s'=ಮಿ r' s'=ಸಿ n} | {D P=ದ್ಧ} {m=ಮಾ p d p} {s'=ತಂ n R'} {S'=ಗೀಂ . .} ||
+|| n=ಯೌ s' r'=ವ s'=ನ g'=ವ r'=ನ ~S'=ಸಾ {. . r'=ರಂ s' n s' p=ಗೀಂ D p P} S'=ಸಂ | {r'=ಗೀ s' n s'} {(3D=ತಾಂ . p} {p=ಭೋ d N d=ರು p m=ಹಾ g} | {p m g r=ನು} g=ಭ m=ವ {p=ಭೃಂ m p d} {{d=ಗೀಂ p m P . . .}} ||
+# ಚಿಟ್ಟೆಸ್ವರ (ಬೇಗಡೆ)
+|| {m G m} {p d P} {g M r} {s d, P,} {s N,} {G r} {g m P} {g M p d m} | {P} {d p N d p} {m p d p} {s' N s'} | {r' s'} {m' g' r' s'} {n r' s'} {P d N d p} ||
+|| {g m p d} {p S' s'} {p R' r'} {r' s' n s' n} {m' G' m' r' s'} {N d p m} {R g m} | {p} {S' g' r' s' N} {s' g' m' M'} {g' r' s'} | {p d n N} {d p m} {r g m M} {p d p} || ; ಮಣಿಭಂಗ ಮೇಚಕಾಂಗೀಂ
+* «ಮಗಾಮರಿಸ»ದ ಮೊದಲ «ಮ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+# ಮಧ್ಯಮಾವತಿ
+|| r=ಮಾ m | p=ತಂ n S'=ಗೀಂ {n=ನೌ s' r' m' r'=ಮಿ s'=ಸಿ n p} | {m r R=ದ್ಧ} {(3M=ಮಾ . r} {p=ತಂ m n p} {m=ಗೀಂ R s} ||
+|| (2m=ಮೇ r p=ಚ m=ಕ P=ಮಾ {m=ಸೇ p s' n} {p=ಚ m r=ನ m} {r=ಕಂ s R} . {n,=ಮಿ s r=ಥ್ಯಾ M r} | <mP=ದೃ P=ಷ್ಟಾಂ p=ತ n=ಮ m p=ಧ್ಯ | {(3p=ಭಾ N p} {(3p=ಗಂ S' n} {(3s'=ತಂ R' s'} {S' . .} ||
+%page 118
+|| . {R'=ಮಾ} R'=ತ r'=ಸ್ತ R'=ವ {r'=ಸ್ವ s'} {n=ರೂ s' r' m' r' s' n p} N=ಪಂ (2r'=ಮಂ s' | (2r'=ಗ n=ಲ (2s'=ಸಂ p {(3p=ಗೀ n M} {(3P=ತ} {n=ಸೌ s'} | {r' m' r'=ರ s'} {(3n=ಭಂ P m} {r=ಮ m p m} {(2R=ನ್ಯೇ S} ||
+# ಚಿಟ್ಟೆಸ್ವರ (ಮಧ್ಯಮಾವತಿ)
+|| {R} {r m r r s n,} {s r s s n, p,} {n, n, S . . .} {r s r} {M p m} {r s n, p,} | {m, p,} {R r s} {n, s R} {m r p m n p} | {N p m} {r p p m} {N s' n} {p m r s} ||
+* «ನೀಸನಿ»ಯ «ಸ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+|| {r P p} {p m} {n n p N . . .} {s' r' s' n} {p m p} {r M . .} {p r' s' n p m} | {p r' R' .} {r' r' m' r' s' n} {s' s' r' s' n} | {p} {m m p n s' r'} {S' n} {P m} {R s} ||
+# ವಿಲೋಮಸ್ವರ: ಬೇಗಡೆ
+|| {G m p} {g m p D} {N d p} {n d m P} {r' N d p m} {g m d M g r s} |
+# ತೋಡಿ (ವಿಲೋಮ)
+|| {r G m d} {m D n d} {m g r n,} {d, n,} | {S . r} {d, n, s r} {g m n d} {g m D} ||
+# ಸರಸ್ವತಿ (ವಿಲೋಮ)
+|| {P m R s} {r r m p} {d s' n d} {p m P .} {D s' R'} {m' m' R'} {s' n d n} |
+# ಬಿಲಹರಿ (ವಿಲೋಮ)
+|| {p d g' g' r' S'} {s' n d} {p d r' n d p} | {.} {m g r} {g p d s'} {n d p m} {g r S} ||
+%page 119
+# ಶಂಕರಾಭರಣ (ವಿಲೋಮ)
+|| {m g r s n, p,} {D, n, s r n, S} {r g m P} {n d n S'} {n s' d P} {m g m} |
+# ಆನಂದಭೈರವಿ (ವಿಲೋಮ)
+|| {P d p} {p m} {g m g r s} {N, s g r} | {S . .} {s g r G m p d} {p m g m} ||
+# ಆರಭಿ (ವಿಲೋಮ)
+|| {p d s' n d} {S' s'} {d s' r' s'} {s' n D p} {d d p} {m g R r} {d, s r m p D} |
+# ಗೌಳ (ವಿಲೋಮ)
+|| {p n s' R' r'} {m p n s' R'} {s r m r} | {. m p n s' n} {R' s' n p} {R s n, p,} || ; ಓಂಕಾರಪಂಜರಶುಕೀಂ

@@ -1,0 +1,30 @@
+title: ಸ್ವರಜತಿ - ಭೈರವಿ
+by: ವೀಣೆ ಶೇಷಣ್ಣ
+raga: ಭೈರವಿ
+tala: ಚತುರಶ್ರ ತ್ರಿಪುಟ
+pages: 63-65
+aro: s r2 g2 m1 p d2 n2 s'
+ava: s' n2 d1 p m1 g2 r2 s
+note: ಸ್ವರಗಳು ಮಾತ್ರ; ‡ ಗುರುತಿನ ನಂತರ ಪಲ್ಲವಿಗೆ ಮರಳುವುದು / swaras only; after ‡ go back to the pallavi
+%page 63
+# ಪಲ್ಲವಿ
+|| R | . ~g | . r | s r | S | . n, | . d, | n, s ||
+|| R | . ~g | . r | s r | S | . {r s | n, d, p, m, | p, d, n, s} ||
+|| R | . ~g | . r | s r | S | . {r g | m P m | . g r s} ||
+# ಸ್ವರ 1
+|| {r g m g | . r g m | p d (2n p | (2d m (2p g | m p d p | . m g m | p M g | r s n, s} ||
+%page 64
+# ಸ್ವರ 2
+|| {m n d p | . d m p | g p m (2g | . r g m | P . d | p m g p | M g r | s r g r} ||
+|| {~m r ~g p | m g r s | ~d m ~p n | d p m g | r g m (2d | . p g p | m ~G r | (2s r (2n, s} ||
+! ಕೊನೆಯ "ಸರಿನಿಸ" ದ ನಿ ಕೆಳಗೆ ಚುಕ್ಕಿ ಕಾಣುವುದಿಲ್ಲ; ಮಂದ್ರ ನಿ ಇರಬಹುದು / no dot is seen under the ni of the closing sa-ri-ni-sa; mandra ni may be meant
+# ಸ್ವರ 3
+|| {P d n | s' r' ~N | . . d n | s' r' ~N | d P n | d m p d | ~N . s' | n d p m} ||
+|| {p d n s' | . s' d n | S' s' n | s' r' ~G' | . g' r' s' | ~N . n | d p ~G | . g r s} ||
+# ಸ್ವರ 4
+|| {(2s' N d | p n d m | P . d | (2m p (2g m | (2p G r | g m p d | P . d | m p d n} ||
+|| {(2s' P d | n s' m p | (2d R g | m p d m | p D n | (2s' r' (2n s' | (2r' N d | p m p d} ||
+%page 65
+|| {p r' s' r' | . r' p d | p s' n s' | . s' m p | d n s' n | . d p m | g r g m | . p d n} ||
+|| {s' g' r' (2m' | . g' r' s' | n d (2p s' | . n d p | m g (2r p | . m g r | s g (2r n, | . d, n, s} ||
+|| R | . g | . r | s r | S | . . | . . | . . ||

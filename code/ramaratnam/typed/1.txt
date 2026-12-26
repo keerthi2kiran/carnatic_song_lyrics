@@ -1,0 +1,45 @@
+title: ಕರುಣಿಸು ಪ್ರಮಥ ಗಣಪತೆ
+by: ವಿ. ರಾಮರತ್ನಂ
+raga: ತೋಡಿ
+tala: ರೂಪಕ
+pages: 11-12
+aro: s r g m p d n s'
+ava: s' n d p m g r s
+note: ರಾಗದ ಸ್ವರಗಳು ಪುಸ್ತಕದ ಕೊನೆಯ ರಾಗಗಳ ಪಟ್ಟಿಯಿಂದ (ಮೇಳ 8) / the scale is from the raga table at the end of the book (mela 8)
+= ಪಲ್ಲವಿ
+ಕರುಣಿಸು ಪ್ರಮಥ ಗಣಪತೆ ಕಾಮಿತಗಳ ಕೊಡುವ ದೇವ
+= ಅನುಪಲ್ಲವಿ
+ಕರಿಕಲಭಮುಖ ಗೌರಿ ತನಯ ಭಕ್ತರ ಪೊರೆವ ಪರಮ ದಯಾಕರ
+= ಚರಣ
+ಕಮನೀಯ ಚತುರ್ಬಾಹು ಕಮಲಾಯತ ಲೋಚನ
+ಪಾಶಾಂಕುಶಧರ ಪರಮ ಪವಿತ್ರ ವಿಘ್ನನಿವಾರಕ ರಾಮಕರಾರ್ಚಿತ
+%page 11
+# ಪಲ್ಲವಿ
+|| {. . m=ಕ g=ರು | . r=ಣಿ S=ಸು} s=ಪ್ರ s=ಮ || s=ಥ d,=ಗ | n,=ಣ r=ಪ S=ತೇ ||
+--
+|| {. . m=ಕ g=ರು | . r=ಣಿ S=ಸು g=ಪ್ರ r s=ಮ n, || d,=ಥ p, D,=ಗ} | n,=ಣ r=ಪ S=ತೇ ||
+|| s=ಕಾ r | g=ಮಿ m=ತ p=ಗ d=ಳ || {n=ಕೊ d p=ಡು m | G=ವ p=ದೇ m g r S=ವ} ||
+--
+|| {s=ಕಾ r g m | P=ಮಿ d=ತ m d=ಗ n S'=ಳ || g'=ಕೊ r' n=ಡು d | m=ವ g d=ದೇ m g r n,=ವ r} || ; ಕರುಣಿಸು
+# ಅನುಪಲ್ಲವಿ
+|| {. . p=ಕ d=ರಿ | . n=ಕ S'=ಲ s'=ಭ n d=ಮು p || M=ಖ D=ಗೌ | . n=ರಿ . .} s'=ತ r'=ನ || S'=ಯ | . . . . ||
+--
+|| {. . p=ಕ d=ರಿ | . n=ಕ S'=ಲ {n=ಭ s' r' s'} n=ಮು d || p=ಖ m d=ಗೌ m | . d=ರೀ n .} s'=ತ r'=ನ || S'=ಯ | . . . . ||
+|| {. . n=ಭ g' | . r'=ಕ್ತ S'=ರ s'=ಪೊ n d=ರೆ n || S'=ವ r'=ಪ n=ರ | . d=ಮ M=ದ m=ಯಾ G r=ಕ} ||
+|| {S=ರ} || ; ಕರುಣಿಸು
+# ಚಿಟ್ಟಾಸ್ವರ
+|| {. . S' | . P . d n s' n || d n . d | m g p m d d p m} ||
+|| {g m p d | . n d p s' p d n || s' r' g' m' | . g' r' s' g' r' S'} ||
+|| {g' r' g' s' | r' n s' r' d n s' r' || p d n s' | r' . s' n S' . g'} ||
+|| {r' s' n d | n . . r' S' n d || n . . r' | s' n d p D . s'} ||
+|| {n . d p | M . d p m g r} ||
+|| {n, r} || ; ಕರುಣಿಸು
+%page 12
+# ಚರಣ
+|| {. . m=ಕ m=ಮ | . M=ನೀ .} . m=ಯ || {M=ಚ . m=ತು | . . d p=ರ್ಬಾ p m G=ಹು} ||
+|| {. . m=ಕ g=ಮ | . r=ಲಾ S} s=ಯ s=ತ || {S=ಲೋ . r | p=ಚ m G=ನ . . . .} ||
+--
+|| {. . m=ಕ m=ಮ | . M=ನೀ .} . m=ಯ || {m=ಚ n d d=ತು | p m d=ರ್ಬಾ p p m G=ಹು} ||
+* ಗೆರೆ ಕೊನೆಯವರೆಗೆ ಇದೆ; ತಾಳಕ್ಕೆ ಮೊದಲ ಸಂಗತಿಯಂತೆ ಮಾಡಿದೆ / the underline runs through in the print; read as in the first sangati to fit the tala
+|| {. . m=ಕ g=ಮ | . r=ಲಾ S} s=ಯ s=ತ || {S=ಲೋ . r | p=ಚ m G=ನಾ . . . .} ||
+* «ಪಾಶಾಂಕುಶಧರ … ರಾಮಕರಾರ್ಚಿತ» ಅನುಪಲ್ಲವಿಯಂತೆ / the rest of the charana is sung like the anupallavi

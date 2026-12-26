@@ -1,0 +1,50 @@
+title: ಸ್ವರಜತಿ - ಕಾಂಭೋಜಿ
+by: ವೀಣೆ ಶೇಷಣ್ಣ
+raga: ಕಾಂಭೋಜಿ
+tala: ಚತುರಶ್ರ ತ್ರಿಪುಟ
+pages: 73-77
+aro: s r2 g3 m1 p d2 s'
+ava: s' n2 d2 p m1 g3 r2 s n,3 p, d,2 s
+note: ಸ್ವರಗಳು ಮಾತ್ರ; ‡ ಗುರುತಿನ ನಂತರ ಪಲ್ಲವಿಗೆ ಮರಳುವುದು / swaras only; after ‡ go back to the pallavi
+note: ಪುಸ್ತಕದಲ್ಲಿ ನಿ₃ ಎಂದು ಗುರುತಿಸಿದ ನಿ ಕಾಕಲಿ ನಿಷಾದ / a ni the book marks with 3 is kakali nishada
+%page 73
+# ಪಲ್ಲವಿ
+|| G | . p | m g | r g | S | . n, | p, d, | s r ||
+|| G | . p | m g | r g | S | . {s r | S n, p, | D, s r} ||
+|| G | . p | m g | r g | S | . {r g | r s n, p, | . d, s r} ||
+|| G | . p | m g | r g | S | . {m g | r s n, p, | . d, s r} ||
+%page 74
+# ಸ್ವರ 1
+|| {S r g | M m r | g m G | g s r g | R r d, | r S n, | d, P, d, | s r g m} ||
+# ಸ್ವರ 2
+|| {r g m p | g s r g | m d, r s | n, d, p, d, | p, r S | n, d, (2g r | . s (2n, p, | . d, s r} ||
+# ಸ್ವರ 3
+|| {G . m | g m r (2g | S . g | r s n, (2d, | P, . (2d, | p, (2s d, r | S . (2r | s (2g r m} ||
+# ಸ್ವರ 4
+|| M | m {(2p d | (2m p (2g m | r g m p | M . g | r s r g | M . p | m p g p} ||
+|| {M . d | p d m p | M . p | d ~N d | m p d (2s' | P m g | r s n, p, | . d, s r} ||
+# ಸ್ವರ 5
+|| {P d ~n | . d m p | d ~N d | p m g m} | P | p {n d | p m g s | . r g m} ||
+%page 75
+|| {p (2d S' | s' p d r' | S' n d | p m p d | P m g | r s r g | S (2n, p, | . d, s r} ||
+! ಪುಟ 20 ರ (PDF 75) ಸ್ಕ್ಯಾನ್ ಕಳಪೆ; ಈ ಪುಟದ ಸ್ಥಾಯಿ ಚುಕ್ಕಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ / PDF page 75 is a poor scan; please check the octave dots on it
+# ಸ್ವರ 6
+|| {D n p | (2d m P | d m p g | . m p d | ~N n d | p d S' | . n d p | m g m p} ||
+|| {D (2p s' | . (2d R' | s' n d p | . d s' r' | (2d s' (2d r' | . r' (2p d | p (2S' s' | m g p d} ||
+|| {S' n p | d s' r' g' | s' r' g' m' | g' g' r' s' | r' g' S' | n d P | m g r s | . r g m} ||
+# ಸ್ವರ 7
+|| {~N d p | m g p d | s' ~N d | p m g p | d s' r' s' | ~N d p | m g s r | g m p d} ||
+%page 76
+|| {~N d p | (2s' N d | p r' (2s' n | . d p g' | r' s' (2N | d p m' g' | r' (2s' N | d p d s'} ||
+|| {N d s' | r' g' s' r' | g' m' g' g' | r' s' r' (2g' | S' n d | p d P | m g r s | . r g m} ||
+# ಸ್ವರ 8
+|| {N d p | m g p d | S' m p | s' n d p | . m g r | S d p | m g n d | p m p d} ||
+|| {s' n d p | d s' r' s' | n d s' r' | g' s' r' d | r' s' n d | p d r' s' | . n d p | m g p d} ||
+|| {s' r' g' m' | g' r' s' n | d s' r' s' | n d p m | p d s' n | d p m g | r s n, d, | p, d, s r} ||
+# ಸ್ವರ 9
+|| {S' . . | S' s' n | D p m | G g r | S . . | S s r | G g m | P p d} ||
+%page 77
+|| {S' . . | S' g' r' | S' S' | n d P | p d r' s' | . n d p | (2d p (2d m | . g p d} ||
+|| {S' (2r' g' | (2s' r' (2d s' | ~r' g' r' s' | n d P | P (2d n | (2p d (2m p | ~d s' ~d p | m g R} ||
+|| {s r g m | p d s' m | g p d s' | p d s' r' | (2g' S' n | d P m | g S n, | p, d, s r} ||
+|| G | . p | m g | r g | S | . . | . . | . . ||

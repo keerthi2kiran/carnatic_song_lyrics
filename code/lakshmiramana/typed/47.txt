@@ -1,0 +1,102 @@
+title: ಗೌಳ ಪಂಚರಾಗಮಾಲಿಕಾ (ಮಾತಂಗ ಮುಖಂ)
+by: ಆರ್. ಎನ್. ದೊರೆಸ್ವಾಮಿ
+raga: ರಾಗಮಾಲಿಕೆ
+tala: ಆದಿ
+pages: 63-65
+book: 1 ಗೌಳ: ಸ ರಿ1 ಮ1 ಪ ನಿ3 ಸ / ಸ ನಿ3 ಪ ಮ1 ಗ3 ಮ1 ರಿ1 ಸ (15ನೇ ಮೇಳ ಮಾಯಾಮಾಳವಗೌಳ ಜನ್ಯ)
+book: 2 ಕೇದಾರಗೌಳ: ಸ ರಿ2 ಮ1 ಪ ನಿ2 ಸ / ಸ ನಿ2 ದ2 ಪ ಮ1 ಗ3 ರಿ2 ಸ (28ನೇ ಹರಿಕಾಂಭೋಜಿ ಜನ್ಯ)
+book: 3 ರೀತಿಗೌಳ: ಸ ಗ2 ರಿ2 ಗ2 ಮ1 ನಿ2 ನಿ2 ಸ / ಸ ನಿ2 ದ2 ಮ1 ಗ2 ಮ1 ಪ ಮ1 ಗ2 ರಿ2 ಸ (22ನೇ ಮೇಳ ಖರಹರಪ್ರಿಯ ಜನ್ಯ)
+book: 4 ಮಾಯಾಮಾಳವಗೌಳ: ಸ ರಿ1 ಗ3 ಮ1 ಪ ದ1 ನಿ3 ಸ / ಸ ನಿ3 ದ1 ಪ ಮ1 ಗ3 ರಿ1 ಸ
+book: 5 ಕನ್ನಡಗೌಳ: ಸ ರಿ2 ಗ2 ಮ1 ಪ ನಿ2 ಸ / ಸ ನಿ2 ದ2 ಪ ಮ1 ಗ2 ಸ (22ನೇ ಖರಹರಪ್ರಿಯ ಜನ್ಯ)
+note: ತಾಳದ ಹೆಸರು ಪುಸ್ತಕದಲ್ಲಿ ಇಲ್ಲ; ಸ್ವರಗಳ ಎಣಿಕೆಯಂತೆ ಆದಿ / the book does not name the tala; by the count of the swaras it is Adi
+= ಪಲ್ಲವಿ (ಗೌಳ)
+ಮಾತಂಗ ಮುಖಂ ಶಿವಸುತಂ ಪ್ರಮಥ
+ಗಣಾಧಿಪಂ ಶ್ರೀಕರಂ ಭಜೇಹಂ
+= ಅನುಪಲ್ಲವಿ
+ಭೂತಾದಿ ಸಕಲಗಣ ಸೇವಿತಂ
+ವರಗೌಳ ರಾಗವಿನುತಂ ಮಹಿತಂ
+= ಚರಣಗಳು (ಕೇದಾರಗೌಳ)
+ಕೇದಾರಗೌಳ ರಾಗ ಮುದಿತಂ
+ಕೇದಾರೇಶ್ವರಂ ನಮಾಮಿ ಸತತಂ
+ನಾದ ರೂಪ ಶಿವಶಂಕರಂ ಶಿವಾ
+ರಮಣಂ ನಾಗಲಿಂಗಂ ಭಜೇಹಂ
+= ರೀತಿಗೌಳ
+ಜಗಜ್ಜನನೀಂ ವಂದೇಪರದೇವತಾಂ
+ಕೃಪಾವನೀಂ ಕಾತ್ಯಾಯಿನೀಂ
+ಯೋಗಿರಾಜ ನೀಲಕಂಠ ರಮಣೀಂ
+ಪಾವನೀಂ ರೀತಿಗೌಳಮೋದಿನೀಂ
+= ಮಾಯಾಮಾಳವಗೌಳ
+ಕುಮಾರಸ್ವಾಮಿನಂ ಭಜೇಹಂ ಸದಾ
+ಶಿವಕುಮಾರಂ ಲಂಬೋದರ ಸೋದರಂ
+ಷಣ್ಮುಖಂ ಕಾರ್ತಿಕೇಯಂ ವರೇಣ್ಯಂ
+ಮಾಯಾಮಾಳವಗೌಳ ರಾಗವಿನುತಂ
+= ಕನ್ನಡಗೌಳ
+ಕನ್ನಡಗೌಳರಾಗಾದಿ ವಿನೂತನ
+ಗೌಳಪಂಚರಾಗ ರತ್ನಮಾಲಾಂ
+ಸುನಾದ ಸುಸ್ವರಯುಕ್ತಮಿದಂ ಸ್ತೋತ್ರಂ
+ಲಕ್ಷ್ಮೀರಮಣ ಕೃತಂ ಭಜ ಸುಖದಂ
+%page 63
+# ಪಲ್ಲವಿ (ಗೌಳ)
+|| r=ಮಾ . M=ತಂ p=ಗ n=ಮು S'=ಖಂ | {s'=ಶಿ r' s'=ವ n P=ಸು m=ತಂ m | r . g=ಪ್ರ m r=ಮ r S=ಥ} ||
+|| {s=ಗ r s=ಣಾ n, P,=ಧಿ r s} r=ಪಂ . s=ಶ್ರೀ r | m=ಕ P=ರಂ {s'=ಭ n | p=ಜೇ m g m r r=ಹಂ S} || ; ಮಾತಂಗ
+# ಅನುಪಲ್ಲವಿ
+|| P=ಭೂ . n=ತಾ . s'=ದಿ r'=ಸ s'=ಕ | n=ಲ r'=ಗ s'=ಣ {s'=ಸೇ n | P} n=ವಿ S'=ತಂ ||
+--
+|| {s'=ಭೂ n p m g m r=ತಾ g m r=ದಿ s s=ಸ r m=ಕ p n | s'=ಲ r' p'=ಗ m'=ಣ r' . s'=ಸೇ n | P} n=ವಿ S'=ತಂ ||
+|| r'=ವ s'=ರ r'=ಗೌ n s'=ಳ {s'=ರಾ n P n=ಗ . | s'=ವಿ n s'=ನು r'} S'=ತಂ | {p=ಮ m g=ಹಿ m r=ತಂ r S} ||
+# ಚಿಟ್ಟೆಸ್ವರ (ಗೌಳ)
+|| {r m r r . m r r s S s n, p, n, r} | S . {r n, | S . m r r s s} ||
+|| {r m r p m n p n p m p r . p m p | M . n p n P | . m r g m r r s} ||
+|| {n, s r S r M r P m P n p | . s' n P r' s' n | P m' r' s' n P} ||
+|| {n s' r' M' r' r' s' n s' p n m p n s' | . r m p n . s r | m P m r s S} || ; ಮಾತಂಗ
+%page 64
+# ಕೇದಾರಗೌಳ
+|| {P=ಕೇ . m=ದಾ p s' n d=ರ P P=ಗೌ {d p m g} g r=ಳ} | r=ರಾ g s=ಗ r=ಮು | m=ದಿ P=ತಂ . ||
+|| p=ಕೇ n=ದಾ {s' r'=ರೇ . s' r' s'=ಶ್ವ n d=ರಂ d n P | p=ನ m P=ಮಾ D P=ಮಿ | d=ಸ p m=ತ g g r=ತಂ . .} ||
+|| r=ನಾ m p=ದ p=ರೂ n s'=ಪ r'=ಶಿ r'=ವ | r'=ಶಂ . {m'=ಕ g' g' r'=ರಂ | . . m'=ಶಿ g' r' S'=ವಾ .} ||
+|| {S'=ರ r'=ಮ g' r' S'=ಣಂ .} S'=ನಾ {s'=ಗ n r'=ಲಿಂ s' | n d d=ಗಂ n P p=ಭ d | d=ಜೇ p m g g r=ಹಂ . .} ||
+# ಚಿಟ್ಟೆಸ್ವರ (ಕೇದಾರಗೌಳ)
+|| {P . n d p m g r . . m g r s r | S . s n, d, P, | . n, s r m g s r} ||
+|| {M p n d p s' n d p r' S' n d p | m g r s r . m p | n d m p s' n S'} ||
+|| {p n s' n . r' s' r' n s' n d P m g | r . m g r s r m | P m p n s' r' .} ||
+|| {m' g' r' r' . g' r' s' n s' r' S' n d p | m g r m p n S' | n d p m g g r s} ||
+# ರೀತಿಗೌಳ
+|| {S=ಜ s=ಗ n, n, p,} n,=ಜ್ಜ n,=ನ S=ನೀಂ {n,=ವಂ s | g r} S=ದೇ {p=ಪ m | g=ರ r} G=ದೇ g=ವ ||
+|| M=ತಾಂ {P=ಕೃ m=ಪಾ p n . D=ವ M=ನೀಂ . .} | G=ಕಾ {p=ತ್ಯಾ m G} | r=ಯಿ G=ನೀಂ . ||
+|| S'=ಯೋ s'=ಗಿ n=ರಾ . n=ಜ {n=ನೀ d D | M=ಲ m=ಕಂ n n . S'=ಠ | n=ರ s' g'=ಮ r'} S'=ಣೀಂ ||
+|| {n=ಪಾ s' G' G'=ವ} M'=ನೀಂ {g'=ರೀ r' S'=ತಿ s' n | r'=ಗೌ s' n d=ಳ M=ಮೋ g m | P p m=ದಿ g r G=ನೀಂ} ||
+# ಚಿಟ್ಟೆಸ್ವರ (ರೀತಿಗೌಳ)
+|| {g m g g r s n, p, n, n, S g g M | g m n n S' n d | M p m g r G} ||
+|| {m g r S n d m g r S S' n d | M p m g r S | n, s g G m n n} ||
+|| {d D n d D n d m M g g M | p n d M g r s | g g m m n n S'} ||
+|| {n s' g' g' M' g' r' S' n g' r' s' n d | m n n S' n d m | . g r S g g m} ||
+# ಮಾಯಾಮಾಳವಗೌಳ
+|| {P=ಕು m=ಮಾ g p m=ರ g r s=ಸ್ವಾ r G=ಮಿ r g M=ನಂ | . . P=ಭ m=ಜೇ g M | P=ಹಂ . m=ಸ d p D=ದಾ} ||
+|| . {d=ಶಿ n=ವ . s'=ಕು s'=ಮಾ n D=ರಂ P . m=ಲಂ g m | p=ಬೋ d m=ದ p m=ರ g r . | s=ಸೋ r s r d=ದ p M=ರಂ} ||
+|| . {p=ಷ D=ಣ್ಮು n} S'=ಖಂ . {S'=ಕಾ . r'=ರ್ತಿ} | g'=ಕೇ r' G'=ಯಂ | {G'=ವ m'=ರೇ g' r' . S'=ಣ್ಯಂ} ||
+|| r'=ಮಾ . S'=ಯಾ {s'=ಮಾ n D=ಳ P=ವ p m | g=ಗೌ m p=ಳ d P=ರಾ . m=ಗ | m=ವಿ g p=ನು m} G=ತಂ ||
+# ಚಿಟ್ಟೆಸ್ವರ (ಮಾಯಾಮಾಳವಗೌಳ)
+|| {m g M p d M p m p G m G | n . d n . d p m | p d m p g m P} ||
+|| {m g m p d n . d n S' n d p D | n s' p d m p g m | p d n D n S'} ||
+|| {n s' r' G' g' d n s' r' . r' p d n s' | . s' n d p m g m | p d n s' r' G' .} ||
+! ಕೊನೆಯ ಭಾಗ ಅರ್ಧ ಅಕ್ಷರ ಕಡಿಮೆ; ಕೊನೆಯಲ್ಲಿ «ೀ» ಸೇರಿಸಿದೆ / the last part is half a unit short; a hold is added at the end
+|| {m' g' m' G' r' s' n s' n . d p m g m | p D m P g m | . g r . s r g m} ||
+%page 65
+# ಕನ್ನಡಗೌಳ
+|| . {r=ಕ g m=ನ್ನ g=ಡ S=ಗೌ r=ಳ . . g M=ರಾ p m | g s r G=ಗಾ m=ದಿ P=ವಿ | m=ನೂ p n .} d=ತ p=ನ ||
+|| . {m=ಗೌ P n=ಳ} s'=ಪಂ r' g'=ಚ g'=ರಾ s' | {S'=ಗ n=ರ d P M=ತ್ನ | m=ಮಾ g S r g=ಲಾಂ M} ||
+|| . {p=ಸು n=ನಾ . s'=ದ r'=ಸು . . s'=ಸ್ವ r'=ರ . g'=ಯು M' g'=ಕ್ತ} | s'=ಮಿ S'=ದಂ {n=ಸ್ತೋ d | p m p n=ತ್ರಂ} S' ||
+|| . {r'=ಲ g' S'=ಕ್ಷ್ಮೀ . . n=ರ d p=ಮ m P=ಣ n=ಕೃ . | S'=ತಂ . . r'=ಭ g' S'=ಜ | n=ಸು d=ಖ d p m=ದಂ g S} ||
+# ಚಿಟ್ಟೆಸ್ವರ (ಕನ್ನಡಗೌಳ)
+|| {M g s r g M p n d m p n S' | r' g' m' g' S' n s' | n d P m g S} ||
+|| {r g m G s p m G s d p m g s | n d p m g s S' | n d p m g s r g} ||
+|| {m p n S' r' g' m' G' s' n s' n d p | m g s n d p m g | s' n d p m g S} ||
+|| {r G m p n s' r' g' M' g' s' n d p | n s' r' G' m p n | S' n d p m g s} ||
+# ವಿಲೋಮಸ್ವರ: ಮಾಯಾಮಾಳವಗೌಳ
+|| {m G p m G d p m G p m g r | d p m g n d p m | s' n d p m g r s} ||
+# ರೀತಿಗೌಳ (ವಿಲೋಮ)
+|| {n s' g' g' M' g' r' S' n d M g r | g m p S' n d m | g m p m g r S} ||
+# ಕೇದಾರಗೌಳ (ವಿಲೋಮ)
+|| {r . . m g r S . r m p n d P | m p n s' r' . m' g' | r' S' n d p m p} ||
+# ಗೌಳ (ವಿಲೋಮ)
+|| {n s' r' S' r' g' m' r' . r' s' n r' s' n | p n s' r' . s' n p | M m r g m r s} || ; ಮಾತಂಗಮುಖಂ

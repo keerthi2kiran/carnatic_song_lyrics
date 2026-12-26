@@ -1,0 +1,53 @@
+title: ಗಿರಿರಾಜ ಕುಮಾರಿ
+by: ವಿ. ರಾಮರತ್ನಂ
+raga: ಕೇದಾರಗೌಳ
+tala: ಆದಿ
+pages: 24-26
+aro: s r m p n s'
+ava: s' n d p m g r s
+book: ವೆಂಕಟಮಖಿ ಈ ರಾಗವನ್ನು ಹರಿಕೇದಾರಗೌಳ ಎಂದು ಕರೆದಿದ್ದಾರೆ; 28ನೇ ಹರಿಕಾಂಭೋಜಿಯಲ್ಲಿ ಜನ್ಯವಾದ ಔಡವ ಸಂಪೂರ್ಣ ಉಪಾಂಗ ರಾಗ
+= ಪಲ್ಲವಿ
+ಗಿರಿರಾಜ ಕುಮಾರಿ ಮುರಹರ ಸೋದರಿ
+ಪೊರೆಯೆಮ್ಮನು ತಾಯೇ ಗೌರಿ
+= ಅನುಪಲ್ಲವಿ
+ಪರಮ ಕಲ್ಯಾಣಿ ವರದೇ ಶುಕಪಾಣಿ
+ಪರಶಿವದಯಿತೆ ಪಾವನಗಾತ್ರೇ
+= ಚರಣ
+ವರದಾಭಯ ಕರಪಲ್ಲವಯುತೆ
+ಕರುಣಾಮೃತವರ್ಷಿಣಿ ಅಂಬ
+ನಾರಾಯಣಿ ನಾಗಭೂಷಣ ರಾಣಿ
+ಪರಾಶಕ್ತಿ ರಾಮನುತೆ
+%page 24
+# ಪಲ್ಲವಿ
+|| {. . r'=ಗಿ G'=ರಿ S'=ರಾ . S'=ಜ s'=ಕು n r'=ಮಾ s' n d | P=ರಿ n=ಮು S'=ರ n=ಹ d p=ರ} | P=ಸೋ {{P=ದ d p} m g} ||
+%page 25
+|| {r'=ರಿ . m'=ಪೊ g'=ರೆ . S'=ಯೆ . r=ಮ್ಮ . p=ನು m P=ತಾ s' n} | S'=ಯೇ . . | {{S'=ಗೌ r' s'} n d p m p=ರಿ n} ||
+! ಮೊದಲ «ರಿ» ಗೆ ಚುಕ್ಕೆ ಇಲ್ಲ, «ಮಗೀಸಾ» ಗೆ ಇದೆ; ತಾರ ಎಂದು ತಿಳಿದಿದೆ. ಮುಂದಿನ ಸಂಗತಿಗಳಲ್ಲೂ ಹಾಗೆಯೇ / the first «ri» has no dot but «ma ga . saa» have; taken as tara, and the same in the sangatis below, where the dots are missing
+--
+|| {S' m'=ಗಿ g'=ರಿ . S'=ರಾ . n=ಜ s' r'=ಕು . {S'=ಮಾ r' s'} n d | P=ರಿ {p r'=ಮು S'=ರ . . . . n=ಹ d P=ರ} | m=ಸೋ p {D n d P d p} m=ದ g} ||
+! ಎರಡನೆಯ ಭಾಗ 1 ಅಕ್ಷರ ಕಡಿಮೆ; ಐದನೆಯ ಸಂಗತಿಯಂತೆ «;» ಎರಡು ಸಲ ಮಾಡಿದೆ / the second part is one unit short; the «;» is taken twice, as in the last sangati
+|| {r'=ರಿ . m'=ಪೊ g'=ರೆ . S'=ಯೆ . r=ಮ್ಮ . p=ನು m P=ತಾ s' n} | S'=ಯೇ . . | {{R'=ಗೌ g' r' S' r' s'} n d=ರಿ m p} ||
+--
+|| {n s' m'=ಗಿ G'=ರಿ S'=ರಾ . n=ಜ s' {R'=ಕು g' r' S'=ಮಾ r' s'} n d | P=ರಿ r'=ಮು s'=ರ {. . . . n=ಹ d P=ರ} | m=ಸೋ p {D n d m p d p} m=ದ g} ||
+|| {r'=ರಿ . m'=ಪೊ g'=ರೆ . S'=ಯೆ . r=ಮ್ಮ . p=ನು m P=ತಾ s' n} | S'=ಯೇ . . | . . . . ||
+# ಅನುಪಲ್ಲವಿ
+|| {. . m=ಪ p=ರ . n=ಮ S'=ಕ r'=ಲ್ಯಾ G' r'} r'=ಣಿ . | {. . m'=ವ g'=ರ . S'=ದೇ s'=ಶು | n=ಕ d p=ಪಾ n . . S'=ಣಿ} ||
+--
+|| {. . r'=ಪ s'=ರ . . {n=ಮ d P=ಕ m=ಲ್ಯಾ p n s'} r' G' r' r'=ಣಿ . | . . m'=ವ G'=ರ S'=ದೇ s'=ಶು | n=ಕ d p=ಪಾ n . . S'=ಣಿ} ||
+|| {. . n=ಪ s'=ರ . r'=ಶಿ S'=ವ r'=ದ s' n=ಯಿ d P=ತೇ P | . . d=ಪಾ p m g=ವ r s=ನ | r=ಗಾ m r m p m p=ತ್ರೇ n} ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| {S' r' s' n d s' d P m g r p m p | r m p s' r m P | n m p n s' s' r' .} ||
+|| {s' s' r' m' g' r' s' r' S' n d m p n s' | r' s' r' n r' s' n d | p s' n d P . .} ||
+|| {p n s' m p p n n s' r' m' g' r' s' r' . | s' r' . s' n S' p | n s' r' s' m' G' r'} ||
+|| {. m' g' g' r' s' n s' r' . . . r' S' n | . r' s' s' n d p n | S' . . p M p} ||
+|| n s' || ; ಗಿರಿರಾಜ
+# ಚರಣ
+|| {. . p=ವ p=ರ . P=ದಾ .} . . d=ಭ p=ಯ | {. . p=ಕ p=ರ . d=ಪ P | d=ಲ್ಲ p m=ವ g} r=ಯು r=ತೆ ||
+|| {. . r=ಕ p=ರು . m=ಣಾ G} r . {g=ಮೃ r S=ತ} | {r=ವ . p m P s'=ರ್ಷಿ n | r'=ಣಿ s' n d P=ಅಂ P=ಬ} ||
+--
+|| {. . r=ವ m=ರ . P=ದಾ . r m p s' n=ಭ d P=ಯ | . . m=ಕ p=ರ . d=ಪ P | {m=ಲ್ಲ p d p} m=ವ g} r=ಯು r=ತೆ ||
+%page 26
+--
+|| {. . p=ವ p=ರ . P=ದಾ . s' n r' s' n=ಭ d P=ಯ | . . m=ಕ P=ರ d=ಪ P | {m=ಲ್ಲ p d p} m=ವ g} r=ಯು r=ತೆ ||
+|| {. . r=ಕ p=ರು . m=ಣಾ G g r m g r=ಮೃ s S=ತ | r=ವ . p m p s' n=ರ್ಷಿ d} | P=ಣಿ p=ಅಂ p=ಬ ||
+* «ನಾರಾಯಣಿ … ರಾಮನುತೆ» ಅನುಪಲ್ಲವಿಯಂತೆ / the rest of the charana is sung like the anupallavi

@@ -1,0 +1,41 @@
+title: ರಾಮನಾಮವೇ ಪಾವನವೋ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ಸಾಮ
+tala: ಆದಿ
+pages: 62-64
+upbeat: yes
+aro: s r2 m1 p d2 s'
+ava: s' d2 p m1 g3 r2 s
+note: ಕೃತಿ ೧೦. ೨೮ನೇ ಮೇಳಕರ್ತ ಹರಿಕಾಂಬೋಜಿಯಲ್ಲಿ ಜನ್ಯ / kriti 10. Derived from the 28th mela, Harikambhoji
+= ಪಲ್ಲವಿ
+ರಾಮನಾಮವೇ ಪಾವನವೋ ಮಾನವ ಜನುಮಕೆ ಇದು ಘನವೋ — ಶ್ರೀ ||
+= ಅನುಪಲ್ಲವಿ
+ಆಮರ ಈಮರೆಂದು ಧ್ಯಾನಿಸಿ ಕಿರಾತ ರಾಮಾಯಣ ರಚಿಸಿ ವಾಲ್ಮೀಕಿಯಾದ ||
+= ಚರಣ
+ಭಕ್ತೋದ್ಧಾರ ಭವಭಯದೂರ ನಿತ್ಯಾನಂದ ನಿಗಮಗೋಚರ ||
+= ಅನುಪಲ್ಲವಿಯಂತೆ
+ಸತ್ಯಾನ್ವೇಷಣ ಸಹಜಗುಣ ರಾಮ ಭೃತ್ಯ ರಾಮದಾಸ ನಿತ್ಯ ಆರಾಧಿಸುವ || ರಾಮನಾಮವೇ ||
+%page 62
+# ಪಲ್ಲವಿ
+|| . {p=ರಾ D s'=ಮ} d=ನಾ p m=ಮ M=ವೇ | . {m=ಪಾ G r=ವ S=ನ} | {r=ವೋ g S} R ||
+|| . {r=ಮಾ S r=ನ M=ವ} p=ಜ m=ನು p=ಮ d=ಕೆ | . {{p=ಇ d}} {S'=ದು} {d=ಘ P=ನ} | {m=ವೋ g R} {{s=ಶ್ರೀ r}} {m p d} ||
+! ಕೊನೆಯ ಭಾಗ ಮುದ್ರಣದಂತೆ ತಾಳಕ್ಕಿಂತ ಅರ್ಧ ಅಕ್ಷರ ಹೆಚ್ಚು; «ಶ್ರೀ» ಜಾಗದ «ಸರಿ» ಇಮ್ಮಡಿ ವೇಗದಲ್ಲೆಂದು ತೆಗೆದುಕೊಂಡಿದೆ (ಮುಂದಿನ ಸಂಗತಿಯಲ್ಲೂ) / as printed the last bar is half a unit too long; sa ri at ಶ್ರೀ are taken at double the speed, here and in the next sangati
+--
+%page 63
+|| {S'} {p=ರಾ D s'=ಮ} P=ನಾ {{P=ಮ d p}} M=ವೇ | . {{m=ಪಾ p d p}} {m=ವ g} {{G=ನ . r}} | {r=ವೋ G r} R ||
+|| . {r=ಮಾ S r=ನ M=ವ} {p=ಜ d p=ನು m} d=ಮ d=ಕೆ | {s'=ಇ r' s'=ದು R' s' d=ಘ p=ನ} | {m=ವೋ g g r} {{s=ಶ್ರೀ r}} {m p d} ||
+--
+|| {S'} {p=ರಾ D s'=ಮ} d=ನಾ p m=ಮ M=ವೇ | . {m=ಪಾ G r=ವ S=ನ} | {r=ವೋ G s} R ||
+|| . {S . r} D, S . ||
+# ಅನುಪಲ್ಲವಿ
+|| . {p=ಆ M p=ಮ D=ರ} {S'=ಈ . s'=ಮ} s'=ರೆಂ s'=ದು | . {d=ಧ್ಯಾ S' r'=ನಿ M'=ಸಿ} | {g'=ಕಿ r'} {s'=ರಾ G' r'} r'=ತ ||
+|| . {d=ರಾ R' S'=ಮಾ .} {d=ಯ S'=ಣ d=ರ P=ಚಿ} m=ಸಿ | . {p=ವಾ d s' D=ಲ್ಮಿ p=ಕಿ} | {m=ಯಾ g r s} {r=ದ m p d} ||
+--
+|| {S'} {d=ರಾ s' r'=ಮಾ m' S'} {d=ಯ S'=ಣ} {d=ರ P=ಚಿ} m=ಸಿ | . {{r=ವಾ m p s'}} {D=ಲ್ಮಿ . p=ಕಿ} | {m=ಯಾ g g r S} {{r=ದ m p d}} ||
+* ಎರಡನೆಯ ಭಾಗದಲ್ಲಿ ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು «ಸಾ» ಹ್ರಸ್ವ ಮಾಡಿ, ಸಾಹಿತ್ಯದ ಚುಕ್ಕೆಯಂತೆ «ದಾ» ನಂತರ «,» ಸೇರಿಸಿದೆ / in the second bar saa is made short and, following the dot in the words, a comma is added after daa, to fit the tala
+|| {S'} || ; ರಾಮನಾಮವೇ
+%page 64
+# ಚರಣ
+|| . {r=ಭ M M=ಕ್ತೋ .} M=ಧಾ M=ರ | . {d=ಭ S'=ವ} {d=ಭ P=ಯ} | {m=ದೂ g g r} R=ರ ||
+|| . {s=ನಿ R D,=ತ್ಯಾ .} {S=ನಂ . s} s s=ದ | . {s=ನಿ R=ಗ m=ಮ} {p=ಗೋ d} | {s' d} {p=ಚ m g=ರಾ r} {S} ||
+* ಕೊನೆಯ «ಸಾ» ಮುದ್ರಣದಲ್ಲಿ «||» ನಂತರ ಇದೆ; ತಾಳಕ್ಕೆ ಸರಿಯಾಗಿ ಮೊದಲು ಹಾಕಿದೆ / the last sa stands after the || in print; moved before it to fill the tala

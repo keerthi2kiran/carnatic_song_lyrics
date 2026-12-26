@@ -1,0 +1,47 @@
+title: ಶ್ರೀಪಾರ್ವತಿ ಶಿವಮನೋಹರಿ
+by: ಮಾಯೂರಂ ವಿಶ್ವನಾಥ ಶಾಸ್ತ್ರಿ
+raga: ಕುಂತಲಾ
+tala: ಆದಿ
+pages: 14-15
+aro: s r1 g3 m1 p d2 n2 s'
+ava: s' d2 n2 p m1 g3 m1 r1 s
+book: 16ನೇ ಮೇಳದಲ್ಲಿ ಜನ್ಯ
+note: ಸ್ವರಭೇದಗಳನ್ನು ಪುಸ್ತಕ ಕೊಟ್ಟ ಮೇಳದಿಂದ ಹಾಕಿದೆ / swara varieties are filled in from the mela named in the book
+note: ಪಲ್ಲವಿ, ಅನುಪಲ್ಲವಿ ಮೂರು ಮಾತ್ರೆ ಬಿಟ್ಟು ಎತ್ತುಗಡೆ; ಕೆಲವು ಕಡೆ ಮುದ್ರಣದಲ್ಲಿ «;» ಮಾತ್ರ ಇದೆ, «;,» ಮಾಡಿದೆ / lines start after three units; where the print has only «;» it is made «;,»
+= ಪಲ್ಲವಿ
+ಶ್ರೀಪಾರ್ವತಿ ಶಿವಮನೋಹರಿ ಸತಿ
+= ಅನುಪಲ್ಲವಿ
+ಪಾಪಾಪ ಹಾರಿಣೀ-ಪರಮ ಕಲ್ಯಾಣಿ
+ಮಾಂಪಾಹಿಮೃಡ ಮನೋವಿಹಾರಿಣಿ
+= ಚರಣ
+ರಾಕಾ ಚಂದ್ರವದನೇ ಸಾಧುಹಿತೆ
+ಏಕಾಕ್ಷರೀ ದೋಷರಹಿತೇ
+ಶ್ರೀಕಾಂಚಿ ಸದನೇ ಸಕಲ ವಿಶ್ವಸಂಶ್ರಿತೇ
+ಹೇ ಕಾಮಾಕ್ಷಿ ಕುಟಿಲ ಕುಂತಲಾಲಂಕೃತೇ
+%page 14
+# ಪಲ್ಲವಿ
+|| . . . s'=ಶ್ರೀ d n P=ಪಾ p m g=ರ್ವ m R=ತಿ . s | . . . s=ಶಿ r=ವ g=ಮ M=ನೋ | P=ಹ D=ರಿ . n=ಸ S'=ತೀ ||
+* «ರೀ» ಆದ ಮೇಲೆ «,» ಸೇರಿಸಿದೆ / a «,» is added after «ರೀ» to fit the tala
+--
+|| . . . s'=ಶ್ರೀ d n P=ಪಾ {m p d n} s' d {p m g=ರ್ವ m} R=ತೀ | . . s s=ಶಿ r=ವ g=ಮ M=ನೋ | P=ಹ D=ರಿ N=ಸ s'=ತಿ d ||
+%page 15
+--
+|| {d n} S' s'=ಶ್ರೀ d n p=ಪಾ m {g m p d n s' d n p d m p g=ರ್ವ m R=ತಿ} | . . s s=ಶಿ r=ವ g=ಮ M=ನೋ | P=ಹ D=ರಿ N=ಸ {s'=ತಿ r' g' m'} ||
+|| R' . || ; ಶ್ರೀ
+# ಅನುಪಲ್ಲವಿ
+|| . . . s'=ಪಾ d n p=ಪಾ m p d=ಪ n=ಹಾ S' r'=ರಿ S'=ಣಿ | . . . g'=ಪ m'=ರ r'=ಮ S'=ಕ | s'=ಲ್ಯಾ d N s' r' S'=ಣಿ ||
+--
+|| . . . s'=ಪಾ d n p=ಪಾ m g m=ಪ p=ಹಾ d n s'=ರಿ {n=ಣಿ s' r' s'} | R' . g'=ಪ m'=ರ r'=ಮ S'=ಕ | s'=ಲ್ಯಾ d {d n S' n s' R'} S'=ಣಿ ||
+--
+|| . . . d=ಮಾಂ n s' r' s'=ಪಾ s' d d=ಹಿ n p {d=ಮೃ n} S'=ಡ | . . d=ಮ N=ನೋ p=ವಿ M=ಹಾ | g m R=ರೀ S=ಣಿ . . ||
+* ಕೊನೆಯ «ಸಾ.» ತಾಳಕ್ಕೆ ಒಂದು ಮಾತ್ರೆ ಹೆಚ್ಚಿಸಿದೆ / the last «ಸಾ.» is one unit short; lengthened to fit the tala
+--
+|| . . . d=ಮಾಂ n s' {s'=ಪಾ r' g' m'} R' {s'=ಹಿ d} n p {d=ಮೃ n s'=ಡ r' g' m'} | {r' s' d n p=ಮ d n=ನೋ s' r' n d=ವಿ n p=ಹಾ d m p} | {g m p d n s' r'=ರಿ g' m' R' s' d=ಣಿ n s' d} ||
+|| {n p m p d n} || ; ಶ್ರೀ
+# ಚರಣ
+|| . . . d=ರಾ n p M=ಕಾ g=ಚಂ m r s r g M=ದ್ರ | . . . g=ವ m=ದ p=ನೇ d n | S'=ಸಾ . s'=ಧು d n=ಹಿ P=ತೇ ||
+--
+|| m p d d=ರಾ n p {m=ಕಾ p d n} P {g=ಚಂ p M} {r s r g} M=ದ್ರ | . . . g=ವ m=ದ p=ನೇ d n | S'=ಸಾ {d n s' r' n s' D=ಧು . N=ಹಿ .} ||
+* ಅಡಿಗೆರೆಯನ್ನು «ರಿಸರಿಗ» ಮಾತ್ರಕ್ಕೆ ತೆಗೆದುಕೊಂಡಿದೆ / the underline is taken for «ರಿಸರಿಗ» only, to fit the tala
+|| P=ತೇ . g=ಏ m r S=ಕಾ s d, N, . s=ಕ್ಷ R=ರೀ | . . . s=ದೋ r g M=ಷ | p=ರ d {p=ಹಿ d n s'} d n P=ತೇ || ; ಉಳಿದುದು ಅನುಪಲ್ಲವಿಯಂತೆ
+* «ದನೀ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added

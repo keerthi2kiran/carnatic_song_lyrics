@@ -1,0 +1,45 @@
+title: ಸುಗುಣ ಭೂಷಣ ಸುಂದರ ಶ್ರೀರಾಮಾ
+by: ಮಾಯೂರಂ ವಿಶ್ವನಾಥ ಶಾಸ್ತ್ರಿ
+raga: ನಾಗಸ್ವರಾವಳಿ
+tala: ಮಿಶ್ರ ಝಂಪೆ
+pages: 32-33
+aro: s g3 m1 p d2 s'
+ava: s' d2 p m1 g3 s
+book: ಆ: ಸ ಗ ಮ ಪ ದ ಸ / ಅ: ಸ ದ ಪ ಮ1 ಗ3 ಸ
+note: ದ2 ಈ ರಾಗದ ರೂಢಿಯಂತೆ; ಪುಸ್ತಕದಲ್ಲಿ ಗುರುತು ಇಲ್ಲ / da2 follows the usual scale; the book does not mark it
+note: ಸಾಹಿತ್ಯದಲ್ಲಿ «ಮಾಮವ» ಪುಸ್ತಕದ ತಪ್ಪು-ಒಪ್ಪು ಪಟ್ಟಿಯಂತೆ / «ಮಾಮವ» follows the errata list of the book
+= ಪಲ್ಲವಿ
+ಸುಗುಣ ಭೂಷಣ ಸುಂದರ ಶ್ರೀರಾಮಾ
+= ಅನುಪಲ್ಲವಿ
+ಖಗರಾಜ ಸೇವಿತಾಬ್ಜ ಚರಣ ಪಾಪ ನಿವಾರಣ
+= ಚರಣ 1
+ಸೀತಾಪತೇ ಅಖಿಲ ಭೂತಾದಿ ವಾಸ-ವಿಶ್ವಗೀತ ಶ್ರೀಪಾಶು ಸಾಕೇತಾಲಯ ಮಾಮವ
+= ಚರಣ 2
+ಕಾಕಾಸುರ ಮದಘ್ನ ಕಾಕಪಕ್ಷ ಧರಪಾಲ ನಾಗಸ್ವರಾವಳೀಶ ಲೋಕಾಭಿರಾಮ ಶೀಲ
+%page 32
+# ಪಲ್ಲವಿ
+|| p=ಸು d=ಗು s'=ಣ p=ಭೂ d m=ಷ p=ಣ M=ಸುಂ g=ದ M=ರಾ . . | {m=ಶ್ರೀ g S} | {g=ರಾ m P d=ಮಾ p M} ||
+--
+|| {p=ಸು d p=ಗು d g'=ಣ s'} d=ಭೂ p {{p=ಷ m} m=ಣ d p M=ಸುಂ . g=ದ p=ರ m} M . . | {p=ಶ್ರೀ m g s} | {g=ರಾ m p d s'=ಮಾ d p m} ||
+! ಅಡಿಗೆರೆ «ಮಾ;» ವರೆಗೆ ಇದೆ, ಆದರೆ ತಾಳಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ; ಮೊದಲ ಸಂಗತಿಯಂತೆ ಹೊಂದಿಸಿದೆ / the underline runs to «ಮಾ;» but does not fit the tala; fitted after the first sangati
+--
+|| {p=ಸು d p=ಗು d d=ಣ g' s' d=ಭೂ P p=ಷ m {M=ಣ p d p d} p=ಸುಂ m M m=ದ g {G=ರ m p m p} m g S} | {m'=ಶ್ರೀ g' s' d} | {g'=ರಾ s' d p s'=ಮಾ d p m} || ; ಸುಗುಣ
+%page 33
+# ಅನುಪಲ್ಲವಿ
+|| {. d=ಖ D=ಗ} S'=ರಾ s'=ಜ D=ಸೇ {p=ವಿ m p=ತಾ d S'} d=ಬ್ಜ s'=ಚ s'=ರ s'=ಣ | {d=ಪಾ s' d p=ಪ} | {M=ನಿ g=ವಾ p m=ರ g=ಣ S} ||
+* «ಗಪಮಗಸಾ»: ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / underline missing in the print, added to fit the tala
+--
+|| {. p=ಖ D=ಗ} S'=ರಾ s'=ಜ {s'=ಸೇ d s' d p=ವಿ m p=ತಾ d S'} d=ಬ್ಜ d=ಚ s'=ರ g'=ಣ | {s'=ಪಾ g' s' d=ಪ} | {P=ನಿ g=ವಾ p m=ರ g=ಣ S} ||
+* «ಪದಸಾ»: ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / underline missing in the print, added to fit the tala
+--
+|| {. p=ಖ D=ಗ s'=ರಾ d p m g=ಜ s g=ಸೇ m {g m P} p=ವಿ m p=ತಾ d {p d S'} s'=ಬ್ಜ d d=ಚ s' g'=ರ m' G'=ಣ} | {p'=ಪಾ m' g' s'=ಪ} | {D=ನಿ s'=ವಾ d p m=ರ p=ಣ d} ||
+* ಮೊದಲ ಭಾಗದ ಕೊನೆಯ «ದಸಗಮಗಾ»: ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / underline missing in the print, added to fit the tala
+# ಚಿಟ್ಟೆಸ್ವರ
+|| {p d S' S' p d s' d p m p d p p m g m p m g S s m G} | {g m p m} | {p d s' d} S' ||
+|| {m g m p p m p d d p d s' p d S' s' g' m' g' s' g' d s' p d m p} | {d s' S'} | {p d D s' d p m} || ; ಸುಗುಣ
+# ಚರಣ
+|| M=ಸೀ . . {g=ತಾ m P P=ಪ m=ತೇ p D} p=ಅ d=ಖಿ s'=ಲ {p=ಭೂ d S'} | D=ತಾ | p=ದಿ {m=ವಾ p m g S=ಸ} ||
+--
+|| {m=ಸೀ p p m M g=ತಾ m {g m P} P=ಪ m=ತೇ p m p D p=ಅ d p=ಖಿ d S'=ಲ d=ಭೂ s' G'} | {g'=ತಾ s' s'=ದಿ d} | {d=ವಾ p p=ಸ m g=ವಿ s g=ಶ್ವ m} ||
+* «ದಾ» ಆದ ಮೇಲಿನ «;» ತಾಳಕ್ಕೆ ಹೆಚ್ಚು, ಬಿಟ್ಟಿದೆ; ಕೊನೆಯ «ದಸಗಾ»ವನ್ನೂ ಅಡಿಗೆರೆಯೊಳಗೆ ತೆಗೆದುಕೊಂಡಿದೆ / the «;» after «ದಾ» is too much for the tala, left out; the last «ದಸಗಾ» too is taken under the underline
+|| P || ; ಉಳಿದುದು ಅನುಪಲ್ಲವಿಯಂತೆ

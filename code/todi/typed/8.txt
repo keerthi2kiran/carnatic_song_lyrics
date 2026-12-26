@@ -1,0 +1,58 @@
+title: ನಿನುವಿನಾ ಸುಖಮು
+by: ತ್ಯಾಗರಾಜ
+raga: ತೋಡಿ
+tala: ರೂಪಕ
+pages: 29-31
+aro: s r1 g2 m1 p d1 n2 s'
+ava: s' n d p m g r s
+book: 8 ನೇ ಮೇಳ
+= ಪಲ್ಲವಿ
+ನಿನುವಿನಾ ಸುಖಮುಗಾನ; ನೀರಜನಯನ!
+= ಅನುಪಲ್ಲವಿ
+ಮನಸುಕೆಂತೋ ಯಾನಂದ ಮೈ - ಮೈ ಪುಲಕ ರಿಂಚಗ
+= ಚರಣ ೧
+ರೂಪಮು, ಪ್ರತಾಪಮು, ಶರ - ಚಾಪಮು, ಸಲ್ಲಾಪಮು ಗಲ
+= ಚರಣ ೨
+ಕರುಣಾರಸ ಪರಿಪೂರ್ಣ - ವರದ! ಮೃದು ವಾರ್ತಲು ಗಲ
+= ಚರಣ ೩
+ರಾಗ ರಸಿಕ! ರಾಗ ರಹಿತ! ತ್ಯಾಗರಾಜ ಭಾಗಧೇಯ
+%page 30
+# ಪಲ್ಲವಿ
+|| s=ನಿ s=ನು {s=ವಿ r} G=ನ . || {s=ಸು M=ಖ m=ಮು} G=ಗಾ R=ನ ||
+* ಎರಡನೆಯ ಆವರ್ತದ ಕೊನೆಯ «ರಿ»: ಮೂರನೆಯ ಸಂಗತಿಯಂತೆ, ತಾಳಕ್ಕೆ «ರೀ» ಮಾಡಿದೆ / the last ri made long, as in sangati 3, to fit the tala
+--
+|| s=ನಿ s=ನು {s=ವಿ r r G=ನ .} . || {m=ಸು p=ಖ} {. p=ಮು} {p=ಗಾ m G} R=ನ ||
+* ಮೊದಲ ಆವರ್ತ ಒಂದು ಅಕ್ಷರ ಕಡಿಮೆ: ಕೊನೆಯ «ಗಾ» ಉದ್ದ ಮಾಡಿದೆ; ಎರಡನೆಯ ಆವರ್ತದ ಕೊನೆಯ «ರಿ» ದೀರ್ಘ ಮಾಡಿದೆ / the first avartana is one unit short, its last ga lengthened; the last ri made long
+--
+|| s=ನಿ s=ನು {s=ವಿ r} {g=ನಾ m P m g} || {s=ಸು d=ಖ p=ಮು d} {p=ಗಾ m G} R=ನ ||
+--
+|| s=ನಿ s=ನು {s=ವಿ r} {g=ನಾ m} {{P d p}} {m p} || {p=ಸು D=ಖ p=ಮು} D=ಗಾ P=ನ || . {p=ನೀ g M=ರ} {d=ಜ p d=ನ p D=ಯ} || P=ನಾ . {g m P d p m g r s} ||
+* ಎರಡನೆಯ ಆವರ್ತದ ಕೊನೆಯ «ಪ» ತಾಳಕ್ಕೆ ದೀರ್ಘ ಮಾಡಿದೆ / the last pa of the second avartana made long to fit the tala
+! ಕೊನೆಯ ಆವರ್ತದಲ್ಲಿ 6 ರ ಬದಲು 8 ಅಕ್ಷರ ಇದೆ, ಮುದ್ರಣದಂತೆ ಬಿಟ್ಟಿದೆ / the last avartana has 8 units in place of 6, left as printed
+--
+|| {r n, s=ನಿ s=ನು} {s=ವಿ r} {g=ನಾ m} {{P d p}} {m p} || {p=ಸು D=ಖ p=ಮು} D=ಗಾ P=ನ || . {p=ನೀ g} m=ರ p=ಜ d=ನ n=ಯ || S'=ನ . {s' n d p m g} ||
+* ಮೂರನೆಯ ಆವರ್ತ «ಧ ನಿ»: ಕೆಳಗಿನ ಗೆರೆ ತಾಳಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ, ತೆಗೆದಿದೆ / the line under d n in the third avartana left out to fit the tala
+--
+|| {r n, s=ನಿ s=ನು} {s=ವಿ r} {g=ನಾ m} {{P d p}} {m p} || {p=ಸು D=ಖ p=ಮು} D=ಗಾ P=ನ || . {p=ನೀ g} m=ರ p=ಜ d=ನ n=ಯ || {s'=ನ r' g' g'} {r' s' n d p} {m g r} ||
+--
+|| {s=ನಿ n, s=ನು r} {G=ವಿ} {g=ನಾ r g m P} || {g=ಸು m p=ಖ d} {N=ಮು} {d=ಗಾ p d n S'=ನ} || {s'=ನೀ r' g' g'} {r'=ರ s'} {s'=ಜ n d=ನ p d=ಯ n} || S'=ನ . {s' n d p m g} ||
+|| {r n,} s=ನಿ s=ನು {g=ವಿ m p d=ನಾ n s'} || {. n} {d=ಸು p=ಖ} {p=ಮು m} {p=ಗಾ m G R=ನ} || s=ನಿ s=ನು {s=ವಿ r} G=ನಾ . || . m=ಸು {p=ಖ d=ಮು P} p=ಗಾ p=ನ ||
+* ಮೊದಲ ಆವರ್ತ «ಸ ಸ»: ಕೆಳಗಿನ ಗೆರೆ, ಕೊನೆಯ ಆವರ್ತ «ಪಾ ಪ»: ಮೊದಲ «ಪ» ದೀರ್ಘ — ತಾಳಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ, ತೆಗೆದಿದೆ / the line under s s in the first avartana, and the length of the first pa of P p at the end, do not fit the tala and are left out
+%page 31
+# ಅನುಪಲ್ಲವಿ
+|| {. p=ಮ} d=ನ {. p=ಸು} m=ಕೆಂ P=ತೊ || {p=ಯಾ m G} M=ನಂ P=ದಾ ||
+* ಎರಡನೆಯ ಆವರ್ತ «ಮ» ತಾಳಕ್ಕೆ ದೀರ್ಘ ಮಾಡಿದೆ / the ma of the second avartana made long to fit the tala
+--
+|| {. p=ಮ} d=ನ {. p=ಸು} m=ಕೆಂ {P=ತೋ d p} || {p=ಯಾ m m g} M=ನಂ P=ದಾ || {p=ಮೈ d N} {d=ಮೈ n S' s'=ಪು n=ಲ p=ಕ d} || {n=ರಿಂ s' n=ಚ d} {p m G=ಗ . r s n,} || ; ನಿನುವಿನ
+# ಚರಣ ೧
+|| . d=ರೂ p=ಪ P=ಮೂ {p=ಪ್ರ m} || {d=ತಾ p D} {d=ಪ p d=ಮು p d=ಶ p D=ರ} || . d=ರೂ p=ಪ M=ಮೂ {p=ಪ್ರ d} || {p=ತಾ m G} {d=ಪ p d=ಮು p d=ಶ p D=ರ} ||
+--
+|| {d=ಚಾ g M} d=ಪ n=ಮು {s'=ಸಲ್ r' G'} || {r'=ಲ್ಲಾ s' s' n} {d=ಪ p p=ಮು m g=ಗ r r=ಲ s} || ; ನಿನುವಿನಾ
+# ಚರಣ ೨
+|| . {g=ಕ m=ರು} P=ಣಾ d=ರ p=ಸ || {m=ಪ g p=ರಿ m} {d=ಪೂ p m g} r s=ರ್ಣ ||
+* ಮೊದಲ ಆವರ್ತ «, ಗಮ»: ತಾಳಕ್ಕೆ «,» ಒಂದು ಅಕ್ಷರ, ಮುಂದಿನ ಸಾಲಿನಲ್ಲೂ ಹಾಗೆ / the rest before g m taken as a full unit to fit the tala, also in the next line
+--
+|| . {g=ಕ m=ರು} {p=ಣಾ d n S' n=ರ d p=ಸ} || {m=ಪ g p=ರಿ m} {d=ಪೂ p m g} r=ರ್ಣ s || . {s=ವ r=ರ} G=ದಾ m=ಮೃ p=ದು || {p=ವಾ d N} {d=ರ್ತ p p=ಲು m g=ಗ r r=ಲ s} || ; ನಿನುವಿನಾ
+# ಚರಣ ೩
+|| . {m=ರಾ g} {m=ಗ g} m=ರ d=ಸಿ d=ಕ || d=ರಾ m d=ಗ n=ರ s'=ಹಿ s'=ತ || {s'=ತ್ಯಾ n g' g'} {r'=ಗ s' s'=ರಾ n d} {p D=ಜ} || {n=ಭಾ s' n d=ಗ} {p m g=ದೇ m g=ಯ r s n,} || ; ನಿನುವಿನಾ
+* ಮೊದಲ ಆವರ್ತದ ಮೊದಲಿನ «,» ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / the opening rest is not printed, added to fit the tala

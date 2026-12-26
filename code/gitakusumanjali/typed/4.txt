@@ -1,0 +1,52 @@
+title: ಕಮಲಾ ಮನೋಮೋಹನ
+by: ಎಚ್. ಯೋಗನರಸಿಂಹಂ
+raga: ಮೋಹನ
+tala: ಆದಿ
+pages: 34-37
+aro: s r2 g3 p d2 s'
+ava: s' d2 p g3 r2 s
+book: ತಾನವರ್ಣ; ಮೇಳ ೨೮
+= ಪಲ್ಲವಿ
+ಕಮಲಾ ಮನೋಮೋಹನ!
+ಕಮಲನಯನ! ಮಮ ದೇವ!
+= ಅನುಪಲ್ಲವಿ
+ಅಮರಪತಿಪೂಜಿತ! ನರಸಿಂಹ!
+ಹೇಮಾತೀರಧಾಮನ್! ಮಾಮವ
+= ಚರಣ
+ದಾನವಬಾಲಪಾಲ!
+%page 34
+# ಪಲ್ಲವಿ
+|| G=ಕ d=ಮ p g=ಲಾ r R r=ಮ g p g r s d, s | r=ನೋ s d, p, p,=ಮೋ d, s r | g p=ಹ d s' d p=ನ g r ||
+|| G=ಕ p=ಮ g P=ಲ . . g=ನ p d s' d=ಯ p g r | s=ನ d, P, g=ಮ r G=ಮ | p=ದೇ d (2s' d ~D=ವ . . ||
+%page 35
+# ಅನುಪಲ್ಲವಿ
+|| (2s'=ಅ d (2r'=ಮ s' (2r'=ರ d d=ಪ p g=ತಿ p ~d ~d p=ಪೂ d s' d | S'=ಜಿ S'=ತ s'=ನ p D=ರ | s'=ಸಿಂ r' g' r' (2<r'S'=ಹ D ||
+|| s'=ಹೇ d d s' R' g'=ಮಾ r' R' s'=ತೀ r' g' g'=ರ r' s' | d=ಧಾ s' r' d s' d=ಮನ್ p d | d=ಮಾ g' r' s'=ಮ d p=ವ g r ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| G r R s r g R s s r s d, d, | P, g r g S r | d, d, s r g g p r ||
+|| G g P p D d S' s' d s' r' g' | p d s' r' g p d s' | r' s' d s' d p g r || ; ಕಮಲಾ
+# ಚರಣ
+|| D=ದಾ . . d s' p=ನ d g=ವ p g r s=ಬಾ r g r | <rG=ಲ . . g=ಪಾ r p g | d p d s' d=ಲ p g p ||
+--
+|| D=ದಾ . . d s' p=ನ d g=ವ p g r s=ಬಾ r g (2p | G=ಲ . . g=ಪಾ g p d | s' r' g' r' s'=ಲ d d s' ||
+%page 36
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೧
+|| S' . D . S' D P G R | D . P . G | P D S' R' || ; ದಾನವ
+* ಕೊನೆಯ «ರೀ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೨
+|| D . p g r s (2r D, . r s r g p | D . g p d s' r' | G' . r' s' d s' r' || ; ದಾನವ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೩
+|| P g p g r g s R g r s r s d, | P, d, g r g p d | P d p g p g d ||
+|| P p d P d s' d d P d r' r' s' | d p d s' D P | d p g r s r g p || ; ದಾನವ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೪
+|| G g r r s R S s d, g r G | p g g p g r r g | r S d, s r G ||
+|| d, s r g s r g p G g d p d G | G d s' p d G' | G' g' r' s' D p || ; ದಾನವ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೫
+|| G p D . g p d d r' s' D s' p | D d p g d g p | D P . g p d ||
+|| S' d R' s' R' g' s' r' g' r' s' d p | d S' p D s' d | . g' r' s' D p s' || ; ದಾನವ
+%page 37
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೬
+|| R . . R . . g p d s' d s' p d | g p g d p g r s | R . . S . . ||
+|| d d p g r s r' r' s' s' d g p d s' s' | d s' s' d p d g p | d s' d d S' . . ||
+|| d d s' s' r' r' g' g' r' g' g' s' r' g' s' r' | s' g' r' r' s' d s' r' | s' s' d s' s' d p d ||
+|| s' d s' p g p s' s' d p g r g g g d | d d r' r' r' g' R' | (2g' S' r' p' g' r' s' || ; ದಾನವ

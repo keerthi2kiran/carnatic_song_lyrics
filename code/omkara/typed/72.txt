@@ -1,0 +1,44 @@
+title: ನಿತ್ಯ ಕಲ್ಯಾಣಗುಣ ಶ್ರೀರಾಮ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ಚಕ್ರವಾಕ
+tala: ಆದಿ
+pages: 249-251
+upbeat: yes
+aro: s r1 g3 m1 p d2 n2 s'
+ava: s' n2 d2 p m1 g3 r1 s
+note: ಕೃತಿ ೬೭. ೧೬ನೇ ಮೇಳಕರ್ತ / kriti 67. The 16th mela
+note: ಅನುಪಲ್ಲವಿಯ «ಅದ್ಭುತರೂಪ» ಎಂಬುದನ್ನು ಪುಸ್ತಕದ ತಪ್ಪು-ಒಪ್ಪು ಪಟ್ಟಿಯಂತೆ «ಅತ್ಯದ್ಭುತರೂಪ» ಎಂದು ತಿದ್ದಿದೆ / ಅದ್ಭುತರೂಪ in the anupallavi is corrected to ಅತ್ಯದ್ಭುತರೂಪ as in the book's list of corrections
+= ಪಲ್ಲವಿ
+ನಿತ್ಯ ಕಲ್ಯಾಣಗುಣ ಶ್ರೀರಾಮ ಸತ್ಯಪರಾಕ್ರಮ ಸದ್ಗುಣಧಾಮ ||
+= ಅನುಪಲ್ಲವಿ
+ಅತ್ಯದ್ಭುತರೂಪ ಆಶ್ರಿತ ವರದ ಅಮರಾದಿ ವಿನುತ ಆತ್ಮಪ್ರಕಾಶಕ ||
+= ಚರಣ
+ನಾದಬ್ರಹ್ಮ ಶ್ರೀ ನಾರಾಯಣ ನಾರದಾದಿ ಮುನಿನತ ಚರಣ ||
+= ಅನುಪಲ್ಲವಿಯಂತೆ
+ವೇದಾತೀತ ಸಾಧುಜನ ಹಿತ ಆದಿದೈವ ರಾಮದಾಸ ಪೂಜಿತ ||
+%page 249
+# ಪಲ್ಲವಿ
+|| . {N=ನಿ . d=ತ್ಯ P=ಕ m=ಲ್ಯಾ g p=ಣ m g=ಗು r} r=ಣ | . {s=ಶ್ರೀ R g=ರಾ G} | M=ಮ . . ||
+|| . {m=ಸ P d=ತ್ಯ N=ಪ S'=ರಾ . n R'=ಕ್ರ} s'=ಮ | . {n=ಸ S' n=ದ್ಗು D=ಣ} | {P=ಧಾ . m g=ಮ m p d} ||
+--
+%page 250
+|| {N} {{n=ನಿ r'}} {S' n=ತ್ಯ d p=ಕ m=ಲ್ಯಾ g p=ಣ m g=ಗು r} s=ಣ | . {r=ಶ್ರೀ g m} {{p=ರಾ s'}} {n d} | P=ಮಾ . . ||
+|| . {d=ಸ P d=ತ್ಯ N=ಪ S'=ರಾ . n r'=ಕ್ರ s' R'=ಮ} | {d=ಸ n} {{S' r' s'}} {n=ದ್ಗು d P=ಣ} | {m=ಧಾ g R g=ಮ m p d} ||
+--
+|| {{S'=ನಿ r' s'}} {S' . n=ತ್ಯ D=ಕ n=ಲ್ಯಾ d d=ಣ p m=ಗು g p=ಣ m} | {g r g=ಶ್ರೀ m g m=ರಾ p m} | {p=ಮ s' n d P . .} ||
+* ಈ ಸಂಗತಿ ಸಮದಿಂದಲೇ ಆರಂಭವಾಗುತ್ತದೆ; ಹಿಂದಿನ ಸಾಲಿನ ಕೊನೆಯಲ್ಲಿ ಮುದ್ರಿತವಾದ «ನೀ» ತಾಳಕ್ಕೆ ಹೆಚ್ಚಾಗುವುದರಿಂದ ಬಿಟ್ಟಿದೆ. ಕೊನೆಯ «ಪಾ,,» ಮೇಲೂ ಗೆರೆ ಇದ್ದರೆ ತಾಳಕ್ಕೆ ಸರಿಯಾಗುತ್ತದೆ / this sangati begins on the first beat; the nii printed after the row before is too many for the tala and is left out; the last paa,, fits the tala if the line covers it too
+|| . {{n=ಸ d}} {P d=ತ್ಯಾ N=ಪ} {{S'=ರಾ r' s'}} {n d r'=ಕ್ರ s' R'=ಮ} | S'=ಸ {n=ದ್ಗು d P=ಣ} | {{D=ಧಾ n d P d p}} {m=ಮ p d n} ||
+--
+|| {S'} {r'=ನಿ S' n=ತ್ಯ d=ಕ p m=ಲ್ಯಾ g p=ಣ m g=ಗು r} r=ಣ | . {g=ಶ್ರೀ R g=ರಾ G} | M=ಮ . . ||
+# ಅನುಪಲ್ಲವಿ
+|| . {{p=ಅ d}} {P d=ತ್ಯ N s'=ದ್ಭು S'=ತ S'=ರೂ .} s'=ಪ | . {n=ಆ S' r'=ಶ್ರಿ S'=ತ} | {s'=ವ n d=ರ n} S'=ದ ||
+* ಮೊದಲ ಭಾಗ ಪುಸ್ತಕದ ತಪ್ಪು-ಒಪ್ಪು ಪಟ್ಟಿಯಂತೆ / the first bar is as in the book's list of corrections
+--
+%page 251
+|| . {n=ಅ n d p d=ದ್ಭು n=ತ} S'=ರೂ {n=ಪಾ s' r' s'} | {R' s'=ಆ R' g'=ಶ್ರಿ M'=ತ} | {g'=ವ r' g'=ರ r'} S'=ದ ||
+* ಮೊದಲ ಭಾಗದ «ನೀ» ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು ಹ್ರಸ್ವ ಮಾಡಿದೆ; ಸಾಹಿತ್ಯ ಮುದ್ರಿತದಂತೆಯೇ ಇದೆ / the nii of the first bar is made short to fit the tala; the words are left as printed
+|| . {n=ಅ S'=ಮ r'=ರಾ S'} n=ದಿ d=ವಿ n=ನು s'=ತ | . {r'=ಆ S' n=ತ್ಮ D=ಪ್ರ} | {P=ಕಾ . m g=ಶ m p=ಕ d} ||
+|| {n s'} || ; ನಿತ್ಯಕಲ್ಯಾಣ
+# ಚರಣ
+|| . {N=ನಾ . d=ದ P m=ಬ್ರಂ g p m g=ಹ್ಮ r s=ಶ್ರೀ n,} | {s=ನಾ R G=ರಾ . G=ಯ} | M=ಣ . . ||
+|| . {d=ನಾ P d=ರ} N=ದಾ s'=ದಿ r'=ಮು s'=ನಿ | . {{n=ನ r'}} {S'=ತ n=ಚ D=ರ} | P=ಣ . . ||

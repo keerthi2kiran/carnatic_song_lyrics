@@ -1,0 +1,53 @@
+title: ಪತಿತ ಪಾವನ
+by: ವಿ. ರಾಮರತ್ನಂ
+raga: ಕಲ್ಯಾಣಿ
+tala: ಖಂಡ ಛಾಪು
+pages: 33-35
+aro: s r g m p d n s'
+ava: s' n d p m g r s
+note: ರಾಗದ ಸ್ವರಗಳು ಪುಸ್ತಕದ ಕೊನೆಯ ರಾಗಗಳ ಪಟ್ಟಿಯಿಂದ (ಮೇಳ 65) / the scale is from the raga table at the end of the book (mela 65)
+= ಪಲ್ಲವಿ
+ಪತಿತ ಪಾವನ ನಿನ್ನು ಬ್ರತಿ ಮಾಲಿವೇಡಿತಿನಿ
+ಕ್ಷಿತಿಲೋನ ರಕ್ಷಿಂಪ ಗತಿ ನೀವೆ ಗಾಕೆವರು
+= ಅನುಪಲ್ಲವಿ
+ನತ ಜನಾರ್ಥಿಹರ ರಾಜನ್ಯುಡೌ ನಿನ್ನು
+ಭಾಗವತ ಪ್ರಿಯುಡನಿ ಪಾಡಿ ಪೊಗಡಗಲೇದಾ
+= ಚರಣ
+ದಶಮುಖ ಮರ್ದನ ಭೃಗುಸುತ ರೂಪ
+ಕುಶ ಲವ ಜನಕ ಶುಕ ಮುಖ ವಿನುತ
+ಪರಮ ಕೃಪಾಕರ ಅಕಳಂಕ ರೂಪ
+ರಾಮಕರಾರ್ಚಿತ ಆಗಮ ಸನ್ನುತ
+%page 33
+# ಪಲ್ಲವಿ
+|| . {g=ಪ M=ತಿ p=ತ} D=ಪಾ || {p=ಪಾ m=ವ D p=ನಿ m g r S=ನ್ನು || . . r=ಬ್ರ G=ತಿ S=ಮಾ . S=ಲಿ} || g=ವೇ r {s=ಡಿ r G=ತಿ G=ನಿ} ||
+--
+|| . {g=ಪ S'=ತಿ n=ತ d=ಪಾ p P} || {p=ವ m n=ನ d p=ನಿ m g r S=ನ್ನು || . . p=ಬ್ರ m=ತಿ g=ಮಾ r s n, S=ಲಿ || d=ವೇ d p m g=ಡಿ r G=ತಿ G=ನಿ} ||
+%page 34
+--
+|| {m=ಪ g p=ತಿ m d=ತ p n=ಪಾ d s' n || s'=ವ n {d=ನ p M} d=ನಿ d p m g=ನ್ನು r || s r g=ಬ್ರ m=ತಿ g=ಮಾ r s=ಲಿ n, s r} || G=ವೇ {{s'=ಡಿ n d=ತಿ p m=ನಿ G .}} . ||
+--
+|| {. . g'=ಪ g'=ತಿ . g'=ತ g'=ಪಾ r' s' n || d=ವ p m g=ನ n d=ನಿ p m g=ನ್ನು r || S p=ಬ್ರ m=ತಿ g=ಮಾ r s n,=ಲಿ s r} || G=ವೇ {{s'=ಡಿ n d=ತಿ p m=ನಿ G .}} . ||
+* ಎರಡನೆಯ ಆವರ್ತ 1 ಅಕ್ಷರ ಹೆಚ್ಚು; «ಗಾ» ವನ್ನು «ಗ» ಮಾಡಿದೆ / the second avarta is one unit too long; «gaa» is made «ga»
+|| {. . g=ಕ್ಷಿ M=ತಿ P=ಲೋ . P=ನ || s'=ರ n D s'=ಕ್ಷಿಂ n d n P=ಪ} || g=ಗ g=ತಿ {S'=ನೀ . n {d=ವೆ p P}} || {g=ಗಾ m n d p=ಕೆ m g=ವ r s=ರು r} || ; ಪತಿತ
+* ಮೊದಲ ಆವರ್ತದ ತಾರಸ್ಥಾಯಿಯ ಚುಕ್ಕೆಗಳು ಸ್ಪಷ್ಟವಿಲ್ಲ, ಮಧ್ಯ ಎಂದು ತಿಳಿದಿದೆ / octave dots in the first avarta are not clear; taken as the middle octave
+# ಅನುಪಲ್ಲವಿ
+|| . . {n=ನ S'=ತ n=ಜ {d=ನಾ p P}} || {p m n d p=ರ್ಥಿ m g=ಹ r G=ರ || P=ರಾ . m} p=ಜ d p=ನ್ಯು || d=ಡೌ n S'=ನಿ s'=ನ್ನು ||
+--
+|| {. . r'=ನ n=ತ . d=ಜ m d=ನಾ n r' || n . d p n=ರ್ಥಿ d p=ಹ m G=ರ || p=ರಾ d n d p=ಜ m n=ನ್ಯು d p d || p=ಡೌ d n .} S'=ನಿ s'=ನ್ನು ||
+|| s'=ಭಾ r' {G'=ಗ {r'=ವ s' S'} S'=ತ} || d=ಪ್ರಿ n=ಯು p d=ಡ n=ನಿ || S'=ಪಾ n=ಡಿ d=ಪೊ p=ಗ || {p=ಡ m n=ಗ d p=ಲೇ m g r G=ದಾ} ||
+--
+|| s'=ಭಾ r' {G'=ಗ {r'=ವ s' S'} S'=ತ} || {s'=ಪ್ರಿ n g'=ಯು r'=ಡ s' n d p d=ನಿ n || g'=ಪಾ r' s'=ಡಿ n r'=ಪೊ s' n=ಗ d s' n || d=ಡ p n d p=ಲೇ m g r G=ದಾ} ||
+--
+|| {S'=ಭಾ . r' g'=ಗ r' p'=ವ m' g'=ತ r' || s'=ಪ್ರಿ r' g'=ಯು r'=ಡ s' n d p d=ನಿ n || g'=ಪಾ r' g' s'=ಡಿ r'=ಪೊ n s'=ಗ d n p || d=ಡ d p=ಗ m p=ಲೇ m g r s=ದಾ r} ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| {s s p m g m n d p m || g r p m g r s r G || g m p G r p m g r || s r g m p d p m G} ||
+|| {m p s' n s' d n p d n || s' n d p d d s' n S' || n s' n d n p p m n p || s r g m g g p m g r} ||
+! ಈ ಸಾಲಿನ ಅಕ್ಷರಗಳು ಮಸುಕಾಗಿವೆ, ವಿಶೇಷವಾಗಿ ಮೂರನೆಯ ಮತ್ತು ನಾಲ್ಕನೆಯ ಆವರ್ತಗಳು / the letters of this line are faint, above all in the third and fourth avartas
+|| {g p m g m g d g n p || g m p s' n d p m g r || g m g n d p m g r s || g' r' s' n d p m g m p} ||
+|| {d n s' r' S' d n s' d || n p d n g' r' s' n S' || . r' s' n d n . . s' n || p p D . s' n d p m} ||
+|| g r || ; ಪತಿತ
+%page 35
+# ಚರಣ
+|| {. . s=ದ r=ಶ . g=ಮು G=ಖ . . || d=ಮ d p m g=ರ್ದ r S=ನ . . || . . r=ಭೃ G=ಗು r=ಸು S=ತ . . || r=ರೂ g p m g=ಪ r} G ||
+|| {. . g=ಕು D=ಶ . p=ಲ D=ವ . || g=ಜ d p=ನ m g=ಕ r g r S || . . r=ಶು G=ಕ s=ಮು r=ಖ . . .} || G=ಸ {p=ನ್ನು m G=ತ} . ||
+* «ಪರಮ ಕೃಪಾಕರ … ಆಗಮ ಸನ್ನುತ» ಅನುಪಲ್ಲವಿಯಂತೆ / the rest of the charana is sung like the anupallavi

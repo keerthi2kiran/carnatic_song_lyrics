@@ -1,0 +1,57 @@
+title: ಸಾಮಿ ನಿನ್ನೇ
+by: ಆರ್. ಎನ್. ದೊರೆಸ್ವಾಮಿ
+raga: ನವರಸಕನ್ನಡ
+tala: ಆದಿ
+pages: 4-5
+aro: s g3 m1 p s'
+ava: s' n2 d2 m1 g3 r2 s
+book: ತಾನ ವರ್ಣ. 28ನೇ ಮೇಳ ಹರಿಕಾಂಭೋಜಿ ಜನ್ಯ
+note: ಎರಡು ಸಾಲು ಸೇರಿ ಒಂದು ಆವರ್ತ (2 ಕಳೆ). «ಮಾ . ಮ» ಎಂಬಲ್ಲಿನ ಚುಕ್ಕೆ ಪದಗಳನ್ನು ಬಿಡಿಸಲು ಮಾತ್ರ, ಅದಕ್ಕೆ ಕಾಲ ಇಲ್ಲ; ಬಿಟ್ಟಿದೆ / two lines make one avarta (2 kalai). The dot in «maa . ma» only separates phrases and has no time value; it is left out
+= ಪಲ್ಲವಿ
+ಸಾಮಿ ನಿನ್ನೇ ಕೋರಿಯುನ್ನಾನುರಾ
+ನಾಮೀದ ದಯಯುಂಚರಾ ಈ ವೇಳ
+= ಅನುಪಲ್ಲವಿ
+ಕಮನೀಯ ಸುಂದರಾಕಾರ
+ತಾಮಸಮೇಲರಾ ಲಕ್ಷ್ಮೀರಮಣ
+= ಚರಣ
+ನಾ ಮೊರವಿನರಾದಾ ವಾದಾ
+%page 4
+# ಪಲ್ಲವಿ
+|| S'=ಸಾ . s'=ಮಿ | n d m=ನಿ p | d m=ನ್ನೇ g g | r s g m ||
+|| P=ಕೋ . s'=ರಿ | n d M=ಯು | . m=ನ್ನಾ g r | s=ನು g=ರಾ m p ||
+|| s'=ನಾ G' m'=ಮೀ | g' r' S'=ದ | . s'=ದ n d=ಯ | m P=ಯುಂ r'=ಚ ||
+|| S'=ರಾ . n=ಈ | d m p d | m=ವೇ g r s | g m P=ಳ ||
+# ಅನುಪಲ್ಲವಿ
+|| n=ಕ n d=ಮ m | p=ನೀ s' n d | m=ಯ g g r | S=ಸುಂ . m=ಡ ||
+|| g r S=ರಾ | . m g m | p=ಕಾ s' n d | M=ರ . . ||
+|| g=ತಾ r s=ಮ m | g m p=ಸ d | m p=ಮೇ s' s' | n d=ಲ M=ರಾ ||
+%page 5
+|| p=ಲ p s' s' | g'=ಕ್ಷ್ಮೀ g' M' | g'=ರ r' s' n=ಮ | . d=ಣ m p ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| S' n d | m p d m | g r s g | . m P ||
+|| m g r s | s' n d m | p p s' n | S' . . ||
+|| n d m p | s' s' G' | m' g' r' s' | n d M ||
+|| p p r' s' | . n d m | . g r s | . g m p || ; ಸಾಮಿ
+# ಚರಣ
+|| S'=ನಾ . . | . . n=ಮೊ d | M=ರ . m=ವಿ | g g=ನ r s ||
+|| G=ರಾ . . | . . m=ದಾ g | r S s'=ವಾ | n d=ದಾ m p ||
+# ಎತ್ತುಗಡೆ ಸ್ವರ 1
+|| S' . n | . . D | . M p | . D m ||
+|| G . r | . . S | . G m | . P r' || ; ನಾ ಮೊರ
+# ಎತ್ತುಗಡೆ ಸ್ವರ 2
+|| s' s' n n | d m p d | M g r | . s G ||
+|| m g r s | s' n d m | m' g' r' s' | n d m p || ; ನಾ ಮೊರ
+# ಎತ್ತುಗಡೆ ಸ್ವರ 3
+|| m g g r | S s' n | n d M | m' g' g' r' ||
+|| S' s' n | n d M | g r . s | G . . ||
+|| m g r s | g m P | s' n d m | p p S' ||
+|| g' m' g' r' | S' n d | m g r s | . g m p || ; ನಾ ಮೊರ
+# ಎತ್ತುಗಡೆ ಸ್ವರ 4
+|| S' . . | . . s' n | d M m | g G r ||
+|| S . . | . . m g | r S s' | n n d m ||
+|| p S' s' | n d M | p D m | g r S ||
+|| p, S p, | s g M | p p s' s' | G' . . ||
+|| m' g' g' r' | S' S' | . s' n d | M M ||
+|| . m g r | S S | . m g m | P . r' ||
+|| S' n d | m g r s | g m p s' | G' . m' ||
+|| g' g' r' s' | . s' n d | m G r | s g m p || ; ನಾ ಮೊರ

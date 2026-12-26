@@ -1,0 +1,55 @@
+title: ಕದ್ದನುವಾರಿಕಿ
+by: ತ್ಯಾಗರಾಜ
+raga: ತೋಡಿ
+tala: ಆದಿ
+pages: 24-26
+aro: s r1 g2 m1 p d1 n2 s'
+ava: s' n d p m g r s
+book: 8 ನೇ ಮೇಳ
+note: 2 ಕಳೆ; «ಪದ್ದು ತಪ್ಪಕ … ತ್ಯಾಗರಾಜಸನ್ನುತ» ಅನುಪಲ್ಲವಿಯಂತೆ
+= ಪಲ್ಲವಿ
+ಕದ್ದನು ವಾರಿಕಿ ಕದ್ದು ಕದ್ದನಿ ಮೊರಲನಿಡು
+ಪೆದ್ದಲ ಮಾಟಲು ನೇಡ ಬದ್ಧ ಮೌನೋ
+= ಅನುಪಲ್ಲವಿ
+ಅದ್ದಂಪು ಚೆಕ್ಕಿಳ್ಳಚೇ ಮುದ್ದುಗಾರು ಮೋಮು ಜೂಡ
+ಬುದ್ಧಿ ಕಲ್ಗಿನಟ್ಟಿ ಮಾವದ್ದ ರಾವದೇಮಿರಾ
+= ಚರಣ
+ನಿದ್ದುರ ನಿರಾಕರಿಂಚಿ ಮುದ್ದುಗಾತಂಬೂರ ಪಟ್ಟಿ
+ಶುದ್ಧಮೈನ ಮನಸುಚೇ ಸುಸ್ವರ ಮುತೋ
+ಪದ್ದು ತಪ್ಪಕ ಭಜಿಯಿಂಚು ಭಕ್ತಪಾಲನಮುಸೇಯು
+ತದ್ದಯ ಶಾಲಿವಿ ನೀವೇ ತ್ಯಾಗರಾಜಸನ್ನುತ
+%page 25
+# ಪಲ್ಲವಿ
+|| . m=ಕ n=ದ್ದ p D=ನು P=ವಾ {d=ರಿ p p m=ಕಿ} G=ಕಿ . r=ಕ s=ದ್ದು r | g=ಕ r g=ದ್ದ s r=ನಿ s S=ಮೊ | . {r=ರ s n, d, N,=ಲ} {s=ನಿ r s r n, S=ಡು .} ||
+--
+|| . m=ಕ n=ದ್ದ p {P=ನು d p} {d=ವಾ n S'} . {s'=ರಿ n d p} {m=ಕಿ d} {p=ಕ m G} {r=ದ್ದು S r} | g=ಕ m {{P=ದ್ದ d p}} {{M p m}} g=ನಿ r S=ಮೊ | . {r=ರ s n, d, N,=ಲ} {s=ನಿ r s r n, S=ಡು .} ||
+* ಎರಡನೆಯ ಭಾಗ «ಪಾಧಪಮಾಪಮ»: ಎರಡನೆಯ ಅಡಿಗೆರೆ ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / a second line added under P d p M p m to fit the tala
+--
+|| . m=ಕ n=ದ್ದ p {P=ನು d p} {d=ವಾ n s' r'} {g'=ರಿ g' r' s'} {r'=ಕಿ r' s' n} {s'=ಕ n d p m=ದ್ದು g r s} | {s=ಕ r g m} {d=ದ್ದ n} {{S' r' s'}} {n=ನಿ d p m} {d=ಮೊ p m g} | {r s} {{S=ರ r s}} {n, d, N,=ಲ} {s=ನಿ r s r=ಪ n, S .} ||
+--
+|| . m=ಕ n=ದ್ದ p {P=ನು d p} {d=ವಾ n s' r' g' m'} {G'=ರಿ . r'=ಕಿ s' n} {d p} {m=ಕ G r=ದ್ದು s n,} | {s=ಕ r g m} {d=ದ್ದ n} {{S' r' s'}} {n=ನಿ d p m} {d=ಮೊ p m g} | {r s} {{S=ರ r s}} {n, d, N,=ಲ} {s=ನಿ r s r=ಪ n, S .} ||
+|| . s=ಪೆ s=ದ್ದ r G=ಲ M=ಮಾ {M=ಟ n p} D=ಲು {D=ನೇ s' n} s' s'=ಡ | {s'=ಬ r' S' s' r' N} S'=ದ್ದ . . | {P=ಮೌ d n d p M} {d=ನೋ p p m} G ||
+--
+|| . s=ಪೆ {s=ದ್ದ n, s r} {g=ಲ r g m} {m=ಮಾ g m d} {d=ಟ m d n=ಲು n d n s'} {s'=ನೇ n G'} r' s'=ಡ | {s'=ಬ r' S' s' r' N} {s'=ದ್ದ n d p m g r s} | {s=ಮೌ r g m} {d n} {{S' r' s'}} {n d p m} {d=ನೋ p p m} G ||
+! ಕೊನೆಯ ಭಾಗದಲ್ಲಿ 8 ರ ಬದಲು 10 ಅಕ್ಷರ ಇದೆ, ಮುದ್ರಣದಂತೆ ಬಿಟ್ಟಿದೆ / the last part has 10 units in place of 8, left as printed
+|| . m=ಕ N=ದ್ದ {d=ನು n s' n} {D=ವಾ P} {d=ರಿ p p m} G=ಕಿ . r=ಕ s=ದ್ದು r | g=ಕ m {d=ದ್ದ p p m} g=ನಿ r S=ಮೊ | . {{S=ರ r s}} {n, d, N,} {s=ಲ r=ನಿ s r} {n, S=ಡು .} ||
+* ಮೊದಲ ಭಾಗದಲ್ಲಿ ಒಂದೂವರೆ ಅಕ್ಷರ ಕಡಿಮೆ: ಮೊದಲಿನ «,» ಸೇರಿಸಿದೆ, «ಧಪಾ» ದಲ್ಲಿ «ಧಾ» ಮಾಡಿದೆ / the first part is one and a half units short: the opening rest added and the dha of d P made long
+# ಅನುಪಲ್ಲವಿ
+|| . s'=ಅ S'=ದ್ದಂ {s'=ಪು n D} {d=ಚೆ n S'} {. n=ಕ್ಕಿ} {s' n d=ಳ್ಳ p . m} {d=ಚೇ P g} M | . p=ಮು d=ದ್ದು p {D=ಗಾ . n} s' n=ರು | {D=ಮೋ n s'} {n d=ಮು N} S'=ಜೂ {s'=ಡ n d n} ||
+! ಮೊದಲ ಭಾಗದಲ್ಲಿ ಒಂದೂವರೆ ಅಕ್ಷರ ಕಡಿಮೆ: ಮೊದಲಿನ «,» ಮತ್ತು «ಪ» ಆದಮೇಲೆ ಅರ್ಧ ಅಕ್ಷರ ಸೇರಿಸಿದೆ / the first part is one and a half units short: an opening rest and half a unit after pa added
+* ಕೊನೆಯ ಭಾಗ «ಧಾನಿಸ»: ಎರಡನೆಯ ಅಡಿಗೆರೆ ತಾಳಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ, ತೆಗೆದಿದೆ / the second line under D n s left out to fit the tala
+--
+|| {d n} s'=ಅ {r'=ದ್ದಂ S' n} {s'=ಪು N d} {p=ಚೆ d n s' r' s'} {s' n d=ಳ್ಳ p . m} {d=ಚೇ P g} M | . p=ಮು d=ದ್ದು p {D=ಗಾ . n} s' n=ರು | {D=ಮೋ n s'} {n d=ಮು N} S'=ಜೂ {s'=ಡ n d n} ||
+--
+%page 26
+|| {d n} s'=ಅ {{S'=ದ್ದ r' g'}} {r' s'} {{N=ಪು s' r' s'}} {n=ಚೆ} {m d n s' r' s'} {n=ಕ್ಕಿ s' n} {d=ಳ್ಳ p m m} {{p=ಚೆ m p d p m g M}} | . {p=ಮು d} {{N=ದ್ದು s' n}} {d p} {D=ಗಾ . n} s' n=ರು | {D=ಮೋ n s' n d=ಮು N} {g'=ಜೂ g' R'} {g'=ಡ n S'} ||
+! ಮೊದಲ ಭಾಗದಲ್ಲಿ 16 ರ ಬದಲು 14½ ಅಕ್ಷರ ಇದೆ, ಮುದ್ರಣದಂತೆ ಬಿಟ್ಟಿದೆ / the first part has 14½ units in place of 16, left as printed
+* ಎರಡನೆಯ ಭಾಗ «ನೀ»: ಅಡಿಗೆರೆ ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ; ಕೊನೆಯ ಭಾಗ «ಗಾಗರೀ»: ಮೊದಲ «ಗ» ತಾಳಕ್ಕೆ ಹ್ರಸ್ವ ಮಾಡಿದೆ / lines added under the ni of the second part; the first ga of G g R in the last part made short, to fit the tala
+|| . p=ಬು d=ದ್ಧಿ p {d=ಗ n s' r'} {s'=ಲಿ r' G'} r'=ಗಿ s' r' n=ನ s' p=ಟ್ಟಿ D | {S'=ಮಾ r' g'} r' s' {n=ವ s' n r' s'=ದ್ದ n D} | {D=ರಾ n s'} n d=ವ {d=ದೇ p p m=ಮಿ} G=ರಾ || ; ಕದ್ದನು
+# ಚರಣ
+|| . d=ನಿ D=ದ್ದು D=ರ {m=ನಿ P .} . {d=ರಾ p M} p=ಕ {p=ರಿಂ m m g} M=ಚಿ | . d=ನಿ D=ದ್ದು D=ರ d=ನಿ n | p {d=ರಾ p M P} {d=ಕ p=ರಿಂ} {m g} M=ಚಿ ||
+* ಮೊದಲ ಭಾಗ «ಮಪಾ» ಅರ್ಧ ಅಕ್ಷರ ಕಡಿಮೆ: «ಪಾ» ಉದ್ದ ಮಾಡಿದೆ / m P is half a unit short, the pa lengthened
+--
+|| . d=ನಿ D=ದ್ದು D=ರ {d=ನಿ n s' r' s' n} {d=ರಾ p M} p=ಕ {d=ರಿಂ p m g} M=ಚಿ | . {p=ಮು d N=ದ್ದು} p D=ಗಾ {m=ತಂ P .} | . {d=ಬೂ p M P=ರ} {p=ಬ p m g} M=ಟ್ಟಿ ||
+|| . g=ಶು g=ದ್ಧ m {P=ಮೈ . d} N=ನ . {n=ಮ D d=ನ M} g=ಸು r S=ಚೇ | . s=ಸು s=ಸ್ವ r G=ರ M=ಮು | {p=ತೋ d p d p m G} {{M p d}} {p d} P || ; ಪದ್ದು ತಪ್ಪಕ
+* ಕೊನೆಯ «ಪಾ;»: «;» ತಾಳಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ, ತೆಗೆದಿದೆ / the hold printed after the last pa does not fit the tala, left out

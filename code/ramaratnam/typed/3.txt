@@ -1,0 +1,50 @@
+title: ಶಂಭೋ ಶಂಕರ
+by: ವಿ. ರಾಮರತ್ನಂ
+raga: ಭೈರವಿ
+tala: ಆದಿ
+pages: 14-16
+aro: s g r g m p d n s'
+ava: s' n d p m g r s
+note: ರಾಗದ ಸ್ವರಗಳು ಪುಸ್ತಕದ ಕೊನೆಯ ರಾಗಗಳ ಪಟ್ಟಿಯಿಂದ (20 ರಲ್ಲಿ ಜನ್ಯ) / the scale is from the raga table at the end of the book (from mela 20)
+= ಪಲ್ಲವಿ
+ಶಂಭೋ ಶಂಕರ ಶಶಾಂಕ ಶೇಖರ
+ಮಾಯಾ ನಿವಾರಕ ತವ ಶರಣಂ
+= ಅನುಪಲ್ಲವಿ
+ಪ್ರಣತಾರ್ಥಿಹರ ಪ್ರಭೋ ದೇವಗಣಾರ್ಚಿತ
+ಪ್ರಣವಾಕಾರ ಜಟಾಜೂಟ ಧರ
+= ಚರಣ
+ಚಿದಾನಂದರೂಪ ತಾಂಡವಪ್ರಿಯ
+ಸದಾಮೋದಕರ ಶ್ರಿತಜನ ಮಂದಾರ
+ಕಾಶೀ ಪುರಾಧೀಶ ಕೈವಲ್ಯಪ್ರದ
+ಪಾಶಮೋಚನ ರಾಮನುತ
+%page 14
+# ಪಲ್ಲವಿ
+|| {. . d=ಶಂ n} S'=ಭೋ S'=ಶಂ s'=ಕ s'=ರ | {d=ಶ n S'=ಶಾಂ} . s'=ಕ | {r'=ಶೇ s' n d P=ಖ d=ರ m} ||
+%page 15
+|| {. . P=ಮಾ P=ಯಾ D r'=ನಿ s' n=ವಾ d P=ರ p=ಕ m | . . d=ತ n=ವ . s'=ಶ n=ರ .} | S'=ಣಂ . . ||
+! ಮೊದಲ ಭಾಗ 1 ಅಕ್ಷರ ಕಡಿಮೆ; «ಪಾ ಪ» ವನ್ನು «ಪಾ ಪಾ» ಎಂದು ಮಾಡಿದೆ / the first part is one unit short; «paa pa» is read as «paa paa»
+--
+|| {. . r'=ಶಂ G' r' S'=ಭೋ} n=ಶಂ . n=ಕ n=ರ | {d=ಶ n S'=ಶಾಂ {R' g' r'} S'=ಕ | r'=ಶೇ s' n d p=ಖ n d=ರ p} ||
+|| {d m P=ಮಾ P=ಯಾ . m=ನಿ d=ವಾ n {S' r' s'} n d=ರ P=ಕ | . . d=ತ n=ವ {S'=ಶ r' s'} n=ರ d | n=ಣಂ S' . m p d n} ||
+! ಮೊದಲ ಭಾಗ 1 ಅಕ್ಷರ ಕಡಿಮೆ; ಕೊನೆಯ ಸಂಗತಿಯಂತೆ «ಪಾ» ನಂತರ «ೀ» ಸೇರಿಸಿದೆ / the first part is one unit short; a hold is added after the second «paa», as in the last sangati
+--
+|| {s' r' {R'=ಶಂ . m'} g' r' S'=ಭೋ} N=ಶಂ n=ಕ n=ರ | {{S'=ಶ r' g'} r'=ಶಾಂ g' S' s'=ಕ n | {R'=ಶೇ g' r' S' r' s'} n=ಖ d p=ರ n} ||
+|| {d m P=ಮಾ P=ಯಾ . d=ನಿ r'=ವಾ s' n d P=ರ d=ಕ m | . . d=ತ n=ವ . s'=ಶ n=ರ .} | S'=ಣಂ . . || ; ಶಂಭೋ
+# ಅನುಪಲ್ಲವಿ
+|| {. . d=ಪ್ರ D=ಣ P=ತಾ . . . d=ರ್ಥಿ n} s'=ಹ s'=ರ | . . . . | . . {r'=ಪ್ರ s' n=ಭೋ d} ||
+--
+|| {p m d=ಪ್ರ P=ಣ P=ತಾ . . . d=ರ್ಥಿ n} s'=ಹ s'=ರ | . . . . | {{R'=ಪ್ರ g' r' S' r' s'} n d n=ಭೋ d} ||
+--
+|| {p m d=ಪ್ರ p=ಣ D=ತಾ . . . . d=ರ್ಥಿ n} s'=ಹ s'=ರ | {. . s'=ದೇ n . s'=ವ r'=ಗ . | r'=ಣಾ s' s' n . s'=ರ್ಚಿ {R'=ತ . m'}} ||
+--
+|| {g' r' s'=ಪ್ರ n=ಣ . d=ತಾ P . . d=ರ್ಥಿ n} s'=ಹ s'=ರ | {. . n=ದೇ r' . s'=ವ r'=ಗ . | {s'=ಣಾ r' g' r'} s' n . s'=ರ್ಚಿ r'=ತ .} ||
+|| {. . g'=ಪ್ರ r'=ಣ . S'=ವಾ . s'=ಕಾ n g' r' s' n=ರ d p | {S'=ಜ r' s'} n=ಟಾ d P n=ಜೂ d | p m P=ಟ p=ಧ d n=ರ .} ||
+--
+|| {. . r'=ಶಂ G' r' S'=ಭೋ r'=ಶಂ s' n d P d=ಕ n} | S'=ರ . . | . . . . ||
+# ಚರಣ
+|| {p=ಚಿ d r'=ದಾ s' n d P=ನಂ} . p=ದ P=ರೂ | p=ಪ P=ತಾಂ d=ಡ | {P=ವ d=ಪ್ರಿ n d=ಯ p M} ||
+%page 16
+--
+|| {p=ಚಿ d {D=ದಾ r' s'} n=ನಂ . n d {P n d} d p P=ದ P=ರೂ} | m=ಪ P=ತಾಂ p=ಡ | {P=ವ d n d=ಪ್ರಿ p M=ಯಾ} ||
+|| {D=ಸ . P=ದಾ . m=ಮೋ g p m d=ದ p m=ಕ g r=ರ s | . . r=ಶ್ರಿ G=ತ m=ಜ M=ನ | p=ಮಂ M n} d=ದಾ p=ರ ||
+* «ರ» ಮುದ್ರಣದಲ್ಲಿ «ಗ». «ಕಾಶೀಪುರಾಧೀಶ … ರಾಮ ಕರಾರ್ಚಿತ» ಅನುಪಲ್ಲವಿಯಂತೆ / «ra» is printed «ga». The rest of the charana is sung like the anupallavi

@@ -1,0 +1,42 @@
+title: ಹರ ಶಿವಶಂಕರ ಗಿರಿಜ ಮನೋಹರ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ಸಾವೇರಿ
+tala: ಆದಿ
+pages: 170-173
+upbeat: yes
+aro: s r1 m1 p d1 s'
+ava: s' n3 d1 p m1 g3 r1 s
+note: ಕೃತಿ ೪೩. ೧೫ನೇ ಮೇಳಕರ್ತ ಮಾಯಾಮಾಳವಗೌಳದಲ್ಲಿ ಜನ್ಯ; ವಿಳಂಬ ಆದಿತಾಳ / kriti 43. Derived from the 15th mela, Mayamalavagowla; adi tala in slow tempo
+= ಪಲ್ಲವಿ
+ಹರ ಶಿವಶಂಕರ ಗಿರಿಜ ಮನೋಹರ ಪರಮ ದಯಾಕರ ಶರಣು ಓಂಕಾರ ||
+= ಅನುಪಲ್ಲವಿ
+ಸುರಸನಕಾದಿ ಭೃಗುವಂದ್ಯ ಜಟಾಧರ ಸರಸಿಜನಾಭ ಪದಪೂಜ್ಯ ತ್ರಿಪುರಹರ ||
+= ಚರಣ
+ಸಾಮಗಾನಪ್ರಿಯ ಸೋಮಶೇಖರ ಕಾಮಿತ ಫಲಗಳ ನೀಡು ಮಹೇಶ್ವರ ||
+= ಅನುಪಲ್ಲವಿಯಂತೆ
+ಸ್ವಾಮಿ ನಟರಾಜ ನಾಟ್ಯಕಲಾಧರ ರಾಮದಾಸ ಭಾವದಿ ನುತಿಪ ವಿಶ್ವೇಶ್ವರ ||
+%page 170
+# ಪಲ್ಲವಿ
+|| . . g=ಹ R=ರ s=ಶಿ R=ವ s=ಶಂ n, D, r=ಕ s R=ರ | . . s=ಗಿ R=ರಿ m=ಜ M=ಮ | P=ನೋ . m d=ಹ p D=ರ ||
+--
+|| . . {s=ಹ r p=ರ m G} r=ಶಿ S=ವ {s=ಶಂ n, s r s n, D,} r=ಕ s R=ರ | . . s=ಗಿ R=ರಿ m=ಜ M=ಮ | {p=ನೋ d n d d p M} d=ಹ p D=ರ ||
+%page 171
+|| . . p=ಪ D=ರ s'=ಮ S'=ದ s'=ಯಾ n D r'=ಕ s' R'=ರ | . . {s'=ಶ r' s'=ರ n D p=ಣು d} M=ಓಂ | {p=ಕಾ m p d} S' {s'=ರ n d m p d p m} ||
+--
+|| {g r s r} {s=ಹ r p=ರ m g r} s=ಶಿ S=ವ {D,=ಶಂ s r m g r s D, r=ಕ s} R=ರ | . . {r=ಗಿ s} R=ರಿ p=ಜ M=ಮ | {p=ನೋ d s' n d p} M {d=ಹ p} D=ರ ||
+* ಮೊದಲ ಭಾಗದಲ್ಲಿ ತಾಳಕ್ಕೆ ಹೆಚ್ಚಾದ ಒಂದು «,» ಬಿಟ್ಟಿದೆ / one comma too many for the tala is left out of the first bar
+|| . . {p=ಪ m} P=ರ d=ಮ S'=ದ {S'=ಯಾ r' s'} D . {s'=ಕ d S'=ರ . r'} | G' {s'=ಶ r' s'=ರ n D p=ಣು d d=ಓಂ m M} | {r=ಕಾ m p d s' r' r'=ರ m' g' r' s' n d p d d} ||
+* «ಸಾರಿಸ» ಮೇಲೆ ಎರಡು ಗೆರೆಗಳಿವೆ; ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು ಒಂದೇ ಎಂದು ತೆಗೆದುಕೊಂಡಿದೆ / saa ri sa has two lines over it in print; taken as one to fit the tala
+--
+%page 172
+|| {p m g r} {s=ಹ r p=ರ m g r} r=ಶಿ S=ವ {s=ಶಂ r s n,} D, . r=ಕ S=ರ | S . . S . . | S . . . . . . ||
+# ಅನುಪಲ್ಲವಿ
+|| . . {d=ಸು p} M=ರ p=ಸ D=ನ S'=ಕಾ . D=ದಿ r'=ಭೃ S'=ಗು | . . s'=ವಂ R' g'=ದ್ಯ R'=ಜ | {S'=ಟಾ . r' s' n} D d=ಧ S'=ರ ||
+--
+|| . . {s'=ಸು n d=ರ p M} p=ಸ D=ನ S'=ಕಾ . {s'=ದಿ n D r'=ಭೃ s'} R'=ಗು | . . s'=ವಂ R' g'=ದ್ಯ R'=ಜ | s'=ಟಾ r' {p' m' G' R' g'=ಧ r'} S'=ರ ||
+|| . . {d=ಸ p} D=ರ {g'=ಸಿ r'} S'=ಜ {s'=ನಾ n s' r' s'=ಭ n D} p=ಪ d S'=ದ | . . r'=ಪೂ s' n d=ಜ್ಯ M=ತ್ರಿ | p=ಪು d p=ರ m g=ಹ r {p=ರ m g r} ||
+|| {s n, s r} || ; ಹರಶಿವಶಂಕರ
+%page 173
+# ಚರಣ
+|| . . s=ಸಾ R m=ಮ g=ಗಾ r M P=ನ . d=ಪ್ರಿ P=ಯ | . . m=ಸೋ P d=ಮ p=ಶೇ m | p d p m g=ಖ r R=ರ ||
+|| . . s=ಕಾ R {p=ಮಿ m} g=ತ r s=ಫ n, D,=ಲ . r=ಗ S=ಳ | . . s=ನೀ R m=ಡು M=ಮಾ | {P=ಹೇ d p} M . d=ಶ್ವ P=ರ ||

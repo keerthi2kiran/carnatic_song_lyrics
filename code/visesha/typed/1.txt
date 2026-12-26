@@ -1,0 +1,42 @@
+title: ವನಿತ ನಿನ್ನೇ (ವರ್ಣ)
+by: ಬಳ್ಳಾರಿ ಎಂ. ಶೇಷಗಿರಿ ಆಚಾರ್
+raga: ಹಿಂದೋಳ
+tala: ಆದಿ
+pages: 21-22
+aro: s g2 m1 d1 n2 s'
+ava: s' n2 d1 m1 g2 s
+book: 8ನೇ ಮೇಳ ಹನುಮತೋಡಿ ರಾಗ ಜನ್ಯ
+= ಪಲ್ಲವಿ
+ವನಿತ ನಿನ್ನೇ ಕೋರಿ
+ವಿನುತಿ ಜೇಸಿವೇಡಿನದಿರ
+= ಅನುಪಲ್ಲವಿ
+ಕನಿಕರಿಂಚಿ ಕರಮುಬಟ್ಟ
+ಏಲುಕೋರ ಕ್ಷೀರಸಾಗರ ಶಯನ
+= ಚರಣ
+ಸದನಮುನಕು ರಾರಾ ವಿಶೇಷ
+%page 21
+# ಪಲ್ಲವಿ
+|| M=ವ N=ನಿ D=ತ . . n=ನಿ n d m g m d n | S'=ನ್ನೇ . . . . N=ಕೋ | d m g M=ರೀ m g s ||
+|| g=ವಿ s n, D,=ನು n, s=ತಿ g m=ಜೇ g s d m g n=ಸಿ d | m=ವೇ g s S'=ಡಿ . s'=ನ n | d M=ದಿ g d m g s=ರ ||
+# ಅನುಪಲ್ಲವಿ
+|| D=ಕ . n=ನಿ d m g m=ಕ d g=ರಿಂ m n d=ಚಿ m g s | m=ಕ m g d=ರ d m n=ಮು n | d n=ಬ N S'=ಟ್ಟ . . ||
+|| s'=ಏ g' m' m'=ಲು g' s' n=ಕೋ s' g' s' n s' d N=ರ . | S'=ಕ್ಷೀ . . . n=ರ d m=ಸಾ | . . . g=ಗ s'=ರ n=ಶ n=ಯ d=ನ ||
+* «ಗಸನಿನಿದ»ದ ಗ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+# ಮುಕ್ತಾಯಸ್ವರ
+|| N . . . . n D m d M g m g | S . . . . n, d, | n, s g m d n s' g' ||
+|| s' g' s' M' g' s' g' n s' d n m d g m | s g s M g s d | . m g N d m g || ; ವನಿತ ನಿನ್ನೇ
+# ಚರಣ
+|| S'=ಸ s'=ದ n d n=ನ d m=ಮು d m=ನ g=ಕು S m=ರಾ G | M=ರಾ . . . . d=ವಿ d | m g s m=ಶೇ g m d n=ಷ ||
+%page 22
+# ಎತ್ತುಗಡೆ ಸ್ವರಗಳು
+|| S' . . . . N . . D . M g | S . G S m | . . G . m d n || ; ಸದನಮುನಕು
+--
+|| N . d N m d g m s G n, s d, | N, . n, d, n, S | d g m D m d n || ; ಸದನಮುನಕು
+--
+|| D n m D n m d m n D n n d | M . m g d m g | . n d m G s' n ||
+|| d n s' g' M' n s' d g m n, s g m d | m d g d n d m d | n S' n d m d n || ; ಸದನಮುನಕು
+--
+|| S' . . . . s' n d m g s n, d, s n, | S . . . . g s | m g d m n d s' n ||
+|| s' g' s' n s' d n s' n d m d g d m g | s g s m g d m g | n m d g m d n s' ||
+|| g' M' s' G' n s' d n m d g m s g | M m D d m n | d n d s' d n s' g' ||
+|| m' M' G' s' d n s' S' D m d m | g s D, n, s g m | d m d n s' M' g' || ; ಸದನಮುನಕು

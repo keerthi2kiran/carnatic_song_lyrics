@@ -1,0 +1,31 @@
+title: ಸ್ವರಜತಿ - ಕರ್ಣಾಟಕ ಕಾಪಿ
+by: ವೀಣೆ ಶೇಷಣ್ಣ
+raga: ಕರ್ಣಾಟಕ ಕಾಪಿ
+tala: ಖಂಡ ಅಟ
+pages: 70-72
+aro: s r2 g2 m1 p d2 n2 s'
+ava: s' n2 s' d2 p m1 r2 g2 m1 r2 s
+note: ಸ್ವರಗಳು ಮಾತ್ರ; ‡ ಗುರುತಿನ ನಂತರ ಪಲ್ಲವಿಗೆ ಮರಳುವುದು / swaras only; after ‡ go back to the pallavi
+note: ಪುಸ್ತಕದಲ್ಲಿ ಪ್ರತಿ ಅಕ್ಷರಕ್ಕೆ (2 ಮಾತ್ರೆ) ಗೆರೆ ಇದೆ, ಆರಂಭದ ಎರಡು ಸ್ವರ ಸೇರಿ 14 / the book draws a bar at every beat (2 units); with the two opening swaras, 14 make a line
+%page 70
+# ಪಲ್ಲವಿ
+p d || P | m r | . g | . m | r s | R | . s | n, s | d, p, | . d, | n, s | . r | g m |
+# ಸ್ವರ 1
+p d || . n | p d | m p | . d | m p | . m | p d | . n | s' p | ~d ~n | . p | m r | g m |
+# ಸ್ವರ 2
+p m || . r | g m | p d | p m | . r | . g | m (2p | S | r g | (2m d, | . n, | s r | g m |
+# ಸ್ವರ 3
+p d || . n | s' n | R' | s' n | s' d | . p | d n | s' m | p d | n (2p | d (2m | p r | g m |
+%page 71
+# ಸ್ವರ 4
+p p || . p | s s | . s | s' s' | . s' | . (2n | s' (2d | n (2p | d (2m | p s | r n, | s r | g m |
+p d || n s' | r' g' | m' p' | r' g' | m' d | n s' | r g | m d | n s' | m p | d n | s r | g m |
+r g || m p | d m | p d | n s' | d n | s' r' | s' n | s' d | . p | s' d | . p | m r | g m |
+# ಸ್ವರ 5
+(2p m || (2d p | (2r' s' | (2m' r' | (2m r | (2p m | (2d p | (2r' s' | (2r s | (2m r | (2p m | (2d p | d, p, | n, s |
+r s || m r | s p | m r | s d | p m | r s | d n | p d | m p | d m | p r | g m | s r |
+n, d || p m | r n | s' d | p g' | m' r' | s' (2d | r' (2s' | r' (2m | d (2p | d (2d, | r (2s | r n, | s p, |
+! ಈ ಸಾಲಿನ ಬಿಲ್ಲು ಗುರುತುಗಳು ಗೆರೆಯ ಎರಡೂ ಕಡೆಯ ಸ್ವರಗಳ ಮೇಲಿವೆ; ಸ್ಥಾನ ಪರಿಶೀಲಿಸಿ / the arcs of this line join notes across the bars; please check where each begins
+%page 72
+g m || r p | m r | n s' | d r' | s' d | g' m' | r' p' | m' r' | n s' | r' g' | m' n, | s r | g m |
+p d || P | m r | . g | . m | r s | R | . . | . . | S | . . | . . | . . | . . |

@@ -62,7 +62,7 @@ def raga(data):
 
 
 def ragas(song):
-    return [raga(d) for d in song.get("books", [])]
+    return [raga(d) for d in song.get("books", []) if RAGAS[d["raga"]]]
 
 
 def bracket(data):
@@ -107,7 +107,7 @@ def lyrics(data):
             parts = []
             for n, verse in enumerate(verses, 1):
                 rows = verse if suffix else [iast(row) for row in verse]
-                mark = " ||" + str(n).translate(str.maketrans("0123456789", digits)) + "||" if len(verses) > 1 else ""
+                mark = " ||" + str(n).translate(str.maketrans("0123456789", digits)) + "||" if len(verses) > 1 and not re.search(r"[|।॥]\s*[0-9೦-೯]+\s*[|।॥]+\s*$", verse[-1]) else ""
                 parts.append("<br>".join(map(esc, rows)) + mark)
             text = "<br><br>".join(parts)
             if heading not in COLUMNS and heading != "ಚರಣ" and len(given) > 1:
@@ -237,8 +237,8 @@ def part(song, book_name, kannada):
                      f'{"" if tala_en == "Talamalika" else " ತಾಳ"} · {esc(composer_kn)}</p>')
         else:
             title_line = f'<h2>{esc(book["en"])}</h2>'
-            facts = (f'<p class="ssp-facts">{data["number"]} · {"" if malika else "rāga "}{esc(name)} · '
-                     f'{esc(tala_en)} · {esc(composer)}</p>')
+            facts = (f'<p class="ssp-facts">{data["number"]} · '
+                     + " · ".join(esc(x) for x in (name if malika or not name else "rāga " + name, tala_en, composer) if x) + "</p>")
         out.append(f"""<section class="notation ssp shataka" id="{anchor(data)}{"" if kannada else "-en"}">
 {title_line}
 {facts}
@@ -268,7 +268,7 @@ def index_body(name, places):
         if data["book_name"] != name:
             continue
         about = [data["raga"], tala(data)[1]]
-        if name in ("sudhasagara", "sukriti"):      # several composers
+        if name in ("sudhasagara", "sukriti", "bhaktisudha"):      # several composers
             about.insert(0, COMPOSERS[data["composer"]][1])
         rows.append(f'<li><a href="{places[key]}#{anchor(data)}"><span lang="kn">{data["number"]}. {esc(data["title"])}</span> '
                     f'<span class="en">{esc(capital(iast(title(data))))}</span>'

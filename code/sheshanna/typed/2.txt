@@ -1,0 +1,26 @@
+title: ಸ್ವರಜತಿ - ಮಾನವತಿ
+by: ವೀಣೆ ಶೇಷಣ್ಣ
+raga: ಮಾನವತಿ
+tala: ಚತುರಶ್ರ ರೂಪಕ
+pages: 61-62
+aro: s r1 g1 m1 p d2 n3 s'
+ava: s' n3 d2 p m1 g1 r1 s
+note: ಸ್ವರಗಳು ಮಾತ್ರ; ‡ ಗುರುತಿನ ನಂತರ ಪಲ್ಲವಿಗೆ ಮರಳುವುದು / swaras only; after ‡ go back to the pallavi
+%page 61
+# ಪಲ್ಲವಿ
+|| P | p D n || S' | . n d p || m g | r s r n, || S | . r g m ||
+|| P | p D n || S' | . n d p || {m G r | s r s g r s r n,} || {S r g | m P (2d m (2p g m} ||
+|| P | p D n || S' | s' {n d n s' n d} || P | {m g m p m G r} || {s r g m | p d n s' n d p m} ||
+# ಸ್ವರ 1
+|| {P d n | S' r' s' r' G' r'} || {N n r' | S' n d P d n} || {S' n d | . p m p G r s} || {(2r N, s | r G p m p g m} ||
+! "ಸಾ ನಿಧಪಾಧನಿ" ಯಲ್ಲಿ ಮೊದಲ ನಿ ಕೆಳಗೆ ಚುಕ್ಕಿಯಂತೆ ಕಾಣುತ್ತದೆ; ಮಧ್ಯ ನಿ ಎಂದು ತೆಗೆದುಕೊಂಡಿದೆ / there seems to be a dot under the ni after sA in the second avarta; typed as middle ni
+%page 62
+# ಸ್ವರ 2
+|| {m p M | p d p M s' n d} || {P p d | (2m p (2g m s r g m} || {p g m (2s | . r n, s d, n, P,} || {s n, r s | n, G r s r g m} ||
+# ಸ್ವರ 3
+|| {D d n | s' d n s' R' s' n} || {S' (2n r' | (2s' r' (2n s' (2d n P} || {d p M | m G m p d p m} || {g m G | r s n, s r g m p} ||
+|| {m G r | S r N, s s r} || {g r (2g m | (2g m (2s r (2s p (2m p} || {D p d | n s' n r' S' n d} || {p d P | m g r S r g m} ||
+# ಸ್ವರ 4
+|| {S' r' n | S' d n s' r' s' n} || {d n p d | . p N d s' n r'} || {(2s' d (2m d | (2r' n (2p n (2g' r' (2g' s'} || {n r' (2s' d | (2n p d m p d P} ||
+|| {m g r s | . s d p m g m p} || {d n s' r' | n d p d n S' s'} || {m' G' r' | s' d n G' r' s' n} || {d n p d | . p s' N d p m} ||
+|| P | p D n || S' | . . . . || . . | . . . . || . . | . . . . ||

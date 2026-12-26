@@ -1,0 +1,44 @@
+title: ಪಾಮರಾಽಹಂ
+by: ಎಚ್. ಯೋಗನರಸಿಂಹಂ
+raga: ಧರ್ಮವತಿ
+tala: ಆದಿ
+pages: 38-40
+aro: s r2 g2 m2 p d2 n3 s'
+ava: s' n3 d2 p m2 g2 r2 s
+book: ತಾನವರ್ಣ; ಮೇಳ ೫೯
+= ಪಲ್ಲವಿ
+ಪಾಮರಾಽಹಂ ಪರಮೋದಾರಂ
+ಕಾಮಯೇ ತ್ವಾಂ ಧೀರಂ ವರಂ
+= ಅನುಪಲ್ಲವಿ
+ಪ್ರೇಮ ದೇಹಿ ಕಿಂಚಿತ್ ಸುಚಿರಂ
+ಶ್ಯಾಮಸುಂದರ ಮಾಮವ ದೇವ!
+= ಚರಣ
+ಮೇಘೋ ನದತಿ ಭೀತಾಽಹಂ
+%page 38
+# ಪಲ್ಲವಿ
+|| P=ಪಾ . . ~m=ಮ ~m (2p G=ರಾ R s=ಅ R=ಹಂ . . | s=ಪ n, ~d,=ರ ~g ~r=ಮೋ ~g r s | s=ದಾ r (2g S s=ರಂ n, d, ||
+|| s=ಕಾ n, s g r g m=ಮ g m p=ಯೇ m p m=ತ್ವಾಂ (2p g r | s D=ಧೀ . d=ರಂ p m p | d p=ವ m p g=ರಂ r g s ||
+%page 39
+# ಅನುಪಲ್ಲವಿ
+|| P=ಪ್ರೇ p m ~m=ಮ ~m p m g=ದೇ r g m g r=ಹಿ s r | s=ಕಿಂ n, s g R=ಚಿ . . | ~g=ತ್ಸು ~g ~d=ಚಿ ~d (3s'=ರಂ n D ||
+|| s'=ಶ್ಯಾ n S' ~n ~g' R'=ಮ ~g'=ಸುಂ ~g' r' s' s'=ದ n d=ರ s' | s'=ಮಾ r' g' S'=ಮ s'=ವ d p | g=ದೇ m (2p G r=ವ s n, ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| S n, s g g R r g r r g (2r N, | S g r ~G m p | m (2p G (2p G r ||
+|| S . s n, d, p m g s' n d r' s' g' r' | S' n d (3p N d | . m (2P G r s || ; ಪಾಮರಾ
+# ಚರಣ
+|| D=ಮೇ . . . . P=ಘೋ d p m p m=ನ p d=ದ n | D=ತಿ . . . . <dR'=ಭೀ | s'=ತಾ d p m=ಅ (2p=ಹಂ g r s ||
+%page 40
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೧
+|| P . . . . <pG . . M . . R | . . (4G . . S | (4. . D, . R s || ; ಮೇಘೋ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೨
+|| g (2m D ~m g s r s (2n, D, . r s n, | d, G r g m P | . g m p d S' n || ; ಮೇಘೋ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೩
+|| n, d, r s g r p m d p n d s' n g' r' | g' s' n d s' d p m | d m g s n, d, s r || ; ಮೇಘೋ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೪
+|| s' D n p d M (2p G r g s R | d, P, s n, r S | g R p m d P ||
+|| P d m p R g S r n, s P, d, | R s g r G p | M d p n D s' || ; ಮೇಘೋ
+* ಈ ಸ್ವರದ ಎರಡನೆಯ ಆವರ್ತ ಮೊದಲನೆಯದರ ವಿಲೋಮ («ವಿಕಟಕವಿ»ಯಂತೆ) ಎಂದು ಪುಸ್ತಕ ಹೇಳುತ್ತದೆ / as the book notes, the second avartana is the first one read backwards
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೫
+|| S' . s' n s' g' r' g' d n d r' s' r' d | s' n d p d m p g | r g m p d (2s' ~N ||
+|| S' (2r' N n s' g' g' r' s' n d S' n | d R' r' s' n ~G' | g' r' (2s' D d p m || ; ಮೇಘೋ
+* ಎರಡನೆಯ ಭಾಗದ ಕೊನೆಯ «ಗಾ» ಮಂದ್ರ ಎಂದು ಮುದ್ರಿತ; ಪುಸ್ತಕದ ಶೋಧನಪತ್ರದಂತೆ ತಾರ ಮಾಡಿದೆ / the last ga of the second part is printed mandra; made taara, following the book's own list of corrections

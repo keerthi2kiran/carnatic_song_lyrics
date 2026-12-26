@@ -1,0 +1,45 @@
+title: ನೇ ಮೊರ ಬೆಟ್ಟಿತೆ
+by: ತ್ಯಾಗರಾಜ
+raga: ತೋಡಿ
+tala: ತ್ರಿಪುಟ
+pages: 76-78
+aro: s r1 g2 m1 p d1 n2 s'
+ava: s' n d p m g r s
+book: 8 ನೇ ಮೇಳ
+note: ಶೀರ್ಷಿಕೆ ಹಾಡಿನ ಮೇಲೆ «ನೇ ಮೊರ ಬೆಟ್ಟತಿ»
+= ಪಲ್ಲವಿ
+ನೇ ಮೊರ ಬೆಟ್ಟಿತೆ ಮದಿ ಲೋನ - ನೀಕಾಯಾಸಮು ಏಲರಾ?
+= ಅನುಪಲ್ಲವಿ
+ಈ ಮಾನವಾಧಮುಲನು ಕೋರಿ - ಎಲ್ಲ ವಾರಲವಲೇ ನುಂಡಗನು
+= ಚರಣ
+ತಪ ಮೊಕಟಿ ಯೊನರ ಜೇಸಿತಿನನೋ - ದಾನಂ ಪೊಗಡಿ ಅಡಿಗಿತಿನನೋ
+ಕಪಟಾತ್ಮುಡೈ ಬಲಿಕಿತಿನನೋ - ಕಲಿಹರ ತ್ಯಾಗರಾಜನುತ
+%page 77
+# ಪಲ್ಲವಿ
+|| . d=ಮೊ {p=ರ d} | {p=ಬೆ m G} r=ಟ್ಟಿ s=ತೇ || . d,=ಮ n,=ದಿ | S=ಲೋ r=ನ g=ನೇ || . {m=ಮೊ d p=ರ d} | {p=ಬೆ m G} r=ಟ್ಟಿ s=ತೇ || . d,=ಮ n,=ದಿ | S=ಲೊ r=ನ {s=ನೇ r} ||
+--
+|| {g m} {p=ಮೊ n d=ರ p} | {p=ಬೆ m G} r=ಟ್ಟಿ s=ತೆ || . d,=ಮ n,=ದಿ | S=ಲೋ r=ನ s=ನೀ || {. r} g=ಕಾ m | P=ಯಾ {. m d=ಸ p} || {p=ಮು m G=ಏ . r} | {r=ಲ s} {g=ರಾ r s n, s=ನೇ r} ||
+--
+|| {g m} {d=ಮೊ p p=ರ m} | {G=ಬೆ . r} r=ಟ್ಟಿ s=ತೆ || . d,=ಮ n,=ದಿ | S=ಲೋ r=ನ {s=ನೀ r} || {g m} {p=ಕಾ d N} | {p=ಯಾ d m P . d=ಸ p} || {p=ಮು m G=ಏ . r} | {r=ಲ s g=ರಾ r s n, s=ನೇ r} ||
+--
+|| {g m} {d=ಮೊ p p=ರ m} | {G=ಬೆ . r} r=ಟ್ಟಿ s=ತೆ || . d,=ಮ n,=ದಿ | S=ಲೋ r=ನ {s=ನೀ r} || {g m} {p=ಕಾ d n s'} | {r'=ಯಾ s' s' n d p d=ಸ p} || {p=ಮು m G . r=ಯೇ} || ; ನೇ
+# ಅನುಪಲ್ಲವಿ
+|| . p=ಈ d | n=ಮಾ s' r'=ನ s'=ವ || . {s'=ಧ r'=ಮು g'=ಲ .} | {R'=ನು} {s'=ಕೋ r' g' r' r' s'} || {S'} {r'=ಈ s' n d} | {n=ಮಾ s' r' g'} r'=ನ s'=ವ || . {s'=ಧ R'=ಮು g'=ಲ} | {R'=ನು} {s'=ಕೋ r' g' r'=ರೀ r' s'} ||
+* ಎರಡನೆಯ ಆವರ್ತನದ «ಸ ರಿ ಗ» ಅರ್ಧ ಅಕ್ಷರ ಕಡಿಮೆ, ವಿಸ್ತರಣೆ ಸೇರಿಸಿದೆ; ಮೂರನೆಯದರ ಕೊನೆಯ «ರಿ ಸ» ಕೆಳಗಿನ ಅಡಿಗೆರೆ ತೆಗೆದಿದೆ / s r g of the second avartana is half a unit short, a hold added; the line under the last r s of the third left out
+|| {S'} n=ಎ n=ಲ್ಲ | {r'=ವಾ s' s' n} d=ರ p=ಲ || {M=ವ d=ಲೆ p p=ನ m} | {G=ಡ g=ಗ r} {s=ನು n, s=ನೇ r} || {g m} || ; ಮೊರ
+# ಚರಣ
+|| . {S=ತ r=ಪ s} | r=ಮೊ g=ಕ m=ಟಿ m=ಯೊ || {. m=ನ p d=ರ P} | {{M=ಜೇ p m}} {{M . g}} {g=ಸಿ R=ತಿ r=ನ} || S=ನೊ {{S=ದಾ r s}} | {n, d,} {N,=ನಂ s=ಪೊ g r r=ಗ} || s=ಡಿ {s=ಅ R=ಡಿ g=ಗಿ} | {R=ತಿ s=ನೊ r} {g r r s} ||
+* ಎರಡನೆಯ ಆವರ್ತನ: ಅಡಿಗೆರೆ «, ಮ» ಕೆಳಗೂ ತೆಗೆದುಕೊಂಡಿದೆ / in the second avartana the line taken under , m too, to fit the tala
+%page 78
+|| {S} || ; ಕಪಟಾತ್ಮುಡೈ ಪಲಿಕಿತೆನೋ - ಕಲಿಹರ ತ್ಯಾಗರಾಜನುತ (ಮೊರ)
+# ಚಿಟ್ಟಸ್ವರ
+|| . . . | . . . {S} ||
+* ಮುದ್ರಣದಲ್ಲಿ ಮೊದಲ ಮೂರು ವಿಸ್ತರಣೆಗಳು ಇಲ್ಲ; ಆವರ್ತನ ತುಂಬಿಸಲು ಸೇರಿಸಿದೆ / three of the opening rests are not in the print, added to fill the avartana
+|| {r g m p p m} | {g r s n, d, p, d, n,} || {S . r g m} | {g r s n, d, n, S} ||
+|| {r g m p d p} | {p m g r s n, d, n,} || {S . r g m} | {g r s n, d, n, S} ||
+|| {r g m p d n} | {d p p m g r s n,} || {S . r g m} | {g r s n, d, n, S} ||
+|| {r g m p d n} | {S' n d m g r n,} || {S . r g m} | {g r s n, d, n, S} ||
+* «ಸಾ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+|| {r g m g r s} | {n, d, n, s r g m p} || {d p p d n s'} | {n d p m g m p d} ||
+|| {n s' r' s' s' r'} | {g' m' G' r' g' r' s'} || {n d s' n d p} | {m p m g r n, s r} ||
+|| {g m} || ; ನೇ

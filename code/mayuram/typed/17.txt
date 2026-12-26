@@ -1,0 +1,53 @@
+title: ಏಹಿ ಶ್ರೀ ಸದ್ಗುರೋ (ಶ್ರೀ ತ್ಯಾಗರಾಜಸ್ವಾಮಿಯ ಮೇಲೆ)
+by: ಮಾಯೂರಂ ವಿಶ್ವನಾಥ ಶಾಸ್ತ್ರಿ
+raga: ಕಮಾಚ್
+tala: ಅಟ್ಟ (ಖಂಡ ಜಾತಿ)
+pages: 44-46
+aro: s m1 g3 m1 p d2 n2 s'
+ava: s' n2 d2 p m1 g3 r2 s
+book: ಅಟ್ಟತಾಳ (ಖಂಡಜಾತಿ), ವಿಳಂಬಕಾಲ
+note: ಸ್ವರಭೇದಗಳು ಪುಸ್ತಕದಲ್ಲಿ ಇಲ್ಲ; 28ನೇ ಮೇಳದಂತೆ ಹಾಕಿದೆ / the book gives no swara varieties; filled in as the 28th mela
+note: «ಪಂಚನದವಾಸ» ಪುಸ್ತಕದ ತಪ್ಪು-ಒಪ್ಪು ಪಟ್ಟಿಯಂತೆ / «ಪಂಚನದವಾಸ» follows the errata list of the book
+= ಪಲ್ಲವಿ
+ಏಹಿ ಶ್ರೀ ಸದ್ಗುರೋ ಶ್ರೀ ತ್ಯಾಗರಾಜ ಬ್ರಹ್ಮೇಂದ್ರ ಪ್ರಭೋ
+= ಅನುಪಲ್ಲವಿ
+ಪಾಹಿ ಪಂಚನದವಾಸ - ಸಾಧು ವಿಶ್ವಾಸ - ಸುಪ್ರಕಾಶ
+= ಚರಣ
+ತಾತ! ಜಿತೇಂದ್ರಿಯ ಶ್ರೀ ನಾರದಾದಿ ಸಕಲ ಮೌನಿ ಸಮ್ಮಾ-
+ನಿತ ಶ್ರೀ ರಾಮ ಭಕ್ತಾನುಕೂಲ ಸಂಗೀತಾಲಯ ಮಾಂ ಪರಿಪಾಲಯ
+ನಾಥ ಶ್ರೀ ರಘುವೀರ ಮನೋವಿಹಾರ ಶ್ರೀಕರ ಪರಮದಯಾಕರ
+ಗಾಯಕ ಪೋಷಕ ಮಂಗಳಕರ
+ಜಾತ ಮೋಕ್ಷ ಮಹನೀಯ ವೇದಪುರ ಜನಹಿತ ದಾಸವಿಶ್ವನುತ
+ಪೂತ ಹೃದಯ ವಾಲ್ಮೀಕಿ ಅವತಾರ - ನರಾಮರ ಕೃಪಾಕರ
+%page 45
+# ಪಲ್ಲವಿ
+|| . . . . . . . . . . . . . . . . . . . . | . . p=ಏ d M=ಹಿ . . . . m=ಶ್ರೀ g M P=ಸ . d=ದ್ಗು N | D=ರೋ . . . . d=ಶ್ರೀ p | d=ತ್ಯಾ n S'=ಗ S'=ರಾ s' n ||
+* «ಮಾ ;» ತಾಳಕ್ಕೆ ಎರಡು ಮಾತ್ರೆ ಕಡಿಮೆ; ಮುಂದಿನ ಸಂಗತಿಗಳಂತೆ «ಮಾ ;;» ಮಾಡಿದೆ / «ಮಾ ;» is two units short; made «ಮಾ ;;» as in the later sangatis
+|| s' n D=ಜ d=ಬ್ರ p {d=ಹ್ಮೇಂ n S'} n d d p M=ದ್ರ g=ಪ್ರ m p d n=ಭೋ d | n d p=ಏ d M=ಹಿ . . . . m=ಶ್ರೀ g M P=ಸ d {p d=ದ್ಗು n S' n} | {n=ರೋ d D} . . . . d=ಶ್ರೀ p | {D=ತ್ಯಾ . n} S' S'=ಗ s'=ರಾ n ||
+* «ಪದಪ» ತಾಳಕ್ಕೆ ಒಂದು ಮಾತ್ರೆ ಕಡಿಮೆ; «ಪಾದ ಪ» ಮಾಡಿದೆ / «ಪದಪ» is one unit short; made «ಪಾದ ಪ»
+|| {r' S' n} n=ಜ d d=ಬ್ರ p {d=ಹ್ಮೇಂ n S' D n d P d p} M=ದ್ರ g=ಪ್ರ m p d {n=ಭೋ s' g' s'} | {n d p m p=ಏ n d p} M=ಹಿ . . . . m=ಶ್ರೀ g M {g=ಸ m p d n s' D=ದ್ಗು n r' s' n} | {n=ರೋ d D} . . . . {n=ಶ್ರೀ d d p} | {D=ತ್ಯಾ . n} S' S'=ಗ s'=ರಾ n ||
+|| {r' S' n} n=ಜ d d=ಬ್ರ p {d=ಹ್ಮೇಂ n s' r' s' n d n n d p d} M=ದ್ರಾ g=ಪ್ರ m p d {n=ಭೋ s' {R' g' r'}} | {{S' r' s'} n d {P=ಏ d n} d p} M=ಹಿ . . . . m=ಶ್ರೀ g M p=ಸ d p {d=ದ್ಗು n} s' n | n=ರೋ d D . . . . | {n d p m p D p} P . . ||
+! ಮೂರನೆಯ ಮತ್ತು ನಾಲ್ಕನೆಯ ಭಾಗ ಮುದ್ರಣದಲ್ಲಿ ಒಂದಾಗಿವೆ: «ನಿದದಾ;; ನಿದಪಮಪದಾಪಪಾ;;», ತಾಳಕ್ಕೆ ಒಂದು ಮಾತ್ರೆ ಹೆಚ್ಚು; ಕೊನೆಯ «ಪಾ ;» ಮಾಡಿದೆ / the last two parts are printed as one, «ನಿದದಾ;; ನಿದಪಮಪದಾಪಪಾ;;», one unit too long; the end is made «ಪಾ ;»
+# ಅನುಪಲ್ಲವಿ
+|| . . . . . . . . . . . . . . . . . . . . | . . P=ಪಾ d n D=ಹಿ d=ಪಂ n S' S'=ಚ {s'=ನ n D} N=ದ S' | . . S'=ವಾ . . S'=ಸ | S'=ಸಾ s'=ಧು m' g'=ವಿ r' s'=ಶ್ವಾ n ||
+|| {r'=ಸ s' S'} . . . . S'=ಸು P d=ಪ್ರ n s' n d=ಕಾ n d p=ಶ d n | . . P=ಪಾ {p d N n=ಹಿ d D D=ಪಂ . n} S' {s'=ಚ r' s' r' s'=ನ n D} N=ದ S' | . . S'=ವಾ . . S'=ಸ | {S'=ಸಾ m'=ಧು g' R'=ವಿ . g' m' g' R'} s'=ಶ್ವಾ n ||
+! «ರಿಸಸಾ»: @U
+! ಕೊನೆಯ ಭಾಗ ತಾಳಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ; «ಸಾಮಗ» ಕೆಳಗೂ ಅಡಿಗೆರೆ ಹಾಕಿ «ರೀ,» ಮಾಡಿದೆ. ಎರಡನೆಯ ಭಾಗದಲ್ಲಿ «ದಾ,ನಿ» ನಂತರದ «ಸಾ» ಅಡಿಗೆರೆಯ ಹೊರಗೆ / the last part does not fit the tala; «ಸಾಮಗ» is underlined too and «ರೀ,» made. In the second part the «ಸಾ» after «ದಾ,ನಿ» is taken as outside the underline
+|| {r'=ಸ s' S'} . . . . S'=ಸು P d=ಪ್ರ n s' n d=ಕಾ n d p=ಶ d n ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| . . . . . . . . . . . . . . . . . . . . | S' . s' n d p d n d p m g r s M G m | P . n d n d d | m p g M R g ||
+* ಮೊದಲ ಭಾಗದಲ್ಲಿ ಅನುಪಲ್ಲವಿಯ ಕೊನೆಯ ಸಾಲು («ಸುಪ್ರಕಾಶ») ಬರುತ್ತದೆ / the last line of the anupallavi («ಸುಪ್ರಕಾಶ») falls in the first part
+|| S . m g m p n d n p d m P g m p d n | s' r' s' N d n s' n D n p d m p g m r g | s r s m g r s n, | s m g m p n d n ||
+|| p d m P m g m g m p m p D n S' . . | s' r' s' n s' n d n d p d p m P m g m p d | p d n S' n d p | m g S . m g m ||
+! ಆರಂಭದ «ಮಗಮಾ» ತಾಳಕ್ಕೆ ಒಂದು ಮಾತ್ರೆ ಹೆಚ್ಚು; «ಮಗಮ» ಮಾಡಿದೆ / «ಮಗಮಾ» near the start is one unit too long; made «ಮಗಮ»
+|| s M p d n d p m g m P m p n D . . | m g m d p m p d d p d n n d n s' s' n s' r' | g m p d n s' r' s' | n d p D n s' n ||
+|| d n g' R' s' n d r' S' n d p s' N d p m | {g=ಏ m p d n s' r' s' n d p m p n d p} M=ಹಿ m=ಶ್ರೀ g M || ; ಸದ್ಗುರೋ
+%page 46
+# ಚರಣ
+|| . . . . . . . . . . . . . . . . . . . . | d=ತಾ n D=ತ . . . . d=ಜಿ p d=ತೇಂ n s' n n=ದ್ರಿ d d=ಯ p p=ಶ್ರೀ m | P=ನಾ . . . . n=ರ d | d=ದಾ p p m G g=ದಿ s=ಸ ||
+|| r=ಕ g m=ಲ g g=ಮೌ r g r S=ನಿ . . . . S=ಸ . M=ಮ್ಮಾ . | N=ನಿ D=ತ . . d=ಶ್ರೀ {p D=ರಾ .} n S' S'=ಮ {s'=ಭ n D} N=ಕ್ತಾ S' | s'=ಮ n d=ಕು n d p D=ಸಂ | s'=ಗೀ m' g'=ತಾ m' {r' G' r'} S'=ಲ ||
+! ಮೊದಲ ಭಾಗದ ಎರಡನೆಯ «ಗರಿ»ಯ ರಿ ಮೇಲೆ ತಾರ ಚುಕ್ಕೆಯಂತಹ ಗುರುತು ಇದೆ; ಮಧ್ಯ ಸ್ಥಾಯಿ ಎಂದು ತೆಗೆದುಕೊಂಡಿದೆ. ”” ಗುರುತನ್ನು «;;» ಎಂದು ಓದಿದೆ / there is a dot like a tara mark on the ರಿ of the second «ಗರಿ»; taken as the middle octave. The ” sign is read as «;;»
+|| s'=ಯ n {N=ಮಾಂ r' s' s' S' .} S'=ಪ P d=ರಿ n s' n d=ಪಾ n d p=ಲ d p=ಯ | m=ನಾ g m=ಥ p=ಶ್ರೀ d n=ರ s'=ಘು N=ವೀ d=ರ m=ಮ P=ನೋ d M=ಹಾ g m=ರ P=ಶ್ರೀ | . g=ಕ M=ರಾ p=ಪ p=ರ g=ಮ m=ದ | D=ಯಾ . n=ಕ D=ರ . . ||
+! «ನೀರಿಸಸಾ»ದ ಎರಡನೆಯ ಅಡಿಗೆರೆ ತಾಳಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ, ಬಿಟ್ಟಿದೆ. «ಮಾಗಮ» ನಂತರದ ಸ್ವರ ಅಳಿಸಿದೆ; «ಪಾ» ಊಹೆ / the second underline of «ನೀರಿಸಸಾ» does not fit the tala and is left out. The note after «ಮಾಗಮ» is faded; «ಪಾ» is a guess
+|| S'=ಗಾ n=ಯ d=ಕ {p=ಪೋ d P} d n d p m=ಷ g=ಕ r=ಮಂ g s R=ಗ g=ಳ s=ಕ s=ರ | m=ಜಾ g m=ತ P=ಮೋ d=ಕ್ಷ p=ಮ d=ಹ n=ನಿ s' n=ಯ n=ವೇ d p=ದ m=ಪು p=ರ g=ಜ m=ನ r=ಹಿ g=ತ | g=ದಾ s s=ಸ m=ವಿ g m=ಶ್ವ p=ನು d=ತ | p'=ಪೂ m' g'=ತ m'=ಹೃ r'=ದ g'=ಯ s'=ವಾ r' ||
+|| s'=ಲ್ಮೀ n s'=ಕಿ n=ಅ n=ವ d=ತಾ p d=ರ r'=ನ N=ರಾ s'=ಮ s'=ರ d=ಕೃ n=ಪಾ d m=ಕ p=ರ d n || ; ಚಿಟ್ಟೆಸ್ವರ, ಪಲ್ಲವಿ

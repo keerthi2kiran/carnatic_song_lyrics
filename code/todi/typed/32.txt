@@ -1,0 +1,50 @@
+title: ನೀವಂಟಿ ದೈವಮು
+by: ತ್ಯಾಗರಾಜ
+raga: ತೋಡಿ
+tala: ಆದಿ
+pages: 87-89
+aro: s r1 g2 m1 p d1 n2 s'
+ava: s' n d p m g r s
+book: 8 ನೇ ಮೇಳ
+note: 1 ಕಳೆ
+= ಪಲ್ಲವಿ
+ನೀವಂಟಿ ದೈವಮುನು ಷಡಾನನ ನೇ - ನೆಂದು ಗಾನರಾ
+= ಅನುಪಲ್ಲವಿ
+ಭಾವಿಂಚಿ ಚೂಡ ತರಮುಗಾನಿ - ಬ್ರಹ್ಮಪುರಿ ನಿಲಯ ಗಿರಿಜಾತನಯ
+= ಚರಣ ೧
+ಸರಿ ಬಾಲುರತೋ ಕೈಲಾಸಗಿರಿನಿ ಶುಭಾಕೃತಿಲೋ ನಾಡಗಾನು
+ವೆರುಪುಲೇಕ ಪ್ರಣವಾರ್ಥಮು ತಾನನು ವಿಧಿನಿ ಕೋಪಗಿಂಚಿ
+ಸರಗುನ ನವ ವೀರುಲಂದೊಕ ಕಿಂಕರುನಿಗನಿ ಮುಮ್ಮೂರು ನೆಲವಿಚ್ಚೆ
+ಸುರುಲು ಮುರ ಪುರಾರುಲು ವಿನಿಮೆಚ್ಚಗ ವರುಸಗಾನು ಸೃಷ್ಟಿಶಕ್ತಿ ನೊಸಗಿನ
+= ಚರಣ ೨
+ಹರಿಹರಾದುಲಕು ದಿಕ್ಪಾಲುಲಕಲ ಶನಿ ಸೂರ್ಯುಲಕು
+ಮರಿ ವಿದ್ಯಾಧರುಲಕು ಬ್ರಹ್ಮಾಡಮುಲನು ವೆಲಸೇ ವರವೀರಾದುಲಕು
+ತರಮುಗಾಕ ನಿನ್ನು ಜತಗೂಡುಕ ಶರಣನಗಾ ವಿನಿಸೈರಿಂಚಕ
+ಪರಮದ್ರೋಹಿಯ್ಯೈನ ಶೂರಪದ್ಮಾಸುರುನಿ ಕೀರ್ತಿಗಾನು ಗರ್ವಮಣಚಿನ
+= ಚರಣ ೩
+ಮಾರಕೋಟುಲಂದು ಗಲ್ಗಿನ ಶೃಂಗಾರಮೆಲ್ಲ ಇಂದು ಮುಖನೀಕೊನ
+ಗೋರುನು ಬೋಲುನೇ ಯೆಟುವಂಟಿ ಶುಭಾಕಾರಮು ಸಂತತಮು
+ಸಾರೆಕು ನಾಮದಿನಿ ನಿಲ್ಚಿನಕುಮಾರ ದಯಾಪರ ನೀರಜಲೋಚನ
+ತಾರಕಾಧಿಪ ಕಲಾಧರುಡಗು ಶ್ರೀ ತ್ಯಾಗರಾಜ ಸನ್ನುತಾಶ್ರಿತ ಹಿತ
+%page 88
+# ಪಲ್ಲವಿ
+|| S'=ನೀ . {s'=ವಂ n D} p=ಟಿ {d=ದೈ n S'} {s'=ವ n D=ಮು P=ನು} {d=ಷ p} {p=ಡಾ m m g} d=ನ p=ನ | G=ನೇ {m=ನೆಂ g M} {d=ದು p p=ಗಾ m} {m g R=ನ} | S=ರಾ . . . . {g m d n} ||
+* ಕೊನೆಯ ಭಾಗದ ಖಾಲಿ ಜಾಗದಲ್ಲಿ ವಿಸ್ತರಣೆ ಸೇರಿಸಿದೆ / holds added in the blank space of the last part
+--
+|| {s'=ನೀ r' g' r' s' r'} {s'=ವಂ n} d m=ಟಿ {p=ದೈ d n s' r'=ವ g' s'=ಮು r' n=ಷ s' d=ಡಾ n} {p d m . p m=ನ g m=ನ} | {s=ನೇ r g m} {p=ನೆಂ d n s'} {s'=ದು n d=ಗಾ p m g R=ನ} | S=ರಾ . . . . . . ||
+* ಮೊದಲ ಭಾಗ ಅರ್ಧ ಅಕ್ಷರ ಕಡಿಮೆ: «ಪ ಧ ಮ» ನಂತರ ವಿಸ್ತರಣೆ ಸೇರಿಸಿದೆ / the first part is half a unit short, a hold added after p d m
+# ಅನುಪಲ್ಲವಿ
+|| D=ಭಾ . {d=ವಿಂ n S' S'=ಚಿ} {s'=ಚೂ n D} {n d p=ಡ m} p=ತ d=ರ {N=ಮು d=ಗಾ n} s' s'=ನಿ | D=ಭಾ . {d=ವಿಂ n S' S'=ಚಿ} {s'=ಚೂ n D=ಡ} | {n d p m} p=ತ d=ರ {N=ಮು d=ಗಾ n} s' s'=ನಿ ||
+* ಎರಡನೆಯ ಅರ್ಧದಲ್ಲಿ «(ಮೊದಲನೇ ಸಂಗತಿ)» ಎಂದು ಮಾತ್ರ ಇದೆ; ಸ್ವರಗಳನ್ನು ಮೊದಲ ಭಾಗದಿಂದ ತುಂಬಿಸಿದೆ / the second half only says (first sangati); the notes are filled in from the first part
+--
+|| {r'=ಭಾ s' n d D} {d=ವಿಂ n} s' s'=ಚಿ {r'=ಚೂ s' n d} {n d p=ಡ m} p=ತ d=ರ n=ಮು {d=ಗಾ n} s' s'=ನಿ | {s'=ಬ್ರಂ r' G'=ಹ್ಮ r' s'} {n=ಪು r'=ರಿ s' n=ನಿ d m} {d=ಲ n S'=ಯ} | {r'=ಗಿ s' s'=ರಿ n} {s'=ಜಾ n n d} {n=ತ d d=ನ m} {g=ಯ m d n} || ; ನೀ
+* ಕೊನೆಯ ಭಾಗದ ಮೊದಲ «,» ತಾಳಕ್ಕೆ ಹೆಚ್ಚು, ತೆಗೆದಿದೆ / the comma at the start of the last part is too much for the tala, left out
+%page 89
+# ಚರಣ
+|| P=ಮಾ . {D=ರ d=ಕೋ p M} {d=ಟು p} {p=ಲಂ m g m} {d=ದು p D} {p=ಗ d n d p=ಲ್ಗಿ m} {g=ನ m p=ಶೃಂ m} | {p=ಗಾ m g m=ರ} {d=ಮೆ p p m} G=ಲ್ಲ r=ಯಿಂ s | S=ದು s=ಮು r=ಖ g=ನೀ m {p=ಕೊ d p=ನ್ನ d} ||
+* ಮೊದಲ ಭಾಗ ಒಂದು ಅಕ್ಷರ ಕಡಿಮೆ, «ಮಾ» ನಂತರ ವಿಸ್ತರಣೆ; ಎರಡನೆಯದರಲ್ಲಿ «ಗ ಮ» ಗೂ ಅಡಿಗೆರೆ ತೆಗೆದುಕೊಂಡಿದೆ / the first part is one unit short, a hold added after ಮಾ; in the second the line taken under g m too
+|| m=ಗೋ {{P d p}} {m=ರು g M=ನು} {d=ಭೋ p} D=ಲು {r' s'=ನೇ s' n} D=ಇ {d=ಟು n=ವಂ s' r' s'=ಟಿ n} r'=ಶು s'=ಭಾ | . . {r'=ಕಾ s' n d=ರ P=ಮು} {m=ಸಂ g p m g r=ತ} | {S=ತ r n,} S=ಮು . . . . ||
+* ಎರಡನೆಯ ಭಾಗದ ಮೊದಲ ವಿಸ್ತರಣೆ ಮತ್ತು ಕೊನೆಯ ವಿಸ್ತರಣೆ ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / the rests at the start of the second part and at the end added to fit the tala
+|| . . {p=ಸಾ D=ರೆ n=ಕು D} {p=ನಾ m d p} {m=ಮ g M=ದಿ} {p=ನಿ D n=ನಿ D} {d=ಲ್ಚಿ n s' r' s'=ನ n S'=ಕು} | . d=ಮಾ d=ರ d=ದ {d=ಯಾ n s' r' G' r'=ಪ s'=ರ} | {s'=ನೀ n r' s'} {n d=ರ P=ಜ} {d=ಲೊ p m g} m=ಚ p=ನ ||
+* ಮೊದಲ ಭಾಗದ ಮೊದಲ «,» ಎರಡು ಅಕ್ಷರ; ಎರಡನೆಯ ಭಾಗದ ಕೊನೆಯ «ಸಾ» ಹ್ರಸ್ವ, ತಾಳಕ್ಕೆ / the opening rest of the first part taken as two units and the last sa of the second made short, to fit the tala
+|| . g=ತಾ m=ರ {p=ಕಾ d n s' n=ಧಿ d} n=ಪ s'=ಕ {n=ಲಾ s' r' G' r'=ಧ S'=ರು} {s'=ಡ n d=ಗು m} {d=ಶ್ರೀ n S'} | . d=ತ್ಯಾ d=ಗ {d=ರಾ n s' r' s'=ಜ} {n S'=ಸನ್ . .} | {s'=ನ್ನು n r' s' n=ತ d d p} {n=ಶೃ d p=ತ m} {g=ಹಿ m d=ತ n} || ; ನೀವಂಟಿ

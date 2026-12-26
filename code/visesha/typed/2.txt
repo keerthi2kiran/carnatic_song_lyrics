@@ -1,0 +1,43 @@
+title: ನಿನ್ನೇ ನಮ್ಮಿನಾನು (ವರ್ಣ)
+by: ಬಳ್ಳಾರಿ ಎಂ. ಶೇಷಗಿರಿ ಆಚಾರ್
+raga: ಪೂರ್ವಿಕಲ್ಯಾಣಿ
+tala: ಆದಿ
+pages: 22-23
+aro: s r1 g3 m2 p d2 p s'
+ava: s' n3 d2 p m2 g3 r1 s
+book: 53ನೇ ಮೇಳ ಗಮನಶ್ರಮ ರಾಗ ಜನ್ಯ
+= ಪಲ್ಲವಿ
+ನಿನ್ನೇ ನಮ್ಮಿನಾನು ನೀ ಸಾಟಿ ಎವರಯ್ಯ
+ದೇವಾದಿದೇವ ವಿಶ್ವಪಾಲಕ ಸ-
+= ಅನುಪಲ್ಲವಿ
+ದಾ ನಾ ಮನಸು ನೆರಿಗಿ ನನ್ನು
+ಬ್ರೋವುಮು ಶೇಷ ಶಯನ
+= ಚರಣ
+ಪ್ರಣವ ಸ್ವರೂಪ ಸದ್ಗುರು ವಿಶೇಷ
+%page 22
+# ಪಲ್ಲವಿ
+|| S'=ನಿ n=ನ್ನೇ d p m g=ನ m n d p=ಮ್ಮಿ m g r=ನಾ s d, | S=ನು . . . . n,=ನೀ d, | S=ಸಾ r=ಟಿ g=ಎ r=ವ g=ರ m d=ಯ್ಯ ||
+|| n=ದೇ d n p=ವಾ d p s' n d=ದಿ p m g=ದೇ r g m d=ವ | s'=ವಿ r' g' m'=ಶ್ವ g' r' S'=ಪಾ | n d g'=ಲ r' s' D=ಕ s'=ಸ ||
+%page 23
+# ಅನುಪಲ್ಲವಿ
+|| D=ದಾ . . . m=ನಾ d g' r' s' n d m=ಮ d s' n=ನ | d p=ಸು m g=ನೆ m r n=ರಿ d | p s'=ಗಿ n d n p=ನ d p=ನ್ನು ||
+|| R'=ಬ್ರೋ . . . . g'=ವು r' s' n d m=ಮು d N . | d=ಶೇ s' m d s'=ಷ g m d | r=ಶ g m s=ಯ r g m d=ನ ||
+* «ರೀ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+# ಮುಕ್ತಾಯಸ್ವರ
+|| P . n d p m g r s d, S r g m | P . d p m P | m g r d, s r n d ||
+|| s' r' g' m' g' r' s' r' d n p d m g m r | g m d S' m d s' | . r g m d s' r' g' || ; ನಿನ್ನೇ ನಮ್ಮಿ
+# ಚರಣ
+|| S'=ಪ್ರ s'=ಣ n d n=ವ d p m d=ಸ್ವ p m g=ರೂ r g m | P=ಪ . s'=ಸ r' d s'=ದ್ಗು p | d=ರು p m=ವಿ g r g=ಶೇ m d=ಷ ||
+# ಎತ್ತುಗಡೆ ಸ್ವರಗಳು
+|| G . . . . M . . G . R . | S . . . D . | S r G M d || ; ಪ್ರಣವ
+! ಮೊದಲ ಭಾಗ ಮುದ್ರಣದಲ್ಲಿ ಎರಡು ಮಾತ್ರೆ ಕಡಿಮೆ; «ಗಾ, ರೀ,» ಮಾಡಿದೆ / the first part is two units short in the print; made «ಗಾ, ರೀ,»
+--
+|| M . D s' n D p m G r g d | M . G . R | . S r g M d || ; ಪ್ರಣವ
+--
+|| P . g m d P . n, d, s r g n d | P . r g m n d | n p d p r' s' n d ||
+|| g' r' s' n d P n d p m g R d m | g r d, S . n, d, | s r g m d s' r' g' || ; ಪ್ರಣವ
+--
+|| S' . . . . n d p m G r s r d, | S . . . . n, d, | . s r G m d p ||
+|| s' n d P m g r n d p M g r s | n, d, s r g r g m | d s' n d n p d p ||
+|| m g r s r g m d p m g r g m d s' | r' g' r' s' r' s' n d | n p d p m g r g ||
+|| s r g m d S' r g m d S' g m d | S' m d S' p d | p S' n d s' r' g' || ; ಪ್ರಣವ

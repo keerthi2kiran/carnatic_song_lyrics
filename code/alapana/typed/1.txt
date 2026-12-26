@@ -1,0 +1,43 @@
+title: ಕಮಲಾರಮಣ ಕರುಣಾಭರಣ
+by: ಎನ್. ಚೆನ್ನಕೇಶವಯ್ಯ
+raga: ರಾಮಪ್ರಿಯ
+tala: ಖಂಡ ತ್ರಿಪುಟ
+pages: 101-102
+aro: s r1 g3 m2 p d2 n2 s'
+ava: s' n d p m g r s
+book: ತಾನವರ್ಣ; ಮೇಳ ೫೨
+= ಪಲ್ಲವಿ
+ಕಮಲಾರಮಣ ಕರುಣಾಭರಣ
+ಕಾಮಿತಾರ್ಥದಾನಧುರೀಣ
+= ಅನುಪಲ್ಲವಿ
+ಕಾಮಜನಕ ಕೈವಲ್ಯದಾಯಕ
+ಸಾಮಜಾರ್ತಿವಾರಣ ವಾಮನ ರೂಪಧಾರಣ
+= ಚರಣ
+ಪರಂಧಾಮ ಶ್ರೀ ಕೇಶವ ಮಾಂ ಪಾಹಿ
+%page 101
+# ಪಲ್ಲವಿ
+|| p=ಕ m g=ಮ r | S=ಲಾ . n, | s=ರ r g=ಮ r | G=ಣ . r=ಕ | g r=ರು g m | P=ಣಾ . . | . . d=ಭ n | d=ರ p m g=ಣ | . r g m ||
+|| P=ಕಾ m d | p m g=ಮಿ r | g=ತಾ m g r | s=ರ್ಥ n, d, d,=ದಾ | n, s r g | m p=ನ g m | d=ಧು p m n=ರೀ | d p m g | s=ಣ r g m ||
+* ಮೊದಲ ಭಾಗದ ಕೊನೆಯ ಧ ಪಕ್ಕದಲ್ಲಿ ಮಸಿಯ ಚುಕ್ಕೆ ಇದೆ; ಮಧ್ಯಸ್ಥಾಯಿ ಎಂದು ಬರೆದಿದೆ / ink spots beside the last ಧ of the first part; typed in the middle octave
+# ಅನುಪಲ್ಲವಿ
+|| G=ಕಾ M | P=ಮ . d=ಜ | n n=ನ d p | D=ಕ . d=ಕೈ | n s' r' s' | n=ವ d p m | g=ಲ್ಯ r g=ದಾ m | p d N=ಯ | S'=ಕ . . ||
+|| s'=ಸಾ r' g'=ಮ g'=ಜಾ | m' g' r' s'=ರ್ತಿ | n=ವಾ d n s' | r' g' r' s'=ರ | n=ಣ d p m | p=ವಾ S' n=ಮ | d p d=ನ p | . m=ರೂ g r=ಪ | s=ಧಾ r g=ರ m=ಣ ||
+* ಮೊದಲ ಭಾಗದ ಎರಡನೆಯ ಗ, ಎರಡನೆಯ ಭಾಗದ ಸ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+# ಚಿಟ್ಟಾ ಸ್ವರ
+|| P m g | r s r s | n, d, N, | s r g m | p G m | p d n d | n s' r' s' | n d p m | P . . ||
+|| m g m p | . m p d | n S' n | s' r' g' m' | g' r' s' n | r' S' n | d n s' n | . d p d | p m g m ||
+* ಮೂರನೆಯ ಭಾಗದ ಕೊನೆಯ ನಿ ಕೆಳಗೆ ಚುಕ್ಕೆಯಂತೆ ಕಾಣುತ್ತದೆ; ಸಾ ನಡುವೆ ಇರುವುದರಿಂದ ಮಧ್ಯಸ್ಥಾಯಿ / a faint dot seems to stand under the last ನಿ of the third part; between two taara ಸ it is the middle octave
+# ಚರಣ
+|| P=ಪ . . | . . d=ರಂ n | s' n=ಧಾ d p=ಮ | m p=ಶ್ರೀ m g | r G=ಕೇ m=ಶ | P=ವ . . | . . r'=ಮಾಂ s' | n D p=ಪಾ | m G m=ಹಿ ||
+%page 102
+# ಎತ್ತುಗಡೆ ಸ್ವರಗಳು
+|| P . . | . . M | . . G | . . R | . . S | . . N, | . . D, | . . n, s | . r g m ||
+|| D . p | . m d p | . m g r | . G m | P . d | . N d | . P m | . G r | . G m ||
+|| N d d | p m p d | N d m | p d n s' | N d s' | n n d p | N d d | r' s' n d | N d g' ||
+|| r' s' n d | N d r' | s' n d n | G' r' s' | r' s' n d | N s' n | s' n d p | M p m | p m g m ||
+|| S' . . | . . g' r' | S' n d | n d P | m g g r | S . . | . . g r | s r g m | p D n ||
+|| S' . s' | r' s' n n | s' n d d | n d p p | d p m g | m g r s | n, d, n, s | r g m p | m p d n ||
+|| S' r' n | . s' D | n P d | M p g | . m R | g S r | G m p | . d N | s' R' . ||
+! «ನಿ ಪಾ ಧ», «ಮಾ ಪ ಗ» ಅಚ್ಚು ಮಸುಕಾಗಿದೆ; ಪಾ, ಪ ಬದಲು ಸಾ, ಸ ಇರಬಹುದು / the print is faint at «ನಿ ಪಾ ಧ» and «ಮಾ ಪ ಗ»; ಪಾ and ಪ may be ಸಾ and ಸ
+|| s' r' g' m' | . g' r' s' | r' g' r' s' | . n d n | d p d n | s' r' S' | n d s' n | . d p n | D p m ||
+* ಮೂರನೆಯ ಭಾಗದ ಎರಡನೆಯ ರಿ, ಆರನೆಯ ಭಾಗದ ಮೊದಲ ಸ, ಏಳನೆಯ ಭಾಗದ ಸ: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added

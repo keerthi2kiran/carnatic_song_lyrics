@@ -1,0 +1,70 @@
+title: ಜೇಸಿನದೆಲ್ಲ
+by: ತ್ಯಾಗರಾಜ
+raga: ತೋಡಿ
+tala: ಆದಿ
+pages: 20,22-24
+aro: s r1 g2 m1 p d1 n2 s'
+ava: s' n d p m g r s
+book: 8 ನೇ ಮೇಳ
+note: 2 ಕಳೆ; ಕೊನೆಯಲ್ಲಿ ಕೊಟ್ಟ ಚಿಟ್ಟಸ್ವರವೂ ರೂಢಿಯಲ್ಲಿದೆ ಎಂದು ಪುಸ್ತಕ ಹೇಳುತ್ತದೆ
+= ಪಲ್ಲವಿ
+ಜೇಸಿನದೆಲ್ಲ ಮರಚಿತಿವೋ - ಓ ರಾಮ ರಾಮ
+= ಅನುಪಲ್ಲವಿ
+ಆಶ ಕೊನ್ನಟ್ಟಿನ - ನ್ನಲಯಿಂಚುಟಕು ಮುನು
+= ಚರಣ ೧
+ಆಲು ನೀಕೈನ ಭಕ್ತು - ರಾಲನುಚು ನಾಡು
+ವ್ರಾಲು ಮಾಲಕ ರವಿ - ಬಾಲುನಿ ಚೆಲಿಮಿಯು
+= ಚರಣ ೨
+ಭಾಷತಪ್ಪಕ ವಿ - ಭೀಷಣುನಿ ಕೋರಿಕಾದಿ
+ಶೇಷುಡಗು ತಮ್ಮುನಿ - ಪೋಷಿಂಚುಮನಿ ರಾಜು
+= ಚರಣ ೩
+ರಾಮ ಶ್ರೀ ತ್ಯಾಗರಾಜ - ಪ್ರೇಮಾವತಾರ ಸೀತಾ
+ಭಾಮ ಮಾಟಲು ದೆಲ್ಪ - ಭೀಮಾಂಜನೇಯ ಬ್ರಹ್ಮ
+%page 22
+# ಪಲ್ಲವಿ
+|| {P=ಜೇ . d} n d=ಸಿ p m G=ನ . {d=ದೆ p m g R=ಲ್ಲ} S=ಮ {g=ರ r s n,} | d,=ಚಿ n,=ತಿ S=ವೋ . . P=ಓ | . {d=ರಾ p M} p=ಮ {p=ರಾ m g m} d d=ಮ ||
+--
+|| {P=ಜೇ . d} n=ಸಿ d=ನ p m g=ನ m n d=ದೆ m g=ಲ್ಲ r=ಮ s {g=ರ r s n,} | d,=ಚಿ n,=ತಿ S=ವೋ . . {p=ಓ d N} | d {d=ರಾ n s' n D=ಮ} {p=ರಾ d n d} {d p p m=ಮ} ||
+--
+|| {p=ಜೇ d n s' r' s'} {d=ಸಿ n} S'=ನ {r' s' n d p m} {g=ದೆ m d n} {{S'=ಲ್ಲ r' s'}} {n d=ಮ p m} {m=ರ g r s} | d,=ಚಿ n,=ತಿ S=ವೋ . . {p=ಓ d N} | d {d=ರಾ n s' n D=ಮ} {p=ರಾ d n d} {d p p m=ಮ} ||
+--
+|| {p=ಜೇ d n s' r' g'} {s'=ಸಿ r' n s'} {p=ನ d m p g m} {s=ದೆ r g m} {d n} {{S'=ಲ್ಲ r' s'}} {n d p=ಮ m} {m=ರ g r s} | d,=ಚಿ n,=ತಿ S=ವೋ . . {g=ಓ m d n} | {d m} {d=ರಾ n s' r' s'=ಮ n} {d=ರಾ n s' n} {d p d m=ಮ} ||
+--
+|| {p=ಜೇ d n s' r' g'} {m'=ಸಿ g' r' n d m} {g=ನ m d n} {r' g' r' n} {d=ದೆ m} {g=ಲ್ಲ m d n=ಮ d m} {m=ರ g r s} | d,=ಚಿ n,=ತಿ S=ವೋ . . {g=ಓ m d n} | {d m} {d=ರಾ n s' r' s'=ಮ n} {d=ರಾ n s' n} {d p d m=ಮ} ||
+--
+|| {p=ಜೇ d n s' r' g'} {{M'=ಸಿ p' m'}} {g' r' s' n} {d=ನ n} {{S' r' s'}} {n d p m} {g=ದೆ m} {{P=ಲ್ಲ d p}} {{M=ಮ p}} {{m}} {G} {g=ರ g r s} | d,=ಚಿ n,=ತಿ S=ವೋ . . {g=ಓ m} {{D n d}} | {d m} {d=ರಾ n} {{S' r' s'}} {n=ರಾ d n .} {{S' r' s'}} {n d p m=ಮ} || ; ಜೇಸಿನದೆಲ್ಲ
+* ಮೊದಲ ಸಾಲಿನ ಕೊನೆಯ «ಮಾ» ಎರಡನೆಯ ಸಾಲಿನ ಮೊದಲಲ್ಲಿ ಮತ್ತೆ ಮುದ್ರಣವಾಗಿದೆ, ಒಮ್ಮೆ ಮಾತ್ರ ತೆಗೆದುಕೊಂಡಿದೆ / the long ma at the end of the first row is printed again at the start of the second, taken once
+! ಮೂರನೆಯ ಭಾಗ «ನಿಧನಿ» ಅರ್ಧ ಅಕ್ಷರ ಕಡಿಮೆ: ಕೊನೆಯ «ನಿ» ಉದ್ದ ಮಾಡಿದೆ / n d n is half a unit short, the last ni lengthened
+# ಅನುಪಲ್ಲವಿ
+|| {P=ಆ . d} n d=ಸ n D {d=ಕೊ n} S'=ನ್ನ S'=ಟ್ಟಿ {d n S'} {n d p m} | {P=ಆ . d} n d=ಸ n D {d=ಕೊ n} | S'=ನ್ನ S'=ಟ್ಟಿ {d n} {{S' r' s'}} {n d p m} ||
+--
+%page 23
+|| {P=ಆ d r' s' n} d=ಸ n D {d=ಕೊ n} S'=ನ್ನ S'=ಟ್ಟಿ {d n} {{S' r' s'}} {n d p m} | {P=ಆ d r' s' n} d=ಸ n D {d=ಕೊ n} | S'=ನ್ನ {s'=ಟ್ಟಿ n d n} {{S' r' s'}} {{S' r' s'}} {n d p m} ||
+* ಕೊನೆಯ ಭಾಗ: ಮೊದಲ «ಸಾ» ಕೆಳಗಿನ ಅಡಿಗೆರೆ ತಾಳಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ, ಮುಂದಿನ ಸಂಗತಿಯಂತೆ ತೆಗೆದಿದೆ / the line under the first long sa left out, as in the next sangati
+--
+|| {p=ಆ d} {{p d N}} {{d n S'}} {{n=ಸ s' r' s'}} {{d n s' n}} {d p d m} {d=ಕೊ n} S'=ನ್ನ S'=ಟ್ಟಿ {d n} {{S' r' s'}} {n d p m} | {p=ಆ d} {{p d N}} {{d n S'}} {{n=ಸ s' r' s'}} {{d n s' n}} {d p d m} {d=ಕೊ n} | S'=ನ್ನ {s'=ಟ್ಟಿ n d n} {{S' r' s'}} {{S' r' s'}} {n d p m} ||
+* ಮೊದಲ ಭಾಗದ ಕೊನೆ («ಟ್ಟಿ» ಇಂದ) ಖಾಲಿ ಬಿಟ್ಟಿದೆ: ಮೇಲಿನ ಸಂಗತಿಯಂತೆ; ಎರಡನೆಯ ಭಾಗ «ಧನಿಸನಿ»: ಎರಡನೆಯ ಅಡಿಗೆರೆ ಸೇರಿಸಿದೆ / the end of the first part is left blank, taken from the sangati above; the second line under d n s n added
+--
+|| {G=ಆ m d M} {d=ಸ n} {{S' r' s'}} {n d p m} {d=ಕೊ n} S'=ನ್ನ S'=ಟ್ಟಿ S' . s'=ನ | . s'=ನ್ನ s'=ಲ s'=ಯಿಂ r' s' n d=ಚು | . N=ಟ {p=ಕು s'=ಮು n s' r'=ನು s' n d} {p m} ||
+--
+|| {G=ಆ m d M} {d=ಸ n} {{S' r' s'}} {n d p m} {d=ಕೊ n} S'=ನ್ನ S'=ಟ್ಟಿ S' . s'=ನ | S'=ನ್ನ r'=ಲ {s'=ಯಿಂ n d n} S' {r'=ಚು s'} | {. n} {s'=ಟ N d} {d=ಕು P m} {d=ಮು p} D=ನು ||
+--
+|| {p=ಆ d n d p m} {p=ಸ d n s'} {d N d} {d=ಕೊ n} S'=ನ್ನ S'=ಟ್ಟಿ . . . {d=ನ n} | S'=ನ್ನ r'=ಲ {s'=ಯಿಂ n d n} {{S' r' s'}} {S'} {{S'=ಚು r' s'}} | {s' n} {{N=ಟ s' n}} {n d} {{D=ಕು n d}} {d m d=ಮು p} D=ನು || ; ಜೇಸಿನದೆಲ್ಲ
+! ಮೊದಲ ಭಾಗದಲ್ಲಿ ಮೂರು ಅಕ್ಷರ ಕಡಿಮೆ: «ಟ್ಟಿ» ಮೂರು ಅಕ್ಷರ ಉದ್ದ ಮಾಡಿದೆ / the first part is three units short in the print: the syllable ಟ್ಟಿ held for three units more
+* ಎರಡನೆಯ ಭಾಗ «ಸಾರಿಸ ಸಾ»: ಅಡಿಗೆರೆಗಳನ್ನು ತಾಳಕ್ಕೆ ಹೊಂದಿಸಿದೆ / the lines under S r s S shifted to fit the tala
+# ಚರಣ
+|| G=ರಾ . G=ಮ r {r=ಶ್ರೀ S r} g M=ತ್ಯಾ p=ಗ {p=ರಾ m G} r s=ಜ | {s=ಪ್ರೇ n, d, n,} S=ಮ . . D=ಆ | p=ವ M=ತಾ p=ರ {p=ಸೀ m g r} s=ತ r ||
+|| G=ಭಾ . M=ಮ . D=ಮಾ . {d=ಟ n} S'=ಲು {d=ದೆ n S' n=ಲ್ಪು} {d p m} | g=ಭಾ m g m=ಮಾ d m d=ಮಾ n | d {d=ಟ n} S'=ಲು {d=ದೆ n=ಲ್} {{S' r' s'}} {n d=ಪು p m} ||
+* ಕೊನೆಯ ಭಾಗ «ನೀಧಪಮ»: ತಾಳಕ್ಕೆ «ನಿ» ಹ್ರಸ್ವ ಮಾಡಿದೆ / the ni printed long, made short to fit the tala
+--
+%page 24
+|| {g=ಭಾ m g m G} {m=ಮಾ d m d M} {d=ಮಾ n d n} {D} n=ಟ S'=ಲು {d=ದೆ n=ಲ್} {{S' r' s'}} {n d=ಪು p m} | {G=ಭಾ m d m g} {M=ಮಾ d n d m} {D=ಮಾ n s'} | {n d} {d=ಟ n} S'=ಲು {d=ದೆ n} {{S' r' s'}} {n d p m=ಪು} ||
+* «ಗ ರು ಗ ಮ ಗಾ»: «ಗ ಮ ಗ ಮ ಗಾ» ಎಂದು ತೆಗೆದುಕೊಂಡಿದೆ; ಎರಡನೆಯ ಅರ್ಧ «ದಾನಿಸಾನಿಧ»: ತಾಳಕ್ಕೆ «ಸ» ಹ್ರಸ್ವ, «ಸಾರಿಸ» ಕೆಳಗೆ ಎರಡನೆಯ ಗೆರೆ ಸೇರಿಸಿದೆ; ಎರಡನೆಯ ಅರ್ಧದ ನಡುವೆ ಮುದ್ರಣದಲ್ಲಿ ಗೆರೆ ಇಲ್ಲ / read as g m g m G; in the second half the sa of D n S n d made short and a second line added under S r s, to fit the tala; no bar line is printed in the middle of the second half
+--
+|| {g=ಭಾ m} {{D n d}} {m g} {m=ಮಾ d} {{N s' n}} {d=ಮಾ m} {d n} {{S' r' s'}} {n d} n=ಟ S'=ಲು {s'=ದೆ n d n=ಲ್ಪು} S' | {S'=ಭೀ r' g'} {r' s' N s'=ಮಾಂ r' s' n} {D=ಜ n s'} | {n d P=ನೇ d n d p=ಯ m p=ಬ್ರಂ d p m g=ಹ್ಮ M} || ; ಜೇಸಿನದೆಲ್ಲ
+* ಮೊದಲ ಭಾಗ «ಧನಿಸಾರಿಸ»: «ಧನಿ» ಕೆಳಗೆ ತಾಳಕ್ಕೆ ಒಂದೇ ಗೆರೆ / only one line kept under d n of d n S r s, to fit the tala
+# ಚಿಟ್ಟಸ್ವರ
+|| {p d n s' r' n d n} {d d p m g r s n,} {S . . . . .} {n, d, n, s r g m p m} | {p d n p d m p g m g d p p m g r} | {s r g s r n, s n, d, n, s r g m p d} ||
+* ಮೊದಲ ಭಾಗ «ನಿಧನಿ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+|| {p d n p d n s' r' n r' s' n s' n d p} {p d n s' n d p m g m p d d n S'} | {p d n s' r' g' m' g' r' S' n d n S'} | {r' g' r' s' n d r' s' n d p s' n d p m} || ; ಜೇಸಿನದೆಲ್ಲ
+* ಅಡಿಗೆರೆ ಎರಡು ಸಾಲುಗಳ ನಡುವೆ ಒಂದೇ ಇದೆ, ಎರಡಕ್ಕೂ ತೆಗೆದುಕೊಂಡಿದೆ; ನಡುವಿನ ಭಾಗ «ರಿಗಮ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added

@@ -1,0 +1,54 @@
+title: ವಿಶ್ವನಾಟಕ ಸೂತ್ರಧಾರಿ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ದೇಶಿ ತೋಡಿ
+tala: ಆದಿ
+pages: 280-282
+upbeat: yes
+aro: s g2 m1 p d1 n2 s'
+ava: s' n2 d1 p m1 g2 r1 s
+note: ಕೃತಿ ೭೮. ಭಜನ ಸಂಪ್ರದಾಯ. ೮ನೇ ಮೇಳಕರ್ತ ಹನುಮತೋಡಿಯಲ್ಲಿ ಜನ್ಯ / kriti 78, in the bhajana tradition. Derived from the 8th mela, Hanumatodi
+note: ಮಿಕ್ಕ ಚರಣಗಳನ್ನು ಇದೇ ರೀತಿ ಹಾಡಿಕೊಳ್ಳಬೇಕು / the other charanas are sung in the same way
+= ಪಲ್ಲವಿ
+ವಿಶ್ವನಾಟಕ ಸೂತ್ರಧಾರಿ ಈ ವಿಶ್ವಜೀವಾತ್ಮ ನೀ ಸತ್ಯ ಶೌರಿ ||
+= ಅನುಪಲ್ಲವಿ
+ವಿಶ್ವೇಶ್ವರನುತ ಚಕ್ರಧಾರಿ ಆಶ್ರಿತಜನ ಸಂರಕ್ಷಣಕಾರಿ ||
+= ಚರಣ ೧
+ಕಾಮಕ್ರೋಧ ಲೋಭ ಮೋಹ ಮದ ಮಾತ್ಸರ್ಯ ತಾಮಸ ಗುಣಗಳ ವಿನಾಶಕಾರಿ
+ಪಾಮರ ಜನಭವ ಚಿತ್ತಾಭೀಷ್ಟವ ಭಾಮಸಹಿತ ಅನುಗ್ರಹಿಸುವ ಶ್ರೀಹರಿ ||
+= ಚರಣ ೨
+ಸರ್ವಧರ್ಮಗಳ ತ್ಯಜಿಸಿ ನಿರಂತರ ಸರ್ವದಾ ಸತ್ಯ ವಿಚಾರದಿ ನಡೆವರ
+ಸರ್ವಕಾಲದಿ ನಿನ್ನ ಶರಣೆಂದವರ ಸರ್ವದಾಸಲಹುವ ಗೀತಾಚಾರ್ಯ ||
+= ಚರಣ ೩
+ಎಲ್ಲಿಂದಲೋ ನನ್ನಲ್ಲಿಗೆ ತಂದಿಹೆ ಇಲ್ಲಿಂದಾಗುವ ಸುಕರ್ಮವ ತಿಳಿಸಿಹೆ
+ಸಲ್ಲದ ಸಂಸಾರದೀ ಕಹಿಯ ತೋರಿಹೆ ಇದೆಲ್ಲವನರುಹಿ ರಾಮದಾಸಗೊಲಿದಿಹೆ ||
+%page 280
+# ಪಲ್ಲವಿ
+|| {. . . N,=ವಿ n,=ಶ್ವ N,=ನಾ s=ಟ G=ಕ m=ಸೂ P M=ತ್ರ} | g=ಧಾ r S=ರೀ | . . {{S=ಈ r s}} {N,} ||
+* ಆರಂಭದ «,,,» ಅರ್ಧ ಅಕ್ಷರಗಳೆಂದು ತೆಗೆದುಕೊಂಡರೆ ತಾಳಕ್ಕೆ ಸರಿಯಾಗುತ್ತದೆ / the opening ,,, fits the tala when taken as half units
+--
+%page 281
+|| {. . . N,=ವಿ n,=ಶ್ವ N,=ನಾ s=ಟ G=ಕ m=ಸೂ P M=ತ್ರ} | g=ಧಾ r S=ರೀ | {n=ಈ n d p m g r s} ||
+--
+|| {N, . s=ವಿ g s=ಶ್ವ N,=ನಾ s=ಟ G=ಕ m=ಸೂ P M=ತ್ರ} | g=ಧಾ r S=ರೀ | {n,=ಈ s g m p d p m} ||
+--
+|| {g r s s=ವಿ g s=ಶ್ವ N,=ನಾ s=ಟ G=ಕ m=ಸೂ P M=ತ್ರ} | g=ಧಾ r S=ರೀ | . . {n,=ಈ s g m} ||
+* ಆರಂಭದಲ್ಲಿ «ಡಿ.....» (ಡಿಟ್ಟೊ) ಎಂದಿದೆ; ಹಿಂದಿನ ಸಂಗತಿಯ ಸ್ವರಗಳನ್ನೇ ಬರೆದಿದೆ / the book has ಡಿ..... (ditto) at the start; the notes of the sangati before are written out
+|| {P . P=ವಿ d=ಶ್ವ P=ಜೀ} P=ವಾ g=ತ್ಮ m=ನೀ | m P=ಸ m=ತ್ಯ | {g=ಶೌ p m g r=ರೀ s r s} ||
+* ಕೊನೆಯ «ನೀ» ಆವರ್ತದ ಗೆರೆಯ ನಂತರ ಬಂದರೆ ತಾಳಕ್ಕೆ ಸರಿಯಾಗುತ್ತದೆ; ಹಾಗೆ ಮುಂದಿನ ಸಾಲಿಗೆ ಸೇರಿಸಿದೆ / the last nii fits the tala when it comes after the double bar; it is moved to the next row
+--
+|| {N, . . N,=ವಿ n,=ಶ್ವ N,=ನಾ s=ಟ G=ಕ m=ಸೂ P m=ತ್ರ} | {g=ಧಾ R g} S=ರೀ | S . . ||
+|| {S .} ||
+# ಅನುಪಲ್ಲವಿ
+|| . {g=ವಿ M D=ಶ್ವೇ .} n=ಶ್ವ s'=ರ s'=ನು s'=ತ | . S'=ಚ s'=ಕ್ರ | n=ಧಾ r' S'=ರಿ ||
+--
+%page 282
+|| . {n=ವಿ N p=ಶ್ವೇ D} n=ಶ್ವ s'=ರ n=ನು s'=ತ | . g'=ಚ r' g'=ಕ್ರ | {s'=ಧಾ g' R'} S'=ರೀ ||
+|| . {S'=ಆ . s'=ಶ್ರಿ S'=ತ n=ಜ d s'=ನ n} d=ಸಂ p | {p=ರ d s' n d=ಕ್ಷ p M=ಣ} | {g=ಕಾ m p m g r s=ರಿ r} ||
+* ಮೊದಲ «ಸಾ» ಆದ ಮೇಲೆ ಮುಂದಿನ ಸಂಗತಿಯಂತೆ «,» ಇರಬೇಕು, ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು / a comma is needed after the first saa, as in the next sangati, to fit the tala
+--
+|| {N, S'=ಆ . s'=ಶ್ರಿ S'=ತ n=ಜ d s'=ನ n d=ಸಂ p M} | {g=ರ m p d n=ಕ್ಷ s' r'=ಣ s'} | {n=ಕಾ d p m g r s=ರಿ r} ||
+|| {N, .} || ; ವಿಶ್ವನಾಟಕ
+# ಚರಣ
+|| . {P=ಕಾ . p=ಮ} P=ಕ್ರೋ p=ಧ m=ಲೋ p | p=ಭ {p=ಮೋ N=ಹ d=ಮ N=ದ} | {D=ಮಾ d p=ತ್ಸ} m g=ರ್ಯ ||
+* ಕೊನೆಯ ಭಾಗದ «ದಾ,» ದ «,» ತಾಳಕ್ಕೆ ಹೆಚ್ಚು; ಬಿಟ್ಟಿದೆ / the comma after daa in the last bar is too many for the tala and is left out
+|| . {m=ತಾ N d=ಮ N=ಸ P=ಗು d=ಣ p m=ಗ g M=ಳ} | {g=ವಿ m g m=ನಾ N P=ಶ} | {m=ಕಾ g R} S=ರಿ ||

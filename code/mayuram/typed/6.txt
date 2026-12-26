@@ -1,0 +1,39 @@
+title: ಪರಮಪಾವನಿ ಶ್ರೀ ಪಾರ್ವತಿ
+by: ಮಾಯೂರಂ ವಿಶ್ವನಾಥ ಶಾಸ್ತ್ರಿ
+raga: ಸಿಂಧುಗೌರಿ
+tala: ರೂಪಕ
+pages: 20-21
+aro: s g2 r1 g2 m1 p s'
+ava: s' d1 p m1 g2 r1 s
+book: 7ನೇ ಮೇಳ ಜನ್ಯ
+note: ಚರಣಕ್ಕೆ ಸ್ವರಲಿಪಿ ಪುಸ್ತಕದಲ್ಲಿ ಇಲ್ಲ / the book gives no notation for the charana
+note: ಸಾಹಿತ್ಯದಲ್ಲಿ «ಮೃಡಗೇಹಿನಿ» ಪುಸ್ತಕದ ತಪ್ಪು-ಒಪ್ಪು ಪಟ್ಟಿಯಂತೆ / «ಮೃಡಗೇಹಿನಿ» follows the errata list of the book
+= ಪಲ್ಲವಿ
+ಪರಮಪಾವನಿ ಶ್ರೀ ಪಾರ್ವತಿ ಹರಿಸಹೋದರಿ
+= ಅನುಪಲ್ಲವಿ
+ಸುರ ಸೇನಾಪತಿ ಜನನಿ
+ಶ್ರೀ ಮೀನ ಲೋಚನಿ ಅಂಬ
+= ಚರಣ
+ಹರಮನೋವಿಹಾರಿಣಿ ವರದಾಯಿನಿ ಮೃಡಗೇಹಿನಿ
+ಕರುಣಾ ಸಿಂಧುಗೌರಿ ಮಹಿಷಾಸುರ ಭಂಜನಿ ವಿಶ್ವಪಾಲಿನಿ
+%page 20
+# ಪಲ್ಲವಿ
+|| s=ಪ g=ರ r=ಮ G=ಪಾ m=ವ | P=ನಿ . S'=ಶ್ರೀ . || p=ಪಾ d p=ರ್ವ {d=ತಿ d M} p=ಹ | g=ರಿ m=ಸ {p=ಹೋ p m g} r=ದ s=ರಿ ||
+--
+|| s=ಪ g=ರ r=ಮ G=ಪಾ m=ವ | {g=ನಿ m P p m P} S'=ಶ್ರೀ || p=ಪಾ d p=ರ್ವ {d=ತಿ d M} p=ಹ | {m=ರಿ g p=ಸ m d=ಹೋ p m g} r=ದ s=ರಿ ||
+--
+|| s=ಪ g=ರ r=ಮ G=ಪಾ m=ವ | {g=ನಿ m P m p S' s'=ಶ್ರೀ g' r' g'} || {m'=ಪಾ g' R' S'=ರ್ವ d=ತಿ p M} p=ಹ | {m=ರಿ g p=ಸ m d=ಹೋ p m g} r=ದ s=ರಿ || ; ಪರಮ
+* «ಮಗರೀ ಸ»: ಮುದ್ರಣದಲ್ಲಿ ಹ್ರಸ್ವ «ಸ»; ತಾಳಕ್ಕೆ «ಸಾ» ಮಾಡಿದೆ / short «ಸ» in the print; made «ಸಾ» to fit the tala
+# ಅನುಪಲ್ಲವಿ
+|| p=ಸು p=ರ S'=ಸೇ S'=ನಾ | {g'=ಪ r' G'=ತಿ m'=ಜ g' R'=ನ} S'=ನೀ || {s'=ಶ್ರೀ g' R' S'} d=ಮೀ d p=ನ | {M=ಲೋ p d P m=ಚ p=ನಿ m=ಅಂ g r=ಬ g} ||
+* «ಮಪ»: ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / underline missing in the print, added to fit the tala
+--
+|| {d=ಸು p p . m=ಸೇ p g m P S'=ನಾ} | {r'=ಪ g' g'=ತಿ . p' m'=ಜ g' R'=ನ S'=ನೀ .} || {s'=ಶ್ರೀ g' r' g' s' r' s'=ಮೀ d d p m=ನ p} | {g=ಲೋ m p s' p s' d=ಚ p=ನಿ m=ಅಂ g r=ಬ s} || ; ಪರಮ
+! ಮುದ್ರಣದ ಅಳತೆ ತಾಳಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ (11, 10, 12, 13); ಮೊದಲ ಎರಡು ಭಾಗಗಳಲ್ಲಿ ಉದ್ದ ಹೆಚ್ಚಿಸಿದೆ, ಕೊನೆಯದರಲ್ಲಿ «ದಪಾ»ವನ್ನು «ದಪ» ಮಾಡಿದೆ / the lengths in the print (11, 10, 12, 13) do not fit the tala; the first two parts are lengthened, and in the last «ದಪಾ» is made «ದಪ»
+%page 21
+# ಚಿಟ್ಟೆಸ್ವರ
+|| G . {g m p d P} | {m g m p M d p m g R} || S . p, S | {s g r g M P s' d p m} ||
+|| g r {g m g r s d, P,} | {s g r g m g r s g r g m} || {p S' d P m G r S} | {g r g m g m P} M ||
+! ಮೊದಲ ಭಾಗದಲ್ಲಿ «ಗರಿ»ಯನ್ನು ಅಡಿಗೆರೆಯ ಹೊರಗೆ ತೆಗೆದುಕೊಂಡಿದೆ; «ಪಸಾ,» ದಲ್ಲಿ «,» ಬಿಟ್ಟಿದೆ, ಸಾ ಕೆಳಗಿನ ಎರಡು ಚುಕ್ಕೆಯ ಅರ್ಥ ಸ್ಪಷ್ಟವಿಲ್ಲ / in the first part «ಗರಿ» is taken as outside the underline; the «,» of «ಪಸಾ,» is left out, and the two dots below that ಸಾ are not clear
+|| {m g r S g r g m p G} | {m p m p s' D p G m p} || {d p m g r s g r g M m} | {p p p S' d p m p S' .} ||
+|| {d p m p s' d p m g m p s'} | {p g' r' g' m' G' r' s' r' s' d} || {p M p r' s' g' R' s' d p} | {r' S' d p m d p m g r s} || ; ಪರಮ

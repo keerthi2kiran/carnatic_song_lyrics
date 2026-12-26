@@ -1,0 +1,47 @@
+title: ಆರಗಿಂಪವೇ
+by: ತ್ಯಾಗರಾಜ
+raga: ತೋಡಿ
+tala: ರೂಪಕ
+pages: 10-11
+aro: s r1 g2 m1 p d1 n2 s'
+ava: s' n d p m g r s
+book: 8 ನೇ ಮೇಳ
+= ಪಲ್ಲವಿ
+ಆರಗಿಂಪವೇ ಪಾಲಾರಗಿಂಪವೇ
+= ಅನುಪಲ್ಲವಿ
+(ರಘು) ವೀರ ಜನಕಜಾಕರ ಪವಿತ್ರಿತಮೌ ವೆನ್ನಪಾ(ಲಾ)
+= ಚರಣ
+ಸಾರಮೈನ ದಿವ್ಯಾನ್ನಮು - ಷಡ್ರಸಯುತ ಭಕ್ಷಣಮುಲು
+ದಾರ ಸೋದರಾದುಲತೋ - ತ್ಯಾಗರಾಜವಿನುತ ಪಾ(ಲಾ)
+%page 10
+# ಪಲ್ಲವಿ
+|| . s=ಆ {r=ರ g} G=ಗಿಂ r=ಪ || S=ವೇ . {{S=ಪಾ r s}} {n, d, N,} || . {{S=ಲಾ . r}} {{S=ರ . r}} G=ಗಿಂ m=ಪ || P=ವೇ . {p=ಪಾ m g r} {g r} ||
+--
+|| {s n,} {s=ಲಾ r} {g=ರ m} G=ಗಿಂ r=ಪ || S=ವೇ . {{S=ಪಾ r s}} {n, d, N,} || . {{S=ಲಾ . r}} {{S=ರ . r}} G=ಗಿಂ m=ಪ || {p=ವೇ d N} d {p=ಪಾ m g r} {s r} ||
+* ಮೊದಲ ಆವರ್ತ «ಗಮ»: ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / underline missing in the print, added to fit the tala
+--
+|| {s n,} {s=ಲಾ r} {g=ರ m} G=ಗಿಂ r=ಪ || S=ವೇ . {{S=ಪಾ r s}} {n, d, N,} || . {{S=ಲಾ . r}} {{S=ರ . r}} G=ಗಿಂ m=ಪ || {p=ವೇ d n s'} . {s'=ಪಾ n d p m g} ||
+* ಕೊನೆಯ ಆವರ್ತದಲ್ಲಿ «ಸ» ಆದಮೇಲೆ ಒಂದು ಅಕ್ಷರದ ವಿಸ್ತರಣೆ: ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / one unit of hold after the first group of the last avartana is not printed, added to fit the tala
+--
+|| {r n,} {s=ಲಾ r} {d=ರ p . m} {p=ಗಿಂ m g r=ಪ} || S=ವೇ . {{S=ಪಾ r s}} {n, d, N,} || . {{S=ಲಾ . r}} {{S=ರ . r}} G=ಗಿಂ m=ಪ || {p=ವೇ d n s'} {r' s'} {s'=ಪಾ n d p m g} ||
+* ಮೊದಲ ಆವರ್ತ «ಧಪಮ» ತಾಳಕ್ಕೆ ಅರ್ಧ ಅಕ್ಷರ ಕಡಿಮೆ: «ಪ» ದೀರ್ಘ ಮಾಡಿದೆ / the group d p m is half a unit short, pa lengthened
+|| {r n,} || ; ಲಾರಗಿಂಪವೇ
+%page 11
+# ಅನುಪಲ್ಲವಿ
+|| d=ವೀ n d=ರ {p=ಜ n d=ನ p d=ಕ m} || D=ಜಾ n s'=ಕ {n=ಕ S'=ರ .} || . . . . . {p=ರ d=ಘು} ||
+--
+|| {n=ವೀ S' n} d=ರ {p=ಜ n d=ನ p d=ಕ m} || {g=ಜಾ m d d} {n n} s'=ಕ S'=ರ || . . . . . {p=ರ d=ಘು} ||
+|| N=ವೀ d=ರ {{P=ಜ . n}} {d=ನ p} {d=ಕ m} || {g=ಜಾ m p d} {n s' r' G' r'=ಕ S'=ರ} || {s'=ಪ n g'=ವಿ g'} {r' s'} {n=ತ್ರಿ r' s'=ತ} {n D=ಮೌ} || {n=ವೆ s' n d} p=ನ್ನ {s'=ಪಾ n d p} {m g} ||
+* ಮೊದಲ ಆವರ್ತ «ಪಾನಿ» ಕಾಲು ಅಕ್ಷರ ಕಡಿಮೆ: «ಪಾ» ಉದ್ದ ಮಾಡಿದೆ; ಕೊನೆಯ ಆವರ್ತದ «ಪ» ಕೆಳಗಿನ ಅಡಿಗೆರೆ ತಾಳಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ, ತೆಗೆದಿದೆ / the first pa lengthened by a quarter unit, the line under the pa of the last avartana left out, to fit the tala
+|| {r n,} || ; ಲಾರಗಿಂಪವೇ
+# ಚರಣ
+|| . {d=ಸಾ p} {d=ರ p d=ಮೈ p} {d p D=ನ} || P=ದಿ . {p=ವ್ಯಾ m G g=ನ್ನ g=ಮು} || . {d=ಸಾ p} {d=ರ p} {d=ಮೈ p} {d p d=ನ m} || {d=ದಿ n S'} {n=ವ್ಯಾ d p M} {g=ನ್ನ G=ಮು} ||
+* ಮೂರನೆಯ ಆವರ್ತ: ಮೊದಲಿನ «,» ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಮೊದಲ ಆವರ್ತದಂತೆ ಸೇರಿಸಿದೆ; ಕೊನೆಯ «ಗ ಗ» ಕೆಳಗಿನ ಸಾಲಿನಂತೆ «ಗ ಗಾ» ಮಾಡಿದೆ / the opening rest of the third avartana added as in the first; the last g g made g G as in the next line
+--
+|| . {d=ಸಾ p} {d=ರ p} {d=ಮೈ p} {d p d=ನ m} || {d=ದಿ n} {{S' r' s'}} {n=ವ್ಯಾ d p M} {g=ನ್ನ G=ಮು} || D=ಷಡ್ p=ರ {m=ಸ g} {R=ಯು S=ತ} || {s=ಭ r g m} {p=ಕ್ಷ m n=ಣ D} {d=ಮು P=ಲು} ||
+* ಮೂರನೆಯ ಆವರ್ತ: ಮುದ್ರಣದಲ್ಲಿ «ಧ», ತಾಳಕ್ಕೆ «ಧಾ» ಮಾಡಿದೆ / printed as a short dha, made long to fit the tala
+|| . p=ದಾ d=ರ N=ಸೋ {{d=ದ p M}} || D=ರಾ n=ದು s'=ಲ S'=ತೋ || . {d=ದಾ r'} {s'=ರ r'} {d=ಸೋ N .} {{d=ದ p M}} || {g=ರಾ m d d} {n n} s'=ದು s'=ಲ s'=ತೋ ||
+* ಮೂರನೆಯ ಆವರ್ತ «ದ಼»: ಮಂದ್ರ ಚುಕ್ಕೆ ಅಚ್ಚಿನ ತಪ್ಪು, ಮಧ್ಯ ಸ್ಥಾಯಿ ಮಾಡಿದೆ / the low-octave dot under dha is a misprint, made middle octave
+--
+|| . {d=ದಾ r'} {s'=ರ r'} {n=ಸೋ S'} {n=ದ d p} || {g=ರಾ m p d} {n n} {{s' r' G'}} {r'=ದು s'=ಲ} s'=ತೋ || {s'=ತ್ಯಾ n g' g'} {r'=ಗ s' n=ರಾ r' s'=ಜ n D} || {n=ವಿ s' n=ನು d} {p=ತ s'=ಪಾ n d p m g r} ||
+|| {s n,} || ; ಲಾರಗಿಂಪವೇ

@@ -1,0 +1,56 @@
+title: ಕಡತೇರ ರಾದಾ
+by: ತ್ಯಾಗರಾಜ
+raga: ತೋಡಿ
+tala: ದೇಶಾದಿ
+pages: 37-40
+aro: s r1 g2 m1 p d1 n2 s'
+ava: s' n d p m g r s
+book: 8 ನೇ ಮೇಳ
+note: ಮುದ್ರಿತ ಪುಟ 29, 30 ರ ಬಲ ಅಂಚು ಸ್ಕ್ಯಾನಿನಲ್ಲಿ ಕತ್ತರಿಸಿದೆ: ಸಾಲುಗಳ ಕೊನೆಯ ಸ್ವರಗಳು ಕಾಣುವುದಿಲ್ಲ
+= ಪಲ್ಲವಿ
+ಕಡತೇರ ರಾದಾ ಮನಸ
+= ಅನುಪಲ್ಲವಿ
+ಎಡಲೇಕ ಭಜನ ಜೇಸಿನೀ - ಯಡಗಲ್ಲು ನಿಜಮದಬ್ಬರಾಲನು ತೆಲಿಸಿ
+= ಚರಣ
+ಖಲಚಿತ್ತ ಲೌಕಿಕಮನೇ ಶೃಂಖಲಮಂದು ತಗಲಕನೇ ಉಲೂ -
+ಖಲ ಬದ್ಧುನಿಕಿ ನಿಜದಾಸುಡೈ - ವಿಲಸಿಲ್ಲು ತ್ಯಾಗರಾಜು ಮಾಟವಿನಿ
+%page 38
+# ಪಲ್ಲವಿ
+|| . . . s=ಕ n,=ಡ G=ತೇ r=ರ | G=ರಾ . r=ದಾ | . r=ಮ R=ನ ||
+--
+|| S=ಸಾ . s=ಕ n,=ಡ G=ತೇ r=ರ | G=ರಾ . r=ದಾ | . r=ಮ R=ನ ||
+--
+|| {s=ಸ r g r r s} s=ಕ n,=ಡ G=ತೇ r=ರ | g=ರಾ M {m=ದಾ g} | {G} r=ಮ R=ನ ||
+! ಕೊನೆಯ ಸ್ವರ ಸ್ಕ್ಯಾನಿನಲ್ಲಿ ಕತ್ತರಿಸಿದೆ: ಮೊದಲ ಸಂಗತಿಯಂತೆ «ರೀ» / the last swara is cut off in the scan: a long ri as in the first sangati
+--
+|| {s=ಸ r g r r s} s=ಕ r=ಡ G=ತೇ m=ರ | P=ರಾ . g=ದಾ | . m=ಮ P=ನ ||
+--
+|| {d=ಸ p m g r s} s=ಕ r=ಡ G=ತೇ m=ರ | D=ರಾ . {d=ದಾ n} | {S'} {s'=ಮ n} . . ||
+! ಕೊನೆಯ ಎರಡು ಅಕ್ಷರ («ನ» ಇರುವ ಜಾಗ) ಸ್ಕ್ಯಾನಿನಲ್ಲಿ ಕತ್ತರಿಸಿದೆ / the last two units, where the syllable ನ stands, are cut off in the scan
+--
+|| {d=ಸ p m g r s} s=ಕ r=ಡ G=ತೇ m=ರ | D=ರಾ . {d=ದ n} | {s' r'} {s'=ಮ .} . . ||
+! ಎರಡನೆಯ ಭಾಗದಲ್ಲಿ «ಧಾ» ಆದಮೇಲೆ «,» ಇಲ್ಲ, ಮೇಲಿನಂತೆ ಸೇರಿಸಿದೆ; ಕೊನೆಯ ಭಾಗದ ಮೂರನೆಯ «ಸ» ಆದಮೇಲಿನ ಸ್ವರಗಳು ಸ್ಕ್ಯಾನಿನಲ್ಲಿ ಕತ್ತರಿಸಿದೆ / the rest after the long dha added as above; the swaras after the last sa are cut off in the scan
+--
+|| {d=ಸ p m g r s} s=ಕ r=ಡ G=ತೇ m=ರ | D=ರಾ . {d=ದ n} | {r' g'} {r'=ಮ .} . . ||
+! ಕೊನೆಯ ಭಾಗದ ಎರಡನೆಯ «ರಿ» ಆದಮೇಲಿನ ಸ್ವರಗಳು ಸ್ಕ್ಯಾನಿನಲ್ಲಿ ಕತ್ತರಿಸಿದೆ / the swaras after the second ri of the last part are cut off in the scan
+|| {d=ಸ p m g r s} || ; ಕಡತೇರ
+%page 39
+# ಅನುಪಲ್ಲವಿ
+|| . . . d=ಎ p=ಡ {p=ಲೇ p m} {g M=ಕ} | {p=ಭ d} N=ಜ {d=ನ n} | {S'} {d=ಜೇ n S' N=ಸಿ} ||
+--
+|| S'=ನೀ . {s'=ವೆ n d=ಡ p} {p=ಲೇ m G} m=ಕ | {p=ಭ d} N=ಜ {d=ನ n} | {S'} {d=ಜೇ n S' N=ಸಿ} ||
+--
+|| {s'=ನೀ n d N .} {s'=ವೆ n d=ಡ p} {p=ಲೇ m G} m=ಕ | {p=ಭ d} N=ಜ {d=ನ n} | {S'} {d=ಜೇ n S' N=ಸಿ} ||
+--
+|| {d=ನೀ n} {{S' r' s'}} {S'} g'=ಯ g'=ಡ {g'=ಗ r' R'} s'=ಲ್ಲು | {r'=ನಿ s' s'=ಜ} {n n=ಮು d} {s'=ದ n} | {n=ಬ್ಬ d d=ರಾ p} {p=ಲು m} {d p} ||
+! ಕೊನೆಯ ಎರಡು ಭಾಗಗಳು ಸ್ಕ್ಯಾನಿನಲ್ಲಿ ಮಾಸಿವೆ, ಅಂಚು ಕತ್ತರಿಸಿದೆ: ಸ್ವರಗಳನ್ನು ಚರಣದ ಅದೇ ಸಾಲಿನಂತೆ ಬರೆದಿದೆ / the last two parts are faint and cut off in the scan: the swaras are written as in the same line of the charana
+|| {m=ಲಿ g} {m=ಸಿ g r s} || ; ಕಡತೇರ
+# ಚರಣ
+|| . . . d=ಖ p=ಲ m=ಚಿ g m=ತ್ತು | P=ಲೌ . m=ಕಿ | g=ಕ m=ಮ P=ನು ||
+|| {m=ಶೃಂ g R S} {s=ಖ r G=ಲ} {g=ಮಂ r R S=ದು} | {n,=ತ D, n,=ಗ S} {s=ಲ r} | {G=ಕ} {m=ನೇ p D} p=ಉ ||
+|| P=ಲೂ . d=ಖ p=ಲ {p=ಬ p m} {g M=ದ್ಧು} | {p=ನಿ d} N=ಕಿ {d=ನಿ n} | {S'=ಜ} {d=ದಾ d S' N=ಸು} ||
+--
+%page 40
+|| s'=ಡೈ s'=ಯು s'=ಲು {s'=ಖ n d=ಲ p} {p=ಬ p m} {g M=ದ್ದು} | {p=ನಿ d} N=ಕಿ {d=ನಿ n} | {S'=ಜ} {d=ದಾ d S' N=ಸು} ||
+|| {d=ಡೈ n} {{S' r' s'}} {S'} g'=ವಿ g'=ಲ {g'=ಸಿ r' R' S'=ಲ್ಲು} | {r'=ತ್ಯಾ s' s'} {n n=ಗ d} {s'=ರಾ n} | {n=ಜು d d=ಮಾ p} {p m} {d=ಟ p} ||
+|| {m=ವಿ g} {m g=ನಿ r s} || ; ಕಡತೇರ

@@ -1,0 +1,56 @@
+title: ಸಂಗೀತವೇ ಸರ್ವಜೀವನಾದ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ವಾಚಸ್ಪತಿ
+tala: ಆದಿ
+pages: 228-231
+upbeat: yes
+aro: s r2 g3 m2 p d2 n2 s'
+ava: s' n2 d2 p m2 g3 r2 s
+note: ಕೃತಿ ೬೦. ೬೪ನೇ ಮೇಳಕರ್ತ / kriti 60. The 64th mela
+note: ಪುಸ್ತಕದಲ್ಲಿ * ಗುರುತು ಆವರ್ತದಲ್ಲಿ ಸಾಹಿತ್ಯ ಮತ್ತೆ ಆರಂಭವಾಗುವ ಸ್ಥಳವನ್ನು ತೋರಿಸುತ್ತದೆ; ಇಲ್ಲಿ ಅದನ್ನು ಬಿಟ್ಟಿದೆ / the * in the book marks the place in the avarta where the words begin again; it is left out here
+= ಪಲ್ಲವಿ
+ಸಂಗೀತವೇ ಸರ್ವಜೀವನಾದ ಸ್ವರರಾಗ ಭಾವ ಲಯ ತಾಳ ಸರಸ ||
+= ಅನುಪಲ್ಲವಿ
+ಮಂಗಳ ಸುನಾದ ಸಾಮಗಾನದಿಂದ ಅಂಗಜಾರಿ ಹರನಿಗಮಿತಾನಂದ ||
+= ಚರಣ
+ಕಿನ್ನರಾಗರುಡ ಕಿಂಪುರುಷರು ಶ್ರೀ ನಾರದ ತುಂಬುರು ಗಾನಯೋಗಿಗಳು ||
+= ಅನುಪಲ್ಲವಿಯಂತೆ
+ಸನ್ನುತ ಓಂಕಾರ ನಾದಸುಧಾ ಘನರಾಮದಾಸೋಪಾಸನ ಸದಾ ||
+%page 228
+# ಪಲ್ಲವಿ
+|| . . . {P=ಸಂ . m} P=ಗೀ n=ತ | D=ವೇ . p=ಸ | d=ರ್ವ P=ಜೀ p=ವ ||
+* ಎರಡನೆಯ ಭಾಗದ ಕೊನೆಯ ಗೆರೆ ಅಚ್ಚಾಗಿಲ್ಲ / the line at the end of the second bar is missing in print
+--
+|| P=ನಾ m=ದ {M=ಸಂ p m p=ಗೀ D p d=ತ s'} | {N=ವೇ} . {D p=ಸ d} | {n=ರ್ವ d} P=ಜೀ m=ವ ||
+* «ನೀ,ದಾ»ದ «,» ಪೂರ್ತಿ ಒಂದು ಅಕ್ಷರವಿದ್ದರೆ ತಾಳಕ್ಕೆ ಸರಿಯಾಗುತ್ತದೆ; ಹಾಗೆ ಬರೆದಿದೆ, ಮೂರನೆಯ ಸಂಗತಿಯಲ್ಲೂ / the tala fits if the comma of nii, daa is one full unit; written so, also in the third sangati
+%page 229
+|| {p=ನಾ D d=ದ p m P=ಸ್ವ P=ರ p=ರಾ m} g r=ಗ | {s=ಭಾ R S=ವ . p=ಲ m} | {P=ಯ d=ತಾ n S' N=ಳ} ||
+--
+|| {d=ಸ s' n=ರ d p=ಸ m m=ಸಂ p p m p=ಗೀ d d p d=ತ s'} | {N=ವೇ} . {D p=ಸ d} | {n=ರ್ವ d} P=ಜೀ m=ವ ||
+|| {p=ನಾ d p M=ದ . g=ಸ್ವ m p=ರ d p=ರಾ d p m g=ಗ r} | {s=ಭಾ R S=ವ . n=ಲ d} | {N=ಯ} S'=ತಾ {d=ಳ n} ||
+--
+|| {r'=ಸ s' n=ರ d p=ಸ m P=ಸಂ . m} P=ಗೀ n=ತ | D=ವೇ . . | P . . ||
+|| P . ||
+# ಅನುಪಲ್ಲವಿ
+|| . . . P=ಮಂ {d=ಗ n} s'=ಳ n=ಸು | {S'=ನಾ . S'=ದ . S'=ಸಾ} | {. s'=ಮ} S'=ಗಾ n=ನ ||
+--
+|| {d=ದಿಂ N d=ದ p m s'=ಮಂ n d p d=ಗ n} s'=ಳ n=ಸು | {R'=ನಾ . S'=ದ . n=ಸಾ d} | {N=ಮ} S'=ಗಾ {s'=ನ n} ||
+--
+%page 230
+|| {r'=ದಿಂ s' n d p=ದ m s'=ಮಂ n d p d=ಗ n} s'=ಳ n=ಸು | {R'=ನಾ . S'=ದ . R'=ಸಾ} | {. r'=ಮ} R'=ಗಾ r'=ನ ||
+* ಆರಂಭದಲ್ಲಿ «ಡಿ.....» (ಡಿಟ್ಟೊ) ಎಂದಿದೆ; ಹಿಂದಿನ ಸಂಗತಿಯ ಸ್ವರಗಳನ್ನೇ ಬರೆದಿದೆ / the book has ಡಿ..... (ditto) at the start; the notes of the sangati before are written out
+|| {p'=ದಿಂ m' g' r' S'=ದ d=ಅಂ n S'=ಗ s'=ಜಾ n D P=ರಿ} | {d=ಹ n S'=ರ N=ನಿ d=ಗ n} | {S'=ಮಿ s'=ತಾ n} d p ||
+--
+|| {p=ನಂ d n d p=ದ m d=ಅಂ n r'=ಗ s' s'=ಜಾ n n d d=ರಿ p} | {d=ಹ n} s'=ರ r'=ನಿ {d=ಗ n} | {s'=ಮಿ r' s'=ತಾ n d p M} ||
+|| {p=ನಂ s' n d p=ದ m} ||
+# ಚಿಟ್ಟೆ ಸ್ವರ
+|| {P . d n s' n d p n} | {D . D . D} | {n p d m p n d m} ||
+|| {P . P . G m p d n d p d n} | {s' r' s' D n s' n} | {d n r' s' n d p s'} ||
+|| {n d} N {s' d n s' r' g' g' r' s' s'} | {r' n n s' d n s' r'} | {n s' d n p d m p} ||
+|| {d n} S' {n r' g' M' g' r' s' r' g'} | {r' S' r' g' R' s'} | {n d r' S' n d p} ||
+|| {s' N d p m} || ; ಸಂಗೀತವೇ
+%page 231
+# ಚರಣ
+|| . . . p=ಕಿ p=ನ್ನ {p=ರಾ m G m=ಗ p} | {D=ರು . D=ಡ . P=ಕಿಂ} | {. p=ಪು P=ರು m=ಷ g M=ರು} ||
+|| P=ಶ್ರೀ . {r=ನಾ G m=ರ P=ದ p=ತುಂ m G} | {R=ಬು . S=ರು . s=ಗಾ r} | {g=ನ m p=ಯೋ d n s' N=ಗಿ} ||
+|| {r'=ಗ s' n=ಳು d p m} ||

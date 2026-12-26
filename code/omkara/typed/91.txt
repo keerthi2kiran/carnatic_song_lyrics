@@ -1,0 +1,62 @@
+title: ತಿಲ್ಲಾನ — ದಿರನ ತನದಿರನ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ದೇಶಿ ತೋಡಿ
+tala: ಆದಿ
+pages: 306-311
+upbeat: yes
+aro: s g2 m1 p d1 n2 s'
+ava: s' n2 d1 p m1 g2 r1 s
+note: ಕೃತಿ ೮೬. ತಿಲ್ಲಾನ. ೮ನೇ ಮೇಳಕರ್ತ ಹನುಮತೋಡಿಯಲ್ಲಿ ಜನ್ಯ / kriti 86, a tillana. Derived from the 8th mela, Hanumatodi
+note: ಪುಸ್ತಕದಲ್ಲಿ ಇದರ ಸಾಹಿತ್ಯ ಬೇರೆಯಾಗಿ ಮುದ್ರಿತವಾಗಿಲ್ಲ; ಸ್ವರಗಳ ಕೆಳಗೆ ಮಾತ್ರ ಇದೆ / the book does not print the words separately; they are given only under the notes
+%page 306
+# ಪಲ್ಲವಿ
+|| {p=ದಿ d p=ರ m} ||
+|| G=ನ . s=ತ r=ನ G=ದಿ r=ರ | S=ನ . . | P=ತೋಂ {p=ದಿ d p=ರ m} ||
+* ಮೊದಲ ಭಾಗದ ಸಾಹಿತ್ಯ ಪುಸ್ತಕದ ತಪ್ಪು-ಒಪ್ಪು ಪಟ್ಟಿಯಂತೆ / the words of the first bar are as in the book's list of corrections
+|| {g=ನ r g p m g=ತ r g=ನ p m} G=ದಿ r=ರ | S=ನ . . | S=ತೋಂ g=ದಿ g=ರ ||
+* ಮೊದಲ ಭಾಗದ «ಮಾ» ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು ಹ್ರಸ್ವ ಮಾಡಿದೆ / the maa of the first bar is made short to fit the tala
+|| {r=ನ g r s N,} s=ತ r=ನ {g=ದಿ r} r r=ರ | S=ನ . . | S=ತೋಂ {g=ದಿ m g=ರ m} ||
+|| P=ನ . {p=ತ d P=ನ} G=ದಿ m=ರ | P=ನ . . | P=ತೋಂ {p=ದಿ d p=ರ m} ||
+%page 307
+|| {g=ನ r g p m g=ತ r g=ನ p m} G=ದಿ r=ರ | S=ನ . . | P=ತೋಂ {d=ದಿ p D=ರ} ||
+* ಮೊದಲ ಭಾಗದ «ಮಾ» ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು ಹ್ರಸ್ವ ಮಾಡಿದೆ / the maa of the first bar is made short to fit the tala
+|| S'=ನ . s'=ತ r'=ನ g'=ದಿ r' g'=ರ | S'=ನ . . | G'=ತೋಂ g'=ದಿ g'=ರ ||
+|| {r'=ನ g' r' s' N} s'=ತ r'=ನ {g'=ದಿ r'} r' r'=ರ | S'=ನ . . | S=ತೋಂ {d=ದಿ p D=ರ} ||
+|| S'=ನ {n=ದಿ n D=ರ} N=ನ {d=ದಿ p M=ರ} | {P=ನ . P=ತೋಂ . p=ದಿ m} | {g=ರ r S=ನ n,=ತ s M=ದ್ದಿ} ||
+|| {M=ಲ್ಲಾ . g=ನ g=ತ m=ಕ D=ತಿ D=ಲ್ಲಾ . m=ನ} n=ತೋಂ n=ತಿ | {N=ಲ್ಲಾ . d=ನ n=ನಂ s' r'=ತ s'=ರಿ} | {n=ಕಿ d=ಟ p=ತ m=ಕ p=ದಿ d p=ರ m} ||
+* ಮೊದಲ ಭಾಗದ «ನಿ» ಒಂದೊಂದೂ ಪೂರ್ತಿ ಅಕ್ಷರ / each of the two ni at the end of the first bar is a full unit
+|| {g=ನ r g m p m g=ತ r g=ನ p m G=ದಿ . R=ರ} | {n,=ನ s g m p n d p} | {m g r s p=ದಿ d p=ರ m} ||
+%page 308
+|| G=ನ . s=ತ r=ನ G=ದಿ r=ರ | S=ನ . . | S . . ||
+# ಅನುಪಲ್ಲವಿ
+|| {s=ತ s=ಕ m=ಣ g=ಕ} ||
+|| M=ಝುಂ {g=ತ m=ಕ} P=ಝುಂ {d=ಕಿ n=ಟ} P=ಝುಂ | {d=ತ n=ರಿ d=ತ m=ಕ} P=ಝುಂ | {p=ತ m=ಕ g=ಜ r=ಣು s=ತ s=ಕ s=ತ m=ದಿ} ||
+|| {g=ಮಿ m=ತ D=ತ D=ತ್ತೋಂ d=ತ N=ತ N=ತ್ತೋಂ n=ತ S'=ತ S'=ತ್ತೋಂ} | {s'=ತ R'=ತ R'=ತ್ತೋಂ r'=ತ s'=ತ n=ರಿ} | {s'=ಕಿ r'=ಟ S'=ತ್ತೋಂ p=ತೋಂ d s'=ತ n=ಕ} ||
+|| {d=ಜ p=ಣು m=ಧೀಂ p n=ತ d=ಕ p=ಜ m=ಣು g=ದಿ m=ಗಿ g=ಣ r=ಕ} S=ತೋಂ | {n,=ದಿ s=ಗಿ g=ಣ m=ಕ p=ತ d=ರಿ n=ಕಿ r'=ಟ} | S'=ತೋಂ {n,=ದಿ s=ಗಿ g=ಣ m=ಕ} ||
+|| {p=ತ d=ರಿ n=ಕಿ r'=ಟ} S'=ತೋಂ {n,=ದಿ s=ಗಿ g=ಣ m=ಕ p=ತ d=ರಿ n=ಕಿ r'=ಟ} | S'=ತೋಂ {s'=ತ n=ರಿ s'=ಕಿ r'=ಟ} | S'=ತೋಂ {s'=ತ n=ಕ s'=ತ g'=ಧಿ} ||
+* ಮೊದಲ ಭಾಗದ ಗೆರೆ ಆರು ಅಕ್ಷರಕ್ಕೇ ಮುದ್ರಿತವಾಗಿದೆ; ತಾಳಕ್ಕೆ ಸರಿಯಾಗುವಂತೆ ಎಂಟಕ್ಕೆ ಸರಿಸಿದೆ / the first bar line is printed after six units; it is moved to eight to fit the tala
+|| {r'=ಮಿ s'=ತ r'=ದಿ s'=ಗಿ n=ಣ D=ತೋಂ p=ತ d=ಕ s'=ತ n=ದಿ d=ಮಿ p=ತ d=ದಿ p=ಗಿ m=ಣ} | {G=ತೋಂ g=ತ m=ಕ d=ತ p=ದಿ m=ಮಿ g=ತ} | {m=ದಿ g=ಗಿ r=ಣ s=ತೋಂ n,=ತ S=ದೀ g=ಗೀ} ||
+%page 309
+|| {. M=ಣಾ p=ತೋಂ} D=ತಾ {g=ತ M=ದೀ P=ಗೀ D=ಣಾ n=ತೊಂ} | S'=ತಾ {p=ತ M=ದೀ g=ಗೀ} | {. R=ಣಾ s=ತೊಂ p=ದಿ d p=ರ m} ||
+|| G=ನ . s=ತ r=ನ G=ದಿ r=ರ | S=ನ . . | S . . ||
+# ಚರಣ
+|| {. . . P=ನಂ d=ದ} P=ಗೋ {p=ಕು n D=ಲ P=ದಿ} | {. . . N=ಚಂ d=ದ N=ದಿ} | p=ಮೆ d=ರೆ P=ವ ||
+|| {. . . D=ನಂ d=ದ d=ಗೋ p p m M=ಪ} m=ಸು m=ಕು | {s=ಮಾ m g p m d} {{d=ರ p M}} | {g=ಕೃ p m g} r=ಷ್ಣ s=ನ ||
+|| . {g=ಬೃಂ M d=ದಾ N} s'=ವ s'=ನ s'=ದಿ s'=ಗೊ | . {r'=ಪಿ G'=ಯ R'=ರೆ g'=ಲ್ಲ} | {s'=ಕೂ g' R'} S'=ಡಿ ||
+* ಕೊನೆಯ ಭಾಗದ «ಸಗರೀ» ಮೇಲೆ ಗೆರೆ ಮುದ್ರಿತವಾಗಿಲ್ಲ; ಮುಂದಿನ ಸಾಲಿನಂತೆ ಸೇರಿಸಿದೆ / the line over sa ga rii is not printed in the last bar; it is added as in the next row
+|| . {p=ಸುಂ D n=ದ S'=ರ} r'=ವ g'=ದ r'=ನ g'=ನಾ | . {g'=ಲಿಂ R' n=ಗಿ N=ಸಿ} | {s'=ನ g' R'=ಲಿ} S'=ದು ||
+%page 310
+# ಮಧ್ಯಕಾಲ
+|| {d=ಮಂ p d=ದ S'=ಹಾ s'=ಸ s'=ದೊ s'=ಳು n=ಮೈ r' s'=ಮ n=ರೆ} d=ತು p=ಆ | {G=ನಂ p=ದ d=ಮ n=ಧು d=ರ p=ಸು m=ರ} | {g=ತ p=ವ m=ಸ g=ವಿ} r=ದು s ||
+|| {g=ಒಂ m g=ದು m=ಗೂ d m=ಡಿ d=ಸ n=ರ d=ಸ n=ವಾ s' n=ಡಿ s'=ತ r'=ಣಿ S'=ಮ} | {d=ಬಂ p d=ದು S'=ರಾ n=ಮ D=ದಾ} | {p=ಸ m=ಗೊ g=ಲಿ r=ದ g=ಕೃ r S=ಷ್ಣ} ||
+* ಎರಡನೆಯ ಮತ್ತು ಮೂರನೆಯ ಭಾಗಗಳ ನಡುವಿನ ಗೆರೆ ಮುದ್ರಿತವಾಗಿಲ್ಲ; ಸೇರಿಸಿದೆ / the bar line between the second and third bars is not printed; it is added
+|| {s g m p m D=ತೋಂ D=ತೋಂ . g m d n d n=ಧೀಂ} | {. N=ಧೀಂ . s' n s' r'} | {s' n=ತೋಂ d p=ತ m=ಕ g=ತ r=ಕಿ s=ಟ} ||
+|| {m g m d=ತ p=ಕಿ d=ಟ n d n} S'=ತಾಂ {n=ಎ r'=ನು s'=ತ} | {m g m d=ತ p=ಕಿ d=ಟ n d} | {n} S'=ತಾಂ {n=ಎ r'=ನು s'=ತ} ||
+# ತ್ರಿಕಾಲ
+|| {{S'=ತಾ g'=ತ್ತ r'=ರಿ s'=ಕಿ r'=ಟ s'=ತ s'=ಕ N=ಧೀಂ s'=ತ n=ರಿ n=ಕಿ s'=ಟ n=ತ n=ಕ D=ತೋಂ n=ತ d=ರಿ d=ಕಿ n=ಟ d=ತ d=ಕ d=ತ p=ಕ d=ದಿ n=ನ}} {S'=ತಾಂ} | {{S'=ತಾ g'=ತ್ತ r'=ರಿ s'=ಕಿ r'=ಟ s'=ತ s'=ಕ N=ಧೀಂ s'=ತ n=ರಿ n=ಕಿ s'=ಟ n=ತ n=ಕ}} | {{D=ತೋಂ n=ತ d=ರಿ d=ಕಿ n=ಟ d=ತ d=ಕ d=ತ n=ಕ s'=ದಿ r'=ನ}} {S'=ತಾಂ} ||
+* ಕೊನೆಯ «ಸಾ» ಅರ್ಧ ವೇಗದ್ದೆಂದು (ಒಂದು ಗೆರೆ) ತೆಗೆದುಕೊಂಡರೆ ತಾಳಕ್ಕೆ ಸರಿಯಾಗುತ್ತದೆ; ಮೂರನೆಯ ಭಾಗದಲ್ಲೂ ಹಾಗೆಯೇ / the last saa fits the tala when it has one line over it instead of two; so also in the third bar
+%page 311
+|| {{S'=ತಾ g'=ತ್ತ r'=ರಿ s'=ಕಿ r'=ಟ s'=ತ s'=ಕ N=ಧೀಂ s'=ತ್ತ n=ರಿ n=ಕಿ s'=ಟ n=ತ n=ಕ d=ತ n=ಕ s'=ದಿ r'=ನ}} {S'=ತಾಂ} {{S'=ತಾ g'=ತ್ತ r'=ರಿ s'=ಕಿ r'=ಟ s'=ತ s'=ಕ}} | {{N=ಧೀಂ s'=ತ್ತ n=ರಿ n=ಕಿ s'=ಟ n=ತ n=ಕ d=ತ n=ಕ s'=ದಿ r'=ನ}} {S'=ತಾಂ} | {{S'=ತಾ g'=ತ್ತ r'=ರಿ s'=ಕಿ r'=ಟ s'=ತ s'=ಕ s'=ತ n=ಕ s'=ದಿ r'=ನ}} {S'=ತಾಂ} ||
+* ಮೊದಲ ಭಾಗದ ಗೆರೆ ಆರು ಅಕ್ಷರಕ್ಕೇ ಮುದ್ರಿತವಾಗಿದೆ; ತಾಳಕ್ಕೆ ಸರಿಯಾಗುವಂತೆ ಎಂಟಕ್ಕೆ ಸರಿಸಿದೆ. ಗುಂಪುಗಳ ಕೊನೆಯ «ಸಾ» ಒಂದು ಗೆರೆಯದು / the first bar line is printed after six units; it is moved to eight to fit the tala. The saa at the end of each group has one line
+|| {{N=ದೀ s'=ತ್ತ n=ರಿ n=ಕಿ s'=ಟ n=ತ n=ಕ d=ತ p=ಕ d=ದಿ n=ನ}} {D=ತಾಂ} {{M=ತಾ p=ತ್ತ m=ರಿ g=ಕಿ r=ಟ s=ತ s=ಕ s'=ತ S'=ಳಾಂ s'=ಗು s'=ತ n=ಕ s'=ದಿ r'=ನ}} | {S'=ತೋಂ} {{p=ತ P=ಳಾಂ p=ಗು p=ತ m=ಕ d=ದಿ d=ನ}} {P=ತೋಂ} | {{s=ತ S=ಳಾಂ s=ಗು s=ತ n,=ಕ s=ದಿ r=ನ}} || ; ದಿರನತನದಿರನ
+* ಕೊನೆಯ «ಸಸಾಸಸನಿಸರಿ» ಯಿಂದ ಆರಂಭವಾಗುವ ಮುಕ್ತಾಯವನ್ನು ಮೂರು ಸಾರಿ ಹಾಡಿ, ಪಲ್ಲವಿ ಹಾಡಿ ಮುಗಿಸಬೇಕು. ಎರಡನೆಯ ಭಾಗದ ಮೊದಲ «ಸಾ» ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು ಅರ್ಧವಾಗಿ ಬರೆದಿದೆ / the ending that starts with sa saa sa sa ni sa ri at the close of the first bar is sung three times, then the pallavi is sung to finish. The first saa of the second bar is written in half time to fit the tala

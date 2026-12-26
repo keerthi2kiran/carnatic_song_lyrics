@@ -1,0 +1,57 @@
+title: ವನಜಾಕ್ಷ ನಿನ್ನೇಕೋರಿ
+by: ಆರ್. ಎನ್. ದೊರೆಸ್ವಾಮಿ
+raga: ರೀತಿಗೌಳ
+tala: ಆದಿ
+pages: 6-7
+aro: s g2 r2 g2 m1 n2 n2 s'
+ava: s' n2 d2 m1 g2 m1 p m1 g2 r2 s
+book: ತಾನ ವರ್ಣ. 22ನೇ ಮೇಳ ಖರಹರಪ್ರಿಯ ಜನ್ಯ - ಭಾಷಾಂಗ ರಾಗ
+note: ಎರಡು ಸಾಲು ಸೇರಿ ಒಂದು ಆವರ್ತ (2 ಕಳೆ). ಪದಗಳನ್ನು ಬಿಡಿಸುವ ಚುಕ್ಕೆಗಳನ್ನು ಬಿಟ್ಟಿದೆ / two lines make one avarta (2 kalai). The dots that only separate phrases are left out
+= ಪಲ್ಲವಿ
+ವನಜಾಕ್ಷ ನಿನ್ನೇಕೋರಿ
+ಮರುಲುಕೊನ್ನಾನುರಾ
+= ಅನುಪಲ್ಲವಿ
+ನೀದಾನನು ನೇನು ಲಕ್ಷ್ಮೀರಮಣ
+ನಾವಿನ್ನಪಂಬು ವಿನರಾದಾ
+= ಚರಣ
+ಮರುಬಾರಿ ಕೋರ್ವ ಜಾಲನುರಾ
+%page 6
+# ಪಲ್ಲವಿ
+|| G=ವ r=ನ . | S=ಜಾ . . | n, s g g | M=ಕ್ಷ . . ||
+|| g=ನಿ m n n | S' n=ನ್ನೇ s' | n d m g=ಕೋ | m g r s=ರಿ ||
+|| m=ಮ g r s | . s'=ರು n d | M=ಲು g=ಕೊ m | n n S' ||
+|| g'=ನ್ನಾ g' m' g' | r' s' n=ನು d | m g m p=ರಾ | m g r s ||
+# ಅನುಪಲ್ಲವಿ
+|| n=ನೀ . . n=ದಾ | d m g=ನ m | p=ನು M p=ನೇ | m g r s=ನು ||
+|| m=ಲ g r s | s'=ಕ್ಷ್ಮೀ n d m | g=ರ m n=ಮ n | S'=ಣ . . ||
+|| n=ನಾ s' g' g' | M' g'=ವಿ r' | s' n=ನ್ನ . r'=ಪಂ | s' n d m=ಬು ||
+|| g=ವಿ m p s' | . n=ನ d m | g=ರಾ r s n, | s=ದಾ g g m ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| P . n | d m g m | g g r s | n, s g g ||
+|| M . m | n d M | . m g g | r s g m ||
+|| n n d m | n n S' | n s' g' m' | g' r' S' ||
+|| n S' n | d m g m | p M g | r s n, s || ; ವನಜಾಕ್ಷ
+# ಚರಣ
+|| n=ಮ . D=ರು | M=ಬಾ . g=ರಿ | m g r s | n,=ಕೋ s g g ||
+|| M=ರ್ವ . . | . . s'=ಜಾ n | d=ಲ M g=ನು | r s=ರಾ g m ||
+# ಎತ್ತುಗಡೆ ಸ್ವರ 1
+|| P . n | . . D | . M g | . r . s ||
+|| n, . . p, | . . n, . | . S g | . G m || ; ಮರುಬಾರಿ
+# ಎತ್ತುಗಡೆ ಸ್ವರ 2
+|| n n d m | g g M | g g r s | n, n, S ||
+|| g r S | n d M | g r s n, | s g g m || ; ಮರುಬಾರಿ
+# ಎತ್ತುಗಡೆ ಸ್ವರ 3
+|| n . . s' | n n S' | . n s' n | . n d m ||
+|| G . m | g r S | . n, p, n, | . s g g ||
+|| M g r | s S' n | d m M' | g' r' s' n ||
+|| s' g' r' s' | . n s' n | d M n, | s g g m || ; ಮರುಬಾರಿ
+%page 7
+# ಎತ್ತುಗಡೆ ಸ್ವರ 4
+|| S' . . | . . n d | M g m | n n S' ||
+|| m n n s' | . n n s' | . n d m | . m n n ||
+|| s' s' n d | M g m | g r S | n, s g g ||
+|| M n d | m n . n | S' n s' | . g' r' s' ||
+|| g' g' m' g' | . m' g' r' | s' n . r' | s' s' n d ||
+|| m g r s | s' n d m | m' g' r' s' | . n d m ||
+|| n n S' | . S' g' | r' s' n d | n . . n ||
+|| . r' s' n | d m D | . M m | g r g m || ; ಮರುಬಾರಿ

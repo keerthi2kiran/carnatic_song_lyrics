@@ -1,0 +1,50 @@
+title: ಶ್ರೀ ಕಾಮಕೋಟಿ ಪೀಠಸ್ಥಿತೆ
+by: ವಿ. ರಾಮರತ್ನಂ
+raga: ರೀತಿಗೌಳ
+tala: ಆದಿ
+pages: 20-21
+aro: s g r g m n d m n n s'
+ava: s' n d m g m p m g r s
+book: ಉಭಯ ವಕ್ರ ಭಾಷಾಂಗ ರಾಗ; 22ನೇ ಮೇಳವಾದ ಖರಹರಪ್ರಿಯದಲ್ಲಿ ಜನ್ಯ. «ಪದನಿದಮಾ - ಪದಪ» ಪ್ರಯೋಗಗಳಲ್ಲಿ ಶುದ್ಧ ದೈವತ
+= ಪಲ್ಲವಿ
+ಶ್ರೀ ಕಾಮಕೋಟಿ ಪೀಠಸ್ಥಿತೆ ಕಾಮಾಕ್ಷಿ
+ನಮಾಮಿ ಶೈಲಸುತೇ ಲಲಿತೇ
+= ಅನುಪಲ್ಲವಿ
+ಏಕಾಂಮ್ರೇಶ್ವರ ಮನೋಲ್ಲಾಸಿನಿ
+ಹ್ರೀಂಕಾರಾರ್ಣವ ಮಣಿಕುಂಡಲ ಧರೆ
+ಲೋಕಪಾಲಿನಿ ಕಪಾಲ ಶೂಲಿನಿ
+ಭುಕ್ತಿ ಮುಕ್ತಿ ಫಲದಾಂ ಅಭೀಷ್ಟ ಜ್ಞಾನಪ್ರದಾಂ ಶಿವಕಾಂತಾಂ
+= ಚರಣ
+ಸಾಮಗಾನ ಪ್ರಿಯೆ ಬಾಲೇ
+ಸೂಕ್ಷ್ಮರೂಪೇ ಗುಣಶೀಲೇ
+ವನಜಾಸನಾದಿ ಪೂಜಿತಪದೇ
+ಪದ್ಮಿನೀ ಪ್ರಣವರೂಪಿಣಿ ರಾಮನುತೇ
+%page 20
+# ಪಲ್ಲವಿ
+|| {S=ಶ್ರೀ . P=ಕಾ p=ಮ p=ಕೋ m g r S=ಟಿ} S=ಪೀ | {s=ಠ r p m g=ಸ್ಥಿ r S=ತೇ | S=ಕಾ n, n,=ಮಾ . p, P,=ಕ್ಷಿ} ||
+|| s=ನ G=ಮಾ r=ಮಿ {{M=ಶೈ . p M . p}} {g=ಲ r=ಸು G} | M=ತೇ . . | {p=ಲ m g=ಲಿ r} G=ತೇ ||
+* «ಗರಿಗಾ» ದ ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ; ಮುಂದಿನ ಸಂಗತಿಯಂತೆ ಸೇರಿಸಿದೆ / «ga ri gaa» has no underline in the print; added as in the next sangati
+--
+|| {g=ಶ್ರೀ m g P=ಕಾ p=ಮ p=ಕೋ m g r S=ಟಿ} S=ಪೀ | {g=ಠ r g m p=ಸ್ಥಿ m g=ತೆ r | s=ಕಾ g r S=ಮಾ n, P,=ಕ್ಷಿ} ||
+|| {s=ನ s p=ಮಾ m g r G=ಮಿ {G=ಶೈ m p M . p} g=ಲ r G=ಸು} | M=ತೇ . . | {p=ಲ m g=ಲಿ r} G=ತೇ ||
+* «ಗಾಮಪಮಾಪ» ಕಾಲು ಅಕ್ಷರ ಕಡಿಮೆ; ಮೇಲಿನ ಸಾಲಿನಂತೆ «ಮಾೀಪ» ಮಾಡಿದೆ / «gaa ma pa maa pa» is a quarter unit short; a hold is added as in the line above
+--
+|| {g=ಶ್ರೀ p m n=ಕಾ . d=ಮ p m=ಕೋ g r S=ಟಿ} S=ಪೀ | {g=ಠ r g m p=ಸ್ಥಿ m g=ತೇ r | s=ಕಾ g r S=ಮಾ n, P,=ಕ್ಷಿ} ||
+* ಉಳಿದ ಭಾಗಗಳು ಮೇಲಿನಂತೆ, ಮುದ್ರಣದಲ್ಲಿ ಖಾಲಿ ಬಿಟ್ಟಿದೆ / the other parts are as above, left blank in the print
+%page 21
+|| {n,=ನ s g=ಮಾ r g g M=ಮಿ g=ಶೈ m n d m=ಲ n=ಸು n . | n=ತೇ s' g' r'} S' | {r'=ಲ s' n=ಲಿ d {M=ತೇ p m m g} r} || ; ಶ್ರೀ
+! ಕೊನೆಯ ಭಾಗ 1 ಅಕ್ಷರ ಹೆಚ್ಚು; ಎರಡು ಗೆರೆ «ಮಾಪಮಮಗ» ವರೆಗೆ ಎಂದು ತಿಳಿದಿದೆ. ಮೊದಲ «ನಿ» ಗೆ ಚುಕ್ಕೆ ಇಲ್ಲ, ಮಂದ್ರ ಎಂದು ತಿಳಿದಿದೆ / the last part is one unit too long; the double underline is taken to cover «maa pa ma ma ga». The first «ni» has no dot and is taken as mandra
+# ಅನುಪಲ್ಲವಿ
+|| {. . . m=ಏ n d M=ಕಾಂ p=ಮ್ರೇ m g r} s=ಶ್ವ s=ರ | {g=ಮ r n,=ನೋ .} . . | {n,=ಲ್ಲಾ s g m g=ಸಿ g M=ನಿ} ||
+--
+|| {. . . m=ಏ n d M=ಕಾಂ m=ಬ್ರೇ g m p m g=ಶ್ವ r s=ರ | n,=ಮ s=ನೋ g r} n, n, | {n,=ಲ್ಲಾ s g g} m=ಸಿ m=ನಿ ||
+* «ರಿ ನಿ ನಿ | ನಿ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+|| {. . s=ಹ್ರೀಂ S=ಕಾ M . {G=ರ್ಣಾ m p M . p}} g=ರ್ಣ r=ವ | {. . g=ಮ G=ಣಿ M=ಕುಂ . | m=ಡ g M=ಲ n=ಧ d M=ರೆ} ||
+|| . n=ಲೋ . n=ಕ {n=ಪಾ d n s' n=ಲಿ d M=ನಿ | g=ಕ M=ಪಾ n=ಲ} . n | {s'=ಶೂ n n s' n=ಲಿ n S'=ನಿ} ||
+|| {s'=ಭು g' r'=ಕ್ತಿ S'=ಮು s'=ಕ್ತಿ n=ಫ d=ಲ n=ದಾಂ . . r'=ಅ s'=ಭೀ n d n=ಷ್ಟ | S'=ಜ್ಞಾ . n=ನ . d=ಪ್ರ M=ದಾಂ | . . p=ಶಿ m=ವ g=ಕಾಂ r G=ತಾಂ} || ; ಶ್ರೀ
+# ಚರಣ
+|| {. . . S=ಸಾ m=ಮ g=ಗಾ r S s=ನ n, n, . p, n,=ಪ್ರಿ} | S=ಯೇ . . | {. . g=ಬಾ r . n,=ಲೇ . .} ||
+--
+|| {. . . S=ಸಾ m=ಮ m=ಗಾ g m p m g=ನ {r S .} s n,=ಪ್ರಿ} | S=ಯೇ . . | {. . n,=ಬಾ s g r n,=ಲೇ .} ||
+|| . s=ಸೂ g=ಕ್ಷ್ಮ r=ರೂ g m g r | {g=ಪೇ M . . m=ಗು M=ಣ | p=ಶೀ m g r g=ಲೇ M .} ||
+* «ವನಜಾಸನಾದಿ … ರಾಮನುತೆ» ಅನುಪಲ್ಲವಿಯಂತೆ / the rest of the charana is sung like the anupallavi

@@ -1,0 +1,59 @@
+title: ತಪ್ಪಿ ಬ್ರತಿಕಿ ಪೋವ
+by: ತ್ಯಾಗರಾಜ
+raga: ತೋಡಿ
+tala: ರೂಪಕ
+pages: 26-29
+aro: s r1 g2 m1 p d1 n2 s'
+ava: s' n d p m g r s
+book: 8 ನೇ ಮೇಳ
+= ಪಲ್ಲವಿ
+ತಪ್ಪಿ ಬ್ರತಿಕಿ ಪೋವ - ತರಮಾ ರಾಮ ಕಲಿಲೋ
+= ಅನುಪಲ್ಲವಿ
+ಮುಪ್ಪುನ ವಿಷಯ ತಟಾಕ - ಮುನು ಮುನಗಕ ಧೃಡಮನಸ್ಸೈ
+= ಚರಣ ೧
+ಕಂಚು ಮೊದಲು ಲೋಹ ಧನ - ಕನಕಮುಲನು ಜೂಚಿ ವಿಸ
+ಮಿಂಚು ಮರಿಯು ಬೆಂಕುಲನುಚು - ನೆಂಚಿಯಂಟನಿ ಮನಸ್ಸೈ
+= ಚರಣ ೨
+ನಂಗನಾಚುಲ ಮಾನಗು - ನಂಗ ವಸ್ತ್ರಮುಲ ಬಾಗಗು
+ಮುಂಗುರುಲನು ಗನಿ ಯಂತ - ರಂಗಮುನನುನಾಶಿಂಪಗ
+= ಚರಣ ೩
+ಜಾಜಿ ಮಲ್ಲೆ ಮಂದಾರ - ಸರೋಜಮುಲನು ಮನಸಾರ
+ರಾಜ ಪಥಮುಚೇ ತ್ಯಾಗ - ರಾಜನುತುನಿ ಪೂಜಿಂಪಗ
+%page 27
+# ಪಲ್ಲವಿ
+|| S'=ತ s'=ಪ್ಪಿ {s'=ಬ್ರ n s'=ತಿ n D=ಕಿ} || P=ಪೋ {p d N} {d p M=ವ} || g=ತ m=ರ {{P=ಮಾ . d}} {{P . d}} m p || P d=ರಾ n d=ಮ n ||
+--
+|| S'=ತ s'=ಪ್ಪಿ {s'=ಬ್ರ n s'=ತಿ n D=ಕಿ} || P=ಪೋ {d n s' n} {d p M=ವ} || g=ತ m=ರ {{P=ಮಾ . d}} {{P . d}} m p || P d=ರಾ n d=ಮ n ||
+--
+|| S'=ತ s'=ಪ್ಪಿ {s'=ಬ್ರ n s'=ತಿ n D=ಕಿ} || {p=ಪೋ d n s'} r' s' {n d} {p=ವ m} || g=ತ m=ರ p=ಮಾ p=ಬ್ರ p=ತಿ d=ಕಿ || N=ಪೋ D {d p M=ವ} ||
+* ಎರಡನೆಯ ಆವರ್ತ «ರಿಸ»: ಕೆಳಗಿನ ಚಿಕ್ಕ ಗೆರೆ ತಾಳಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ, ತೆಗೆದಿದೆ / the short line under r s in the second avartana left out to fit the tala
+--
+|| g=ತ m=ರ p=ಮ p=ಬ್ರ p=ತಿ d=ಕಿ || {n=ಪೋ s' N} {d n D} {d p M=ವ} || g=ತ m=ರ p=ಮ p=ಬ್ರ p=ತಿ d=ಕಿ || {p=ಪೋ d n} {n} {d p} {m p d} {d p m=ವ} ||
+--
+%page 28
+|| g=ತ m=ರ p=ಮ d=ಬ್ರ n=ತಿ n=ಕಿ || S'=ಪೋ N {d p M=ವ} || g=ತ m=ರ p=ಮ d=ಬ್ರ n=ತಿ n=ಕಿ || {s'=ಪೋ r' S'} {n s' N} {d p M=ವ} ||
+--
+|| g=ತ m=ರ p=ಮ d=ಬ್ರ n=ತಿ s'=ಕಿ || {g'=ಪೋ g' r' s'} {r' s' n d} {n d p m=ವ} || g=ತ m=ರ p=ಮ {d=ಬ್ರ p m=ತಿ g r=ಕಿ s} || {s=ಪೋ m g m} {p} {m p d} {p n d n=ವ} ||
+|| S'=ತ s'=ಪ್ಪಿ {s'=ಬ್ರ n s'=ತಿ n D=ಕಿ} || P=ಪೋ {d n s' n} {d p M=ವ} || g=ತ m=ರ p=ಮ {d=ರಾ n s' n d=ಮ p} || g=ಕ g=ಲಿ {d=ಲೊ p m g R . .} || S . . . . ||
+# ಅನುಪಲ್ಲವಿ
+|| n=ಮು d n=ಪ್ಪು p=ನ d=ವಿ m=ಷ || p=ಯ g=ತ m=ಟಾ p p d=ಕ || {n=ಮು s' N} {d=ಪ್ಪು n D=ನ} {p=ವಿ d p=ಷ m} || p=ತ g=ಟಾ m p d n=ಕ ||
+--
+|| S'=ಮು {N=ಪ್ಪು s'=ನ n} {d=ವಿ p M=ಷ} || p=ಯ g=ತ m=ಟಾ p d n=ಕ || {S'=ಮು r'=ನ g'} s'=ಮು r'=ನು n=ಗ s'=ಕ || s'=ನು {s'=ತ n} {r'=ಟಾ S' n} {n d N=ಕ} ||
+* ಮೂರನೆಯ ಆವರ್ತ: ಕೊನೆಯಲ್ಲಿ ಇನ್ನೊಂದು «ಸ» ಮುದ್ರಣವಾಗಿದೆ, ತಾಳಕ್ಕೂ ಕೆಳಗಿನ ಸಾಲಿಗೂ ಹೊಂದುವುದಿಲ್ಲ, ತೆಗೆದಿದೆ; ಕೊನೆಯ ಆವರ್ತದ ಮೊದಲ «ಸ» ಕೆಳಗಿನ ಸಾಲಿನಂತೆ ಒಂದು ಅಕ್ಷರ / one more sa printed at the end of the third avartana left out, it fits neither the tala nor the next line; the first sa of the last avartana is one unit, as in the next line
+--
+|| {S'=ಮು r'=ನ g'} s'=ಮು r'=ನು n=ಗ s'=ಕ || s'=ನು {s'=ತ n} {r'=ಟಾ S' n d m d n=ಕ} || {S'=ಮು r'=ನ g'} s'=ಮು r'=ನು n=ಗ s'=ಕ || {r'=ಧೃ r' s'=ಡ r'} {d=ಮ n s'=ನ r'} {s'=ಸ್ಸೈ n d n} || ; ತಪ್ಪಿ
+# ಚಿಟ್ಟೆಸ್ವರ
+|| {s' R' n} {S'} {d n p d m p} || {g M g} {r s r} {s d, n, s r} || S . . d, n, || S . {n, r g m d n} ||
+|| {d, n, g r n, d,} {g m n d m g} || {d n g' r'} {r' g'} {r' r' n d s' n} || {d m g m} d n {g' R' n} || {. N d} {n D m d n d n} || ; ತಪ್ಪಿ
+* ಮೂರನೆಯ ಆವರ್ತ «ಧನಿ»: ಕೆಳಗಿನ ಗೆರೆ ತಾಳಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ, ತೆಗೆದಿದೆ / the line under d n in the third avartana left out to fit the tala
+# ಚರಣ
+|| P=ಕಂ {p=ಚು m} {g=ಮೊ m P=ದ} {p=ಲು m} || D=ಲೋ . d=ಹ d=ಧ d=ನ || {n=ಕಂ d n d} {p=ಚುಂ m} {g=ಮೊ m P=ದ p=ಲು m} || D=ಲೋ . {d=ಹ p} {n=ಧ d} {d=ನ p} ||
+--
+%page 29
+|| {{M=ಕಂ p d}} {{P . d}} {p=ಚು m g=ಮೊ m P=ದ p=ಲು m} || D=ಲೋ . {p=ಹ d} {n=ಧ s' r'=ನ s'} || {n=ಕಂ d n d} {p=ಚು m} {g=ಮೊ m P=ದ} {p=ಲು m} || D=ಲೊ . d=ಹ d=ಧ d=ನ ||
+* ಮೊದಲ ಆವರ್ತ «ಪಾದ» ಕಾಲು ಅಕ್ಷರ ಕಡಿಮೆ: «ಪಾ» ಉದ್ದ ಮಾಡಿದೆ / P d is a quarter unit short, the pa lengthened
+|| d=ಕ {r'=ನ s'} {s'=ಕ n n=ಮು d} {n=ಲ d p=ನು m} || {d=ಜೂ d p m} {g m P} P=ಚಿ || {s'=ಕಂ n d n} {d=ಚು m} {g=ಮೊ m} p=ದ m=ಲು || D=ಲೋ . d=ಹ d=ಧ {s'=ನ n} ||
+--
+|| {s'=ಕ n r'=ನ s'} {s'=ಕ n n=ಮು d} {n=ಲ d p=ನು m} || {d=ಜೂ d p m} {g m} p=ಚಿ p=ವಿ p=ಸ || . r'=ಮಿಂ r'=ಚು r'=ಮ r'=ರಿ r'=ಯು || {s'=ವೆಂ r' G'} s'=ಕು r'=ಲ n=ನು s'=ಚು ||
+|| d n s' r' s' r' || n s' S' d n || S' . . . . || . . . . d=ವಿ n=ಸ ||
+|| R'=ಮಿಂ r'=ಚು r'=ಮ r'=ರಿ r'=ಯು || {s'=ವೆಂ r' G'} s'=ಕು r'=ಲ n=ನು s'=ಚು || {s'=ನೆಂ n g' r'} {r'=ಚಿ s'} {s'=ಯಂ n r' s' s'=ಟ n} || {r'=ನೀ r' s' n} {d=ಮ n s'=ನ r'} {s'=ಸ್ಸೈ n d n} || ; ತಪ್ಪಿ

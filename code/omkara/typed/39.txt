@@ -1,0 +1,44 @@
+title: ತಾಯೇ ಭುವನೇಶ್ವರಿ ಶಂಕರಿ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ನವರಸಕನ್ನಡ
+tala: ಆದಿ
+pages: 139-141
+upbeat: yes
+aro: s g3 m1 p s'
+ava: s' n2 d2 m1 g3 r2 s
+note: ಕೃತಿ ೩೪. ೨೮ನೇ ಮೇಳಕರ್ತ ಹರಿಕಾಂಬೋಜಿಯಲ್ಲಿ ಜನ್ಯ / kriti 34. Derived from the 28th mela, Harikambhoji
+= ಪಲ್ಲವಿ
+ತಾಯೇ ಭುವನೇಶ್ವರಿ ಶಂಕರಿ ಕಾಯೇ ಕಾಮಾಕ್ಷಿ ಕಮಲ ಮನೋಹರಿ ||
+= ಅನುಪಲ್ಲವಿ
+ಜಯಕರ್ನಾಟಕ ಜನನಿ ಸ್ವರೂಪಿಣಿ ಜಯಜಗದೀಶ ವಿಲಾಸವಿನೋದಿನಿ ||
+= ಚರಣ
+ಕನ್ನಡ ಕುಲವನುದ್ಧರಿಸುವ ಮಾತೆ ಸನ್ನುತ ಭಕ್ತರ ಸಲಹು ಶ್ರೀ ಲಲಿತೆ
+= ಅನುಪಲ್ಲವಿಯಂತೆ
+ಬಿನ್ನಹವನು ಕೇಳಿ ಕರುಣಿಸುದಾತೆ ನಿನ್ನ ಭಕ್ತ ರಾಮದಾಸ ಸುಪೂಜಿತೆ || ತಾಯೇ ಭುವನೇಶ್ವರಿ ||
+%page 139
+# ಪಲ್ಲವಿ
+|| {S=ತಾ . G=ಯೇ .} m=ಭು p=ವ S'=ನೇ n=ಶ್ವ | D=ರೀ . {s'=ಶಂ n} | {d m m=ಕ g g=ರೀ r s n,} ||
+--
+|| {s=ತಾ g s G=ಯೇ .} p=ಭು r'=ವ {s'=ನೇ n r' s' N=ಶ್ವ} | D=ರೀ . {s'=ಶಂ n} | {d m d=ಕ m g=ರೀ r s n,} ||
+* «ಸಗಸ» ಮೇಲೆ ಅಸ್ಪಷ್ಟ ಚುಕ್ಕೆಗಳಿವೆ; ಮೊದಲ ಸಂಗತಿಯಂತೆ ಮಧ್ಯಸ್ಥಾಯಿಯಲ್ಲಿ ಬರೆದಿದೆ / there are faint dots over sa ga sa; written in the middle octave as in the first sangati
+%page 140
+|| {G=ಕಾ . M=ಯೇ . p=ಕಾ m P} S'=ಮಾ s'=ಕ್ಷೀ | . {n=ಕ D=ಮ m=ಲ P=ಮ} | {s'=ನೋ n d m g=ಹ r s=ರಿ n,} ||
+--
+|| {m=ತಾ g r G=ಯೇ .} p=ಭು r'=ವ {s'=ನೇ n r' s' N=ಶ್ವ} | {s'=ರೀ n n D s'=ಶಂ n n} | {D d=ಕ m g=ರೀ r s n,} ||
+* ಕೊನೆಯ ಎರಡು ಭಾಗಗಳಲ್ಲಿ ಅರ್ಧ ಅಕ್ಷರ ಕಡಿಮೆ, ನಡುವಿನ ಗೆರೆಯೂ ಅಚ್ಚಾಗಿಲ್ಲ; ಮೂರನೆಯ ಭಾಗದ ಮೊದಲ «ದ» ದೀರ್ಘ ಮಾಡಿದೆ / the last two bars are half a unit short and the bar line between them is missing; the first da of the third bar is made long
+|| {d=ಕಾ m g M=ಯೇ . p=ಕಾ m P} s'=ಮಾ g' g'=ಕ್ಷಿ | {m'=ಕ g' g'=ಮ r' r'=ಲ s' s'=ಮ n} | {n=ನೋ d d m g=ಹ r s=ರಿ n,} ||
+--
+|| {s=ತಾ S G=ಯೇ .} m=ಭು p=ವ S'=ನೇ n=ಶ್ವ | {D=ರೀ . g=ಶಂ M P=ಕ} | S'=ರೀ . . ||
+|| S' ||
+# ಅನುಪಲ್ಲವಿ
+|| . {g=ಜ M=ಯ p=ಕ S'} n=ರ್ನಾ d m=ಟ p=ಕ | . {p=ಜ P=ನ m=ನಿ P=ಸ್ವ} | S'=ರೂ s'=ಪಿ s'=ಣಿ ||
+--
+|| . {g=ಜ M=ಯ p=ಕ S' s'=ರ್ನಾ n r' s' n=ಟ d} m=ಕ | . {s'=ಜ G'=ನ g'=ನಿ R'=ಸ್ವ} | {m'=ರೂ g' g' r'} s'=ಪಿ s'=ಣಿ ||
+%page 141
+|| . {n=ಜ S'=ಯ r'=ಜ N=ಗ} d=ದೀ m p=ಶ s'=ವಿ | {s'=ಲಾ n d m} g=ಸ m=ವಿ | {{S'=ನೋ g' s'}} {{N s' n}} {d=ದಿ m g r=ನಿ} ||
+# ಚಿಟ್ಟೆ ಸ್ವರ
+|| {s g m P g m p S' m p s' N s'} | {n r' s' n d s' n d} | {m n d p g r s n,} ||
+|| {m g r s g m p s' n d s' n r' s' g' r'} | {m' g' r' s' n d m p} | {s' n d m g r s n,} || ; ತಾಯೇ ಭುವನೇಶ್ವರಿ
+# ಚರಣ
+|| . {g=ಕ M p=ನ್ನ S'=ಡ} n=ಕು n=ಲ d=ವ m=ನು | . {m=ದ್ಧ G=ರಿ r=ಸು S=ವ} | g=ಮಾ g M=ತೇ ||
+|| . {d=ಸ M g=ನ್ನು R=ತ m=ಭ g g r S=ಕ್ತ} s=ರ | . {r=ಸ S=ಲ g=ಹು M=ಶ್ರೀ} | p=ಲ p=ಲಿ P=ತೇ ||

@@ -1,0 +1,32 @@
+title: ಜತಿಸ್ವರ
+by: ಎನ್. ಚೆನ್ನಕೇಶವಯ್ಯ
+raga: ಹಿಂದುಸ್ಥಾನಿ ಕಾಪಿ
+tala: ಆದಿ
+pages: 121
+aro: s r2 m1 p n2 s'
+ava: s' n d2 n p m g2 r s
+book: ನಾಟ್ಯಕ್ಕೆ ಉಪಯೋಗಿಸಬಹುದಾದ ರಚನೆ; ಜತಿಸ್ವರ
+%page 121
+# ಪಲ್ಲವಿ
+|| S' | . {n d} | {n P m} | {. g . r} | S | . {r m} | {g r s r} | {. m p n} ||
+--
+|| S' | . {n d} | {n P m} | {. g . r} | S | . {r m} | {p d n p} | {. m p n} ||
+--
+|| S' | . {n d} | {n P m} | {. g . r} | S | . {r m} | {p n s' r'} | {. S' n} ||
+--
+|| S' | . {n d} | {n P m} | {. g . r} | S | . {r m} | {p n s' r'} | {. m' g' r'} ||
+--
+|| S' | . {n d} | {n P m} | {. g . r} | S | . {r m} | {g r s r} | {. m p n} ||
+# ಎತ್ತುಗಡೆ ಸ್ವರಗಳು
+|| {S' r' s'} | {n d N} | {. p d n} | {p m P} | {. m p m} | {g r S} | {. R m} | {. p . n} ||
+|| {s' R' n} | {s' R' s'} | {n S' n} | {d N p} | {m P m} | {g R g} | {r S r} | {m P n} ||
+|| D | . {n d} | {n P m} | {. p m g} | R | . {p m} | {g r s r} | {. m p n} ||
+|| {S' r' m'} | {. g' r' s'} | {N r' s'} | {. n d n} | {P s' n} | {. d n p} | {M g r} | {. m p n} ||
+|| {S' . n} | {. . d n} | {p M p} | {. s' n d} | {N . p} | {. . m p} | {n D n} | {. p m g} ||
+|| {R . m} | {. . p d} | {N . p} | {. . m p} | {N . s'} | {. . r' m'} | {G' . r'} | {. . s' r'} ||
+|| {s' s' r' s'} | {n d N} | {s' n d n} | {p m P} | {m p s' n} | {d n P} | {m p m g} | {r s R} ||
+|| {n, s r m} | {p n s' r'} | {m' G' r'} | {. s' n d} | {. N p} | {m G r} | {. s r m} | {. P n} ||
+|| {s' r' G'} | {r' s' n s'} | {r' n S'} | {n d n p} | {m p N} | {s' n p m} | {g r S} | {r m p n} ||
+|| {s' R' m'} | {g' r' s' r'} | {. s' n s'} | {n D n} | {p m p m} | {. g r s} | {n, S r} | {m p m p} ||
+|| {. n s' r'} | {m' g' r' s'} | {n d n p} | {m p n s'} | {r' s' n d} | {n p m p} | {m g r s} | {n, s r m} ||
+|| {p n s' r'} | {. S' n} | {d n p m} | {p S' n} | {. d n p} | {m g r g} | {. R s} | {r m p n} ||

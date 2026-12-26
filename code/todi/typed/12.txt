@@ -1,0 +1,72 @@
+title: ಕೊಲುವ ಮರೆಗದ
+by: ತ್ಯಾಗರಾಜ
+raga: ತೋಡಿ
+tala: ಆದಿ
+pages: 40-43
+aro: s r1 g2 m1 p d1 n2 s'
+ava: s' n d p m g r s
+book: 8 ನೇ ಮೇಳ
+note: 2 ಕಳೆ
+= ಪಲ್ಲವಿ
+ಕೊಲುವಮರೆಗದಾ ಕೋದಂಡಪಾಣಿ
+= ಅನುಪಲ್ಲವಿ
+ನಲುವಕು, ಪಲುಕುಲ ಚೆಲಿಯಕು ರುಕ್ಮಿಣಿಕಿ
+ಲಲಿತಕು ಸೀತಕು ಲಕ್ಷ್ಮಣುನಿಕರುದೈನ
+= ಚರಣ ೧
+ವೇಕುವ ಜಾವಮುನ ವೆಲಯುಚು ತಂಬುರ
+ಜೇಕೊನಿ ಗುಣಮುಲ ಚೆಲುವೊಂದ ಪಾಡುಚು
+ಶ್ರೀಕರುನಿಕಿ ಶೃತ ಚಿಂತಾಮಣಿಕಿನಿ -
+ಆಕಲಿತೀರ ಪಾಲಾರಗಿಂಪನು ಜೇಸೇ
+= ಚರಣ ೨
+ವಿನವಯ್ಯ ಸರಿ ಪ್ರೊದ್ದುವೇಳ ನಾಥುನಿಕಿ
+ಚನುವುನ ಪನ್ನೀಟ ಸ್ನಾನಮು ಗಾವಿಂಚಿ
+ಘನುನಿಕಿ ದಿವ್ಯ ಭೋಜನಮು ಬೆಟ್ಟಿಕ -
+ಮ್ಮನಿ ವಿಡೆ ಮೊಸಂಗುಚು ಮರವಕ ಸೇವಿಂಚೇ
+= ಚರಣ ೩
+ಭಾಗವತುಲು ಗೂಡಿ ಬಾಗುಗ ಘನನಯ
+ರಾಗ ಮುಲಚೇ ದೀಪಾರಾಧನ ಮೊನರಿಂಚಿ
+ವೇಗಮೇ ಶ್ರೀಹರಿ ವಿರುಲ ಪೈ ಪವಳಿಂಚಿ
+ಜೋಗೊಟ್ಟಿ ತ್ಯಾಗರಾಜು ಸುಮುಖುನಿ ಲೇಪೇ
+%page 41
+# ಪಲ್ಲವಿ
+|| . . . s'=ಕೊ {s'=ಲು n} d=ವ P=ಮ G=ರೆ {m=ಗಾ p d p} {p=ದ m G} r s | n, s n, G=ಕೋ M=ದಂ d=ಡ | D=ಪಾ D D {d p p m} ||
+* ಮೊದಲಿನ «,»: ಮುಂದಿನ ಸಂಗತಿಯ «ಪಾ ಧ» ದಂತೆ ತಾಳಕ್ಕೆ ಮೂರು ಅಕ್ಷರ / the opening rest taken as three units, like P d of the next sangati, to fit the tala
+--
+|| P=ಣಿ d s'=ಕೊ {s'=ಲು n} d=ವ P=ಮ G=ರೆ {m=ಗಾ p d p} {p=ದ m G} r s | n, s n, G=ಕೋ M=ದಂ d=ಡ | D=ಪಾ {D . n} s' n d n ||
+--
+|| n=ಣಿ S' {r'=ಕೊ n} {s'=ಲು n} d=ವ P=ಮ G=ರೆ {g=ಗಾ m d d p m} {g=ದ m p d p m} | g r s G=ಕೋ M=ದಂ d=ಡ | D=ಪಾ {D . n} s' n d n ||
+--
+|| s'=ಣಿ r' s' {r'=ಕೊ n} {s'=ಲು n} d=ವ P=ಮ G=ರೆ {m=ಗಾ p d n S'} {N . d p m} | {G=ದ . r s n,} G=ಕೋ M=ದಂ d=ಡ | D=ಪಾ {D n s'} {s' d n s'} {s' n s' r'} ||
+! ಇದರ ಕೆಳಗಿನ ಸಾಲು («ಣಿ» ಇಂದ ಶುರು) ಅಚ್ಚಿನಲ್ಲಿ ಬಿದ್ದಿಲ್ಲ / the row below this one, which starts with the syllable ಣಿ, has not printed
+%page 42
+# ಅನುಪಲ್ಲವಿ
+|| . . . p=ನ d=ಲು n=ವ S'=ಕು D=ಪ {n=ಲು s' r' S' r'} n=ಕು S'=ಲ | {n s' n d p m} p=ನ d=ಲು n=ವ S'=ಕು | p=ಪ d {n=ಲು s' r' s' R'} {N=ಕು} {g'=ಲ r' r' s'} ||
+--
+|| {S' n d p m} p=ನ d=ಲು n=ವ {s'=ಕು r' s' r'} {s'=ಪ n D} {n=ಲು s' r' S' r'} n=ಕು S'=ಲ | . . . d=ಚೆ n=ಲಿ r'=ಯ S'=ಕು | {r'=ರು S' n} {n=ಕ್ಮಿ D n} s' n=ಣಿ {n=ಕಿ d n s'} ||
+--
+|| {n d n d p m} p=ನ d=ಲು n=ವ S'=ಕು D=ಪ {d=ಲು n s' r' G'} r'=ಕು S'=ಲ | . . . d=ಚೆ n=ಲಿ r'=ಯ S'=ಕು | {r'=ರು S' n} {n=ಕ್ಮಿ D n} s' n=ಣಿ {n=ಕಿ d n s'} ||
+* ನಡುವಿನ «ನಲುವಕುಪ» ಸ್ವರಗಳು ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಮೊದಲ ಸಾಲಿನಂತೆ / the swaras over ನಲುವಕುಪ are not printed, taken from the first line
+|| D . n=ಲ g'=ಲಿ r'=ತ S'=ಕು n=ಸೀ s' d n d n=ತ S'=ಕು | . . . n=ಲ g'=ಲಿ r'=ತ S'=ಕು | n=ಸೀ s' d n d n=ತ {S'=ಕು d n} ||
+--
+|| {S'} {d n S'} r'=ಲ r'=ಲಿ r'=ತ R'=ಕು {n=ಸೀ s' r' s'} {n s' r' s'} {n d N=ತ} s'=ಕು {d n} | {S' d n S'} r'=ಲ r'=ಲಿ r'=ತ R'=ಕು | {s'=ಸೀ r' g' r'} {r' s' s' n} {n d N=ತ S'=ಕು} {d n} ||
+--
+|| {S'} {d n S'} r'=ಲ r'=ಲಿ r'=ತ R'=ಕು {g'=ಸೀ m' p' m'} {g' r' s' n} d n=ತ S'=ಕು | . . {n=ಲ s' r' s'} {s'=ಕ್ಷ್ಮ n D=ಣು} {p=ನೀ d n d} | {p m} g=ಕ M=ರು p=ದೈ d N=ನ ||
+|| {s' r' G'} {g'=ಕೊ R'} {r'=ಲು N} {n=ವ D d=ಮ M} G=ರೆ {g=ಗಾ m p d n s'} {N=ದ . d p m} | {G . r s n,} G=ಕೋ M=ದಂ d=ಡ | D=ಪಾ D p d {d p p m} ||
+|| P=ಣಿ || ; ಕೊಲುವ ಮರೆಗದ
+# ಚರಣ
+|| . . . D=ವೇ d=ಕು D=ವ P=ಜಾ . . {d=ಮು p p m} G=ನ | {g r R} r g=ವೆ {m=ಲ g R=ಯು} S=ಚು | S . . d, n, s r ||
+--
+%page 43
+|| {g m p d N} n=ವೇ d d=ಕು D=ವ {P=ಜಾ d p} {M p m} {G=ಮು m g} G=ನಾ | {g r R} r g=ವೆ {m=ಲ g R=ಯು} S=ಚು | S . . d, n, s r ||
+--
+|| {g m} {p d N} n=ವೇ d d=ಕು {n=ವಾ s' r' g' r' s'} {n=ಜಾ s' r' r' s' n} {d=ಮು n s' s' n d} {d=ಸ p} | {. m} {g g r r} g=ವೆ g=ಲ r=ಯು S=ಚು | {S=ತಂ r g} r s {N,=ಬು s r s n,=ರ D,} ||
+|| n, d, d, G=ಚೇ m=ಕೊ P=ನಿ . . . . . . . d=ತಂ | P=ಬೂ m=ರ G=ಚೇ m=ಕೊ P=ನಿ | . . . . d {n=ತಂ n D} {n=ಬೂ n} ||
+! ಮೊದಲ ಮತ್ತು ಕೊನೆಯ ಭಾಗಗಳಲ್ಲಿ ಸ್ವರಗಳ ನಡುವೆ ಜಾಗ ಖಾಲಿ ಇದೆ, ತಾಳಕ್ಕೆ ವಿಸ್ತರಣೆ ಸೇರಿಸಿದೆ / there are blank spaces between the swaras in the first and last parts, holds added there to fit the tala
+--
+|| {P=ರ d p M} {p=ಚೇ m G} m=ಕೊ P=ನಿ {p=ಗು d N d=ಣ} {p M} g=ಮು g d=ಲ m | g r s g=ಚೆ g=ಲು m=ವಂ P=ದ | {p=ಪಾ d n d d p p m} D=ಡು P=ಚು ||
+|| . . . p=ಶ್ರೀ d=ಕ n S'=ರು n=ನಿ d {n=ಕಾ s' r' s' R'} n=ಶೃ S'=ತ | . . . . . {d=ಚಿಂ n} S'=ತಾ | {r'=ಮ S' n} {n=ಣಿ D n} s' n=ಕಿ {n=ನಿ d n s'} ||
+! ಮೊದಲ ಭಾಗಕ್ಕೆ ಮೊದಲಲ್ಲಿ ಎರಡು ಅಕ್ಷರ, ಎರಡನೆಯ ಭಾಗಕ್ಕೆ ಐದು ಅಕ್ಷರ ವಿಸ್ತರಣೆ ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / two more units of rest at the start of the first part and five at the start of the second added to fit the tala
+|| D . n=ನಾ g'=ಕ r' S'=ಲಿ n=ದೀ s' d n d n=ರ S'=ಆ | {d n} S' n=ಆ g'=ಕ r' S'=ಲಿ | {n=ದೀ s' r' s' n s' r' s'} {n d N=ರ} {S'=ಆ d n} ||
+! ಇದರ ಕೆಳಗಿನ ಸಾಲು («… ಪಾಲಾರಗಿಂಪನು ಜೇಸೇ») ಅಚ್ಚಿನಲ್ಲಿ ಬಿದ್ದಿಲ್ಲ, ಅಡಿಗೆರೆಗಳು ಮಾತ್ರ ಕಾಣುತ್ತವೆ / the row below this one (… ಪಾಲಾರಗಿಂಪನು ಜೇಸೇ) has not printed, only its underlines show
+|| {s' r' G'} {s'=ಕೋ r' g'} {r'=ಲು s' .} {d=ವ n d} {d=ಮ p m} G=ರೆ {g m p d n s'} {N . d p m} | {G=ದಾ . r s n,} || ; ಕೋದಂಡ ಪಾಣಿ
+* ಮೊದಲ ಭಾಗ «ರಿ ಸ» ಅರ್ಧ ಅಕ್ಷರ ಕಡಿಮೆ: «ಸ» ಉದ್ದ ಮಾಡಿದೆ / r s of the first part is half a unit short, the sa lengthened

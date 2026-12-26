@@ -1,0 +1,49 @@
+title: ವನಮಾಲಿನಿ
+by: ಎಚ್. ಯೋಗನರಸಿಂಹಂ
+raga: ದ್ವಿಜಾವಂತಿ
+tala: ಆದಿ
+pages: 30-33
+aro: r2 g3 m1 p d2 s' n2 d2 n2 s'
+ava: n2 d2 p m1 m1 g3 r2 s r2 m1 g2 r2 s
+book: ತಾನವರ್ಣ; ಮೇಳ ೨೮
+note: ಪುಸ್ತಕದಲ್ಲಿ ಕೆಳಗೆ ಗೆರೆ ಇರುವ ಗ ಸಾಧಾರಣ ಗಾಂಧಾರ; ಇಲ್ಲಿ ಅದನ್ನು ಗ೨ ಎಂದು ಬರೆದಿದೆ, ಉಳಿದವು ಅಂತರ ಗಾಂಧಾರ / the ga underlined in the book is sadharana gandhara, written here as ga 2; the others are antara gandhara
+= ಪಲ್ಲವಿ
+ವನಮಾಲಿನಿ ದೇವುನಿ
+ಚನುವುನ ರಮ್ಮನವೇ!
+= ಅನುಪಲ್ಲವಿ
+ಮನಸು ನಿಲುವದೇ
+ವನಜನಯನುನಿ ಪಿಲಿಚಿ ರಾವೇ!
+= ಚರಣ
+ವೆನ್ನೆಲ ತಾಳಲೇನೇ!
+%page 31
+# ಪಲ್ಲವಿ
+|| R=ವ g2=ನ r S=ಮಾ s n, s ~n, ~n, d, n,=ಲಿ d, P, | <p,r=ನಿ . . . ~g=ದೇ ~m ~g ~r | <r~G2=ವು R S=ನಿ . . ||
+|| R=ಚ P=ನು ~M=ವು . . p m m g r ~r=ನ (2g s | (2r=ರ n, d, p, (2m=ಮ್ಮ g R | g=ನ m p m P=ವೇ . . ||
+* ಕೊನೆಯ «ಪಾ» ಆದಮೇಲೆ ಎರಡು ಅಕ್ಷರದ ವಿಸ್ತರಣೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / two units of hold after the last pa are not printed, added to fit the tala
+%page 32
+# ಅನುಪಲ್ಲವಿ
+|| M=ಮ . P=ನ . m p m g=ಸು m g r g m p | n=ನಿ d d p m ~m=ಲು ~d p | ~r=ವ ~r ~g ~m p=ದೇ d S' ||
+|| n=ವ d ~N=ನ S'=ಜ R'=ನ r'=ಯ g' m' m'=ನು g' r' g'2=ನಿ r' | <nS'=ಪಿ n=ಲಿ d p m=ಚಿ g r | r=ರಾ m g2 r g2=ವೇ r S ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| r . . g2 R r s n, r s n, s D, n, | r . . r p M m | G g R r n, d, ||
+|| g R (2p M n d n S' n s' r' g' m' | R' g' S' r' ~N | (2s' P (2r m g2 r s || ; ವನಮಾಲಿನಿ
+# ಚರಣ
+|| <rP=ವೆ . . . . m=ನ್ನೆ p m g=ಲ m g r g ~M | d=ತಾ p m m p m=ಳ g m | (3r=ಲೇ G2 r (2s=ನೇ d, (2n, r ||
+--
+|| <rP=ವೆ . . . . m=ನ್ನೆ p m g=ಲ m g r g ~M | d=ತಾ p m m p m=ಳ g m | (3r=ಲೇ G2 r r=ನೇ n, S ||
+%page 33
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೧
+|| n . . D . P M G R S | r . . M . G2 | . R S N, r || ; ವೆನ್ನೆಲ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೨
+|| R g m P . d p d n D . P | d M p M g r | g2 R s r m g m || ; ವೆನ್ನೆಲ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೩
+|| M g M . r m g r g M . p d | n D N s' n d | p d p m g r g s || ; ವೆನ್ನೆಲ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೪
+|| m p g m r g s r n, g2 r g2 d, n, p, r | r p m p d s' n r' | p s' n s' r m g s || ; ವೆನ್ನೆಲ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೫
+|| n d n s' r' n r' s' n s' n d p d m p | d n d p m m g r | r g2 r r s n, d, p, ||
+|| r r n, g2 r n, s r m g m p d n d n | s' n s' r' g' m' m p | d n s' p m m g s || ; ವೆನ್ನೆಲ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೬
+|| S . S' s' r' n s' R' r' g'2 R' n | S' r' n d n s' n | R' r' P m g r ||
+|| g2 R s n, D, g2 R . g'2 R' s' n | d p S' n S' m | P n d p m g r || ; ವೆನ್ನೆಲ
+* ತಾರಸ್ಥಾಯಿಯ «ಗ» ಕೆಳಗಿನ ಗೆರೆ (ಸಾಧಾರಣ ಗಾಂಧಾರ) ಪುಸ್ತಕದ ಶೋಧನಪತ್ರದಂತೆ ಸೇರಿಸಿದೆ / the line under the taara ga (sadharana gandhara) is added from the book's own list of corrections

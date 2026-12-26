@@ -1,0 +1,49 @@
+title: ಅನಾಥನಾದೆನ್ನ ಕೈಬಿಡಬೇಡವೋ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ದೇವಗಾಂಧಾರಿ
+tala: ಆದಿ
+pages: 266-268
+upbeat: yes
+aro: s r2 m1 p d2 s'
+ava: s' n3 d2 p m1 g3 r2 s r2 g3 s r2 s
+note: ಕೃತಿ ೭೩. ೨೯ನೇ ಮೇಳಕರ್ತ ಶಂಕರಾಭರಣದಲ್ಲಿ ಜನ್ಯ / kriti 73. Derived from the 29th mela, Shankarabharana
+note: ಪುಸ್ತಕದಲ್ಲಿ * ಗುರುತಿರುವ «ನೀ» ಕೈಶಿಕಿ ನಿಷಾದ ಎಂದು ತೆಗೆದುಕೊಂಡಿದೆ; ಇಲ್ಲಿ ಅದನ್ನು ನಿ೨ ಎಂದು ತೋರಿಸಿದೆ / the nii marked * in the book is taken as kaishiki nishada; shown here with the number 2
+note: ಮಿಕ್ಕ ಎರಡು ಚರಣಗಳನ್ನು ಇದೇ ರೀತಿ ಹಾಡಿಕೊಳ್ಳಬೇಕು / the other two charanas are sung in the same way
+= ಪಲ್ಲವಿ
+ಅನಾಥನಾದೆನ್ನ ಕೈಬಿಡಬೇಡವೋ ಮನೋಜ್ಞವ ಮಹಾನುಭಾವ ಶ್ರೀರಾಮ ||
+= ಅನುಪಲ್ಲವಿ
+ಘನ ಮಹಿಮನೆ ನಿನ್ನ ಲೀಲೆಯನರಿಯಲು ಎನಗಳವಲ್ಲವೋ ಸೀತಾರಾಮ ||
+= ಚರಣ ೧
+ಸಕಲಲೋಕ ನಾಯಕ ಸರ್ವಜೀವಾತ್ಮಕ ಸಕಲ ಸದ್ಗುಣ ಪೂರ್ಣ ಸಾಧು ಸಂರಕ್ಷಕ
+ಸುಖಸಂಪದವೀವ ಸುಂದರ ಮೂರುತಿ ಸಾಕೇತ ಪುರವಾಸ ಸಾಂರಾಜ್ಯದಾತ ||
+= ಚರಣ ೨
+ಅರಿಯದ ಮೂಢರ ಹರುಷದಿ ಮೆರೆಸುವೆ ಅರಿತ ಮೇಧಾವಿಗಳ ಸೊರಗಿಸಿ ನಲಿವೆ
+ಪರಮಪಾಪಿಗಳ ಬಹು ಪ್ರಾಜ್ಞರೆಂದೆನಿಸುವೆ ಸಿರಿರಮಣನೆ ನಿನ್ನ ಮಾಯವೆಂತರಿಯಲೋ ||
+= ಚರಣ ೩
+ಸತ್ಯವೇ ಶಿವನೆಂಬ ಭಕ್ತರ ಶೋಧಿಸುವೆ ನಿತ್ಯ ದುರಾಚಾರಿಗಳ ಸಂರಕ್ಷಿಸುವೆ
+ಸತ್ಯಾಸತ್ಯ ವಿಚಾರವನರುಹಿ ಭೃತ್ಯ ರಾಮದಾಸನ ಸತ್ಯದಿ ನಡೆಸೋ ||
+%page 266
+# ಪಲ್ಲವಿ
+|| . {d=ಅ S'=ನಾ . N=ಥ D=ನಾ . d=ದೆ N2 . d} | p=ನ್ನ {{p=ಕೈ m}} {P d=ಬಿ P=ಡ} | {m=ಬೇ G r R=ಡ R=ವೋ} ||
+* ಮೊದಲ ಮತ್ತು ಮೂರನೆಯ ಸಂಗತಿಗಳಲ್ಲಿ «ನ್ನ» ಮೇಲಿನ ಸ್ವರ ಮೊದಲ ಭಾಗದಲ್ಲಿ ಮುದ್ರಿತವಾಗಿದೆ; ಎರಡನೆಯ ಸಂಗತಿಯಂತೆ, ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು ಎರಡನೆಯ ಭಾಗಕ್ಕೆ ಸೇರಿಸಿ, ಅಲ್ಲಿನ «,» ಬಿಟ್ಟಿದೆ / in the first and third sangatis the note over ನ್ನ is printed in the first bar; to fit the tala it is moved to the second bar in place of the comma there, as in the second sangati
+%page 267
+|| . {{s=ಮ r}} {M=ನೋ g=ಜ್ಞ R=ವ s=ಮ R S=ಹಾ .} s=ನು | . {{s=ಭಾ n,}} {S r=ವ R=ಶ್ರೀ} | {s=ರಾ r M . g=ಮ R} ||
+* ಮೊದಲ «ಸರಿ» ಮೇಲೆ ಎರಡು ಗೆರೆಗಳಿರಬೇಕು, ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು (ಮುಂದಿನ ಸಂಗತಿಯಂತೆ) / the first sa ri needs two lines over it to fit the tala, as in the next sangati
+--
+|| . {d=ಅ S'=ನಾ . S'=ಥ} {{s'=ನಾ n s' r' N}} {d=ದೆ N2 . d} | {P=ನ್ನ} {{m=ಕೈ p}} {D} {{n=ಬಿ d}} {P=ಡ} | {M=ಬೇ . g r=ಡ s R=ವೋ} ||
+|| . {{s=ಮ r}} {M=ನೋ} {{g=ಜ್ಞ r}} {S=ವ S=ಮ . r s=ಹಾ n, D,=ನು} | . {{n,=ಭಾ s}} {R} {{m=ವ p}} {D=ಶ್ರೀ} | {{s'=ರಾ n d p}} {M=ಮ . g R} ||
+* ಕೊನೆಯ ಭಾಗದ «ಸನಿದಪ» ಮೇಲೆ ಎರಡು ಗೆರೆಗಳಿದ್ದರೆ ತಾಳಕ್ಕೆ ಸರಿಯಾಗುತ್ತದೆ; ಹಾಗೆ ಬರೆದು, ಅದರ ಮುಂದಿನ ಹೆಚ್ಚಿನ ಗೆರೆ ಬಿಟ್ಟಿದೆ / the last bar fits the tala if sa ni da pa has two lines over it; written so, and the extra bar line after it is left out
+--
+|| . {m=ಅ p d=ನಾ S' n=ಥ D=ನಾ . d=ದೆ N2 . d} | {P=ನ್ನ} {{m p}} {D m P} | . P p ||
+# ಅನುಪಲ್ಲವಿ
+|| . {{d=ಘ p}} {M=ನ d=ಮ D=ಹಿ d=ಮ S'=ನೆ R'=ನಿ . R'=ನ್ನ} | . {s'=ಲೀ R' s'=ಲೆ S'=ಯ} | {s'=ನ n D=ರಿ . r'=ಯ S'=ಲು} ||
+* ಮೊದಲ ಭಾಗದ ಕೊನೆಯ «ರೀ» ಮೇಲೂ ಗೆರೆ ಇರಬೇಕು, ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು / the line should also cover the last rii of the first bar, to fit the tala
+--
+|| . {{d=ಘ d p=ನ m}} {d=ಮ D=ಹಿ s'=ಮ S'=ನೆ r'=ನಿ M' g' R'=ನ್ನ} | . {{d=ಲೀ d}} {R' s'=ಲೆ S'=ಯ} | {s'=ನ n D=ರಿ . s'=ಯ S'=ಲು} ||
+%page 268
+|| . {{n=ಎ s'}} {R'=ನ s'=ಗ S'=ಳ s'=ವ n D} {{d=ಲ್ಲ N2 d}} {P=ವೋ} | . {{p=ಸೀ d n D . m=ತಾ p D P}} | {m=ರಾ g r m} P=ಮ || ; ಅನಾಥನಾದೆನ್ನ
+* ಎರಡನೆಯ ಭಾಗದ «ಮಪದಪಾ»ದ ದ ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು ದೀರ್ಘ ಮಾಡಿದೆ; ಮೂರನೆಯ ಭಾಗದ «ಪಾ» ಮೇಲೆ ಗೆರೆ ಇರಬಾರದು / the da of ma pa da paa in the second bar is made long to fit the tala; the paa of the third bar should have no line over it
+# ಚರಣ
+|| . {r=ಸ M=ಕ p=ಲ} P=ಲೋ {p=ಕ m=ನಾ P} d=ಯ | {P=ಕ m=ಸ P d=ರ್ವ P=ಜೀ} | {{m=ವಾ p}} {M . g R=ತ್ಮ r=ಕ} ||
+* ಮೊದಲ ಭಾಗದ ಕೊನೆಯ «ದ» ಮೇಲೆ ಗೆರೆ ಇಲ್ಲದಿದ್ದರೆ ತಾಳಕ್ಕೆ ಸರಿಯಾಗುತ್ತದೆ; ಹಾಗೆ ಬರೆದಿದೆ / the tala fits if the last da of the first bar has no line over it; written so
+|| . {r=ಸ P=ಕ m=ಲ G=ಸ} r=ದ್ಗು s=ಣ {R=ಪೂ . s} | {S=ರ್ಣ r=ಸಾ R m=ಧು M=ಸಂ} | {P=ರ p m} p=ಕ್ಷ p=ಕ ||

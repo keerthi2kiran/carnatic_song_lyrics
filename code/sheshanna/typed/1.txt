@@ -1,0 +1,32 @@
+title: ಸ್ವರಜತಿ - ವನಸ್ಪತಿ
+by: ವೀಣೆ ಶೇಷಣ್ಣ
+raga: ವನಸ್ಪತಿ
+tala: ಚತುರಶ್ರ ತ್ರಿಪುಟ
+pages: 58-60
+aro: s r1 g1 m1 p d2 n2 s'
+ava: s' n2 d2 p m1 g1 r1 s
+note: ಸ್ವರಗಳು ಮಾತ್ರ; ‡ ಗುರುತಿನ ನಂತರ ಪಲ್ಲವಿಗೆ ಮರಳುವುದು / swaras only; after ‡ go back to the pallavi
+%page 58
+# ಪಲ್ಲವಿ
+|| P | m g | . s | r n, | S | . r | g m | g m ||
+|| P | m g | . s | r n, | S | . {n, d,} | {n, s r g} | {. r g m} ||
+|| P | m g | . s | r n, | S | . {r g} | {m p d n} | {S' n d} ||
+# ಸ್ವರ 1
+|| {p d n d | . p m p | d M g | . r s r | g m p m | n d r g | m s r n, | s r g m} ||
+%page 59
+# ಸ್ವರ 2
+|| {M m n | d n p d | n s' r' g' | . r' r' s' | n r' S' | n d n p | d m g s | . r g m} ||
+# ಸ್ವರ 3
+|| {D n p | d p s' n | . d p m | G r s | n, d, n, s | . r G | r s M | g P m} ||
+|| {g m g p | (2s M g | g r (2m g | (2p m (2d p | n d (2p s' | . n d p | m G r | s r g m} ||
+# ಸ್ವರ 4
+|| {n d n p | . d p s' | n D n | R' s' n | S' . r' | s' r' G' | r' r' s' r' | . s' n d} ||
+|| {n r' s' r' | . r' d n | R' r' m | d n r' n | G' r' s' | n d m d | p n d s' | . n d p} ||
+! "ರೀ ರಿ ಮ" ದಲ್ಲಿ ಮ ಮೇಲೆ ಚುಕ್ಕಿ ಇಲ್ಲ / the ma after the two high ris has no dot (m' may be meant)
+|| {M p d | n S' r' | g' M' g' | r' s' ~N | (2d n (2p d | . p m p | G r s | . r g m} ||
+%page 60
+# ಸ್ವರ 5
+|| {S' m d | S' p n | D m p | M g m | S . . | N, d, g | . r G | m p d n} ||
+|| {D m d | S' d n | r' n P | G' s' r' | (2s' g' (2s' r' | (2n r' (2n s' | d n g' r' | S' r' g'} ||
+|| {M' g' g' | r' r' G' | s' r' n r' | . r' s' n | d n s' (2d | M p d | n d p m | G r s} ||
+|| {r s g r | s d p n | d p s' n | d m' g' r' | S' ~r' n | d m (2p g | (2m G r | s r g m} ||

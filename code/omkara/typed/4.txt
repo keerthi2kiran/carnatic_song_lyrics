@@ -1,0 +1,45 @@
+title: ವೇಣುಗಾನಲೋಲ ಶ್ರೀ ಗೋಪಾಲ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ಶುದ್ಧ ತೋಡಿ
+tala: ಆದಿ
+pages: 28-30
+aro: s r1 g2 m1 d1 n2 s'
+ava: s' n2 d1 m1 g2 r1 s
+note: ತಾನವರ್ಣ ೪. ೮ನೇ ಮೇಳಕರ್ತ ಹನುಮತೋಡಿಯಲ್ಲಿ ಜನ್ಯ; ವಿಷಯಾನುಕ್ರಮಣಿಕೆಯಲ್ಲಿ «ಶುದ್ಧ ತೋಡಿ», ತಲೆಬರಹದಲ್ಲಿ «ತೋಡಿ» / tana varna 4. Derived from the 8th mela, Hanumatodi; the contents page has Shuddha Todi, the heading Todi
+= ಪಲ್ಲವಿ
+ವೇಣುಗಾನಲೋಲ ಶ್ರೀ ಗೋಪಾಲ
+ದಾನವಾಂತಕ ದೀನರಕ್ಷಕ ||
+= ಅನುಪಲ್ಲವಿ
+ಮಾನಿನಿ ದ್ರೌಪದಿಯ ಮಾನಕಾಯ್ದ
+ಸ್ವಾಮಿ ರಾಮದಾಸನ ಕಾಪಾಡೊ ||
+= ಚರಣ
+ನಂದಕುಮಾರ ಕರುಣಾಪಾರ ||
+%page 29
+# ಪಲ್ಲವಿ
+|| S'=ವೇ . n=ಣು d m D=ಗಾ m g r=ನ S=ಲೋ n, d, n, | S=ಲ . n,=ಶ್ರೀ d, n, s r | g=ಗೋ m d m d=ಪಾ n s' r'=ಲ ||
+|| s'=ದಾ r' n d=ನ n s' m=ವಾಂ n d m=ತ d m g=ಕ m d n | r'=ದೀ n d m=ನ g m n=ರ d | m g=ಕ್ಷ r g=ಕ m d n d ||
+# ಅನುಪಲ್ಲವಿ
+|| M=ಮಾ . n=ನಿ d m G=ನಿ . d=ದ್ರೌ m g r s=ಪ r n, | S=ದಿ r G=ಯ g M=ಮಾ | m D=ನ m d=ಕಾ n S'=ಯ್ದ ||
+|| N=ಸ್ವಾ d n s'=ಮಿ r' G'=ರಾ m' G' r' s'=ಮ n d n | D=ದಾ g' R' n D=ಸ | m G=ನ m=ಕಾ d n=ಪಾ s' r'=ಡೊ ||
+# ಮುಕ್ತಾಯ ಸ್ವರ
+|| S' r' s' n d N . s' n d m g r s | R g m d n D | . n d m d n S' ||
+|| D n s' r' g' R' . m' g' r' s' d n r' | N g' r' n d M | d m g m d n s' r' || ; ವೇಣು
+* ಮೊದಲ «ದಾ» ಮೇಲೆ ಚುಕ್ಕೆ ಮುದ್ರಿತವಾಗಿದೆ; ಮಧ್ಯಸ್ಥಾಯಿಗೆ ತಿದ್ದಿದೆ / the print has a dot over the first da; corrected to the middle octave
+# ಚರಣ
+|| N=ನಂ . . . . s'=ದ r' s' n d m=ಕು g r=ಮಾ s r | N,=ರ . . . . s=ಕ r=ರು | g=ಣಾ m d m=ಪಾ d n s' r'=ರ ||
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೧
+|| N . D . M . . G R S | N, . S R g | M . D N s' || ; ನಂದ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೨
+|| N . n s' r' s' d n s' n d m g r s | N, . n, s r s d, | n, s r g m d n s' || ; ನಂದ
+%page 30
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೩
+|| n S' r' s' n d n s' N d m g r s | n, S r s n, d, n, | s m g m d n S' ||
+|| n D n g' r' n r' n D m g r S | n, D, n, s r g m | n D s' n d r' s' || ; ನಂದ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೪
+|| n r' n d n d m d m g m g r g r s | n, r n, d, n, s r g | r g m d m d n s' ||
+|| n d n s' r' g' m' g' r' s' n d m g r s | n g' r' n R' m n | d m d g m d n s' || ; ನಂದ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೫
+|| N . . . . r' s' N . S' d n s' | N . . . . r' s' | D . M d n s' ||
+|| N r' n d m g m N d m g r S | N, r n, d, n, s r | g m d m d n S' ||
+|| N r' G' r' S' n D m n d n s' | N d G m R | g s r g m d n s' ||
+|| N d n s' r' G' m' g' r' s' n d n s' | N g' R' n D | m G m d n r' s' || ; ನಂದ

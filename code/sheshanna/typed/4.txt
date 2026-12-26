@@ -1,0 +1,39 @@
+title: ಸ್ವರಜತಿ - ಖರಹರಪ್ರಿಯ
+by: ವೀಣೆ ಶೇಷಣ್ಣ
+raga: ಖರಹರಪ್ರಿಯ
+tala: ಚತುರಶ್ರ ತ್ರಿಪುಟ
+pages: 66-69
+aro: s r2 g2 m1 p d2 n2 s'
+ava: s' n2 d2 p m1 g2 r2 s
+note: ಸ್ವರಗಳು ಮಾತ್ರ; ‡ ಗುರುತಿನ ನಂತರ ಪಲ್ಲವಿಗೆ ಮರಳುವುದು / swaras only; after ‡ go back to the pallavi
+%page 66
+# ಪಲ್ಲವಿ
+|| M | . g | . r | . n, | S | . d, | n, s | r g ||
+|| M | . g | . r | . n, | S | . {n, s | R s r | G r g} ||
+|| M | . g | . r | . n, | S | . {r g | r s n, d, | n, s r g} ||
+|| M | . g | . r | . n, | S | . {m g | r s n, d, | n, s r g} ||
+%page 67
+# ಸ್ವರ 1
+|| {M . g | . r p m | G r p | d n p d | P m g | m p g m | ~G r n, | S r g} ||
+# ಸ್ವರ 2
+|| {r g m g | m p m g | r g m n | d p m g | r g m s' | n d m g | r g m (2r | g (2s r g} ||
+# ಸ್ವರ 3
+|| {~G . m | p m g r | ~G . r | s n, s r | ~G . n, | d, n, s r | ~G . p, | d, n, s r} ||
+|| {~G . m | p m g r | ~G . s' | n d p m | ~G . r | g m S | r g m n, | S r g} ||
+# ಸ್ವರ 4
+|| {M . g | m p m g | m g r s | n, s r g | M . g | (2m r (2g s | g r s n, | s n, d, p,} ||
+|| {M, p, d, | n, s r g | M p d | p n d p | M p d | n s' r' g' | M' g' r' | s' n d p} ||
+%page 68
+|| {M s r | g m r g | m p m d | p m n d | p m s' n | d p m (2d | p (2n d (2s' | N d p} ||
+# ಸ್ವರ 4 (ಎರಡನೆಯದು)
+! ಪುಸ್ತಕದಲ್ಲಿ ಎರಡು ಸ್ವರಗಳಿಗೆ 4 ಎಂದು ಸಂಖ್ಯೆ ಇದೆ / the book numbers two swaras 4
+|| {p d n d | . n p n | d p m g | . r g m | P . d | p m g p | M . g | . r g m} ||
+|| {p M g | r s m g | . r s g | R n, s | r g m p | . m g r | g m p d | ~N d p} ||
+|| {(3m p m d | . (2d p (2d | p (2N n | d p m g | p M g | r s r g | m p d n | S' d n} ||
+|| {s' r' g' r' | . g' s' (2m' | G' r' s' | n d p m | p (2S' n | d p m p | . m g r | s R g} ||
+%page 69
+# ಸ್ವರ 5
+|| {D n d | n s' d n | S' s' d | n p d n | S' . n | d p m g | R . s | r g m p} ||
+|| {D n p | d p s' n | . d p m | p d n s' | ~N . d | n p d m | P . m | n d n p} ||
+|| {d p d m | p m n d | n p d p | s' n d p | M . (2p | G r s | r g m p | d n s' r'} ||
+|| {(2g' m' (2r' g' | (2s' r' g' r' | s' n r' s' | . n d p | m d P | m g r s | n, S d, | n, s r g} ||

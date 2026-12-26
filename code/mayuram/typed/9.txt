@@ -1,0 +1,61 @@
+title: ಮಧುಸೂದನ ಶೌರೇ
+by: ಮಾಯೂರಂ ವಿಶ್ವನಾಥ ಶಾಸ್ತ್ರಿ
+raga: ಸರಸಾನನ
+tala: ಮಿಶ್ರ ಛಾಪು
+pages: 24-26
+aro: s r2 g3 m1 d1 n3 s'
+ava: s' n3 d1 m1 g3 r2 s
+book: 27ನೇ ಮೇಳ ಜನ್ಯ
+note: ಸ್ವರಭೇದಗಳನ್ನು ಪುಸ್ತಕ ಕೊಟ್ಟ ಮೇಳದಿಂದ ಹಾಕಿದೆ / swara varieties are filled in from the mela named in the book
+note: ಸಾಹಿತ್ಯದಲ್ಲಿ «ಮರಕತಾಂಗಾತಿ» ಪುಸ್ತಕದ ತಪ್ಪು-ಒಪ್ಪು ಪಟ್ಟಿಯಂತೆ / «ಮರಕತಾಂಗಾತಿ» follows the errata list of the book
+= ಪಲ್ಲವಿ
+ಮಧುಸೂದನ ಶೌರೇ - ಮಾಮವ ಮುರಾರೇ
+= ಅನುಪಲ್ಲವಿ
+ಮಧುರಾಧಿಪತೇ ಕಂಸಾರೇ - ಮಾಧವ ಶ್ರೀಹರೇ
+= ಚರಣ
+ಮರಕತಾಂಗಾತಿ ಶುಭ - ಮದನ ತಾತ ಗೋಪ
+ಕರಕಂಕಣೈರತಿ ಶೋಭ - ಕಮನೀಯಾನನ ಶ್ರೀಪ
+ಸುರ ಸೇವಿತ ಪದ್ಮನಾಭ - ಸುಗುಣಾಲಯ ಮಹೀಪ
+ಸರಸಾನನ ವಿಶ್ವ - ಸಂತ್ರಾಣ ಪ್ರತಾಪ
+%page 24
+# ಪಲ್ಲವಿ
+|| . . . s=ಮ s=ಧು r | G=ಸೂ . . | G g r || G=ದ . M=ನ . | g=ಶೌ m m g | r r g r ||
+--
+|| S=ರೇ n, s=ಮ s=ಧು r | G=ಸೂ s r | G g r || G=ದ . M=ನ . | {G=ಶೌ m d} m g | r g {r g M} ||
+|| G=ರೇ . m=ಮಾ G | M=ಮ . . | D=ವ . . || d=ಮು N S'=ರಾ . | n n d m | g m m g ||
+%page 25
+--
+|| r=ರೇ s n, s=ಮ s=ಧು r | g=ಸೂ m g m | g r s r || G=ದ . M=ನ . | {G=ಶೌ m d} m g | r g {r g M} ||
+|| G=ರೇ . m=ಮಾ G | M=ಮ . g | m=ವ d D || n=ಮು s' n s'=ರಾ r' s' | n n d d | m m g g ||
+--
+|| r=ರೇ s n, s=ಮ s=ಧು r | g=ಸೂ m g m | g r s r || G=ದ . M=ನ . | g=ಶೌ m d n | s' n d m ||
+|| G=ರೇ . m=ಮಾ G | {M=ಮ n d} D | D=ವ N || s'=ಮು r' {G' m' g'} r' s' | n=ರಾ n d d | m m g g ||
+|| r=ರೇ s n, || ; ಮಧುಸೂದನ
+# ಅನುಪಲ್ಲವಿ
+|| . . . m=ಮ G=ಧು | M=ರಾ . . | m d D=ಧಿ || N=ಪ . S'=ತೇ . | s'=ಕಂ n s' n | d=ಸಾ n s' n ||
+--
+|| d=ರೇ n d m=ಮ G=ಧು | d=ರಾ m M | n d D=ಧಿ || n=ಪ s' n R'=ತೇ s' | {N=ಕಂ s' r'} s' n | D=ಸಾ N ||
+* ಮುದ್ರಣದಲ್ಲಿ «ನಿದಪಾ»; ಈ ರಾಗದಲ್ಲಿ ಪ ಇಲ್ಲ, «ನಿದದಾ» ಎಂದು ತಿದ್ದಿದೆ / the print has «ನಿದಪಾ»; the raga has no pa, corrected to «ನಿದದಾ»
+|| S'=ರೇ . s'=ಮಾ R' | G'=ಧ . . | m'=ವ g' R' || r'=ಶ್ರೀ g' g' r' S' | s'=ಹ n s' r' | s'=ರೇ n d m ||
+--
+|| g r g m=ಮ G=ಧು | {M=ರಾ n d} D | {D=ಧಿ s' n} N || n=ಪ s' n s'=ತೇ r' s' | {N=ಕಂ s' r'} s' n | d=ಸಾ n s' r' ||
+|| G'=ರೇ . S'=ಮಾ r' | G'=ಧ . . | M'=ವ . . || r'=ಶ್ರೀ g' m' g' r' s' | {N=ಹ s' n D n d} | {M=ರೇ d m G m g} ||
+|| r s n, || ; ಮಧುಸೂದನ
+# ಚರಣ
+|| . . . m=ಮ M=ರ | G=ಕ . . | M=ತಾಂ . . || m D d=ಗಾ M | G=ತಿ . . | m=ಶು g g r ||
+--
+|| s=ಭ r g m=ಮ M=ರ | G=ಕ . . | M=ತಾಂ . . || {{m n} d D=ಗಾ . . {m d} m} M | G=ತಿ . . | m=ಶು g g r ||
+! ಎರಡನೇ ಅಡಿಗೆರೆ ಮಸುಕು; ತಾಳಕ್ಕೆ ಹೊಂದಿಸಿದೆ / the second underline is faint; fitted to the tala
+%page 26
+|| s=ಭ r g m=ಮ G=ದ | M=ನ . . | D=ತಾ . . || n S' n=ತ n d | d=ಗೋ m m g | r r g r ||
+|| s=ಪ r g m=ಕ G=ರ | r=ಕಂ r g r | S n,=ಕ d, || N,=ಣೈ . S . | R=ರ G=ತಿ | r=ಶೋ g {r g M} ||
+|| G=ಭ . g=ಕ M=ಮ | D=ನೀ N | S'=ಯಾ . . || n=ನ s' n d=ನ d m | g=ಶ್ರೀ m m g | r r g r ||
+|| S=ಪ . s'=ಸು s'=ರ n | d=ಸೇ n d m | m=ವಿ g M=ತ || D=ಪ . N=ದ್ಮ . | s'=ನಾ n d n | S'=ಭ . . ||
+|| . . . s'=ಸು s'=ಗು r' | G'=ಣಾ . . | M'=ಲ . . || G'=ಯ . m'=ಮ g' r' | g'=ಹೀ r' s' n | s' r' g' m' ||
+--
+|| g'=ಪ R' s'=ಸು s'=ರ n | d=ಸೇ n s' n | D=ವಿ M=ತ || m=ಪ D d=ದ್ಮ N | n=ನಾ d s' n | s' R' s' ||
+* «ದಮಾ» ತಾಳಕ್ಕೆ ಒಂದು ಮಾತ್ರೆ ಕಡಿಮೆ; «ದಾಮಾ» ಮಾಡಿದೆ / «ದಮಾ» is one unit short; made «ದಾಮಾ»
+|| S'=ಭ . s'=ಸು s'=ಗು r' | G'=ಣಾ g' r' | G'=ಲ M' || r'=ಯ G' m'=ಮ g' r' | g'=ಹೀ r' s' n | s' r' g' m' ||
+|| G'=ಪ . g'=ಸ m'=ರ g' | r'=ಸಾ r' g' r' | S' s'=ನ n || S'=ನ R' S' | {N=ವಿ s' r'} s' n | d n d m ||
+|| G=ಶ್ವ . m=ಸಂ G | M=ತ್ರಾ . . | D=ಣ . . || d=ಪ್ರ N s' r' s' | s'=ತಾ n d m | {G m g} R ||
+|| r=ಪ s n, || ; ಮಧುಸೂದನ

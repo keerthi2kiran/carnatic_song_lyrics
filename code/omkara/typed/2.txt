@@ -1,0 +1,42 @@
+title: ವಾಗಧೀಶ್ವರೀ ರಾಗಸುಧೆಯೊಳು
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ವಾಗಧೀಶ್ವರಿ
+tala: ಆದಿ
+pages: 24-26
+aro: s r3 g3 m1 p d2 n2 s'
+ava: s' n2 d2 p m1 g3 r3 s
+note: ತಾನವರ್ಣ ೨. ೩೪ನೇ ಮೇಳಕರ್ತ / tana varna 2. The 34th mela
+= ಪಲ್ಲವಿ
+ವಾಗಧೀಶ್ವರೀ ರಾಗಸುಧೆಯೊಳು
+ಮೋದದಿ ನಿನ್ನನು ಪಾಡಿ ಭಜಿಸುತ ||
+= ಅನುಪಲ್ಲವಿ
+ಬಾಗಿ ಶಿರವನಾ ವಂದಿಸಿ ಬೇಡುವೆ
+ಗಾನಾನಂದವ ನೀಡು ರಾಮದಾಸಗೆ ||
+= ಚರಣ
+ವೀಣಾಪಾಣೀ ಬ್ರಹ್ಮನರಾಣಿ ||
+%page 25
+# ಪಲ್ಲವಿ
+|| m=ವಾ g R S=ಗ n,=ಧೀ s R S=ಶ್ವ R=ರೀ . . | G=ರಾ M P=ಗ D=ಸು | n=ಧೆ d p=ಯೊ &m G=ಳು . . ||
+|| m=ಮೋ g M P=ದ D=ದಿ N=ನಿ s' n d=ನ್ನ p D=ನು | n=ಪಾ d d p &M=ಡಿ d=ಭ p | p=ಜಿ m G=ಸು m=ತ g r s ||
+# ಅನುಪಲ್ಲವಿ
+|| n=ಬಾ d d p M=ಗಿ d=ಶಿ n S'=ರ N=ವ S'=ನಾ S' | n=ವಂ s' R' G'=ದಿ M'=ಸಿ | p'=ಬೇ m' g' m' G'=ಡು G'=ವೆ ||
+* ಪುಸ್ತಕದ ತಪ್ಪು-ಒಪ್ಪು ಪಟ್ಟಿಯಂತೆ ಬದಲಿಸಿದೆ (ಮೊದಲು «ವಾಣಿ ಸರಸ್ವತಿ») / changed as in the book's list of corrections (first printed as ವಾಣಿ ಸರಸ್ವತಿ)
+|| R'=ಗಾ . S'=ನಾ n d=ನಂ n s'=ದ n d=ವ p d=ನೀ n s'=ಡು r' | n=ರಾ d n s'=ಮ n d n=ದಾ d | p d p m p=ಸ m r=ಗೆ g ||
+# ಮುಕ್ತಾಯ ಸ್ವರ
+|| R . s n, s r g M . p m g m p | D . n d d p m | G . p m g r s ||
+|| r S r g m p M p d n s' D n | s' r' g' M' g' r' s' | n d p m g p m g || ; ವಾಗ
+# ಚರಣ
+|| S'=ವೀ . . . . n=ಣಾ d P m=ಪಾ g p m g m | R=ಣೀ . . . . s=ಬ್ರ r | g=ಹ್ಮ M=ನ g=ರಾ m p d n=ಣಿ ||
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೧
+|| S' . N . D . P M G r | S . R . G | . M P D n || ; ವೀಣಾ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೨
+|| p D d p m g m p M m g r s r | g M p d n s' r' | n S' d n p d n || ; ವೀಣಾ
+%page 26
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೩
+|| s p m g r s m n d p m g p s' n d | n s' r' n s' d n s' | d p d m p g m p ||
+|| m g m p p m p d d p d n n d n s' | r' S' n d P m | g R g m p d n || ; ವೀಣಾ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೪
+|| R' . . n s' R' . . s' n d n s' r' | S' . . r' n S' | . . n d p d n s' ||
+|| N s' R' n S' D n S' d N | P d N p D | M p D m P ||
+|| G m P d M p D n P d n | . s' D n S' r' | N s' D n S' ||
+|| n d n s' r' g' m' p' G' . . m' g' r' s' | n d p m G . . | m g m p d n s' r' || ; ವೀಣಾ

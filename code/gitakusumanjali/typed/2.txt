@@ -1,0 +1,44 @@
+title: ಸುಂದರ ದೇವ
+by: ಎಚ್. ಯೋಗನರಸಿಂಹಂ
+raga: ಹಿಂದೋಲ
+tala: ಆದಿ
+pages: 27-29
+aro: s g2 m1 d1 n2 s'
+ava: s' n2 d1 m1 g2 s
+book: ತಾನವರ್ಣ; ಮೇಳ ೨೦
+note: ಅವರೋಹಣದ ಕನ್ನಡ ಸಾಲಿನಲ್ಲಿ ಮ೨ ಗ೧ ಎಂದಿದೆ; ದೇವನಾಗರಿ ಸಾಲಿನಂತೆ ಮ೧ ಗ೨ ಮಾಡಿದೆ / the Kannada line of the avarohana has m2 g1; m1 g2 taken from the Devanagari line
+= ಪಲ್ಲವಿ
+ಸುಂದರ! ದೇವ! ವಂದನಮುರಾ!
+ಎಂದುಕು ರಾವು? ಸಂದೇಹಮಾ?
+= ಅನುಪಲ್ಲವಿ
+ಮಂದರಧರ! ಆಯಾಸಮಾ?
+ನಂದನಂದನ! ಅರವಿಂದನಯನ!
+= ಚರಣ
+ಮಂದಮಾರುತಕಂಪಿತಕುಂತಲ!
+%page 27
+# ಪಲ್ಲವಿ
+|| m=ಸುಂ g g m ~G=ದ S=ರ n,=ದೇ d, ~N, S=ವ . . | n,=ವಂ s g m d=ದ m g=ನ m | g s=ಮು g s n,=ರಾ d, n, s ||
+|| M=ಎಂ G=ದು M=ಕು . . ~m=ರಾ ~d ~g ~m g=ವು s ~G | s=ಸಂ g s n, s (3d,=ದೇ n, d, | s=ಹ n, (2s m ~G=ಮಾ . . ||
+%page 28
+# ಅನುಪಲ್ಲವಿ
+|| M=ಮಂ . . D=ದ D=ರ d=ಧ n d n s' n=ರ d n | S'=ಆ g' s' g' n=ಯಾ s' n | d m g s=ಸ M=ಮಾ . . ||
+|| N=ನಂ S' N=ದ s'=ನಂ m' ~G'=ದ S'=ನ (2s'=ಅ g' (2n=ರ s' | d=ವಿಂ n d m=ದ d m g=ನ m | g (3s=ಯ g s n,=ನ d, n, s ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| M m g m g s n, s n, d, M, m, d, n, | S g g m m g s | n, s n, g s m g d ||
+|| M m n n (2d M n s' n d M g s | d M d n s' M' | g' s' n d M g s || ; ಸುಂದರ
+# ಚರಣ
+|| M=ಮಂ . . D=ದ M=ಮಾ . . (3m=ರು g s (3s=ತ n, s | ~m=ಕಂ ~g ~g ~m ~d=ಪಿ ~d M=ತ | (2m=ಕುಂ g (2m g s=ತ n, s=ಲ g ||
+--
+|| M=ಮಂ . . D=ದ M=ಮಾ . . (3m=ರು g s (3s=ತ n, s | ~m=ಕಂ ~g ~g ~m ~d=ಪಿ ~d M=ತ | (2m=ಕುಂ g (2m g s=ತ n, S=ಲ ||
+%page 29
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೧
+|| M . . . . N . . D . . M | ~G . . . . M | . . ~G S N, ||
+|| ~D, . . . . M, . . N, D, N, | S . . . . D, | N, S M G || ; ಮಂದ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೨
+|| M . g m d M g d m g m g s n, | S . n, d, n, s g | S ~g ~G m n d || ; ಮಂದ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೩
+|| s' s' n n d n n d d m d d m m g g | m g g s n, s n, n, | d, n, s g g m n d ||
+|| n s' d n s' g' s' m' g' s' n s' n d n s' | g' d n s' g m d m | g d m g s n, s g || ; ಮಂದ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೪
+|| ~n . . S' . n s' ~g' ~G' n s' n d m | (4n . . M . g m | ~d ~D g d m g s ||
+|| ~N, . S . m g m n d n s' n s' m' | ~G' (2m' S' (2g' N | m' g' s' n d m g s || ; ಮಂದ

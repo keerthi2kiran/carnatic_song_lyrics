@@ -1,0 +1,42 @@
+title: ಸದಾನಂದ ಸದ್ಗುರು
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ಮಾಯಾಮಾಳವಗೌಳ
+tala: ಆದಿ
+pages: 26-28
+aro: s r1 g3 m1 p d1 n3 s'
+ava: s' n3 d1 p m1 g3 r1 s
+note: ತಾನವರ್ಣ ೩. ೧೫ನೇ ಮೇಳಕರ್ತ / tana varna 3. The 15th mela
+= ಪಲ್ಲವಿ
+ಸದಾನಂದ ಸದ್ಗುರು
+ಶ್ರೀಮದಾದಿ ತ್ಯಾಗರಾಜ ||
+= ಅನುಪಲ್ಲವಿ
+ನಾದೋಪಾಸನ ಮೂರ್ತಿಯ
+ಪಾದಸೇವಕ ರಾಮದಾಸ ||
+= ಚರಣ
+ಸಂಗೀತಾಚಾರ್ಯ ಸಾರ್ವಭೌಮ ||
+%page 27
+# ಪಲ್ಲವಿ
+|| S'=ಸ D=ದಾ . . p d p m g=ನಂ m g r s n, | S=ದ . n, d, n, s r | g=ಸ m p g m=ದ್ಗು p d=ರು n ||
+|| s'=ಶ್ರೀ n s' r' n=ಮ s' d=ದಾ n p d m p g=ದಿ m p d | n=ತ್ಯಾ S' n d p m=ಗ p | . m g r g=ರಾ m P=ಜ ||
+! ಎರಡನೆಯ ಭಾಗದಲ್ಲಿ ಮುದ್ರಣದಂತೆ (ನಿ ಸಾ ನಿ ದ ಪ ಮ ಪಾ) ಒಂದು ಅಕ್ಷರ ಹೆಚ್ಚು; ಕೊನೆಯ ಪಾ ಅನ್ನು ಹ್ರಸ್ವವಾಗಿ ತೆಗೆದುಕೊಂಡಿದೆ / as printed the second bar has one unit too many; its last pa is taken as short
+# ಅನುಪಲ್ಲವಿ
+|| M=ನಾ . . . . p=ದೋ d M p=ಪಾ d n d p=ಸ d | M=ನ . . . . p=ಮೂ m | g r s=ರ್ತಿ r g m p=ಯ d ||
+|| n=ಪಾ d n S'=ದ r' G'=ಸೇ m' G' r' s'=ವ n d=ಕ n | S'=ರಾ r' N=ಮ s' D=ದಾ | n P d m=ಸ p d n ||
+# ಮುಕ್ತಾಯ ಸ್ವರ
+|| S' . r' g' r' s' n d n s' m n d p m | g m p m d p m g | r g m g m p d n ||
+|| s' d n s' r' g' m' g' r' s' n d n s' r' s' | . n d n s' N d | p m g M p d n || ; ಸದಾನಂದ
+# ಚರಣ
+|| P=ಸಂ . d=ಗೀ p m P=ತಾ . n d p m=ಚಾ g p m | G=ರ್ಯ . . . . p=ಸಾ m | g=ರ್ವ r s=ಭೌ n, s r g m=ಮ ||
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೧
+|| P . M . P . G M R g | S . R . N, | . S R G m || ; ಸಂಗೀತ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೨
+|| D p M p G m P m g r s n, | S r N, s D, | n, S n, s r g m || ; ಸಂಗೀತ
+%page 28
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೩
+|| n d p d m p d p g m p m g r s n, | s g r m p m g m | p d n d p m p d ||
+|| n s' r' g' d n s' r' p d n s' m p d n | r' s' n s' d n p d | n p d m p m g m || ; ಸಂಗೀತ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೪
+|| R' . s' n s' R' . s' n d n s' r' g' | S' . n s' d N | . s' n d p d n s' ||
+|| R' n s' r' n s' d N p d n p d m | P m p d m p g | M d p m p d n ||
+|| S' r' n s' d N s' d n p D n p | d m P m g m r | G r g m p d n ||
+|| S' r' g' m' g' r' s' N s' r' g' r' s' n | D n s' n d p m | g r s n, s r g m || ; ಸಂಗೀತ

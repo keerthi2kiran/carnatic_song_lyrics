@@ -1,0 +1,47 @@
+title: ಕಂಚಿ ಕಾಮಾಕ್ಷಿ
+by: ವಿ. ರಾಮರತ್ನಂ
+raga: ಸಾವೇರಿ
+tala: ಆದಿ
+pages: 12-14
+aro: s r m p d s'
+ava: s' n d p m g r s
+book: 15ನೇ ಮೇಳವಾದ ಮಾಯಾಮಾಳವಗೌಳದಲ್ಲಿ ಜನ್ಯ; ಔಡವ-ಸಂಪೂರ್ಣ ರಾಗ
+= ಪಲ್ಲವಿ
+ಕಂಚಿ ಕಾಮಾಕ್ಷಿ ಕಾವ್ಯಾಲಾಪ ವಿನೋದಿನಿ
+ಪಂಚಬ್ರಹ್ಮರೂಪಿಣಿ ಸಂತತಂ ಚಿಂತಯೇ
+= ಅನುಪಲ್ಲವಿ
+ಪಂಚಭೂತೇಶ್ವರಿ ಶಂಭುಮೋಹಿನಿ
+ಪಂಚಯಜ್ಞಪ್ರಿಯೆ ಮಾತಂಗ ವದನೆ
+= ಚರಣ
+ಸತ್ಯ ಜ್ಞಾನಾನಂದ ಸದ್ಗತಿ ಪ್ರದಾಯಿನಿ
+ಸತ್ಯವ್ರತಾಯ ಪಂಚಾಷತ್ಪೀಠ ರೂಪಿಣಿ
+ಸನಕಾದಿವಂದಿತ ಸಾಮಗಾನ ಪ್ರಿಯೆ
+ಸರ್ವಲೋಕ ವಶಂಕರಿ ರಾಮನುತೆ
+%page 13
+# ಪಲ್ಲವಿ
+|| {. . S'=ಕಂ . . S'=ಚಿ s'=ಕಾ r' g'=ಮಾ r' s' n=ಕ್ಷಿ d=ಕಾ m | p=ವ್ಯಾ d r' s'=ಲಾ n d p=ಪ m=ವಿ | p=ನೋ d p m g=ದಿ r S=ನಿ} ||
+|| {. . r=ಪಂ G=ಚ r=ಬ್ರ S=ಹ್ಮ r=ರೂ s n, d, r=ಪಿ s r=ಣಿ . | . s=ಸಂ r . . m=ತ P=ತಂ | d=ಚಿಂ d p M d=ತ p d=ಯೆ} ||
+--
+|| {. . {s'=ಕಂ r' G'} . . R'=ಚಿ s'=ಕಾ r' g' r'=ಮಾ s' n=ಕ್ಷಿ D=ಕಾ | p=ವ್ಯಾ d r' s'=ಲಾ n d p=ಪ m=ವಿ | P=ನೋ d m g=ದಿ r S=ನಿ} ||
+|| {. . s=ಪಂ r=ಚ . g=ಬ್ರ r=ಹ್ಮ . s=ರೂ n, D, r=ಪಿ s r=ಣಿ . | . . s=ಸಂ r . m=ತ P=ತಂ | p=ಚಿಂ d n=ತ d p m p=ಯೆ d} ||
+--
+|| {. . s'=ಕಂ r' p' m' g'=ಚಿ r' s'=ಕಾ r' g'=ಮಾ s' n p=ಕ್ಷಿ D=ಕಾ | p=ವ್ಯಾ d r' s'=ಲಾ n d p=ಪ m=ವಿ | d=ನೋ d p m g=ದಿ r S=ನಿ} ||
+* «ಚಿ» ಮುದ್ರಣದಲ್ಲಿ «ಬಿ» / «chi» is printed «bi»
+|| {. . s=ಪಂ r=ಚ . g=ಬ್ರ r=ಹ್ಮ . s=ರೂ n, D, r=ಪಿ s r=ಣಿ . | . . s=ಸಂ r . m=ತ P=ತಂ | p=ಚಿಂ d n=ತ d p m p=ಯೆ d} ||
+# ಅನುಪಲ್ಲವಿ
+|| {. . p=ಪಂ d . . {s'=ಚ n D=ಭೂ} P=ತೇ . m d=ಶ್ವ p D=ರಿ | . . P=ಶಂ d m P=ಭು | d=ಮೋ S' . {R'=ದಿ . g' r'=ನಿ s' S'}} ||
+--
+|| {p=ಪಂ d r' s' n=ಚ d p=ಭೂ m p=ತೇ n d p m d=ಶ್ವ p d=ರಿ | p=ಶಂ d r' s' n d p=ಭು d | S'=ಮೋ . . {R'=ದಿ . g' r'=ನಿ s' S'}} ||
+|| {. . p=ಪಂ d . s'=ಚ S'=ಯ r'=ಜ್ಞ r' s' n d=ಪ್ರಿ p D=ಯೆ | . . p=ಮಾ d n=ತಂ d p m | . . d=ವ d p m {d=ದ p D=ನೆ}} ||
+! ಕೊನೆಯ ಭಾಗ 2 ಅಕ್ಷರ ಹೆಚ್ಚು; «ದಪದಾ» ಗೆ ಎರಡು ಗೆರೆ ಎಂದು ತಿಳಿದಿದೆ. ಮೊದಲ ಭಾಗದಲ್ಲಿ «!» ಎಂದು ಮುದ್ರಿಸಿರುವುದು «ೀ» / the last part is two units too long; a double underline is taken for «da pa daa». The «!» printed in the first part is a hold sign
+# ಚಿಟ್ಟಾಸ್ವರ
+|| {S' r' s' n d p d m p d m g r S | r s m r p m d p | n d s' n d m p d} ||
+|| {s' r' g' d s' r' p d s' m p d g' r' g' r' | s' n d m p d r' s' | n d p m p d S'} ||
+|| {d r' s' n d p m p d s' p d s' m p d | r m p d, s r m p | d r' s' n d p m p} ||
+|| {d s' g' r' S' . r' s' n . . d n D | . g' r' s' n D r' | s' n d P s' n d} ||
+|| p d || ; ಕಂಚಿ
+%page 14
+# ಚರಣ
+|| {. . . P=ಸ d=ತ್ಯ P=ಜ್ಞಾ P=ನಾ . m=ನಂ d p D=ದ | p=ಸ M n=ದ್ಗ D=ತಿ P=ಪ್ರ | d=ದಾ d p m g=ಯಿ r S=ನಿ} ||
+|| {. . s=ಸ r=ತ್ಯ . g=ವ್ರ r=ತಾ . s n, S=ಯ r=ಪಂ s r=ಚಾ . | . . s=ಷ r . m=ಟ್ಪೀ M=ಠ | P=ರೂ . m d=ಪಿ p D=ಣಿ} ||
+* «ಸನಕಾದಿ … ರಾಮನುತೆ» ಅನುಪಲ್ಲವಿಯಂತೆ / the rest of the charana is sung like the anupallavi

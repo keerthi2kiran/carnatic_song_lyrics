@@ -1,0 +1,31 @@
+title: ತಿಲ್ಲಾನ (ದೀಂ ತದರದನಿ ಉದನ)
+by: ಆರ್. ಎನ್. ದೊರೆಸ್ವಾಮಿ
+raga: ದ್ವಿಜಾವಂತಿ
+tala: ಆದಿ
+pages: 67-68
+aro: s r2 g3 m1 p m1 n2 d2 p s'
+ava: s' n2 d2 p m1 g3 r2 g2 r2 s
+book: 28ನೇ ಮೇಳ ಹರಿಕಾಂಭೋಜಿ ಜನ್ಯ (ಭಾಷಾಂಗ)
+note: ಪುಸ್ತಕದಂತೆ, 2 ಎಂದು ಗುರುತಿಸಿದ «ಗ» ಸಾಧಾರಣ ಗಾಂಧಾರ; ಉಳಿದವು ಅಂತರ ಗಾಂಧಾರ / as in the book, ga marked 2 is sadharana gandhara; the others are antara gandhara
+%page 67
+# ಪಲ್ಲವಿ
+|| r=ದೀಂ . . g=ತ m=ದ p=ರ g=ದ m=ನಿ | r=ಉ g2=ದ r=ನ s=ದೀಂ | . D,=ದೀಂ n,=ತ ||
+--
+|| g=ದೀಂ r . {g=ತ m=ದ p=ರ d P m=ದ g {p=ನಿ m M} | r=ಉ . {m=ದ g2 G2}} r=ನ s=ದೀಂ | . d,=ದೀಂ n, s=ತ ||
+! ಮೊದಲ ಭಾಗದಲ್ಲಿ «ದಪಾ» ಕೆಳಗೂ ಎರಡು ಗೆರೆ ಇದೆ; ಅಳತೆಗಾಗಿ ಒಂದೇ ಗೆರೆ ಎಂದು ತೆಗೆದುಕೊಂಡಿದೆ / in the first part «da paa» also has a double line under it; it is taken as a single line to fit the tala
+|| r=ತ g=ಕ m=ತ p=ಝಂ m=ತ n=ಝಂ d p | m=ತ g=ಧೀಂ r g2=ತ | r=ಕಿ s=ಟ d,=ತ n,=ಕ || ; ದೀಂ ತದರದನಿ
+# ಅನುಪಲ್ಲವಿ
+|| {S'=ನಾ s'=ದಿ s'=ರಿ s'=ದಿ s'=ರಿ} n=ದೀಂ . n=ದೀಂ d p=ತ | s'=ತ S'=ನೋಂ n=ತ | d=ಕ p=ತ r'=ಝುಂ . ||
+|| g'=ತ m'=ದ p'=ರ G'=ದಾ m'=ನಿ r'=ಉ g'2=ದ | r'=ನ S'=ದೀಂ r'=ತ | s'=ನ n=ದಿ d=ರ p=ನ ||
+|| {r=ತಾ . g=ಕಿ g=ಟ M=ಧೀ p=ಕಿ p=ಟ M=ತ n=ಜ್ಝ n=ಣು d=ತ d=ಕ P=ತಾಂ} | s'=ತ n=ಕ d=ಧಿ p=ಮಿ | m=ತ g=ಕ r=ಝು g=ಣು ||
+|| {m=ತ n=ಕ d=ಣ p=ಕ s'=ಝು n=ಣು d=ತ p=ಕ r'=ತ S'=ಧೀಂ s'=ತ s'=ಕ s'=ತ s'=ಕಿ s'=ಟ | n=ತ D=ಝುಂ p=ತ m=ತ G=ಧೀಂ r=ತ | g2=ತ r=ನೋಂ . s=ತ n,=ಕ D,=ಧೀಂ p,=ತ} || ; ದೀಂ ತದರದನಿ
+# ಚರಣ
+|| s'=ಸ n=ಕ d=ಲ p=ಭು m=ವ g=ನ r=ಪ g=ರಿ | m=ಪಾ p g=ಲ m=ನ | r=ಧು g2=ರೀ r s=ಣ ||
+%page 68
+|| n,=ಪಂ d, p,=ಕ r=ಜಾ . r=ಸ r=ನಾ g | m=ದಿ p=ವಂ m n=ದಿ | d=ತ p=ಚ s'=ರ s'=ಣ ||
+|| r'=ಶ್ರೀ . g'=ಕ m'=ರ r'=ಕ g'2=ರು r'=ಣಾ s' | r'=ಕ s'=ರ n=ವಿ d=ನ | p=ತ r'=ಶ r'=ರ r'=ಣ ||
+|| {s'=ಭ n D P=ಕ್ತ M=ಜ m=ನ g} r=ಪಾ g2=ಲ r | s=ಲ n, d,=ಕ್ಷ್ಮೀ p, | . r=ರ g=ಮ m=ಣ ||
+! ಮೊದಲ ಭಾಗದ ಎಲ್ಲ ಸ್ವರಗಳಿಗೂ ಮುದ್ರಣದಲ್ಲಿ ಅಡಿಗೆರೆ ಇದೆ, ಆಗ 1½ ಅಕ್ಷರ ಕಡಿಮೆ; ಕೊನೆಯ «ರಿಗರಿ» ಅಡಿಗೆರೆ ಬಿಟ್ಟಿದೆ / the whole first part is underlined in the print, which is 1½ units short; the line under the last «ri ga ri» is left out
+|| {P=ತಾಂ . n=ತ d=ಕಿ p=ಟ m=ಝು g=ಣು m=ತ p=ಕ g=ದಿ m=ಮಿ r=ತ g2=ರಿ r=ಕಿ s=ಟ | n,=ತ . d,=ತ್ತ P,=ಧೀಂ r=ತ s=ಕಿ r=ಟ | g=ಗ m=ಮ r=ರಿ g=ಗ m=ತ P=ಝುಂ p=ತ} ||
+|| {m=ಮ n=ನೀ . n=ನಿ d=ದ p=ಪ s'=ತ n=ಝು d=ಣು p=ತ r'=ಕಿ s'=ಟ n=ತ d=ಕ p=ಧಿ m=ಮಿ | g=ತ r=ಕಿ s=ಟ D,=ತ n,=ತ್ತ r=ಧೀಂ . | . . r'=ಕಿ s'=ಟ n=ತ d=ಕ p=ಧಿ m=ಮಿ} ||
+|| {g=ತ r=ಕಿ s=ಟ D,=ತ n,=ತ್ತ r=ಧೀಂ . . . r'=ಕಿ s'=ಟ n=ತ d=ಕ p=ಧಿ m=ಮಿ | g=ತ r=ಕಿ s=ಟ D,=ತ n,=ತ್ತ r=ಧೀಂ . | D,=ತ n,=ತ್ತ r=ಧೀಂ . D,=ತ n,=ತ್ತ} || ; ಧೀಂ ತದರ

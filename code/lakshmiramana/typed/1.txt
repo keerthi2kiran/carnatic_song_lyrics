@@ -1,0 +1,34 @@
+title: ಜತಿಸ್ವರ - ಸುನಾದ ವಿನೋದಿನಿ
+by: ಆರ್. ಎನ್. ದೊರೆಸ್ವಾಮಿ
+raga: ಸುನಾದ ವಿನೋದಿನಿ
+tala: ಆದಿ
+pages: 2
+aro: s g3 m2 d2 n3 s'
+ava: s' n3 d2 m2 g3 s
+book: 65ನೇ ಮೇಳ ಮೇಚಕಲ್ಯಾಣಿ ಜನ್ಯ
+%page 2
+# ಪಲ್ಲವಿ
+|| S' . n d m g s | n, s G | m D n ||
+--
+|| S' . n d m g s | {d, n, . s m G s | g M g m D n} ||
+--
+|| S' . n d m g s | {n, S g S m g | . d M g m d n} || ; ಸಾ
+# ಸ್ವರ 1
+|| {S' . n D n d M . d M g s | G . s n, . d, n, | S . g M d n} || ; ಸಾ
+# ಸ್ವರ 2
+|| {S' . s' n d n . . n d m D . d | m g M . m g s | G . m g m d n} || ; ಸಾ
+# ಸ್ವರ 3
+|| {s' G' n S' d n . d M g m g s | g m d n S' m d | n S' d n S' n} || ; ಸಾ
+# ಸ್ವರ 4
+|| {M . d m d G . m d m g g s n, | D, . n, s g S | . n, s n, s d, n, s} ||
+|| {m m g g S d d m g S n d m g | s g n, s d, n, s g | m d g m d n S'} ||
+|| {n d n M d g m d G m d m g s | m m g d d m n s' | d s' n d m d n .} ||
+|| {d n s' g' s' M' G' s' n d n . . g' | . S' n d m D | . M G m d n} || ; ಸಾ
+# ಸ್ವರ 5
+|| {D n d m d n . g m d n . s' g' s' | n s' n D s' n d | m g m n D . n} ||
+|| {s' n D . d n d M . m d m G | . g m g S . s | g m d n S' . n} ||
+! ಮೊದಲ ಭಾಗ 1 ಅಕ್ಷರ ಕಡಿಮೆ; «ದನಿದಮಾ» ನಂತರ «ೀ» ಸೇರಿಸಿದೆ / the first part is one unit short; a hold is added after «da ni da maa»
+|| {S' n d n . . d n . d m D . m | D m g S . g | M d n S' . n} ||
+|| {s' g' s' n S' . d n s' n d n . . m | d n d m D . n | g m d n S' . n} ||
+|| {s' n . d n D m d M g m G s | g S n, d, n, . s | g m d n S' . m'} ||
+|| {. G' m' g' s' n d n . . G' S' g' | s' n d m D . n | . D m g m d n} || ; ಸಾ

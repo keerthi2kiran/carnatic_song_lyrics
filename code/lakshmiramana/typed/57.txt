@@ -1,0 +1,30 @@
+title: ತಿಲ್ಲಾನ (ತದರದಾನಿ)
+by: ಆರ್. ಎನ್. ದೊರೆಸ್ವಾಮಿ
+raga: ಸಿಂಧುಭೈರವಿ
+tala: ಆದಿ
+pages: 74-75
+aro: s g2 m1 p d1 n2 s'
+ava: s' n2 d1 p m1 g2 r2 g2 s g2 r1 s
+note: ಪುಸ್ತಕದಂತೆ, 2 ಎಂದು ಗುರುತಿಸಿದ «ರಿ», «ದ» ಚತುಶ್ರುತಿ; ಉಳಿದವು ಶುದ್ಧ / as in the book, ri and da marked 2 are chatushruti; the others are shuddha
+%page 74
+# ಪಲ್ಲವಿ
+|| {r=ತ m G=ದ r=ರ .} S=ದಾ s=ನಿ p,=ತ d,=ಕ | S=ಧೀಂ {r2=ತ m g=ನ g} | s=ಧಿ r=ರ S=ನಾ ||
+--
+|| {g=ತ m d=ದ d M=ರ g=ದಾ r m g r s=ನಿ} p,=ತ d,=ಕ | {D=ಧೀಂ . m r2=ತ m g=ನ g} | s=ಧಿ r=ರ S=ನಾ ||
+|| n,=ಉ s=ದ g=ನ m=ತ P=ಧೀಂ m=ತ p=ನ | {S'=ನ n=ಧೀಂ d D=ತ m p | d=ಧಿ d p=ಮಿ m g=ತ r G=ಕ} ||
+|| {s=ತ r2 {m=ದ g G} r=ರ .} || ; ತದರದಾನಿ
+# ಅನುಪಲ್ಲವಿ
+|| g=ತ m=ಕ D=ಧೀಂ n=ತ S'=ಧೀಂ s'=ತ | r'=ನ S'=ಧೀಂ {n=ತ d2 | s'=ನ n {n . d=ಧಿ p n=ರ d D} P=ನ} ||
+! ಮೂರನೇ ಭಾಗದಲ್ಲಿ ಎರಡು ಗೆರೆ ಎಲ್ಲಿಂದ ಎಲ್ಲಿಯವರೆಗೆ ಎಂಬುದು ಸ್ಪಷ್ಟವಿಲ್ಲ; ಅಳತೆಗೆ ಹೊಂದುವಂತೆ ಇಟ್ಟಿದೆ / in the third part the extent of the double line is not clear; it is placed so that the tala comes right
+--
+|| g=ತ m=ಕ {n=ಧೀಂ n d d} n=ತ S'=ಧೀಂ s'=ತ | {p=ನ d n=ಧೀಂ s' r' g'=ತ r' m' | g'=ನ g' S'=ಧಿ {g'=ರ r' r' .} S'=ನ} ||
+|| s'=ತ n=ದಿ r'=ಮಿ s'=ತ {n=ಕಿ d2 n=ಟ .} d=ತೋಂ p | {g=ತ m=ಕ d=ಧಿ n=ಮಿ S'=ತಾಂ r'=ತ s'=ಕ | n=ಝು d=ಣು P=ತಾಂ m=ತ g=ಝು r=ಣು s=ತ} || ; ತದರದಾನಿ
+%page 75
+# ಚರಣ
+|| S'=ಶ್ರೀ {{n=ಚಾ s' r' s'} . n n=ಮುಂ d D=ಡೇ m p S' | {n=ಶ್ವ d D} P=ರಿ m=ಭೈ p d p | m=ರ g r m=ವಿ g g G} ||
+! ಮೂರನೇ ಭಾಗದ ಆರಂಭದ «ೀ» ಬಿಟ್ಟಿದೆ, ಇಲ್ಲದಿದ್ದರೆ ಅರ್ಧ ಅಕ್ಷರ ಹೆಚ್ಚು; ಎರಡು ಗೆರೆಗಳ ವ್ಯಾಪ್ತಿಯೂ ಸ್ಪಷ್ಟವಿಲ್ಲ / the hold at the start of the third part is left out, otherwise it is half a unit too long; the extent of the double lines is also not clear
+|| s=ಸು p=ಜ m=ನ {g=ಪಾ r2 S=ಲಿ r2 m} G=ನಿ | s=ಪಾ r {p=ಪ m g=ಮೋ r | m g r=ಚ .} S=ನಿ ||
+|| P=ಕಂ d=ಜ {n=ಲೋ s' r' g'} g'=ಚ g'=ನಿ g'=ಭ | {r'=ವಾ S' . r'=ನಿ G' . | r'=ಜ m' g'=ನ g' r'=ನಿ S' .} ||
+|| n=ತ್ರಿ r'=ಜ s'=ಗ {n=ವಂ d D=ದ್ಯೈ P=ಲ g m p d | n=ಕ್ಷ್ಮೀ s' r' s'=ರ n d=ಮ P | m=ಣ g r=ನು g s=ತೇ r n, s} ||
+|| {g=ತ p=ಕ m=ಧಿ g=ಮಿ r=ತ s=ಕ n,=ತ r=ಝು S=ಣಂ . g=ತ m=ಧಿ d=ಮಿ P=ತಾಂ | G'=ಧೀಂ r'2=ತ g'=ರಿ s'=ಕಿ r'=ಟ S'=ತಾಂ | s'=ತ r'=ಕ n=ತ s'=ರಿ d=ಕಿ n=ಟ d=ತಾಂ p} ||
+|| {p=ತ d=ಕ n=ಣ s'=ಕ r'=ತ m'=ಕ G'=ಝುಂ r'=ಧೀಂ . g'=ತ S'=ಧೀಂ r'=ತ S'=ಝುಂ | n=ತ s'=ಕಿ r'=ಟ n=ತ s'=ಕ D=ಝುಂ p=ತ | g=ತ p=ಕ m=ಧಿ g=ಮಿ r=ತ s=ಕ n,=ಣ s=ಕ} || ; ತದರದಾನಿ

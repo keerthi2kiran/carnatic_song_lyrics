@@ -1,0 +1,22 @@
+title: ನಗಮಾ
+by: ಆರ್. ಎನ್. ದೊರೆಸ್ವಾಮಿ
+raga: ನಠಭೈರವಿ
+tala: ಚತುರಶ್ರ ಏಕ
+pages: 79
+aro: s r2 g2 m1 p d1 n2 s'
+ava: s' n2 d1 p m1 g2 r2 s
+book: 20ನೇ ಮೇಳಕರ್ತ
+%page 79
+# ನಗಮಾ
+|| {r . g g M p p} D {M p p} || {D n n} S' r' n S' ||
+|| r' n s' d n p d p || m p d p m g r s ||
+|| {r . g g M m m P p p d m P} || {M p p D n n S' s' s' r' n S'} ||
+|| {r' . g' r' S' n d P m p m g r s} || {r' g' r' n r' s' p n d m d p m g r s} ||
+|| {r . g g M p p} D {M p p} || {D n n} S' r' n S' ||
+|| {r . . g r s r g M . p d n p d} || {n . . d n s' d n S' . m p d n s'} ||
+|| {r' r' . g' r' s' n . s' S' r' s' n D} || {n n . s' n d P m M p d n S'} ||
+|| {r' r' . g' s' S' r' n n . s' d D n} || {p P d m M p d D n} S' ||
+|| {r' r' . r' . g' r' g' s' S' S' r' s' r'} || {n n . n . s' n s' d D n} S' ||
+|| {r' r' r' g' s' s' s' r' n n n s' d d d n} || {p p p d m m m p d D n} S' ||
+|| {r' r' r' g' g' g' s' s' s' r' r' r' n n n s'} || {s' s' d d d n n n p p p d d n S'} ||
+|| {r' r' g' s' s' r' n n s' d d n p p d m} || {m p g g m r r g m m m p d n S'} ||

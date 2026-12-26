@@ -1,0 +1,42 @@
+title: ಸರಸಿಜನಾಭ ಶ್ರೀ ಹರಿಯೆನ್ನ ಸಲಹೊ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ದರ್ಬಾರು
+tala: ಮಿಶ್ರ ಛಾಪು
+pages: 87-90
+upbeat: yes
+aro: s r2 m1 p d2 n2 s'
+ava: s' n2 d2 p m1 r2 g2 r2 s
+note: ಕೃತಿ ೧೮. ೨೨ನೇ ಮೇಳಕರ್ತ ಖರಹರಪ್ರಿಯದಲ್ಲಿ ಜನ್ಯ; ಅವರೋಹಣದ ಮೊದಲ ನಿ ಹಾಗೂ ಗ ದೀರ್ಘ / kriti 18. Derived from the 22nd mela, Kharaharapriya; the ni and ga of the avarohana are printed long
+= ಪಲ್ಲವಿ
+ಸರಸಿಜನಾಭ ಶ್ರೀ ಹರಿಯೆನ್ನ ಸಲಹೊ ||
+= ಅನುಪಲ್ಲವಿ
+ಶರಣಾಗತ ರಕ್ಷಕ ನೀನಲ್ಲವೆ ಪರಮಕೃಪಾನಿಧೇ ಪಾವನ ಮೂರ್ತೇ ||
+= ಚರಣ
+ಅರಿಯದೆ ಮಾಡಿದ ಅಪರಾಧಗಳನೆಲ್ಲ ಮರೆತು ಮನ್ನಿಸಿ ಎನ್ನ ಕರಪಿಡಿದು ಕಾಯೋ ||
+= ಅನುಪಲ್ಲವಿಯಂತೆ
+ಧರೆಯ ಭಕ್ತರ ಭವಣೆ ಪರಿಹರಿಸಿ ಪೊರೆದು ವರರಾಮದಾಸ ಬಾಂಧವರನ್ನಾಗಿಸೊ ಇಂದು ||
+%page 87
+# ಪಲ್ಲವಿ
+|| . d=ಸ p=ರ {m=ಸೀ p D} P=ಜ | {m=ನಾ d p m R} {g=ಭ g R=ಶ್ರೀ . s} s | . r=ಹ m=ರಿ P=ಎ D=ನ್ನ | {D=ಸ D=ಲ . n} {p=ಹೋ D p} P ||
+--
+%page 88
+|| . d=ಸ p=ರ {m=ಸೀ p d n} s'=ಜ p | {m=ನಾ p} {{D n d}} {p m} {G=ಭ G r=ಶ್ರೀ s} r | . {m=ಹ r M=ರಿ} P=ಎ D=ನ್ನ | {d=ಸ n} {{S'=ಲ r' s'}} {n s'} d=ಹೊ p {m=ಶ್ರೀ p d n} ||
+--
+|| {S'} d=ಸ p=ರ {m=ಸೀ d d n} {S'=ಜ . p} | {m=ನಾ d p m R} r=ಭ r {s=ಶ್ರೀ R s} | {S} r=ಹ m=ರಿ P=ಎ D=ನ್ನ | {D=ಸ D=ಲ . n} {p=ಹೋ D p} P ||
+--
+|| . {r=ಸ m r=ರ p} {p=ಸೀ m R} {g=ಜ g r s} | {r=ನಾ m p d n s'} {r'=ಭ s' n s'} {d=ಶ್ರೀ p m p} | {d=ಹ p d=ರಿ n s' r'} {g'=ಎ g' r' s'} {n=ನ್ನ s' d p} | {d=ಸ n} {{S'=ಲ r' s'}} {n s'} {{D=ಹೋ n d P d p}} {m r g g} ||
+--
+%page 89
+|| {r s} {r=ಸ m r=ರ p} {p=ಸೀ m R} {g=ಜ g r s} | {R=ನಾ . M .} {p=ಭ d N} P=ಶ್ರೀ | P . P P ||
+# ಅನುಪಲ್ಲವಿ
+|| . {p=ಶ m P=ರ} D=ಣಾ N | s'=ಗ s'=ತ {R'=ರ R' . m'} {s' R' .} | {R' R'=ಕ್ಷ r'=ಕ m'} {s'=ನೀ R' s'} S' | {d=ನ n} {{S' r' s'}} {n s'} D=ಲ್ಲ P=ವೆ ||
+* ಎರಡನೆಯ ಆವರ್ತದ «ಸಾ» ಹ್ರಸ್ವ ಮಾಡಿ, ನಾಲ್ಕನೆಯದರ «ಸಾರಿಸ» ಪಲ್ಲವಿಯಲ್ಲಿದ್ದಂತೆ ಇಮ್ಮಡಿ ವೇಗದಲ್ಲಿ ತೆಗೆದುಕೊಂಡಿದೆ, ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು / to fit the tala the saa of the second avarta is made short, and saa ri sa in the fourth is taken at double speed as in the pallavi
+|| . d=ಪ n=ರ S'=ಮಾ S'=ಕೃ | {s'=ಪಾ D n} . D=ನಿ P=ಧೇ | {p=ಪಾ d n S' p} d=ವ n P=ನ | {m=ಮೂ d p m R} G {s=ರ್ತೆ R s} ||
+* ಮೂರನೆಯ ಆವರ್ತದಲ್ಲಿ ತಾಳಕ್ಕೆ ಹೆಚ್ಚಾದ ಒಂದು «,» ಬಿಟ್ಟಿದೆ / one comma too many for the tala is left out of the third avarta
+--
+|| {S} {d=ಪ n s'=ರ r'} {g'=ಮಾ g' r' s'} {n=ಕೃ s' d p} | {d=ಪಾ n} {{S' r' s'}} {n s'} D=ನಿ P=ಧೇ | {m=ಪಾ p d n S'} d=ವ n P=ನ | {m=ಮೂ p} {{D n d P d p M p m}} {R} {G=ರ್ತೆ G} ||
+|| {r s} || ; ಸರಸಿಜನಾಭ
+%page 90
+# ಚರಣ
+|| . r=ಅ p=ರಿ {p=ಯ m R} {g=ದೆ g r s} | {R=ಮಾ . M .} P=ಡಿ P=ದ | . {p=ಅ m P=ಪ} D=ರಾ P=ಧ | {m=ಗ d p=ಳ m R} {G=ನೆ G} {r=ಲ್ಲ s R} ||
+|| . {r=ಮ m p=ರೆ d} N=ತು p=ಮ m | {G=ನ್ನಿ G=ಸಿ . r} {s=ಎ R s} S=ನ್ನ | . {m=ಕ r M=ರ} p=ಪಿ p=ಡಿ D=ದು | {m=ಕಾ p d n s' p} {p=ಯೋ d N} P ||

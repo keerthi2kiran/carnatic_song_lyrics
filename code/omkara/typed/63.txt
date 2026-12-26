@@ -1,0 +1,51 @@
+title: ಸ್ವರ್ಣಾಂಬಿಕೇ ಶ್ಯಾಮಲಾಂಬಿಕೇ
+by: ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್
+raga: ಸಾರಂಗ
+tala: ಆದಿ
+pages: 222-225
+upbeat: yes
+aro: s r2 g3 m2 p d2 n3 s'
+ava: s' n3 d2 p m2 r2 g3 m1 r2 s
+note: ಕೃತಿ ೫೮. ೬೫ನೇ ಮೇಳಕರ್ತ ಮೇಚಕಲ್ಯಾಣಿಯಲ್ಲಿ ಜನ್ಯ / kriti 58. Derived from the 65th mela, Mechakalyani
+note: ಪುಸ್ತಕದಲ್ಲಿ * ಗುರುತಿರುವ «ಮ» ಶುದ್ಧ ಮಧ್ಯಮ; ಇಲ್ಲಿ ಅದನ್ನು ಮ೧ ಎಂದು ತೋರಿಸಿದೆ / the ma marked * in the book is shuddha madhyama; shown here with the number 1
+note: ಸಾಹಿತ್ಯದಲ್ಲಿ «ಚರಣ», «ಪಲ್ಲವಿ» ಎಂಬ ಹೆಸರುಗಳು ಪುಸ್ತಕದಲ್ಲಿ ಅದಲು ಬದಲಾಗಿವೆ; ಸ್ವರಲಿಪಿಯಂತೆ ತಿದ್ದಿದೆ / the book has the names charana and pallavi exchanged above the lyrics; corrected to agree with the notation
+= ಪಲ್ಲವಿ
+ಸ್ವರ್ಣಾಂಬಿಕೇ ಶ್ಯಾಮಲಾಂಬಿಕೇ ಸ್ವಾಮಿನಾಥ ಮಾತೇ ಸರ್ವಾಭೀಷ್ಟದಾತೆ ||
+= ಅನುಪಲ್ಲವಿ
+ಸ್ವರ್ಣಾಭರಣ ಕಿರೀಟಧಾರಿಣಿ ಸರ್ವಲೋಕ ಜನನೀ ಶಾಂತಸ್ವರೂಪಿಣಿ ||
+= ಚರಣ
+ಸುಮನೋಹರೇ ಸುಜನ ಮಂದಾರೆ ಸುಗುಣ ಸುಶೀಲೆ ಗಿರಿರಾಜ ಬಾಲೆ ||
+= ಅನುಪಲ್ಲವಿಯಂತೆ
+ಸುಮಧುರ ಗಾನಕಲಾ ವಿದ್ಯಾಲೋಲೇ ಸುಪ್ರಕಾಶ ರಾಮದಾಸ ವಂದ್ಯ ವಿಮಲೆ ||
+%page 222
+# ಪಲ್ಲವಿ
+|| . . . S'=ಸ್ವ {s'=ರ್ಣಾಂ n} d d=ಬಿ | P=ಕೇ . {p=ಶ್ಯಾ m} | {R=ಮ g=ಲಾಂ m P M=ಬಿ} ||
+* ಮೊದಲ ಆವರ್ತದಲ್ಲಿ ಎರಡನೆಯ ಭಾಗದ ಕೊನೆಯ ಗೆರೆ ಅಚ್ಚಾಗಿಲ್ಲ / the line at the end of the second bar is missing in print in the first avarta
+--
+|| P=ಕೇ . {d=ಸ್ವ n s' r' s'=ರ್ಣಾಂ n D n=ಬಿ d} | P=ಕೇ . {p=ಶ್ಯಾ m} | {R=ಮ g=ಲಾಂ m P M=ಬಿ} ||
+%page 223
+|| P=ಕೇ . {d=ಸ್ವಾ d p=ಮಿ m r=ನಾ g M1 R=ಥ} | {s=ಮಾ R S=ತೇ . r=ಸ r} | {s=ರ್ವಾ P P=ಭೀ . M=ಷ್ಟ} ||
+--
+|| {r=ದಾ g m p d=ತೇ n r'=ಸ್ವ r' S'=ರ್ಣಾಂ s' n} d d=ಬಿ | {m=ಕೇ p} {{D n d}} {P p=ಶ್ಯಾ m} | {R=ಮ g=ಲಾಂ m P M=ಬಿ} ||
+|| {p=ಕೇ D p P d=ಸ್ವಾ d p=ಮಿ m r=ನಾ g M1 R=ಥ} | {s=ಮಾ R s S=ತೇ r=ಸ r} | {S=ರ್ವಾ d=ಭೀ d p m P=ಷ್ಟ} ||
+--
+|| {m=ದಾ p d n s'=ತೇ r' S'=ಸ್ವ . r' s'=ರ್ಣಾಂ n} d d=ಬಿ | {p=ಕೇ m p D p P} | P . . ||
+|| P . ||
+# ಅನುಪಲ್ಲವಿ
+|| . . . {d=ಸ್ವ d P d=ರ್ಣಾ n S' N=ಭ} | r'=ರ s'=ಣ s'=ಕಿ {R'=ರೀ} | {. s'=ಟ} D=ಧಾ n=ರಿ ||
+--
+|| S'=ಣೀ . {s'=ಸ್ವ n d p d=ರ್ಣಾ n S' N=ಭ} | r'=ರ s'=ಣ s'=ಕಿ {R'=ರೀ} | {. s'=ಟ s'=ಧಾ n d n S'=ರಿ} ||
+%page 224
+|| {r'=ಣೀ g' m'1 R' . s'=ಸ r' s'=ರ್ವ r' s'=ಲೋ n D P=ಕ} | {d=ಜ N=ನ S'=ನೀ . r'=ಶಾ r'} | {S'=ತ s'=ಸ್ವ d P=ರೂ . m=ಪಿ} ||
+--
+|| {r=ಣಿ g m p d n S'=ಸ . r'=ರ್ವ s'=ಲೋ n D P=ಕ} | {d=ಜ N=ನ s'=ನೀ R'} {{S'=ಶಾಂ r' s'}} | {{N=ತ s' n D=ಸ್ವ n d}} {P=ರೂ} {{d p m=ಪಿ p}} ||
+* ಗೆರೆಗಳು ಮಸುಕಾಗಿವೆ; ಕೊನೆಯ ಭಾಗವನ್ನು ತಾಳಕ್ಕೆ ಸರಿಯಾಗುವಂತೆ ಓದಿದೆ / the lines over the notes are faint; the last bar is read so that it fits the tala
+|| {d=ಣೀ p d n s' r'} || ; ಸ್ವರ್ಣಾಂಬಿಕೇ
+# ಚರಣ
+|| . . . p=ಸು p=ಮ P=ನೋ m=ಹ | P=ರೇ . {d=ಸು n} | {S'=ಜ n=ನ d p=ಮಂ m R} ||
+|| {G=ದಾ M1 R=ರೆ p=ಸು d p=ಗು m} {r=ಣ g M1 R=ಸು} | {s=ಶೀ R S=ಲೆ . r=ಗಿ r} | {S=ರಿ} P=ರಾ {g=ಜ m} ||
+* ಆರಂಭದ «ಗ» ತಾಳಕ್ಕೆ ಸರಿಯಾಗಲು ದೀರ್ಘ ಮಾಡಿದೆ / the opening ga is made long to fill the tala
+%page 225
+|| {P=ಬಾ . P=ಲೇ .} {{p=ಸು m}} {P=ಮ d=ಧು N=ರ S'=ಗಾ . n=ನ} | s'=ಕ S'=ಲಾ {r'=ವಿ r'} | {S'=ದ್ಯಾ . D=ಲೋ . N} ||
+|| R'=ಲೇ . {r'=ಸು G' m'1=ಪ್ರ} R'=ಕಾ r'=ಶ | {s'=ರಾ N S'=ಮ . d=ದಾ n} | {. s'=ಸ} D=ವಂ {p=ದ್ಯ m} ||
+|| {r=ವಿ g m=ಮ p d=ಲೇ n} || ; ಸ್ವರ್ಣಾಂಬಿಕೆ

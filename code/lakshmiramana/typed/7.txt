@@ -1,0 +1,62 @@
+title: ಚಲಮೇಲ ಜೇಸೇವುರಾ (ಕೇದಾರ)
+by: ಆರ್. ಎನ್. ದೊರೆಸ್ವಾಮಿ
+raga: ಕೇದಾರ
+tala: ಆದಿ
+pages: 9-10
+aro: s m1 g3 m1 p n3 s'
+ava: s' n3 p m1 g3 r2 s
+book: ತಾನ ವರ್ಣ. 29ನೇ ಮೇಳ ಧೀರಶಂಕರಾಭರಣ ಜನ್ಯ
+note: ಎರಡು ಸಾಲು ಸೇರಿ ಒಂದು ಆವರ್ತ (2 ಕಳೆ). ಪದಗಳನ್ನು ಬಿಡಿಸುವ ಚುಕ್ಕೆಗಳನ್ನು ಬಿಟ್ಟಿದೆ / two lines make one avarta (2 kalai). The dots that only separate phrases are left out
+= ಪಲ್ಲವಿ
+ಚಲಮೇಲ ಜೇಸೇವುರಾ
+ನಾಮೀದ ದಯಯುಂಚರಾ
+= ಅನುಪಲ್ಲವಿ
+ಚಕ್ಕನಿ ಮಾ ಲಕ್ಷ್ಮೀರಮಣ
+ನಾ ವೆಥಲನು ದೀರ್ಚಿ ಬ್ರೋವರಾ
+= ಚರಣ
+ನಾ ಮನವಿನಿ ಗೈಕೊರಾ
+%page 9
+# ಪಲ್ಲವಿ
+|| P=ಚ M=ಲ | G=ಮೇ . r | s r r g | g=ಲ S . ||
+|| s=ಜೇ n, s r | . s=ಸೇ n, r | s n, p, n,=ವು | s m=ರಾ g m ||
+|| p=ನಾ m g r | s n,=ಮೀ s m | g m p=ದ m | g m p n ||
+|| r'=ದ S' n=ಯ | p m n=ಯುಂ p | . m g=ಚ r | s=ರಾ m g m ||
+# ಅನುಪಲ್ಲವಿ
+|| P=ಚ s' n | P=ಕ್ಕ . m | G=ನಿ . r | s=ಮಾ r . s ||
+|| S'=ಲ . n=ಕ್ಷ್ಮೀ | p m g m | P=ರ s'=ಮ n | S'=ಣ . . ||
+* «ಸಾ ೀ ನಿ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+|| n=ನಾ S' m'=ವೆ | g' r' s'=ಥ r' | s' n p m=ಲ | g m=ನು p n ||
+|| r'=ದೀ S' n=ರ್ಚಿ | n=ಬ್ರೋ P m=ವ | m=ರಾ G r | s r . s ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| s P m | g r s m | g r s n, | s r s n, ||
+|| p, S n, | s m g r | s m g m | P . n ||
+|| P . m | g r s n, | s m g m | p n p m ||
+|| g m p n | . p m g | m p s' n | S' . r' ||
+|| S' . m' | g' r' s' n | s' r' s' n | p m g m ||
+|| P . n | p m g r | s r s n, | p, n, s m ||
+|| G . m | p n p n | S' . m' | g' r' s' r' ||
+|| S' . n | P . m | G . r | s m g m || ; ಚಲಮೇಲ
+# ಚರಣ
+|| S'=ನಾ . . | . . s'=ಮ n | p=ನ m g=ವಿ r | s=ನಿ r r g ||
+|| g=ಗೈ S . | . . s=ಕೊ n, | s m g m | p=ರಾ m p n ||
+# ಎತ್ತುಗಡೆ ಸ್ವರ 1
+|| S' . . | n . P | . M g | . r s r ||
+|| S . . | M G | . M p | . m p n || ; ನಾ ಮನವಿ
+# ಎತ್ತುಗಡೆ ಸ್ವರ 2
+|| s' r' S' | n p m g | M p m | g r S ||
+|| n, p, n, s | m G r | s n, s m | g m p n || ; ನಾ ಮನವಿ
+# ಎತ್ತುಗಡೆ ಸ್ವರ 3
+|| s' n . p | m G m | p M g | r S n, ||
+|| p, n, . s | m G r | s G r | S . . ||
+%page 10
+|| p G m | P . . | s' G' r' | S' . . ||
+|| n r' . s' | n P m | g r . s | g m p n || ; ನಾ ಮನವಿ
+# ಎತ್ತುಗಡೆ ಸ್ವರ 4
+|| S' . . | . . n r' | s' n p m | g m p n ||
+|| P . . | . . m n | p m g r | s r r g ||
+|| S . . | . . m g | r S m | g m p m ||
+|| P . n | p m G | . r s m | g m p n ||
+|| s' g' r' n | r' s' p s' | n m n p | m g r s ||
+|| s' S' n | p m g m | p P m | g r s n, ||
+|| s S m | g m p n | S' . . | s' S' m' ||
+|| g' r' s' r' | S' . n | p P m | g m p n || ; ನಾ ಮನವಿ

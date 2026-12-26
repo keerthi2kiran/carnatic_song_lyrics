@@ -1,0 +1,89 @@
+title: ಎಂದು ದಾಗಿನಾಡೋ
+by: ತ್ಯಾಗರಾಜ
+raga: ತೋಡಿ
+tala: ಮಿಶ್ರ ಛಾಪು
+pages: 14-18
+aro: s r1 g2 m1 p d1 n2 s'
+ava: s' n d p m g r s
+book: 8 ನೇ ಮೇಳ
+= ಪಲ್ಲವಿ
+ಎಂದುದಾಗಿನಾಡೋ ಈಡ ಕುರಾ - ನೆನ್ನಡು ದಯ ವಚ್ಚುನೋ ಓ ಮನಸ
+= ಅನುಪಲ್ಲವಿ
+ಎಂದುಕು ಚಪಲಮು ವಿನವೇ ನಾ ಮನವಿನಿ - ಮುಂದಟಿವಲೆ ಭಕ್ತುಲ ಬೋಶಿಂಚುಟ
+= ಚರಣ ೧
+ಅಲನಾಡು ಕನಕಕಶಿಪುಡು ನಿಂಡಾರು - ಚಲಮುಚೇಸಿ ಸುತುನಿ ಸಕಲ ಬಾ
+ಧಲ ಬೆಟ್ಟಗ ಮದಿನಿ ದಾಳಕ ನಿ - ಶ್ಚಲು ಡೈನ ಪ್ರಹ್ಲಾದು ಕೊರಕು ಗಂಬಮುಲೋ -
+ಪಲ ನುಂಡಗಲೇದಾ ಯಾರೀತಿನಿನೇ
+= ಚರಣ ೨
+ಮುನು ವಾರಿವಾಹನ ತನಯುಡು ಮದ - ಮುನ ರವಿಜುನಿ ಜಾಲಗೊಟ್ಟುಟ ಜೂಚಿ
+ಮನಸು ತಾಳಜಾಲಲೇಕ ಪ್ರೇಮ - ಮುನ ಬಾಲನಮು ಸೇಯ ತಾಳ ತರುವುಮರು
+ಗುನ ನಿಲ್ವಗ ಲೇದಾ ಯಾರೀತಿನಿನೇ
+= ಚರಣ ೩
+ತೊಲಿ ಜನ್ಮಮುಲ ನಾಡು ಜೇಸಿನ ದುಷ್ಕರ್ಮ - ಮುಲ ನಣಗನು ಸೇಯ ಆರು ಶ
+ತ್ರುಲನು ಪಟ್ಟಪೊಡಿಸೇಯ ಅದಿಯುಗಾಕ - ಇಲಲೋ ಚಂಚಲ ವಿರಹಿತ ನಿಜಭಕ್ತುಜ -
+ನುಲನು ತ್ಯಾಗರಾಜುನಿ ರಕ್ಷಿಂಪನೇ
+%page 15
+# ಪಲ್ಲವಿ
+|| . . s=ಎಂ | R=ದು S=ದಾ || s s=ಕಿ n, | {s=ನಾ n, D,} N, || S=ಡೋ . | . . {s=ಶ್ರೀ D, n,} || S=ರಾ . | {S=ಮು . g} r=ಡು s ||
+--
+|| r n, s=ಎಂ | {r=ದು G r} r=ದಾ s || s s=ಕಿ n, | n,=ನಾ d, {D, s n,} || S=ಡೋ . | . . {s=ಈ D, n,} || s=ಡ {S=ಗು . r} | {g=ರಾ g r s} r g ||
+--
+|| g r {s=ಎಂ r} | {p=ದು m g m} {G=ದಾ . r} || r {S=ಕಿ . n,} | {d,=ನಾ n, s r s n, d, n,} || {{S=ದೋ r s}} {n, d, N,} | n, d, {D,=ಈ . n,} || s=ಡ {S=ಗು . r} | G=ರಾ {g S r} ||
+--
+|| g d,=ಡೆಂ n, | s=ದು r {m=ದಾ g m g} || r {S=ಕಿ . n,} | {d,=ನಾ n, s r s n, d, n,} || {{S=ದೋ r s}} {n, d, N,} | n, d, d,=ಈ n, || s=ಡ s=ಗು r | g=ರಾ m g g ||
+* ಆರನೆಯ ಭಾಗದ ಮೊದಲ ಎರಡು ಅಕ್ಷರ («”») ಮೇಲಿನ ಸಾಲಿನಂತೆ / the first two units of the sixth part, printed as a ditto mark, taken from the line above
+--
+|| r r=ಡೆಂ r | r=ದು r {S=ದಾ r g} || r {S=ಕಿ . n,} | {d,=ನಾ n, s r s n, d, n,} || {{S=ದೋ r s}} {n, d, N,} | n, d, {d,=ಈ n, s r} || g=ಡ g=ಗು g | {g=ರಾ m p m} M ||
+--
+|| {. g} r=ಡೆಂ g | {M=ದು p m m=ದಾ g m g} || {r S=ಕಿ .} n, | {d,=ನಾ n, s r s n, d, n,} || {{S=ದೋ r s}} {n, d, N,} | n, d, {d,=ಈ n, s r} || g=ಡ g=ಗು g | {g=ರಾ m p m} . . ||
+! ಮೂರನೆಯ ಭಾಗ «ರಿ ಸಾ , ನಿ»: ಅಡಿಗೆರೆ «ರಿ ಸಾ ,» ಕೆಳಗೆ ಇದೆ, ಐದನೆಯ ಸಂಗತಿಯಲ್ಲಿ «ಸಾ , ನಿ» ಕೆಳಗೆ; ಕೊನೆಯ ಭಾಗದಲ್ಲಿ ಎರಡು ಅಕ್ಷರ ಖಾಲಿ, ಐದನೆಯ ಸಂಗತಿಯಲ್ಲಿ ಅಲ್ಲಿ «ಮಾ» ಇದೆ / the line runs under r S , here but under S , n in sangati 5; two units are blank at the end, where sangati 5 has a long ma
+--
+|| {G} {r=ಡೆಂ g m p} | {p=ದು m G} {r=ದಾ r s n,} || {d, G} {r=ಕಿ s n,} | {d,=ನಾ n, s r s n, d, n,} || {{S=ದೋ r s}} {n, d, N,} | n, d, {d,=ಈ n, s r} || g=ಡ g=ಗು g | {g=ರಾ m p m g m p d} ||
+--
+|| {N} {d=ಡೆಂ n d p} | {d=ದು d p m p=ದಾ p m g} || {m g g} {r=ಕಿ s n,} | {d,=ನಾ n, s r s n, d, n,} || {{S=ದೋ r s}} {n, d, N,} | n, d, {d,=ಈ n, s r} || {g=ಡ m p=ಗು d N} | {d=ರಾ n s' r'} {g' g' r' s'} ||
+--
+|| {n d} {d=ಡೆಂ n S'} | {s'=ದು n n d d=ದಾ p p m} || {m g g} {r=ಕಿ s n,} | {d,=ನಾ n,} {{S r s}} {s n, d, n,} || {{S=ಡೋ r s}} {n, d,} n, | n, d, {d,=ಈ n, S} || {s=ಡ n, n, d,=ಗು p, m,} | {p,=ರಾ d, N,} {d, n, s r} ||
+* ಮೊದಲ ಭಾಗದ «ನಿಧ», «ಧ»: ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / underline missing in the print, added to fit the tala
+%page 16
+|| {G} {g=ಡೆಂ m P} | {m=ದು p D d=ದಾ p p m} || {m g g} {r=ಕಿ s n,} | {d,=ನಾ n,} {{S r s}} {s n, d, n,} || {{S=ಡೋ r s}} {n, d,} n, | n, d, {D,=ಈ . n,} || s=ಡ s=ಗು r | {g=ರಾ g r s} {r G .} ||
+|| g g m=ಡೆ | D=ನ್ನಾ N=ಡು || {D=ದ . M=ಯ .} | {M=ವ p g} g=ತ್ಸು r || R=ನೋ . | . . {G=ಓ m p} || {M p m} g=ಮ | g=ನ r {S=ನ r g} ||
+|| {r s r n,} {s=ಎಂ r} | {d=ದು p p m} {G=ದಾ . r} || r {S=ಕಿ . n,} | n,=ನಾ d, N, || {g=ಡೋ g} R | . . . . || r S | . . . . ||
+# ಅನುಪಲ್ಲವಿ
+|| . . p=ಎಂ | P=ದು M=ಕು || {P=ಚ . g M=ಪ} | d=ಲ p D=ಮು || . p=ವಿ d=ನ | N=ವೇ {n=ನಾ D n} || s'=ಮ {S'=ನ . n} | S'=ವಿ S'=ನಿ ||
+* ಮೂರನೆಯ ಭಾಗ «ಪಾ,ಗಮಾ»: ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / underline missing in the print, added to fit the tala
+--
+|| . . p=ಎಂ | P=ದು M=ಕು || {P=ಚ . g M=ಪ} | {n=ಲ n P} D=ಮು || . p=ವಿ d=ನ | N=ವೇ {n=ನಾ D n} || s'=ಮ {S'=ನ . n} | S'=ವಿ {n=ನಿ D n} ||
+--
+|| s' N=ಎಂ | N=ದು {d=ಕು p M} || {P=ಚ . g M=ಪ} | {n=ಲ n P} D=ಮು || . p=ವಿ d=ನ | N=ವೇ {n=ನಾ D n} || s'=ಮ {S'=ನ . n} | S'=ವಿ {n=ನಿ D n} ||
+--
+|| {S'} {d=ಎಂ n S'} | {S'=ದು S' n=ಕು d p m} || {P=ಚ . g M=ಪ} | {n=ಲ n P} D=ಮು || . p=ವಿ d=ನ | N=ವೇ {n=ನಾ D n} || s'=ಮ s'=ನ n | S'=ವಿ S'=ನಿ ||
+--
+|| {. p} p=ಎಂ d | g'=ದು r' n=ಕು d || {N=ಚ . D=ಪ .} | n=ಲ d m=ಮು g || M {p=ವಿ d=ನ} | N=ವೇ {n=ನಾ D n} || s'=ಮ s'=ನ n | S'=ವಿ S'=ನಿ ||
+! ಐದನೆಯ ಭಾಗದಲ್ಲಿ «ಮಾ» ಮತ್ತು «”» ಮಾತ್ರ ಇದೆ: «ಪ ಧ» ಮೇಲಿನಂತೆ, ತಾಳಕ್ಕೆ ಅಡಿಗೆರೆ ಸೇರಿಸಿದೆ / the fifth part has only a long ma and a ditto mark: p d taken from above, at half length to fit the tala
+--
+|| {. .} {d=ಎಂ n s' r'} | {g' m'} {G'=ದು . r' s'=ಕು n} || {d=ಚ s' n d p=ಪ m} | {d=ಲ P g} M=ಮು || . p=ವಿ d=ನ | N=ವೇ {n=ನಾ D n} || s'=ಮ s'=ನ n | S'=ವಿ S'=ನಿ ||
+%page 17
+|| . p=ಮುಂ d | n=ದ g' r' {s'=ಡಿ r'} || {S'=ವ n D=ಲೆ .} | p=ಭ d {n s' r' s'} || {S'=ಕ್ತು . n D=ಲ} | P=ಪೋ {m p m d} || {p=ಶಿಂ p m g G} | g=ಚು r r=ಟ s ||
+--
+|| . p=ಮುಂ d | n=ದ g' r' {s'=ಡಿ r'} || {S'=ವ n D=ಲೆ .} | p=ಭ d {n s' r' s'} || {r'=ಕ್ತು s' n D=ಲ .} | P=ಪೋ {g m p d} || {n=ಶಿಂ s' r' g'} {r' s'} | {n=ಚು d p m} {g=ಟ r s r} ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| G r | N, R || n, D, | N, N, || S . | . . d, n, || S . | . . {d, n, s r} ||
+|| G r | N, R || n, D, | N, N, || r R | G R || m G | M M ||
+|| G r | N, R || n, D, | N, N, || r R | G R || m G | M D ||
+|| D n | d m G || G m | g r R || g r s | D m g || N d | g r R ||
+|| g' r' s' | s' n d d || n d m | g m d n || g' r' n | d m n d || m g r | g r s r ||
+|| n, || ; ಎಂದು
+# ಚರಣ
+|| . p=ಅ g=ಲ | M=ನಾ P=ಡು || d=ಕ N=ನ | D=ಕ P=ಕ || m=ಶಿ P=ಪು | G=ನಿಂ {m p d p} || {p=ಡಾ p m G .} | g r r=ರು s ||
+--
+|| . {P=ಅ p=ಲ g} | M=ನಾ P=ಡು || {d=ಕ d n=ನ s' r' s'} | {s'=ಕ n D} P=ಕ || {M=ಶಿ p=ಪು d p d} | {p=ನಿಂ m G} {{M p d}} {p d} || {p=ಡಾ p m G .} | g r r=ರು s ||
+|| . g=ಚ r=ಲ | g=ಮು s=ಜೇ r n, || r S=ಸಿ | {s=ಸು n, D,} N,=ತು || S=ನಿ . | . . {S=ಸ r n,} || s=ಕ s=ಲ r | G=ಬಾ M ||
+%page 18
+|| p=ಧ M=ಲಾ | {p=ಬೆ m G} g=ಟ್ಟ r || r S=ಗ | {s=ಮ n, D,} N,=ದಿ || S=ನಿ . | . . d,=ತಾ m, || d,=ಳ N,=ಗ | S=ನಿ . . ||
+* ಎರಡನೆಯ ಭಾಗ «ಪಮಗಾ»: ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / underline missing in the print, added to fit the tala
+|| s=ಶ್ಚ s=ಲು r | G=ಡೈ M=ನ || D=ಪ್ರ . | N=ಹ್ಲಾ S'=ದು || d=ಕೊ N=ರ | {S'=ಕು r' g' R'} {S'=ಕಂ} || {s' r'} {s'=ಭ n D} | N=ಮು S'=ಲೋ ||
+|| d=ಪ N=ಲ | {S'=ನುಂ r' g' R'} {s' r'} || {S'=ಡ n D=ಗ .} | p=ಲೇ d {n s' R'} || S'=ದಾ . | . . . . || . . . | {s' n d p m=ನಿ g r s} ||
+|| s=ಶ್ಚ s=ಲು r | G=ಡೈ M=ನ || {d=ಪ್ರ n s' n d p} | N=ಹ್ಲಾ S'=ದು || d=ಕೊ N=ರ | {S'=ಕು r' g' R'} {S'=ಕಂ} || {s' r'} {s'=ಭ n D} | N=ಮು S'=ಲೋ ||
+|| d=ಪ N=ಲ | {S'=ನುಂ r' g' R' S'} || {S'=ಡ n D=ಗ .} | p=ಲೇ d {n s' r' s'} || S'=ದಾ . | . . {g=ಆ m p d} || {s' n} {d=ರೀ p M} | {D=ತಿ p=ನೇ m m g g r} ||
+* ಆರನೆಯ ಭಾಗ «ಗಮಪಧ»: ಅಡಿಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಬಿಟ್ಟಿದೆ, ತಾಳಕ್ಕೆ ಸೇರಿಸಿದೆ / underline missing in the print, added to fit the tala
+|| {s n,} || ; ನೆಂದು

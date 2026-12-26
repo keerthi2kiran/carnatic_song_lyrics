@@ -1,0 +1,60 @@
+title: ಶಂಕರ ಗುರುಂ
+by: ಬಳ್ಳಾರಿ ಎಂ. ಶೇಷಗಿರಿ ಆಚಾರ್
+raga: ಶಂಕರಾಭರಣ
+tala: ತ್ರಿಪುಟ (ಖಂಡ ಜಾತಿ)
+pages: 63-65
+aro: s r2 g3 m1 p d2 n3 s'
+ava: s' n3 d2 p m1 g3 r2 s
+book: 29ನೇ ಮೇಳಕರ್ತ ರಾಗ
+note: ಅನುಪಲ್ಲವಿ ಮತ್ತು ಚರಣದ ನಂತರ ಪಲ್ಲವಿಯ 5ನೇ ಸಂಗತಿಯನ್ನು ಹಾಡಿ ನಿಲ್ಲಿಸಬೇಕು; ಮಧ್ಯಮಕಾಲ ಸಾಹಿತ್ಯವನ್ನು 1ನೇ ಮತ್ತು 2ನೇ ಕಾಲದಲ್ಲಿ ಹಾಡಬೇಕು / after the anupallavi and the charana end with the 5th sangati of the pallavi; the madhyamakala words are sung in the 1st and 2nd speeds
+= ಪಲ್ಲವಿ
+ಶಂಕರಗುರುಂ ಭಜೇಹಂ ಅನಿಶಂ ಶ್ರೀ
+ಶಂಕರಾಂಶ ಸಂಭೂತಂ ಅಭೀಷ್ಟ ಫಲದಂ ವರದಂ
+= ಅನುಪಲ್ಲವಿ
+ಸಂಕಟಹರಣ ದಯಾಗುಣಸಾಂದ್ರಂ ಅಕ-
+ಳಂಕ ಚರಿತ ಘನ ಸುಜ್ಞಾನ ಚಂದ್ರಂ
+= ಚರಣ
+ಶ್ರೀಚಕ್ರ ರಹಸ್ಯಾಗ್ರಹಣ ನಿಪುಣಂ
+ಶ್ರೀಚಕ್ರ ಸ್ಥಾಪನಾಚಾರ್ಯ ಶ್ರೇಷ್ಠಂ
+ಶ್ರೀವಿದ್ಯಾಪ್ರಚಾರಕಾರ್ಯ ದುರಂಧರಂ
+ಶ್ರೀವಿದ್ಯಾನುಷ್ಠಾನ ಸಂಸೇವಿತ ಕಲುಷಹರಂ
+= ಮಧ್ಯಮಕಾಲದ ಸಾಹಿತ್ಯ
+ಶೃಂಗಗಿರೀಪುರ ಕ್ಷೇತ್ರಶೋಭಿತ
+ಶಾರಾದಾನುಗ್ರಹ ಪಾತ್ರಂ
+ಸಂಗರಹಿತ ಮುನಿಕುಲೋತ್ತುಂಗ
+ವರಭಕ್ತವೃಂದ ವಿಶೇಷ ಸ್ತೋತ್ರ ಸತ್ಪಾತ್ರಂ
+%page 63
+# ಪಲ್ಲವಿ
+|| S=ಶಂ . . R=ಕ G=ರ {G=ಗು m g} g=ರುಂ r S S=ಭ s=ಜೇ d, N, | S=ಹಂ . . . . s=ಅ r | G=ನಿ m=ಶಂ g g r s=ಶ್ರೀ n, ||
+--
+|| S=ಶಂ R r=ಕ g m=ರ g {M=ಗು p g} {G=ರುಂ m r} m g {m=ಭ g R} g=ಜೇ r s n, | S=ಹಂ . . . . m=ಅ g | M=ನಿ p=ಶಂ m g r s=ಶ್ರೀ n, ||
+--
+|| S=ಶಂ {. m} G M=ಕ {d=ರ p m g} {p=ಗು m g r} {g=ರುಂ m d p} {m g p m} {p=ಭ m g r} {S=ಜೇ . d, N,} | S=ಹಂ . . . . p=ಅ m | d=ನಿ p m g g=ಶಂ r s=ಶ್ರೀ n, ||
+* ಮೊದಲ «ಸಾ»ಗೂ ಮುದ್ರಣದಲ್ಲಿ ಅಡಿಗೆರೆ ಇದೆ; ತಾಳಕ್ಕೆ ಬಿಟ್ಟಿದೆ / in the print the underline also covers the first «ಸಾ»; left out to fit the tala
+%page 64
+--
+|| {S=ಶಂ} d {m P .} . m=ಕ {p=ರ p m g} {m=ಗು d p m} {g=ರುಂ p m g} {r m g r} g=ಭ r {g=ಜೇ r s n,} {s d, N,} | S=ಹಂ . . . . . s'=ಅ | n=ನಿ d p m g=ಶಂ r s=ಶ್ರೀ n, ||
+* ಎರಡನೇ ಭಾಗ ಮುದ್ರಣದಲ್ಲಿ ಒಂದು ಅಕ್ಷರ ಹೆಚ್ಚು ಉದ್ದ; ತಾಳಕ್ಕೆ ಕಡಿಮೆ ಮಾಡಿದೆ / the second part is one unit longer in the print; shortened to fit the tala
+--
+|| S=ಶಂ S' {s' n} {d=ಕ p m=ರ G .} {r=ಗು g m d} {p=ರುಂ m g p} {m g r g} {p=ಭ m g r} {g=ಜೇ r s n,} {s d, N,} | S=ಹಂ . . . . . {g'=ಅ r'} | {s'=ನಿ n d p} {r'=ಶಂ s' n d p m} {p=ಶ್ರೀ m g r s n,} ||
+|| S=ಶಂ . . D=ಕ m=ರಾಂ d P p=ಶ m G=ಸಂ m r G=ಭೂ M | P=ತಂ . r'=ಅ S'=ಭೀ . n=ಷ್ಟ | d=ಫ p=ಲ m=ದಂ g g=ವ r=ರ s=ದಂ n, ||
+--
+|| S=ಶಂ . . {s'=ಕ n D} {m=ರಾಂ p m d} P p=ಶ m {g=ಸಂ m p m p m g r} G=ಭೂ {m d p m} | P=ತಂ . p=ಅ g'=ಭೀ r' s' n=ಷ್ಟ | d=ಫ p=ಲ m=ದಂ g {g=ವ r p=ರ m} {g=ದಂ r s n,} || ; ಶಂಕರಗುರುಂ (5ನೇ ಸಂಗತಿ)
+! «ಅಭೀಷ್ಟ»ದಲ್ಲಿ «ಪಗರಿಸನಿ»ಗೆ ಮುದ್ರಣದಲ್ಲಿ ಚುಕ್ಕೆ ಇಲ್ಲ; ಮುಂದೆ ದ ಬರುವುದರಿಂದ ಗರಿಸ ತಾರ ಎಂದು ತೆಗೆದುಕೊಂಡಿದೆ / at «ಅಭೀಷ್ಟ» the print has no octave dots on «ಪಗರಿಸನಿ»; as ದ follows, ಗರಿಸ is taken as the upper octave
+# ಅನುಪಲ್ಲವಿ
+|| M=ಸಂ . . D=ಕ P=ಟ {p=ಹ m G} m=ರ r G=ಣ M=ದ P=ಯಾ . . | D=ಗು P=ಣ m=ಸಾಂ p d n | S'=ದ್ರಂ . . . . . . ||
+--
+|| M=ಸಂ . . {m=ಕ n D} d=ಟ p {m=ಹ d p m} {p=ರ m g r} G=ಣ {m=ದ n D} m=ಯಾ P . | m=ಗು p d=ಣ n s'=ಸಾಂ d N | S'=ದ್ರಂ . . R'=ಅ G'=ಕ ||
+* ಕೊನೆಯ ಎರಡು ಭಾಗಗಳ ನಡುವಿನ ಗೆರೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / the bar line between the last two parts is missing in the print, added
+%page 65
+|| m'=ಳಂ g' g' r' S'=ಕ g'=ಚ r' s'=ರಿ n S'=ತ n=ಘ d P=ನ p=ಸು m p m | P=ಜ್ಞಾ S' n d p=ನ m | d=ಚಂ p m g g=ದ್ರಂ r g'=ಅ r'=ಕ ||
+--
+|| {r'=ಳಂ g' m' g'} {r' m' g' r'} S'=ಕ r'=ಚ n s'=ರಿ d N=ತ s'=ಘ d n=ನ p m=ಸು p d n | S'=ಜ್ಞಾ . {s' r' s' n D} p=ನ m | d=ಚಂ p m g g=ದ್ರಂ r s n, || ; ಶಂಕರಗುರುಂ (5ನೇ ಸಂಗತಿ)
+# ಚರಣ
+|| S=ಶ್ರೀ . . D=ಚ . . P=ಕ್ರ M=ರ P=ಹ . . P=ಸ್ಯಾ n d | d p m=ಗ್ರ g M=ಹ P=ಣ | {p=ನಿ n D} d=ಪು m P=ಣಂ . . ||
+|| S=ಶ್ರೀ . . M=ಚ . . G=ಕ್ರ M=ಸ್ಥಾ . . P=ಪ R=ನಾ . . | G=ಚಾ . M . P=ರ್ಯ | D=ಶ್ರೇ N S'=ಷ್ಠಂ . . ||
+|| S'=ಶ್ರೀ . R'=ವಿ . G'=ದ್ಯಾ . . m'=ಪ್ರ g' g'=ಚಾ r' g' r' S'=ರ r'=ಕಾ n | s' d n=ರ್ಯ p d=ದು m p=ರಂ g | M p=ಧ d N=ರಂ . . ||
+|| S'=ಶ್ರೀ . g'=ವಿ r' n r'=ದ್ಯಾ s' n=ನು d n=ಷ್ಠಾ d p m=ನ P=ಸಂ P=ಸೇ s' n | d=ವಿ p p=ತ m m=ಕ d p=ಲು m | p=ಷ m g=ಹ r g=ರಂ r s n, ||
+# ಮಧ್ಯಮಕಾಲ ಸಾಹಿತ್ಯ
+|| S=ಶೃಂ p=ಗ m=ಗಿ P=ರೀ . g=ಪು M=ರ . . G=ಕ್ಷೇ . m=ತ್ರ P=ಶೋ d=ಭಿ p=ತ | m=ಶಾ g m=ರ P=ದಾ D=ನು m=ಗ್ರ | m=ಹ p=ಪೂ d n=ರ್ಣ S'=ಪಾ S'=ತ್ರಂ ||
+|| s'=ಸಂ r' g'=ಗ m'=ರ g'=ಹಿ r'=ತ s'=ಮು n=ನಿ s'=ಕು R'=ಲೋ r'=ತ್ತುಂ n s'=ಗ g'=ವ r'=ರ s'=ಭ n s'=ಕ್ತ n=ವೃಂ | d p=ದ g'=ವಿ R'=ಶೇ s'=ಷ n=ಸ್ತೋ d | p=ತ್ರ m=ಸ g g=ತ್ಪಾ r r=ತ್ರಂ s n, || ; ಶಂಕರಗುರುಂ (5ನೇ ಸಂಗತಿ)

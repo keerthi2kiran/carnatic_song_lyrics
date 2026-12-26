@@ -1,0 +1,45 @@
+title: ದಾಶರಥೀ ನೀ ಋಣಮು
+by: ತ್ಯಾಗರಾಜ
+raga: ತೋಡಿ
+tala: ಆದಿ
+pages: 44-46
+aro: s r1 g2 m1 p d1 n2 s'
+ava: s' n d p m g r s
+book: 8 ನೇ ಮೇಳ
+note: 2 ಕಳೆ; «ಭುಕ್ತಿ ಮುಕ್ತಿ … ತ್ಯಾಗರಾಜ ಕರಾರ್ಚಿತ» ಸಾಹಿತ್ಯ ಮಾತ್ರ ಕೊಟ್ಟಿದೆ
+= ಪಲ್ಲವಿ
+ದಾಶರಥೀ ನೀ ಋಣಮು ತೀರ್ಪ ನಾ - ತರಮಾ ಪರಮ ಪಾವನ ನಾಮ
+= ಅನುಪಲ್ಲವಿ
+ಆಶ ತೀರ ದೂರ ದೇಶಮುಲನು ಪ್ರ - ಕಾಶಿಂಪ ಜೇಸಿನ ರಸಿಕ ಶಿರೋಮಣಿ
+= ಚರಣ
+ಭಕ್ತಿಲೇನಿ ಕವಿಜಾಲ ವರೇಣ್ಯುಲು - ಭಾವ ಮೆರುಗ ಲೇರನಿ ಕಲಲೋ ಜನಿ
+ಭುಕ್ತಿ ಮುಕ್ತಿ ಕಲ್ಗುನನಿ ಕೀರ್ತನಮುಲ - ಬೋಧಿಂಚಿನ ತ್ಯಾಗರಾಜ ಕರಾರ್ಚಿತ
+%page 44
+# ಪಲ್ಲವಿ
+|| . . S=ದಾ {. n,} G=ಶ {g=ರ r R} G=ಥೇ . . . g=ನೀ r | r S s=ಋ d=ಣ p=ಮು M=ದೀ | M=ರ್ಪ {M=ನಾ . g} {g r R} . {p m} ||
+* ಮೊದಲ ಭಾಗದಲ್ಲಿ 17 ಅಕ್ಷರ ಇತ್ತು: «ಥೇ» ನಂತರದ ವಿಸ್ತರಣೆ ಒಂದು ಅಕ್ಷರ ಕಡಿಮೆ ಮಾಡಿದೆ / the first part had 17 units, the hold after ಥೇ made one unit shorter
+--
+|| {g r s n,} {{S=ದಾ r s}} {n, d, D,} {. . G=ಶ g=ರ r s r} {g=ಥೇ m} {{P d p}} {{M p m}} {m g} G {s=ನೀ r g m} | P . {p=ಋ d N=ಣ} {p=ಮು d m P=ದೀ .} | . . {d=ಋ p p=ಣ m=ಮು} G . {p=ದೀ m} ||
+! ಮೊದಲ ಭಾಗದಲ್ಲಿ 16 ರ ಬದಲು 17 ಅಕ್ಷರ ಇದೆ, ಮುದ್ರಣದಂತೆ ಬಿಟ್ಟಿದೆ; ಕೊನೆಯ ಭಾಗದಲ್ಲಿ ಎರಡು ಅಕ್ಷರ ಕಡಿಮೆ, ಮೊದಲಲ್ಲಿ ವಿಸ್ತರಣೆ ಸೇರಿಸಿದೆ, ಅಲ್ಲಿ ಸಾಹಿತ್ಯ ಮತ್ತೆ ಮುದ್ರಣವಾದಂತಿದೆ / the first part has 17 units in place of 16, left as printed; the last part is two units short, a rest added at its start, and its words look printed twice
+%page 45
+|| {g r s n,} s=ತ s=ರ s=ಮಾ n, G . . . {N=ಪ . D=ರ .} P=ಮ | . . {D=ಪಾ . n} {s' n=ವ d n} {n=ನ d M} | M {M=ನಾ . g} {g r R} . {p=ಮ m} ||
+! ಮೊದಲ ಭಾಗದಲ್ಲಿ ಮೂರು ಅಕ್ಷರ ಕಡಿಮೆ: «ಗಾ» ಆದಮೇಲೆ ವಿಸ್ತರಣೆ ಸೇರಿಸಿದೆ; ಕೊನೆಯ ಭಾಗದ ಮೊದಲ «ಮ» ಮೊದಲ ಸಾಲಿನಂತೆ ದೀರ್ಘ ಮಾಡಿದೆ / the first part is three units short, a hold added after the long ga; the first ma of the last part made long as in the first line
+* ಮೊದಲ ಭಾಗದ ಕೊನೆಯ «ಪಾ»: ಕೆಳಗಿನ ಅಡಿಗೆರೆ «ನೀ, ಧಾ,» ವರೆಗೆ ತೆಗೆದುಕೊಂಡಿದೆ / the line under N , D , P taken up to D ,
+|| {g r s n,} || ; ದಾಶರಥಿ
+# ಅನುಪಲ್ಲವಿ
+|| . d=ಆ D=ಶ P=ದೀ . {d N .} D=ರಾ . . {d=ದೂ n s' n d p} | {d=ರ n} {d d M} p=ದೇ d n=ಶ S'=ಮು | {s'=ಲ r' s' r'} {n=ನು S' .} . . . . ||
+* «ದ ನೀ» ಅರ್ಧ ಅಕ್ಷರ ಕಡಿಮೆ: «ನೀ» ಉದ್ದ ಮಾಡಿದೆ / d N is half a unit short, the ni lengthened
+--
+|| . d=ಆ D=ಶ P=ದೀ . {d n} D=ರಾ . . {d=ದೂ n} {{S' r' s'}} {n=ರ d p m} | . . . p=ದೇ d n=ಶ S'=ಮು | {s'=ಲ r' s' r'} {n=ನು S' .} . . . s'=ಪ್ರ ||
+* ಮೊದಲ ಅರ್ಧ ಮುದ್ರಣದಲ್ಲಿ ಖಾಲಿ, ಮೇಲಿನ ಸಾಲಿನಂತೆ; ತಾಳಕ್ಕೆ «ದ ನೀ» ಯ «ನೀ» ಹ್ರಸ್ವ ಮಾಡಿದೆ / the first half is blank in the print, taken from the line above; the ni of d N made short to fit the tala
+|| {S'=ಕಾ . r'} g' g'=ಶಿಂ r' s'=ಪ S'=ಜೇ S' {s' n} {{S' r' s'}} {s' n P=ಸಿ} D=ನ | . {d=ರ n} S'=ಸಿ {s'=ಕ n D} P=ಶಿ | . {g=ರೋ m d n} {{S' r' s'}} {n d m g} {r=ಮ g p m} ||
+|| {g=ಣಿ r s n,} || ; ದಾಶರಥೇ
+* ಕೊನೆಯ «ನಿ»: ಸ್ಥಾಯಿಯ ಚುಕ್ಕೆ ಮುದ್ರಣದಲ್ಲಿ ಇಲ್ಲ, ಸೇರಿಸಿದೆ / octave dot missing in the print, added
+# ಚರಣ
+|| . . . . . P=ಭ d=ಕ್ತಿ P=ಲೇ P=ನಿ p=ಕ M=ವಿ {{P d p}} | m P m=ಜಾ d p=ಲ {p=ವ m m g} | {g=ರೇ m p d N} . . d=ಣ್ಯು P=ಲು ||
+! ಮೊದಲ ಭಾಗದಲ್ಲಿ ಐದು ಅಕ್ಷರ ಕಡಿಮೆ: ಮೊದಲಲ್ಲಿ ವಿಸ್ತರಣೆ ಸೇರಿಸಿದೆ, «ಮಾ» ಕೆಳಗಿನ ಅಡಿಗೆರೆ ತೆಗೆದಿದೆ / the first part is five units short: rest added at its start, and the line under the long ma left out
+--
+|| . . . . . P=ಭ d=ಕ್ತಿ P=ಲೇ {p=ನಿ d n S' .} {p=ಕ d m=ವಿ P .} | . . . m=ಜಾ d p=ಲ {p=ವ m m g} | {g=ರೇ m p d N} . . d=ಣ್ಯು P=ಲು ||
+%page 46
+|| . . . m=ಭಾ d p=ವ M=ಮೆ G=ರು {{M=ಗ p d}} {{P . d}} {p=ಲೇ m G} R | {s g r s r n, R=ದ} r=ನಿ g=ಕ M=ಲ | {p=ಲೋ d n d d p p m} {{P=ಜ . d}} {{P . d}} m=ನೀ p || ; ಭುಕ್ತಿ ಮುಕ್ತಿ ಗಲ್ಗುನನಿ
+* ಮೊದಲ ಭಾಗದ ಮೊದಲಿನ «,»: ತಾಳಕ್ಕೆ ಮೂರು ಅಕ್ಷರ / the opening rest taken as three units to fit the tala

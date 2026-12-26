@@ -1,0 +1,42 @@
+title: ಮಗುವ ಮರುಲುಕೊನ್ನದಿರಾ
+by: ಎಚ್. ಯೋಗನರಸಿಂಹಂ
+raga: ಅಮೃತವರ್ಷಿಣಿ
+tala: ಆದಿ
+pages: 41-43
+aro: s g3 m2 p n3 s'
+ava: s' n3 p m2 g3 s
+book: ತಾನವರ್ಣ; ಮೇಳ ೬೬
+= ಪಲ್ಲವಿ
+ಮಗುವ ಮರುಲುಕೊನ್ನದಿರಾ
+ಪಗಲುರೇಯು ನೀದೇ ಕಲವರಮು
+= ಅನುಪಲ್ಲವಿ
+ಸಗಮೈನದಿರಾ ಮೇನು
+ನಗಧರ! ಕರುಣಿಂಚರಾ!
+= ಚರಣ
+ವಗಕಾಡ! ರಾ ರಾ ದೇವ!
+%page 41
+# ಪಲ್ಲವಿ
+|| M=ಮ G=ಗು S=ವ . . (2s=ಮ g (2g=ರು s n,=ಲು p, N, | p,=ಕೊ n, s G g s g | g=ನ್ನ m g S=ದಿ n,=ರಾ s g ||
+|| p=ಪ m (3g=ಗ m g (3s=ಲು g s N,=ರೇ s g m=ಯು g ~M | ~n=ನೀ . . p=ದೇ m p m=ಕ p | n=ಲ p p=ವ m g=ರ m g=ಮು s ||
+%page 42
+# ಅನುಪಲ್ಲವಿ
+|| S=ಸ G=ಗ ~M=ಮೈ . . p g M P=ನ . . | p=ದಿ n n p p=ರಾ m ~M | p=ಮೇ n s' n p p=ನು m p ||
+|| p=ನ n S' n=ಗ s' G' s'=ಧ g' g' s' s'=ರ n p n | s'=ಕ g' n=ರು s' p=ಣಿಂ n m p | s=ಚ g m p m g=ರಾ s n, ||
+# ಚಿಟ್ಟೆಸ್ವರ
+|| S . n, . . S . G . m g ~M | g (2s N, s g m p | g m p (2n P . . ||
+|| (2n P s' n s' n s' g' S' s' g' s' N | n s' n P s' N | p M g s n, s g || ; ಮಗುವ
+# ಚರಣ
+|| N=ವ S'=ಗ n=ಕಾ . . . p n s' n p m g (2m | G=ಡ . . . . g=ರಾ m | g S=ರಾ G=ದೇ M p=ವ ||
+%page 43
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೧
+|| N . . . . S' . . N . . P | M G . . M | G S . g m p || ; ವಗ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೨
+|| P m P m g m P m G s n, (2s | P, n, s P s' n | (2s' P ~N s' n p || ; ವಗ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೩
+|| g m p m p m m g n, n, s n, s n, n, p, | n, s g m p n s' g' | m' g' s' n p n m p || ; ವಗ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೪
+|| G . m g s n, s ~n, . . n, g s n, p, | ~G . m G p m | G n p m ~G s ||
+|| ~G m P n p s' n p n s' n p n s' | G' g' s' g' (2s' N | n s' n n p n s' g' || ; ವಗ
+# ಎತ್ತುಗಡೆ ಸ್ವರ ೫
+|| (2n P (1M (1G s ~N, . (2s G ~M | p ~N . m (2p N | (2n P S' n P ||
+|| n S' P n S' s' G' m' g' (2s' N | s' g' S' n P (2m | G s ~G ~M p || ; ವಗ
