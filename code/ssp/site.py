@@ -177,6 +177,9 @@ def attach(by_file):
     for ssp_id, name in matches().items():
         if name not in by_file:
             raise SystemExit(f"ssp/matches.json: there is no page called {name}")
+        # join_nasals reads the lyrics to tell which of two nasals is right.
+        pieces[ssp_id]["_lyrics"] = re.sub(r"<[^>]+>", " ", " ".join(
+            by_file[name].get(part + "_kannada") or "" for part in ("Pallavi", "Anupallavi", "Charanam")))
         by_file[name].setdefault("ssp", []).append(pieces[ssp_id])
 
 

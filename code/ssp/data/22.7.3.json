@@ -1,4 +1,4 @@
-{"id": "22.7.3", "checked": false,
+{"id": "22.7.3", "checked": false, "edited": true,
  "source": {"book": "I", "pdf": "ssp_cakram1-4.pdf", "pages": [546, 547]},
  "type": "kīrtana",
  "tala": "jhaṁpa tāḷa",
@@ -200,7 +200,7 @@
    {"bar": "||"}]},
   {"page": 547, "line": [
    {"s": "M", "w": "siṁ"},
-   {"s": "N", "pre": "/", "w": "dhū"},
+   {"s": "N", "pre": "/", "w": "dhū", "kn": "ದೂ"},
    {"s": "d", "w": "ra"},
    {"s": "N", "pre": "/", "g": ["∼"], "w": "ka"},
    {"bar": "|"},

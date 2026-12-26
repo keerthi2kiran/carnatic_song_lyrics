@@ -491,7 +491,8 @@ def even_speed(notes, by_syllable, dash_beats=False):
     bar to bar in a line without one: every swara and dot of that part takes the
     same time, the fastest in it, so the beats can be counted. A swara
     held for two of those is written long (ಸಾ), and each one more is a dot. His "-"
-    takes no time and only spaces the swaras, so it goes; with dash_beats it holds
+    takes no time and only groups the swaras: it is shown, and the underline breaks
+    there; with dash_beats it holds
     the swara before it one beat more (a dot where none comes before it in the
     part). The fastest speed so made
     is one underline: swaras under two lines are a quick phrase sung inside the beat,
@@ -525,6 +526,10 @@ def even_speed(notes, by_syllable, dash_beats=False):
             speed += 1
         spaced = False
         for note, length in zip(part, lengths):
+            if note["s"] == "-" and not dash_beats:     # shown, with no line under it
+                out.append({**note, "u": 0})
+                spaced = False
+                continue
             if note.get("u", 0) >= 2:
                 out.append({**note, "g": note.get("g") or spaced})
                 spaced = False
@@ -622,9 +627,16 @@ def written_blocks(data, kannada, name=""):
 FILE_LABELS = {"htm": "Web page", "pdf": "PDF", "doc": "Word"}
 
 
+# Shivkumar's own files are linked where he keeps them; no copies are kept here.
+SHIVKUMAR = "https://www.shivkumar.org/music/"
+# Named in notations.json, but not on his site (checked December 2026).
+NOT_ON_HIS_SITE = {"Nannukannathalli.htm", "varnams__ChaarukesiVarnam.htm", "varnams__ChaarukesiVarnam.pdf"}
+
+
 def notation_links(notation):
-    links = [f'<a href="notation/{quote(notation["files"][kind])}">{label}</a>'
-             for kind, label in FILE_LABELS.items() if kind in notation["files"]]
+    files = notation["files"]
+    links = [f'<a href="{SHIVKUMAR}{quote(files[kind].replace("__", "/"))}" target="_blank" rel="noopener">{label}</a>'
+             for kind, label in FILE_LABELS.items() if kind in files and files[kind] not in NOT_ON_HIS_SITE]
     return " · ".join(links)
 
 
@@ -876,6 +888,14 @@ def versioned(name):
     return f"static/{name}?v={hashlib.md5(text.encode('utf-8')).hexdigest()[:8]}"
 
 
+def print_brand():
+    """Seen only on paper: logo and address at the top of the first page, and a
+    faint watermark with the address on every page."""
+    logo = "static/img/rasarnava.png"
+    return f"""<div class="print-head"><img src="{logo}" alt="ರಸಾರ್ಣವ"><span lang="kn">{SITE_TITLE}</span><a href="{MAIN_SITE}">rasarnava.org</a></div>
+<div class="print-mark" aria-hidden="true"><img src="{logo}" alt=""><span>rasarnava.org</span></div>"""
+
+
 def page(title, body, scripts, body_class):
     scripts = ["search.js", "header.js"] + [name for name in scripts if name != "search.js"]
     tags = "".join(f'<script src="{versioned(name)}" defer></script>\n' for name in scripts)
@@ -889,6 +909,7 @@ def page(title, body, scripts, body_class):
 <script src="{versioned("prefs.js")}"></script>
 {tags}</head>
 <body class="{body_class}">
+{print_brand()}
 {body}
 {site_footer()}
 </body>

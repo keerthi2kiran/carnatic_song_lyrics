@@ -54,6 +54,73 @@
     });
   });
 
+  // Printing: the whole page (every tab and the meanings), or only the open tab
+  // (its lyrics and notation). The browser's own print command gives the whole page.
+  var tools = document.querySelector(".bar .tools");
+  var onlyTab = false;
+  var opened = [];
+
+  addEventListener("beforeprint", function () {
+    document.body.classList.toggle("print-tab", onlyTab);
+    document.body.classList.toggle("print-all", !onlyTab);
+    panels.forEach(function (p) {
+      var tab = document.getElementById(p.getAttribute("aria-labelledby"));
+      p.dataset.title = panels.length > 1 && tab ? tab.textContent : "";
+    });
+    if (!onlyTab) {
+      opened = Array.prototype.slice.call(document.querySelectorAll("main details:not([open])"));
+      opened.forEach(function (d) { d.open = true; });
+    }
+  });
+  addEventListener("afterprint", function () {
+    document.body.classList.remove("print-tab", "print-all");
+    opened.forEach(function (d) { d.open = false; });
+    opened = [];
+    onlyTab = false;
+  });
+
+  function print(tabOnly) {
+    onlyTab = tabOnly;
+    window.print();
+  }
+
+  if (tools && window.HTMLDialogElement) {
+    var dialog = document.createElement("dialog");
+    dialog.className = "print-choice";
+    dialog.innerHTML = '<form method="dialog"><h2><span lang="kn">ಮುದ್ರಿಸಿ</span> · Print</h2>' +
+      '<button value="tab"></button><button value="all">Whole page</button>' +
+      '<button value="">Cancel</button></form>';
+    document.body.appendChild(dialog);
+    dialog.addEventListener("close", function () {
+      var choice = dialog.returnValue;
+      if (choice) setTimeout(function () { print(choice === "tab"); }, 50);
+    });
+
+    var ask = function () {
+      var tab = tabs.filter(function (t) { return t.getAttribute("aria-selected") === "true"; })[0];
+      if (!tab) return print(false);
+      var panel = document.getElementById(tab.getAttribute("aria-controls"));
+      var what = panel.querySelector(".notation, .written") ? "lyrics and notation" : "lyrics";
+      dialog.querySelector('[value="tab"]').textContent = tab.textContent + " — " + what + " only";
+      dialog.returnValue = "";
+      dialog.showModal();
+    };
+
+    var button = document.createElement("button");
+    button.type = "button";
+    button.textContent = "\u2399";
+    button.title = "ಮುದ್ರಿಸಿ / Print";
+    button.setAttribute("aria-label", "Print");
+    button.addEventListener("click", ask);
+    tools.insertBefore(button, tools.firstChild);
+    addEventListener("keydown", function (event) {
+      if ((event.ctrlKey || event.metaKey) && !event.shiftKey && event.key.toLowerCase() === "p") {
+        event.preventDefault();
+        ask();
+      }
+    });
+  }
+
   // A way back to the search you came from, when there is one.
   var back = document.querySelector(".crumbs .back");
   var from = document.referrer.split("?");

@@ -87,8 +87,8 @@ function nextOpen() {
 
 // ---- the box --------------------------------------------------------------
 
-const LETTERS = { s: "ಸ", r: "ರಿ", g: "ಗ", m: "ಮ", p: "ಪ", d: "ಧ", n: "ನಿ",
-                  S: "ಸಾ", R: "ರೀ", G: "ಗಾ", M: "ಮಾ", P: "ಪಾ", D: "ಧಾ", N: "ನೀ" };
+const LETTERS = { s: "ಸ", r: "ರಿ", g: "ಗ", m: "ಮ", p: "ಪ", d: "ದ", n: "ನಿ",
+                  S: "ಸಾ", R: "ರೀ", G: "ಗಾ", M: "ಮಾ", P: "ಪಾ", D: "ದಾ", N: "ನೀ" };
 const SWARA_KEYS = ["s", "r", "g", "m", "p", "d", "n"];
 const isBar = (it) => "bar" in it;
 const isLong = (it) => /^[A-Z]$/.test(it.s || "");

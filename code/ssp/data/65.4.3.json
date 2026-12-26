@@ -1,4 +1,4 @@
-{"id": "65.4.3", "checked": false,
+{"id": "65.4.3", "checked": false, "edited": true,
  "source": {"book": "III", "pdf": "ssp_7to12.pdf", "pages": [242, 243]},
  "type": "kīrtana",
  "tala": "jhaṁpa tāḷa",
@@ -300,7 +300,7 @@
   {"page": 243, "line": [
    {"s": "s", "o": 1, "u": 1, "w": "sa"},
    {"s": "r", "o": 1, "u": 1, "w": "kṙ"},
-   {"s": "s", "o": 1, "u": 1, "w": "ta"},
+   {"s": "s", "o": 1, "u": 1, "w": "ta", "kn": "ದ"},
    {"s": "n", "u": 1, "w": "sa"},
    {"s": "s", "u": 1, "w": "kṙ"},
    {"s": "n", "podi": 1, "u": 1},

@@ -1,4 +1,4 @@
-{"id": "29.12.2", "checked": false,
+{"id": "29.12.2", "checked": false, "edited": true,
  "source": {"book": "II", "pdf": "ssp_cakram5-6.pdf", "pages": [316, 317]},
  "type": "kīrtana",
  "tala": "rūpaka tāḷa",
@@ -74,7 +74,7 @@
    {"bar": "|"},
    {"s": "m", "g": ["w"], "w": "kau"},
    {"s": "P"},
-   {"s": "m", "w": "sthu"},
+   {"s": "m", "w": "sthu", "kn": "ಸ್ತು"},
    {"s": "m", "g": ["∵"], "w": "bha"},
    {"bar": "||"}]},
   {"page": 316, "line": [

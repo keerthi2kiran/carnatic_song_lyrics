@@ -97,6 +97,96 @@ def nasals_before_stops(sung):
                 cell[i] = cell[i][:-1] + "ṁ"    # "raṅ ga", "kā n ti"
             # after a consonant ("zhn") the nasal stays a letter
 
+# The book draws a syllable out by printing its vowel again, under the next
+# swara ("ta a a") or inside one cell ("muuu"). Kannada shows a dot for each.
+LENGTH = {"a": "a", "ā": "a", "i": "i", "ī": "i", "u": "u", "ū": "u", "e": "e", "ē": "e", "o": "o", "ō": "o"}
+# The same vowel again, short or long, or a repeated ṁ.
+AGAIN = re.compile("([aā])([aā]+)|([iī])([iī]+)|([uū])([uū]+)|([eē])([eē]+)|([oō])([oō]+)|(ṁ)(ṁ+)")
+
+
+def held_vowels(word, last):
+    """(word with a dot for each vowel that only goes on, the vowel now sounding).
+    last is the vowel sounding before this syllable. A single vowel that opens a
+    syllable with a consonant after it stays: it may start a word ("a kṣi")."""
+    text = unicodedata.normalize("NFC", word)
+    low = text.lower()
+    lead = 0
+    while last and lead < len(low) and LENGTH.get(low[lead]) == last and low[lead:lead + 2] not in ("ai", "au"):
+        lead += 1
+    if lead and (lead > 1 or all(c in NASAL for c in low[lead:])):
+        dots, text = "·" * lead, text[lead:]
+    else:
+        dots = ""
+
+    def again(match):
+        first, rest = [g for g in match.groups() if g]
+        return first + "·" * len(rest)
+
+    text = dots + AGAIN.sub(again, text)
+    sounding = [LENGTH[c] for c in low if c in LENGTH]
+    return text, sounding[-1] if sounding else last
+
+
+AKSHARA = re.compile("(?:[ಕ-ಹೞಱ]಼?್)*(?:[ಕ-ಹೞಱ]಼?(?:[ಾ-ೌ]|್)?|[ಅ-ಔ])[ಂಃ]?")
+LENGTH = str.maketrans({"ಆ": "ಅ", "ಈ": "ಇ", "ಊ": "ಉ", "ಏ": "ಎ", "ಓ": "ಒ",
+                        "ೀ": "ಿ", "ೂ": "ು", "ೇ": "ೆ", "ೋ": "ೊ", "ಾ": None, "ಂ": None})
+
+
+def sung_aksharas(text):
+    """The aksharas of a word or line, without the vowels that only draw one out."""
+    return [a for a in AKSHARA.findall(text) if not re.fullmatch("[ಅ-ಔ]ಂ?", a)]
+
+
+def follow_lyrics(data, words, key):
+    """A syllable closed with ṁ, then a syllable that is only a nasal (printed m or
+    ṁ, shown blank or ಮ್). The lyrics (data["_lyrics"], set by ssp.site.attach)
+    say how the word ends: in ಮ್, or running into the next as ಮ, the syllable
+    before is left open and ಮ್ is shown (ಕರ ಮ್); in ಂ it keeps the ṁ and a dot
+    follows (ಕರಂ ·). Where the place is not found in the lyrics nothing changes."""
+    lyric = sung_aksharas(data.get("_lyrics", ""))
+    if not lyric:
+        return
+    plain = [a.translate(LENGTH) for a in lyric]
+    sung, before = [], None                 # aksharas so far; the last syllable
+    for block in data["blocks"]:
+        if "line" not in block:
+            sung, before = [], None
+            continue
+        for item in block["line"]:
+            if id(item) not in words:
+                continue
+            cell = words[id(item)][1]
+            printed = unicodedata.normalize("NFC", item[key]).split()
+            for i, word in enumerate(cell):
+                bare = printed[i].strip("·.").lower() if i < len(printed) else ""
+                nasal = bare in ("m", "ṁ", "mṁ") and word.strip("·") in ("", "m")
+                if nasal and before and before[0][before[1]].rstrip("·").endswith("ṁ"):
+                    found = {}              # "ಂ" or "ಮ್" -> longest match before it
+                    for n, a in enumerate(lyric):
+                        if a.endswith("ಂ"):
+                            kind, end = "ಂ", n + 1
+                        elif a == "ಮ್" or a.startswith("ಮ") and not a.startswith("ಮ್"):
+                            kind, end = "ಮ್", n
+                        else:
+                            continue
+                        k = 0
+                        while k < min(end, len(sung)) and plain[end - 1 - k] == sung[-1 - k]:
+                            k += 1
+                        found[kind] = max(k, found.get(kind, 0))
+                    m, dot = found.get("ಮ್", 0), found.get("ಂ", 0)
+                    if max(m, dot) >= 2 and m != dot:
+                        if m > dot:
+                            target, j = before
+                            target[j] = re.sub("ṁ(?=·*$)", "", target[j])
+                            cell[i] = "m"
+                        elif "m" in bare:
+                            cell[i] = "·"
+                    continue
+                if word.strip("·"):
+                    sung += [a.translate(LENGTH) for a in sung_aksharas(kannada.text(word))]
+                    before = (cell, i)
+
+
 def join_nasals(data):
     """The book often prints a held anusvara as its own syllable: "li ṁ ga ṁ ṁ".
     In Kannada the first ṁ joins the syllable before it if that ends in a vowel
@@ -157,8 +247,55 @@ def join_nasals(data):
                     consonant = (cell, i) if bare != "m" and parts and \
                         all(u in kannada.CONSONANTS for u in parts) else None
                     last = (cell, i) if ends_in_vowel(word) else None
+        last = before = None        # the vowel sounding, and the syllable it began in
+        for block in data["blocks"]:
+            if "line" not in block:
+                last = before = None
+                continue
+            for item in block["line"]:
+                if id(item) not in words:
+                    continue
+                cell = words[id(item)][1]
+                for i, word in enumerate(cell):
+                    if not word or word in HELD:
+                        continue
+                    held, last = held_vowels(word, last)
+                    # "a ṁ": the ṁ of a held vowel closes the syllable that began it.
+                    if before and held.lstrip("·") in NASAL and held.startswith("·"):
+                        target, j = before
+                        if not target[j].rstrip("·").endswith(NASAL):
+                            target[j] += "ṁ"
+                        held = held[:-1]
+                    cell[i] = held
+                    if held.strip("·"):
+                        before = (cell, i)
+        # A held ṁ after a syllable that already ends in the nasal is that nasal,
+        # not a second one: ರಮ್ + ಂ is ರಂ, a lone ಮ್ + ಂ closes the syllable before,
+        # and ṁ before a doubled n or m is dropped (ಯು·ನ್ನ).
+        before = None
+        for block in data["blocks"]:
+            if "line" not in block:
+                before = None
+                continue
+            for item in block["line"]:
+                if id(item) not in words:
+                    continue
+                cell = words[id(item)][1]
+                for i, word in enumerate(cell):
+                    if word in ("mṁ", "nṁ"):
+                        if before:
+                            target, j = before
+                            if target[j][-1:] in VOWEL_ENDS:
+                                target[j] += "ṁ"
+                        cell[i] = "·"
+                        continue
+                    word = re.sub(r"(?<=[aāiīuūeēoō])[mn]ṁ(?=·*$)", "ṁ", word)
+                    cell[i] = re.sub(r"ṁ(?=nn|mm)", "", word)
+                    if cell[i].strip("·"):
+                        before = (cell, i)
+        follow_lyrics(data, words, key)
         for item, cell in words.values():
-            item["_k" + key] = " ".join("·" if w == "·" else kannada.text(w) for w in cell if w)
+            item["_k" + key] = " ".join(w if w and not w.strip("·") else kannada.text(w) for w in cell if w)
 
 
 def by_capitals(data):

@@ -1,4 +1,4 @@
-{"id": "51.0.2", "checked": false,
+{"id": "51.0.2", "checked": false, "edited": true,
  "source": {"book": "III", "pdf": "ssp_7to12.pdf", "pages": [117, 118, 119]},
  "type": "kīrtana",
  "tala": "ādi tāḷa",
@@ -111,7 +111,7 @@
    {"s": "g", "w": "ṇi"},
    {"bar": "||"}]},
   {"page": 118, "line": [
-   {"s": "g", "g": ["⋎"], "u": 1, "w": "ca"},
+   {"s": "g", "g": ["⋎"], "u": 1, "w": "ca", "kn": "ಶ"},
    {"s": "r", "u": 1},
    {"s": "g", "g": ["∼"], "w": "ba"},
    {"s": "m", "pre": "/", "g": ["⋎"], "w": "ḷī"},

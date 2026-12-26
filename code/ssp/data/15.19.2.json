@@ -1,4 +1,4 @@
-{"id": "15.19.2", "checked": false,
+{"id": "15.19.2", "checked": false, "edited": true,
  "source": {"book": "I", "pdf": "ssp_cakram1-4.pdf", "pages": [274, 275, 276]},
  "type": "kīrtana",
  "tala": "dhruva tāḷa",
@@ -218,7 +218,7 @@
    {"s": "G", "w": "ra"},
    {"s": "g", "w": "kṙ"},
    {"bar": "|"},
-   {"s": "R", "pre": "\\", "w": "ṣā"},
+   {"s": "R", "pre": "\\", "w": "ṣā", "kn": "ಶಾ"},
    {"s": "S", "w": "nō"},
    {"bar": "||"}]},
   {"page": 275, "line": [

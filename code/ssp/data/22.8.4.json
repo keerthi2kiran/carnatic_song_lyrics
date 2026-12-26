@@ -1,4 +1,4 @@
-{"id": "22.8.4", "checked": false,
+{"id": "22.8.4", "checked": false, "edited": true,
  "source": {"book": "I", "pdf": "ssp_cakram1-4.pdf", "pages": [555, 556]},
  "type": "daru",
  "tala": "rūpaka tāḷa",
@@ -246,7 +246,7 @@
   {"page": 556, "line": [
    {"s": "g", "g": ["w"], "u": 1, "w": "ma"},
    {"s": "M", "u": 1, "w": "naṁ"},
-   {"s": "r", "g": ["w"], "u": 1, "w": "pu"},
+   {"s": "r", "g": ["w"], "u": 1, "w": "pu", "kn": "ಬು"},
    {"bar": "|"},
    {"s": "G", "u": 1, "w": "tō"},
    {"s": "s", "g": ["w"], "u": 1, "sp": 1, "w": "ni"},

@@ -2,6 +2,50 @@
 
 All 417 songs' notations are now in Kannada, except Alamelu Manga Nee, with his English notation below. Nothing is committed or pushed yet.
 
+## Open tasks and review links (26 December 2026)
+
+| What is open | Where |
+|---|---|
+| Commit and push the main folder; it has uncommitted editor changes | point 1 |
+| Publish the `kannada-books` branch | point 20 |
+| Questions on the typed books | points 16-19 |
+| Check the typed books | the links below |
+| Send the Honnappa review site to your guru, then apply the corrections | <https://claude.ai/artifact/JwhLwe1ziQBB7PuNcrouSN> |
+| Finish Veene Sheshanna (6 of 53), then other books | points 27, 31 |
+| Review the lyrics check findings | point 32 |
+| SSP notation: its own list | `code/ssp/OPEN_POINTS.md` |
+
+A link works only while its program is running. Start it from the repository folder with the command shown. Port 8024 is used by another session.
+
+| Link | What | State | Start |
+|---|---|---|---|
+| <http://localhost:8001/> | Main site editor (lyrics and notation) | - | `python -B code/editor/server.py 8001` |
+| <http://localhost:8002/> | Kriti Shataka | checked; on the site | `python -B code/shataka/editor.py 8002 --no-browser` |
+| <http://localhost:8003/> | Sudhasagara (88) | points 16-18, 21 | `python -B code/sudhasagara/editor.py 8003 --no-browser --book sudhasagara` |
+| <http://localhost:8004/> | Navaratnamale (15) | point 23 | `python -B code/sudhasagara/editor.py 8004 --no-browser --book navaratnamale` |
+| <http://localhost:8005/> | Gururayara (24) | to check | `python -B code/sudhasagara/editor.py 8005 --no-browser --book gururaya` |
+| <http://localhost:8006/> | Sukriti (11) | to check | `python -B code/sudhasagara/editor.py 8006 --no-browser --book sukriti` |
+| <http://localhost:8007/> | Harapurisha (72) | to check | `python -B code/sudhasagara/editor.py 8007 --no-browser --book harapurisha` |
+| <http://localhost:8008/> | Navagraha (9) | to check | `python -B code/sudhasagara/editor.py 8008 --no-browser --book navagraha` |
+| <http://localhost:8009/> | Vasudeva Manjari 3 (8) | point 22 | `python -B code/sudhasagara/editor.py 8009 --no-browser --book vasudeva3` |
+| <http://localhost:8010/> | Kovur (10) | you reviewed up to here | `python -B code/sudhasagara/editor.py 8010 --no-browser --book kovur` |
+| <http://localhost:8011/> | Navaratri (9) | to check | `python -B code/sudhasagara/editor.py 8011 --no-browser --book navaratri` |
+| <http://localhost:8012/> | Swati 2 (12) | to check | `python -B code/sudhasagara/editor.py 8012 --no-browser --book swati2` |
+| <http://localhost:8013/> | Bhakti Sudha (16) | to check | `python -B code/sudhasagara/editor.py 8013 --no-browser --book bhaktisudha` |
+| <http://localhost:8014/> | Ramaratnam (13) | to check | `python -B code/sudhasagara/editor.py 8014 --no-browser --book ramaratnam` |
+| <http://localhost:8015/> | Lakshmiramana (62) | to check | `python -B code/sudhasagara/editor.py 8015 --no-browser --book lakshmiramana` |
+| <http://localhost:8016/> | Mayuram (23) | to check | `python -B code/sudhasagara/editor.py 8016 --no-browser --book mayuram` |
+| <http://localhost:8017/> | Visesha (25) | to check | `python -B code/sudhasagara/editor.py 8017 --no-browser --book visesha` |
+| <http://localhost:8018/> | Meenakshisuta 2 (18) | to check | `python -B code/sudhasagara/editor.py 8018 --no-browser --book meenakshisuta2` |
+| <http://localhost:8019/> | Alapana (19) | to check | `python -B code/sudhasagara/editor.py 8019 --no-browser --book alapana` |
+| <http://localhost:8020/> | Copy of the site with the first eight books (branch `kannada-books`) | point 20 | `python -m http.server 8020 --bind 127.0.0.1` in `carnatic_song_lyrics-books/docs` |
+| <http://localhost:8021/> | Todi (32) | to check; point 28 | `python -B code/sudhasagara/editor.py 8021 --no-browser --book todi` |
+| <http://localhost:8022/> | Gita-Kusumanjali (36) | to check; point 29 | `python -B code/sudhasagara/editor.py 8022 --no-browser --book gitakusumanjali` |
+| <http://localhost:8023/> | Sadasiva Rao (48) | to check; does file 43 belong to 42? | `python -B code/sudhasagara/editor.py 8023 --no-browser --book sadashivarao` |
+| <http://localhost:8025/> | Honnappa Bhagavatar (101) | with your guru | `python -B code/sudhasagara/editor.py 8025 --no-browser --book omkara` |
+| <http://localhost:8026/> | Kirtana Darpana 1 (65) | to check | `python -B code/sudhasagara/editor.py 8026 --no-browser --book darpana1` |
+| <http://localhost:8027/> | Kirtana Darpana 2 (185) | to check | `python -B code/sudhasagara/editor.py 8027 --no-browser --book darpana2` |
+
 ## Decisions for you
 
 1. Commit and push to main?
@@ -143,3 +187,101 @@ wrong scales were found (Athana, then more), every scale was rechecked:
   where checked by hand (BY_HAND in code/raga_scales.py).
 - Songs with SSP notation show SSP's own mūrcchana instead (see
   code/ssp/OPEN_POINTS.md).
+
+## Books typed from scans (added 25 December 2026)
+
+17 books, 434 pieces, each in its own folder in `code/`. The first eight
+(Sudhasagara to Kovur, 237 pieces) are ready on the local branch
+`kannada-books`, in the separate copy `carnatic_song_lyrics-books`. Nothing of
+this is pushed or merged.
+
+### Decisions for you
+
+16. ವಾಸುದೇವನ ನೆನೆದು (Sudhasagara 10): the book gives Vijaya Dasa. The site has
+    nearly the same song, ಈ ಶರೀರದ ಭ್ರಾಂತಿ (Kriti Shataka 17), under Purandara
+    Dasa, and the book says it is also sung with Purandara's ankita. Put it on
+    that page with a note, or keep a page of its own (as now)?
+17. ತಂದೆಯಾಗಿ ತಾಯಿಯಾಗಿ, suladi (Sudhasagara 75): the book gives Vyasaraya. The
+    site has it from Sangita Sampradaya Pradarshini under Purandara Dasa. The
+    same question.
+18. ಹಸುಗಳ ಕರೆವ ಧ್ವನಿ (Sudhasagara 78): its notation is on the site's SSP page
+    titled "ಹಹೂಕಳ", which looks like a misreading. Correct that title?
+19. Raga names: ಹನುಮತೋಡಿ is listed as Thodi, ಭೂಪಾಳಿ as Bhupalam, and ಜಂಜೋಟಿ,
+    ಜುಂಜೋಟಿ, ಝುಂಝೂಟಿ and ಝುಂಝೋಟಿ as Janjooti. ಹಿಂದುಸ್ಥಾನಿ ಕಾಪಿ and
+    ಪ್ರಾಚೀನದೇವಗಾಂಧಾರಿ are kept as ragas of their own. All right?
+20. Publish the branch? It also brings to the live Kriti Shataka pages ದ for ಧ
+    and the octave corrections in songs 4, 8 and 13. Before that, copy the eight
+    book folders to the branch again (they are a snapshot) and rebuild.
+
+### Lines to look at in the eight books
+
+21. Sudhasagara 53 ರಾಮನಾಮ ಭಜಿಸಿದವಗೆ, charana line 1: 3¾ units instead of 4, at
+    «ಮೌನಿ» (as saved in the editor).
+22. Vasudeva Manjari 5 ದಾಶರಥೇ (as saved in the editor): anupallavi line 4 has
+    8½ units instead of 8; charana line 6 has 5½ and 9 instead of 6 and 8.
+    Perhaps meant as groups of three.
+23. Navaratnamale 13 ಬಂದನೇನೆ ರಂಗ, at «ಉಂಗುರ»: one unit too many in the print.
+
+### Books not checked yet
+
+24. Eleven books, 265 pieces. The numbers are the songs with a doubt marked in them:
+
+    | Book | Port | Pieces | Songs with doubts |
+    |---|---|---|---|
+    | navaratri | 8011 | 9 | 2, 5, 6, 8 |
+    | swati2 | 8012 | 12 | 15, 20, 22, 23, 24 |
+    | bhaktisudha | 8013 | 16 | 2, 13 |
+    | ramaratnam | 8014 | 13 | 2–10, 12, 13 |
+    | lakshmiramana | 8015 | 62 | 1, 10, 14, 15, 20, 22, 23, 35, 36, 44, 46, 47, 50, 55, 57 |
+    | mayuram | 8016 | 23 | 2, 4–9, 11, 13–18, 20–23 |
+    | visesha | 8017 | 25 | 2, 3, 4, 6, 7, 11, 14, 15, 18, 19, 21–24 |
+    | meenakshisuta2 | 8018 | 18 | 8, 11, 17, 18 |
+    | alapana | 8019 | 19 | 1, 2, 5, 6, 7, 9, 14 |
+    | todi | 8021 | 32 | 3, 4, 5, 6, 8, 11, 12, 13, 22, 25, 28 |
+    | gitakusumanjali | 8022 | 36 | 9, 19, 22, 25, 29, 31, 35 |
+
+25. When these are added: Bhakti Sudha 12 is the same song as Sudhasagara 10, and
+    Bhakti Sudha 2 the same as Sudhasagara 83 (ಸತತ ಗಣನಾಥ).
+
+### Later, when you say so
+
+26. Left out of alapana (Raga Alapana Paddhati): 181 one-line pallavis (printed
+    pages 9–45, one more on 95) and the alankara songs (pages 56–61).
+27. More books from the collection: going on, one after another. What there is and
+    which scans are good: `books/notation-survey.md`.
+28. Todi (Tyagaraja, ed. M. R. Shankaramurthy): the meanings in Kannada are not
+    typed. Some rows are lost in the scan itself: two in song 12, the first two
+    sangatis of song 28, the line ends on printed pages 29–30 (song 11), and many
+    letters on printed page 55 (song 22). Another copy of the book would be needed.
+    Bars left as printed though they do not fit the tala: songs 6, 8, 13, 25, 28.
+    Most of the 32 songs already have a page on the site.
+29. Gita-Kusumanjali (H. Yoganarasimham): the book's own list of corrections (its
+    last page) is followed, with a remark at each place. The notes explaining
+    points of raga and tala (ಟಿಪ್ಪಣಿ) are not typed. Song 35 opens with three phrases
+    without bar lines; left as printed. In song 31 a × stands over two notes; the
+    book does not say what it means.
+30. Chandrasekhara Kriti Ratnamala part 4 (0062) is left out: it holds ten one-line
+    pallavis in rare talas, each worked out in six speeds, and no songs.
+31. Books typed on 26 December 2026, all waiting to be checked against the scans:
+    - Sadasiva Rao (0046, code/sadashivarao, port 8023): complete, songs 1-35 and
+      the appendix (files 36-48; see PROOFREADING.md there; 43 may belong to 42).
+    - Honnappa Bhagavatar, Omkara Nadasudha (0154, code/omkara, port 8025): complete,
+      101 pieces (5 varnas, then kritis 1-96 as files 6-101). The book's own list of
+      corrections is applied. Doubts: files 3, 8, 15, 19, 28, 97. Its own review site
+      for the guru is https://claude.ai/artifact/JwhLwe1ziQBB7PuNcrouSN (made by
+      code/omkara/site.py; not linked from the main site; the user shares it). After
+      corrections: build, run site.py, upload again.
+    - Veene Sheshanna (0047, code/sheshanna): 6 of 53; resume at piece 7, PDF 78.
+      Printed pages 196-197 are missing from the scan.
+    - Kirtana Darpana vol. 1 (111, code/darpana1, port 8026): complete, 65 pieces;
+      14 bars left as printed.
+    - Kirtana Darpana vol. 2 (112, code/darpana2, port 8027, INDEX.md): complete,
+      185 pieces; 158 have every bar right, 27 have 53 flagged bars. Missing from
+      the scan: printed pages 210 and 393-396. Kritis 1-102 were typed one by one;
+      kritis 103-105 and the pieces from 251 on were typed by smaller agents and
+      are rougher (syllable placing in particular, most of all the tillanas
+      311-321). Some scales are blank. talas.json lets an Adi bar of 16 or of 4
+      units pass (for pieces printed that way), so the tala check is looser there.
+
+32. Lyrics check (code/lyrics_check, 26 December 2026): findings are proposals;
+    review report.html, confidence 3 first. See its README.md.

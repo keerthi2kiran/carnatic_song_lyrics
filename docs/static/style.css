@@ -226,14 +226,14 @@ details dd { margin: 0; }
 .row { position: relative; }
 .composers.scroller { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 6px !important; scrollbar-width: none; }
 .composers.scroller li { flex: 0 0 154px; scroll-snap-align: start; }
-.arrow {
+.row > .arrow {
   position: absolute; top: 40%; z-index: 1; width: 44px; height: 44px; padding: 0; border-radius: 50%;
   font-size: 28px; line-height: 1; color: var(--accent); box-shadow: 0 2px 8px rgba(0, 0, 0, .25);
 }
-.arrow.prev { left: -14px; }
-.arrow.next { right: -14px; }
+.row > .arrow.prev { left: -14px; }
+.row > .arrow.next { right: -14px; }
 @media (max-width: 760px) { .composers.scroller { gap: 8px; } .composers.scroller li { flex-basis: 108px; } }
-@media (hover: none) and (max-width: 760px) { .arrow { display: none; } }
+@media (hover: none) and (max-width: 760px) { .row > .arrow { display: none; } }
 
 /* Notation: each column holds a swara with its syllable below. */
 .notation { margin-top: 24px; }
@@ -407,3 +407,28 @@ html { scroll-padding-top: 90px; }
 }
 @media print { .menu, .crumbs, .foot { display: none; } .bar { position: static; } }
 @media (max-width: 420px) { .menu { padding: 0; } .menu a { padding: 10px 4px; font-size: 13.5px; } }
+
+/* Printing: Rasarnava's logo and address, a watermark, and the choice of what to print. */
+.print-head, .print-mark { display: none; }
+.print-choice { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text); padding: 20px; max-width: min(92vw, 420px); }
+.print-choice::backdrop { background: rgba(0, 0, 0, .5); }
+.print-choice h2 { margin: 0 0 12px; font-size: 1.2rem; }
+.print-choice button { display: block; width: 100%; margin-top: 8px; }
+@media print {
+  :root:not(#_) { --bg: #fff; --surface: #fff; --text: #000; --muted: #444; --line: #bbb; --accent: #8c2f1b; --accent-soft: transparent; color-scheme: light; }
+  .print-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 2px solid #000; }
+  .print-head img { height: 56px; width: auto; }
+  .print-head span { font-size: 1.3rem; font-weight: 600; }
+  .print-head a { margin-left: auto; color: #000; }
+  .print-mark { display: flex; flex-direction: column; align-items: center; position: fixed; top: 50%; left: 50%;
+    transform: translate(-50%, -50%) rotate(-30deg); opacity: .09; pointer-events: none; z-index: 10;
+    print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .print-mark img { width: 320px; height: auto; }
+  .print-mark span { font-size: 40px; font-weight: 700; }
+  .print-choice { display: none; }
+  .print-all .version[hidden] { display: block !important; }
+  .version[data-title]:not([data-title=""])::before { content: attr(data-title); display: block; font-weight: 700; font-size: 1.2rem; margin: 18px 0 6px; border-bottom: 1px solid #000; }
+  .sl, .notes, .lyrics p { break-inside: avoid; }
+  main h1, main h2, main h3, main h4 { break-after: avoid; }
+  .print-tab main > :not(h1, .title-kn, .facts, .scale, .scale-raga, .scale-ssp, .version) { display: none !important; }
+}

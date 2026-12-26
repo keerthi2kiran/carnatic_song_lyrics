@@ -1,4 +1,4 @@
-{"id": "P3.7.18", "checked": false,
+{"id": "P3.7.18", "checked": false, "edited": true,
  "source": {"book": "PAP", "pdf": "prathamAbhyAsa_pustakamu.pdf", "pages": [172, 173]},
  "type": "kīrtana",
  "tala": "ēkam",
@@ -188,7 +188,7 @@
    {"s": "r", "w": "na"},
    {"bar": "||"}]},
   {"page": 173, "line": [
-   {"s": "g", "w": "vi"},
+   {"s": "g", "w": "vi", "kn": "ವು"},
    {"s": "g", "g": ["∵"], "u": 1},
    {"s": "r", "u": 1},
    {"s": "r", "g": ["∵"], "u": 1, "w": "la"},

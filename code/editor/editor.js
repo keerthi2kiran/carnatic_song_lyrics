@@ -351,7 +351,7 @@ class NotationEditor {
       const octave = it.o > 0 ? "′".repeat(it.o) : it.o < 0 ? "‚".repeat(-it.o) : "";
       swara = (it.pre || "") + (it.acc || "") + (it.jh ? `(${SWARAS[it.jh]})` : "") + SWARAS[it.s] + octave;
       if (it.podi) cls += " podi";
-    } else if ("dot" in it) swara = "·";
+    } else if ("dot" in it) swara = it.dot === 1 ? "·" : String(it.dot);
     else if ("bar" in it) { swara = (it.bar === "||" ? "‖" : "|") + (it.repeat ? "⁞" : ""); cls += " bar"; }
     else if ("tie" in it) swara = "⁐";
     else if ("brace" in it) swara = { open: "↗", close: "↖" }[it.brace] || it.brace;
@@ -875,14 +875,45 @@ function ragaEditor(song) {
   show();
 }
 
+// YouTube videos of the song: paste the link, and who sings if known.
+function videoEditor(song) {
+  const box = h("span", { class: "ragas" });
+  const send = async (videos) => {
+    status("ಉಳಿಸಲಾಗುತ್ತಿದೆ… / saving…");
+    try {
+      song.videos = (await api("/_api/save", { kind: "videos", file: FILE, videos })).videos;
+      status("ವೀಡಿಯೊಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ — the page is rebuilt; lists and search change at the next full build");
+      show();
+    } catch (error) {
+      status(error.message, true);
+    }
+  };
+  const show = () => {
+    const url = h("input", { type: "url", placeholder: "YouTube link", "aria-label": "YouTube link" });
+    const by = h("input", { placeholder: "ಹಾಡಿದವರು / singer", "aria-label": "Singer" });
+    const add = () => { if (url.value.trim()) send([...song.videos, { url: url.value, by: by.value }]); };
+    for (const input of [url, by]) input.addEventListener("keydown", (e) => { if (e.key === "Enter") add(); e.stopPropagation(); });
+    box.textContent = "";
+    box.append("ವೀಡಿಯೊ: ", ...song.videos.map((v) => h("span", { class: "raga" },
+      h("a", { href: v.url, target: "_blank", rel: "noopener" }, v.by || v.url.split("v=")[1]),
+      h("button", { type: "button", title: "ತೆಗೆಯಿರಿ / remove", onclick: () => send(song.videos.filter((o) => o !== v)) }, "×"))),
+      url, by, h("button", { type: "button", onclick: add }, "+ ವೀಡಿಯೊ ಸೇರಿಸಿ / Add"));
+  };
+  $(".ed-bar").append(box);
+  show();
+}
+
 (async () => {
   try {
     const song = await api(`/_api/song?f=${encodeURIComponent(FILE)}`);
     titleEditor(song);
     ragaEditor(song);
+    videoEditor(song);
     let first = null;
     for (const data of song.ssp) {
-      const book = data.source.book === "PAP" ? "ಪ್ರಥಮಾಭ್ಯಾಸ ಪುಸ್ತಕಮು" : "ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ";
+      const book = data.source.book === "MRM" ? "ಮೇಳ ರಾಗಮಾಲಿಕೆ" :
+        data.source.book === "BMK" ? "ಬಾಹತ್ತರ ಮೇಳಕರ್ತಾ" :
+        data.source.book === "PAP" ? "ಪ್ರಥಮಾಭ್ಯಾಸ ಪುಸ್ತಕಮು" : "ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ";
       const pane = addPane(`${book} ${data.id}`, (p) => { p.editor = new NotationEditor(p, "ssp", data, song); });
       first = first || pane;
     }
