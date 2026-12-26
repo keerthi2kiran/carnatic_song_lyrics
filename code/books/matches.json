@@ -1,5 +1,5 @@
 {
- "_help": "book/number -> the page it belongs to, or another book's number whose new page it shares. Songs not named here get a page of their own. 'ask' lists those left on their own page until it is decided.",
+ "_help": "book/number -> the page it belongs to, or another book's number whose new page it shares. Songs not named here get a page of their own. 'kept_on_own_page' lists those the book gives to another composer; they stay on their own page.",
  "matches": {
   "sudhasagara/77": "SSP_51-0-3_Acyuta_Anamta.html",
   "sudhasagara/78": "SSP_22-6-2_Hahukala.html",
@@ -31,7 +31,7 @@
   "kovur/9": "nAda_sudhA.html",
   "kovur/10": "ramincuvArevarurA.html"
  },
- "ask": {
+ "kept_on_own_page": {
   "sudhasagara/75": ["SSP_9-2-3_Tamdeyagi.html", "the book gives Vyasaraya, the page Purandara Dasa"],
   "sudhasagara/10": ["KS_17_I_sarirada_bhranti_inneke.html", "the book gives Vijaya Dasa, the page Purandara Dasa"]
  }
