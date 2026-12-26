@@ -1,4 +1,4 @@
-{"id": "20.11.2", "checked": false,
+{"id": "20.11.2", "checked": false, "edited": true,
  "source": {"book": "I", "pdf": "ssp_cakram1-4.pdf", "pages": [481, 482, 483]},
  "type": "kīrtana",
  "tala": "rūpaka tāḷa",
@@ -190,7 +190,7 @@
    {"bar": "||"}]},
   {"page": 482, "line": [
    {"s": "N", "pre": "\\", "g": ["∼"], "u": 1, "w": "jaṁ"},
-   {"s": "s", "o": 1, "u": 1, "w": "nga"},
+   {"s": "s", "o": 1, "u": 1, "w": "nga", "kn": "ಗ"},
    {"s": "g", "g": ["∼"], "u": 1, "w": "ma"},
    {"tie": 1},
    {"bar": "|"},

@@ -126,3 +126,15 @@ WORDS = {"ಪಲ್ಲವಿ": "Pallavi", "ಅನುಪಲ್ಲವಿ": "Anupal
          "ಮಿಶ್ರ ನಡೆ": "Misra Nadai", "ಸಂಕೀರ್ಣ ನಡೆ": "Sankirna Nadai",
          "ರೂಪಕ": "Rupakam", "ಮಠ್ಯ": "Mathya", "ಧ್ರುವ": "Dhruvam", "ತ್ರಿಪುಟ": "Triputa", "ತ್ರಿಪುಟೆ": "Triputa", "ಏಕ": "Ekam",
          "ಅಟ": "Ata", "ಆದಿ": "Adi", "ಝಂಪೆ": "Jhampa", "ಮಿಶ್ರಝಂಪೆ": "Misra Jhampa", "ರಗಣಮಠ್ಯ": "Ragana Mathya", "ಖಂಡಜಾತಿ": "Khanda"}
+
+# The tab of each book on a song page.
+TAB_NAMES = {
+    "sudhasagara": ("ಸುಧಾಸಾಗರ", "Sudhasagara"),
+    "navaratnamale": ("ನವರತ್ನಮಾಲೆ", "Navaratnamale"),
+    "gururaya": ("ಗುರುರಾಯರ ಕೃತಿ", "Gururayara"),
+    "sukriti": ("ಸುಕೃತಿ", "Sukriti"),
+    "harapurisha": ("ಹರಪುರೀಶ", "Harapurisha"),
+    "navagraha": ("ನವಗ್ರಹ", "Navagraha"),
+    "vasudeva3": ("ಮಂಜರಿ ೩", "Manjari 3"),
+    "kovur": ("ಕೋವೂರು", "Kovur"),
+}

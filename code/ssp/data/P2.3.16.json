@@ -1,4 +1,4 @@
-{"id": "P2.3.16", "checked": false,
+{"id": "P2.3.16", "checked": false, "edited": true,
  "source": {"book": "PAP", "pdf": "prathamAbhyAsa_pustakamu.pdf", "pages": [78]},
  "type": "nōṭṭusvaram",
  "tala": "tiśram",
@@ -35,7 +35,7 @@
    {"s": "R", "w": "yē"},
    {"bar": "||"}]},
   {"page": 78, "line": [
-   {"s": "N", "o": -1, "u": 1, "w": "saṁ"},
+   {"s": "N", "o": -1, "u": 1, "w": "saṁ", "kn": "ಶಂ"},
    {"dot": 1, "u": 1},
    {"s": "s", "u": 1, "w": "ka"},
    {"s": "R", "w": "rī"},

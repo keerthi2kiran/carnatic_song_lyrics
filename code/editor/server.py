@@ -11,6 +11,7 @@ built from and rebuilds that one page:
                     added with its notation; ticks in code/checks.json
     titles          code/curation.json (titles, titles_kn)
     more ragas      code/curation.json (ragas)
+    YouTube videos  code/curation.json (videos)
     SSP notation    code/ssp/data/<id>.json
     Shivkumar's     code/kannada/<name>.json
 
@@ -41,8 +42,10 @@ from ssp import site as ssp_site  # noqa: E402
 from ssp import store as ssp_store  # noqa: E402
 
 PDFS = Path(r"G:\Keerthi\carnatic_song_lyrics\SSP")
+BOOK_PDFS = PDFS.parent / "books"          # the mela ragamalika's book
 LYRIC_COLUMNS = [c + s for c in ("Pallavi", "Anupallavi", "Charanam") for s in ("_kannada", "")]
 LOCK = threading.Lock()
+PDF_LOCK = threading.Lock()      # PyMuPDF does not allow two threads at once
 
 print("Reading the songs...", flush=True)
 SONGS, LISTED = static.prepare()
@@ -115,7 +118,7 @@ def song_json(song):
     shiv = [{"name": n, "data": json.loads((CODE / "kannada" / f"{n}.json").read_text(encoding="utf-8"))}
             for n in shivkumar_names(song)]
     return {"file": song["file"], "title": song["title"], "title_kn": song["title_kn"],
-            "raga": song["raga"], "ragas": ragas_json(song), "raga_names": raga_list(), "composer": song["composer"], "lyrics": lyrics, "ssp": ssp, "shiv": shiv,
+            "raga": song["raga"], "ragas": ragas_json(song), "videos": song.get("videos", []), "raga_names": raga_list(), "composer": song["composer"], "lyrics": lyrics, "ssp": ssp, "shiv": shiv,
             "gamakas": [s for s, _ in ssp_render.GAMAKA_NAMES]}
 
 
@@ -123,6 +126,8 @@ def preview(kind, data, name=""):
     """The HTML of each block, as the site will show it."""
     data = copy.deepcopy(data)
     if kind == "ssp":
+        data["_lyrics"] = next((d.get("_lyrics", "") for s in SONGS for d in s.get("ssp", [])
+                                if d["id"] == data["id"]), "")
         return {"kn": ssp_render.blocks(data, True)}
     return {"kn": static.written_blocks(data, True, name), "en": static.written_blocks(data, False, name)}
 
@@ -131,11 +136,13 @@ def pdf_page(piece_id, n):
     data = json.loads((ssp_site.HERE / "data" / f"{piece_id}.json").read_text(encoding="utf-8"))
     source = data["source"]
     key = (source["pdf"], source["pages"][n])
-    if key not in PDF_CACHE:
-        import fitz
-        doc = fitz.open(PDFS / source["pdf"])
-        PDF_CACHE[key] = doc[source["pages"][n] - 1].get_pixmap(dpi=110).tobytes("png")
-    return PDF_CACHE[key]
+    with PDF_LOCK:
+        if key not in PDF_CACHE:
+            import fitz
+            folder = PDFS if (PDFS / source["pdf"]).exists() else BOOK_PDFS
+            doc = fitz.open(folder / source["pdf"])
+            PDF_CACHE[key] = doc[source["pages"][n] - 1].get_pixmap(dpi=110).tobytes("png")
+        return PDF_CACHE[key]
 
 
 # ---- saving --------------------------------------------------------------
@@ -250,6 +257,23 @@ def save_ragas(song, ragas):
     song["raga"], song["raga_kn"] = song["ragas"][0] if song["ragas"] else ("", "")
 
 
+def save_videos(song, videos):
+    """The YouTube videos of the page, all of them, in curation.json."""
+    kept = {}
+    for video in videos:
+        url = static.youtube_link(video["url"])
+        kept.setdefault(url, {"url": url, "by": " ".join(video.get("by", "").split())})
+    path = CODE / "curation.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    given = data.setdefault("videos", {})
+    given.pop(song["file"], None)
+    if kept:
+        given[song["file"]] = list(kept.values())
+    with open(path, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+    song["videos"] = list(kept.values())
+
+
 def save(body):
     song = BY_FILE.get(body.get("file"))
     if not song:
@@ -259,6 +283,8 @@ def save(body):
             save_title(song, body.get("title", ""), body.get("title_kn", ""))
         elif body["kind"] == "ragas":
             save_ragas(song, body["ragas"])
+        elif body["kind"] == "videos":
+            save_videos(song, body["videos"])
         elif body["kind"] == "ssp":
             save_ssp(song, body["data"])
         elif body["kind"] == "shiv":
@@ -270,7 +296,7 @@ def save(body):
         else:
             raise ValueError("unknown kind")
         static.write(DOCS / song["file"], static.song_page(song))
-    return {"saved": True, "on": today(), "ragas": ragas_json(song)}
+    return {"saved": True, "on": today(), "ragas": ragas_json(song), "videos": song.get("videos", [])}
 
 
 # ---- the server ----------------------------------------------------------

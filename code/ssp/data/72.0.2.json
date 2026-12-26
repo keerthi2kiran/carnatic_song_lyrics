@@ -1,4 +1,4 @@
-{"id": "72.0.2", "checked": false,
+{"id": "72.0.2", "checked": false, "edited": true,
  "source": {"book": "III", "pdf": "ssp_7to12.pdf", "pages": [275, 276]},
  "type": "kīrtana",
  "tala": "tiśra jāti ēka tāḷa",
@@ -137,7 +137,7 @@
    {"bar": "||"}]},
   {"page": 276, "line": [
    {"s": "m", "o": 1, "u": 1, "w": "ma"},
-   {"s": "p", "o": 1, "pre": "/", "u": 1, "w": "ṁ"},
+   {"s": "p", "o": 1, "pre": "/", "u": 1, "w": "ṁ", "kn": "·"},
    {"s": "r", "g": ["w"], "u": 2, "w": "ga"},
    {"s": "g", "u": 2},
    {"s": "s", "u": 1, "w": "ḷa"},

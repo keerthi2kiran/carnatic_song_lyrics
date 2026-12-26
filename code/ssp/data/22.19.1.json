@@ -1,4 +1,4 @@
-{"id": "22.19.1", "checked": false,
+{"id": "22.19.1", "checked": false, "edited": true,
  "source": {"book": "I", "pdf": "ssp_cakram1-4.pdf", "pages": [634, 635, 636]},
  "type": "kīrtana",
  "tala": "tripuṭa tāḷa",
@@ -270,7 +270,7 @@
   {"page": 635, "line": [
    {"s": "R", "o": 1, "u": 2, "w": "hrī"},
    {"dot": 1, "u": 2},
-   {"s": "g", "o": 1, "u": 2, "w": "ṁṁ"},
+   {"s": "g", "o": 1, "u": 2, "w": "ṁṁ", "kn": "··"},
    {"s": "m", "o": 1, "u": 1},
    {"s": "r", "o": 1, "u": 1, "sp": 1, "w": "kā"},
    {"s": "g", "o": 1, "u": 1},

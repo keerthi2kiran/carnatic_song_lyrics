@@ -1,4 +1,4 @@
-{"id": "29.3.3", "checked": false,
+{"id": "29.3.3", "checked": false, "edited": true,
  "source": {"book": "II", "pdf": "ssp_cakram5-6.pdf", "pages": [264, 265, 266]},
  "type": "kīrtana",
  "tala": "jhaṁpa tāḷa",
@@ -34,7 +34,7 @@
    {"bar": "||"}]},
   {"page": 264, "line": [
    {"s": "p", "o": -1},
-   {"s": "d", "w": "vaṁ"},
+   {"s": "d", "w": "vaṁ", "kn": "ವ"},
    {"s": "s"},
    {"s": "s", "g": ["∴"]},
    {"s": "r", "g": ["∼"], "w": "ṇya"},

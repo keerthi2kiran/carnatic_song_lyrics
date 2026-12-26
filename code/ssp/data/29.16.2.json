@@ -1,4 +1,4 @@
-{"id": "29.16.2", "checked": false,
+{"id": "29.16.2", "checked": false, "edited": true,
  "source": {"book": "II", "pdf": "ssp_cakram5-6.pdf", "pages": [345, 346]},
  "type": "kīrtana",
  "tala": "miśra jāti ēka tāḷa",
@@ -333,7 +333,7 @@
   {"page": 346, "line": [
    {"s": "S", "w": "dha"},
    {"s": "S", "w": "rmā"},
-   {"s": "r", "pre": "/", "g": ["×"], "w": "dhya"},
+   {"s": "r", "pre": "/", "g": ["×"], "w": "dhya", "kn": "ದ್ಯ"},
    {"s": "s", "w": "khi"},
    {"s": "n", "o": -1, "w": "la"},
    {"bar": "|"},

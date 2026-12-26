@@ -13,7 +13,7 @@ from pathlib import Path
 
 from shataka import site as sh
 
-from .names import BOOKS, COMPOSERS, KINDS, LANGUAGE, LANGUAGES, RAGAS, TALAS, TYPE, WORDS
+from .names import BOOKS, TAB_NAMES, COMPOSERS, KINDS, LANGUAGE, LANGUAGES, RAGAS, TALAS, TYPE, WORDS
 
 HERE = Path(__file__).resolve().parent
 INDEXES = {b["index"] for b in BOOKS.values()}
@@ -159,7 +159,7 @@ def attach(by_file):
         if own and letters(own) not in shown:
             columns = dict.fromkeys(f"{c}{s}" for c in ("Pallavi", "Anupallavi", "Charanam") for s in ("", "_kannada"))
             song.setdefault("alternates", []).append(
-                {**columns, **own, "file": "", "headings": (f"ಸಾಹಿತ್ಯ: {book['kn']}", f"Lyrics: {book['en']}")})
+                {**columns, **own, "file": "", "book": data["book_name"], "headings": (f"ಸಾಹಿತ್ಯ: {book['kn']}", f"Lyrics: {book['en']}")})
 
 
 # ---- the notation ----------------------------------------------------------
@@ -213,34 +213,38 @@ def anchor(data):
     return data["key"].replace("/", "-")
 
 
-def block(song):
-    """The books' sections of a song page."""
+def part(song, book_name, kannada):
+    """One book's sections of a song page, in one script: its tab."""
     out = []
     for data in song.get("books", []):
-        book = BOOKS[data["book_name"]]
+        if data["book_name"] != book_name:
+            continue
+        book = BOOKS[book_name]
         name, name_kn = raga(data)
         tala_en, tala_kn = tala(data)
         composer, composer_kn = COMPOSERS[data["composer"]]
         first, last = data["source"]["book_pages"]
         pages = f"page {first}" if first == last else f"pages {first}–{last}"
         scales = "".join(f'<div class="book-scale"><span class="lbl" lang="kn">{label}</span>'
-                         f'<div class="sl ns">{sh.scale(data[key], True)}</div></div>'
+                         f'<div class="sl ns">{sh.scale(data[key], kannada)}</div></div>'
                          for label, key in (("ಆರೋಹಣ", "arohana"), ("ಅವರೋಹಣ", "avarohana")) if data[key])
         malika = name == "Ragamalika"
-        written = "" if not sections(data) else f"""<div class="written" lang="kn">
-{notation(data, True)}
-</div>
-<details class="printed" lang="en"><summary>In English letters</summary>
-<div class="written">
-{notation(data, False)}
-</div></details>"""
-        out.append(f"""<section class="notation ssp shataka" id="{anchor(data)}">
-<h2>{esc(book["kn"])} <span class="en">{esc(book["en"])}</span></h2>
-<p class="ssp-facts" lang="kn">{"" if malika else "ರಾಗ "}{esc(name_kn)} · {esc(tala_kn)}{"" if tala_en == "Talamalika" else " ತಾಳ"} · {esc(composer_kn)}</p>
-<p class="ssp-facts en" lang="en">{data["number"]} · {"" if malika else "rāga "}{esc(name)} · {esc(tala_en)} · {esc(composer)}</p>
+        written = "" if not sections(data) else (f'<div class="written" lang="{"kn" if kannada else "en"}">\n'
+                                                 f'{notation(data, kannada)}\n</div>')
+        if kannada:
+            title_line = f'<h2>{esc(book["kn"])}</h2>'
+            facts = (f'<p class="ssp-facts" lang="kn">{"" if malika else "ರಾಗ "}{esc(name_kn)} · {esc(tala_kn)}'
+                     f'{"" if tala_en == "Talamalika" else " ತಾಳ"} · {esc(composer_kn)}</p>')
+        else:
+            title_line = f'<h2>{esc(book["en"])}</h2>'
+            facts = (f'<p class="ssp-facts">{data["number"]} · {"" if malika else "rāga "}{esc(name)} · '
+                     f'{esc(tala_en)} · {esc(composer)}</p>')
+        out.append(f"""<section class="notation ssp shataka" id="{anchor(data)}{"" if kannada else "-en"}">
+{title_line}
+{facts}
 {scales}
 {written}
-{notes(data)}
+{notes(data) if kannada else ""}
 <p class="hint">From <i>{esc(book["en"])}</i> by {esc(book["by"])} ({book["year"]}), {pages}, number {data["number"]}.
 Obvious slips of the print are corrected. <a href="{book["index"]}.html#key">Symbols</a> · <a href="{book["index"]}.html">All the songs of this book</a></p>
 </section>""")

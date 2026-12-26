@@ -1,4 +1,4 @@
-{"id": "22.19.2", "checked": false,
+{"id": "22.19.2", "checked": false, "edited": true,
  "source": {"book": "I", "pdf": "ssp_cakram1-4.pdf", "pages": [637, 638]},
  "type": "kīrtana",
  "tala": "tiśra jāti ēka tāḷa",
@@ -253,7 +253,7 @@
    {"s": "r", "u": 1, "w": "dhya"},
    {"s": "g", "u": 2},
    {"s": "r", "u": 2},
-   {"s": "s", "u": 1, "w": "stē"},
+   {"s": "s", "u": 1, "w": "stē", "kn": "ಸ್ಥೇ"},
    {"s": "n", "o": -1, "g": ["w"], "u": 1},
    {"bar": "||"},
    {"mark": "segno"}]}

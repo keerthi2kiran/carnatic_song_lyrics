@@ -267,8 +267,9 @@ def index_page():
 @functools.lru_cache(40)
 def page_image(number):
     page = fitz.open(PDF)[number - 1]
-    zoom = 1400 / page.rect.width
-    return page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), colorspace=fitz.csGRAY).tobytes("png")
+    turn = build.PAGES["turns"].get(str(number), build.PAGES["turn"])
+    zoom = 1400 / (page.rect.height if turn % 180 else page.rect.width)
+    return page.get_pixmap(matrix=fitz.Matrix(zoom, zoom).prerotate(turn), colorspace=fitz.csGRAY).tobytes("png")
 
 
 # ---- changes ----------------------------------------------------------------

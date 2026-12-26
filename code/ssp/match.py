@@ -95,7 +95,7 @@ def main():
     keep = json.loads((HERE / "matches.json").read_text(encoding="utf-8")) if (HERE / "matches.json").exists() else {}
     fixed = keep.get("by_hand", {})
     found = {}
-    for path in sorted((HERE / "data").glob("*.json"), key=lambda p: [p.stem[0] == "P"] + [int(x) for x in re.findall(r"\d+", p.stem)]):
+    for path in sorted((HERE / "data").glob("[!MB]*.json"), key=lambda p: [p.stem[0] == "P"] + [int(x) for x in re.findall(r"\d+", p.stem)]):
         d = json.loads(path.read_text(encoding="utf-8"))
         d["raga"] = raga_of(d)
         best = candidates(d, songs) if d["title"] else []

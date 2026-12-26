@@ -29,13 +29,14 @@ import typed  # noqa: E402
 
 # another book in the same way: --book <folder beside this one>, with its own
 # typed/, talas.json and book.json ("offset": PDF page less printed page, and
-# "labels" for the pages where that does not hold)
+# "labels" for the pages where that does not hold; "turn": degrees to turn the
+# pages by to stand upright, "turns" for the pages that need another angle)
 if "--book" in sys.argv:
     at = sys.argv.index("--book")
     HERE = HERE.parent / sys.argv[at + 1]
     del sys.argv[at:at + 2]
 BOOK = json.loads((HERE / "book.json").read_text(encoding="utf-8"))
-PAGES = {k: BOOK.pop(k, d) for k, d in (("offset", 0), ("labels", {}))}
+PAGES = {k: BOOK.pop(k, d) for k, d in (("offset", 0), ("labels", {}), ("turn", 0), ("turns", {}))}
 TALAS = {"ಆದಿ": [2] * 8, "ಮಿಶ್ರ ಛಾಪು": [3, 4], "ಖಂಡ ಛಾಪು": [2, 3], "ಚತುರಶ್ರ ರೂಪಕ": [2, 4],
          "ಚತುರಶ್ರ ಏಕ": [4], "ದೇಶಾದಿ": [4, 4, 4, 4]}
 # the same tala as some songs bar it: the one that fits best is used
@@ -165,8 +166,23 @@ def bars(heading, spans, parts, cue=False):
 def time_problems(data):
     """Bars that do not fill the tala, as (section, line of it, message)."""
     out, parts, name, heading, spans, count, cue = [], None, "", "", [], 0, False
+    now = Fraction(0)
 
     def close():
+        if now:
+            spans.append((now, count))
+        # "upbeat: yes": a section may begin in the middle of an avartana,
+        # with only the last bars of it in its first line
+        first = [t for t, line in spans if line == 1]
+        if data.get("upbeat") and first and len(first) <= len(parts):
+            want = parts[len(parts) - len(first):]
+            if first[1:] == want[1:] and first[0] <= want[0]:
+                del spans[:len(first)]
+        elif data.get("upbeat") and spans and spans[0][0] < parts[-1]:
+            del spans[0]
+        # and the last bar of a section may leave room for the next one's beginning
+        if data.get("upbeat") and spans and len(spans) % len(parts) == 0 and spans[-1][0] < parts[-1]:
+            spans[-1] = (parts[-1], spans[-1][1])
         if spans:
             tries = [bars(heading, spans, p, cue) for p in [parts] + OTHER.get(name, [])]
             out.extend(min(tries, key=len))
@@ -174,6 +190,7 @@ def time_problems(data):
     for b in data["blocks"]:
         if "heading" in b:
             close()
+            now = Fraction(0)
             heading, spans, count = b["heading"], [], 0
             name = b.get("tala", data["tala"])
             parts = TALAS[name]
@@ -181,6 +198,7 @@ def time_problems(data):
         else:
             count += 1
             cue = "cue" in b
+            start = len(spans)
             for it in b["line"]:
                 if "bar" in it:
                     if now:
@@ -188,9 +206,13 @@ def time_problems(data):
                     now = Fraction(0)
                 else:
                     now += shataka.units(it)
-            if now:
+            # with "upbeat: yes" a line that ends without a bar runs on in the next
+            if now and not (data.get("upbeat") and "bar" not in b["line"][-1]):
                 spans.append((now, count))
                 now = Fraction(0)
+            # a short bar on a line of its own that names where to go back to
+            if cue and len(spans) == start + 1 and spans[-1][0] < parts[0]:
+                spans.pop()
     close()
     return out
 
@@ -257,7 +279,7 @@ def build(n):
             "number": n, "title": head["title"], "composer": head["by"], "raga": head["raga"], "tala": head["tala"],
             "arohana": typed.scale(head.get("aro", "")), "avarohana": typed.scale(head.get("ava", "")),
             "lyrics": lyrics}
-    for k in ("book", "note"):
+    for k in ("book", "note", "upbeat"):
         if k in head:
             data[k] = head[k]
     data["blocks"] = blocks

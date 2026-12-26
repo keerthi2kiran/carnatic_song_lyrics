@@ -1,4 +1,4 @@
-{"id": "P3.1.1", "checked": false,
+{"id": "P3.1.1", "checked": false, "edited": true,
  "source": {"book": "PAP", "pdf": "prathamAbhyAsa_pustakamu.pdf", "pages": [93, 94]},
  "type": "kīrtana",
  "tala": "rūpakam",
@@ -77,7 +77,7 @@
    {"s": "M", "w": "mā"},
    {"s": "r", "w": "di"},
    {"bar": "|"},
-   {"s": "G", "w": "saṁ"},
+   {"s": "G", "w": "saṁ", "kn": "ಸ"},
    {"s": "s", "w": "nnu"},
    {"s": "R", "w": "ta"},
    {"dot": 1, "w": "ṁ"},
@@ -153,7 +153,7 @@
    {"s": "m", "u": 1, "sp": 1, "w": "ma"},
    {"s": "G", "u": 1, "w": "la"},
    {"s": "r", "jh": "r", "u": 1, "sp": 1, "w": "sthi"},
-   {"s": "s", "u": 1, "w": "ta"},
+   {"s": "s", "u": 1, "w": "ta", "kn": "ತ"},
    {"s": "n", "o": -1, "acc": "♮", "u": 1, "w": "ṁ"},
    {"bar": "||"},
    {"mark": "segno"}]}

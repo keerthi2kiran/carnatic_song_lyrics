@@ -1,4 +1,4 @@
-{"id": "29.6.2", "checked": false,
+{"id": "29.6.2", "checked": false, "edited": true,
  "source": {"book": "II", "pdf": "ssp_cakram5-6.pdf", "pages": [275, 276]},
  "type": "kīrtana",
  "tala": "ādi tāḷa",
@@ -193,7 +193,7 @@
    {"s": "R", "g": ["∼"], "w": "ya"},
    {"bar": "||"}]},
   {"page": 276, "line": [
-   {"s": "s", "u": 1, "w": "vikaḷēbhara"},
+   {"s": "s", "u": 1, "w": "vikaḷēbhara", "kn": "ವಿಕಳೇಬರ"},
    {"s": "d", "o": -1, "u": 1},
    {"s": "R", "u": 1},
    {"s": "r", "u": 1},

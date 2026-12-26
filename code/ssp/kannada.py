@@ -98,8 +98,12 @@ def word(text):
 # plurals in the edition's headings ("svarams"), its misprints ("caraṇanm"),
 # and names chosen by hand.
 WORDS = {
+    # A ṁ before n or m that is the doubled consonant (approved by hand).
+    "ēmaṁmā": "ಏಮಮ್ಮಾ", "niṁnē": "ನಿನ್ನೇ", "niṁnnē": "ನಿನ್ನೇ", "naṁnnē": "ನನ್ನೇ", "yuṁnnaṭi": "ಯುನ್ನಟಿ",
+    "laṁni": "ಲನ್ನಿ", "saṁnnu": "ಸನ್ನು", "ṇaṁm": "ಣಂ", "lakṁīkāṁta": "ಲಕ್ಷ್ಮೀಕಾಂತ", "lakṃīkānta": "ಲಕ್ಷ್ಮೀಕಾಂತ", "lakṁīkānta": "ಲಕ್ಷ್ಮೀಕಾಂತ", "nnaṁm": "ನ್ನಂ", "mukhasaṁnnuti": "ಮುಖಸನ್ನುತಿ",
     "jatisvaram": "ಜತಿಸ್ವರ", "jatīsvaram": "ಜತಿಸ್ವರ", "kālas": "ಕಾಲಗಳು", "svarams": "ಸ್ವರಗಳು", "sāhityas": "ಸಾಹಿತ್ಯಗಳು",
     "sāhiytams": "ಸಾಹಿತ್ಯಗಳು", "caraṇams": "ಚರಣಗಳು", "caraṇanm": "ಚರಣಮ್",
+    "tumhī": "ತುಮ್ಹೀ",                  # Marathi mh is no nasal before h
     "nōṭṭusvaram": "ನೋಟ್ಟುಸ್ವರ", "caturaśram": "ಚತುರಶ್ರ", "tiśram": "ತಿಶ್ರ",
 }
 

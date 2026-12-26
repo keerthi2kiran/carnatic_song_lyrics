@@ -1,0 +1,84 @@
+# The sahitya (book pages 21-24, IAST), one mela to a line. ṃ, ḥ and ṛ for the book's
+# ṁ/ṃ, ḣ and ṙ. Lines 12, 52 and 56 follow the Devanagari of pages 17-20 where the
+# roman text has a misprint (ūpāvatī, rāṃapriya, hiraṇyāṅga).
+[pallavi]
+praṇatārtihara prabho purāre praṇavarūpa saṃpade pade
+praṇamāmi śrīprakṛtipreraka pramathagaṇapate pade pade
+[jati]
+tāṃ tāṃ takaṇaka dhīṃ dhīṃ dhimitari kiṭataka tarikuḍu
+tadhīṃ dhīṃku takadhimi takatari kiṭataka jham
+nādiru dirutoṃ dirudiru dittillānā dirinā tānā doṃ tiri
+takaṇaka takajaṇu takadhimi dhrukṭatat taḷāṅgutoṃ takatika tadhiṅgiṇatom
+[caranam]
+kanakāṅgyā ramayā pūjita sanakādipriya kṛpālaya
+ratnāṅgyā dharmasaṃvardhanyā ramaṇa māṃ paripālaya
+gānamūrtiriti ghanaśāstramānamūrdhanyairgadito 'si
+śrī vanaspatidalasamarcanena pāvanabhaktairvidito 'si
+mānavatībhiḥ smṛtibhiruktakarmakṛn mānavapāpaṃ vārayasi
+tānarūpiṇaṃ tvāṃ bhajanti ye tāramupadiśaṃstārayasi
+devasenāpatijanaka nīlagrīva sevakajanapoṣaṇa
+hanumatoḍiṇḍimabhavaṃ stuvataḥ sutanumato 'dadā bhūtibhūṣaṇa
+bhānukoṭisaṃkāśa maheśa dhenukāsuramārakavāhana
+ānanda nāṭakapriyāmaravara śrīnandanāṭavīhavyavāhana
+kokilapriyāmrakisalayāṅga gokulapālanapaṭubhayabhañjana
+bahurūpāvatīha bhavān māṃ muhurmuhurūrjitabhaktajanarañjana
+dhīrabhadrākhya gāyakapriya vīrabhadrādipālitaśaraṇa
+devakulābharaṇoddhāraka śrīvasudevakulābharaṇanatacaraṇa
+jita māyāmāḷavagauḷāntargatamāheśāḥ tvāṃ vindanti
+cakravākakucārdhāṅga tvatkṛpayā śakravākpatisurāḥ nandanti
+tejasā jita sūryakāntyā gauryā ojasā 'tulapratāpa
+śubhakara hāṭakāmbariśarābjanibhakara hatabhaktaparitāpa
+jhaṃkāradhvaniyutamālādhara ṭaṃkāradhvaniyutacāpa
+mahā naṭabhairavīmāratibhāratīsahāyadevairnatakopa
+śiva nat kīravāṇīvaśaga bhavana iva vasa me manasi
+kharaharapriyamālokya parātpara hara dayayā pālitavānasi
+gaurīmano haridambara satataṃ gauriva vatse ramate bhavati
+yo 'sāvaruṇapriyādityaḥ taṃ tvā sā śrutirānatā bhavati
+mārarañjanīvarada nirahaṃkārajanā muktyai tvāṃ stuvanti
+cāru ke śivaliṅgamanārcya merudhanvan sukhamāpnuvanti
+sarasāṃ gītiṃ kīrtiṃ diśa me tarasā aṅgīkṛtahatamadana
+harikāmbhodhisaṃbhavāmaraduritanivāraka smitavadana
+dhīra śaṅkarābharaṇasamaṃ tvāṃ ghoraśaṅkayā no jāne
+jñānagānaṃ kṛtavatāṃ varada śrī nagānandinījāne
+yāgapriyāmaratyāgapriyaṃ vidhiṃ drāgapriyeṇa śikṣitavānasi
+sadānande tvayi rāgavardhanīṃ mudā punitavatīṃ rakṣitavānasi
+śritagajavadana gāṅgeyabhūṣaṇīkṛtabhujaṅga natasurakadamba
+vāgadhīśvarīśriyau yadaṅgasaṃbhave bhogamokṣadā jagadambā
+śūlinī tayā dharmavardhanyā khelasi dayayā suravariṣṭha
+kailāsācalanāṭanakṛdbhujaśailadaṇḍakacaraṇāṅguṣṭha
+pratibiṃbara sālagaphalasamā viṣayā iti bimbādharāḥ saṃtyajanti
+ye bhava jalārṇavaṃ saṃtarituṃ te bhavadaṅghrinaukāṃ bhajanti
+jhalaṃ jhalavarāḷigītamālādhara jalandharāsuramāraka
+suradā navanītāmṛtavimukha varadānanirata tāraka
+bhoḥ pāvanīpiṣṭāsvadana rasikabhūpa ava nīpavanasundara
+raghupriyārcitarājīvacaraṇa maghapraṇāśana bhujamandara
+gavāmbhodhiḥ tīrṇa iva mayā bhavāmbhodhiḥ tava dayayā
+iha prasanno bhava priyatamayā saha pramathapa drāgumayā
+sarva śubhāpaṃ tu varāḷikākṣaṃ kurvanugrahaṃ tvāṃ vande 'ham
+sadaya ṣaḍvidhamārgiṇi manuje hṛdayaga na kurve saṃdeham
+suvarṇāṃ gītiṃ samupadiśa prathamavarṇāṅgīkṛtavaikuṇṭha
+divyamaṇibandhe baddhanāgakaṅkaṇa bhavyamaṇilasitaśrīkaṇṭha
+subalārimukhāmaraprapūjita dhavaḷāmbarīpaterdurdarśa
+surūpa nāmanārāyaṇīsahacara svarūpabhāsakādarśa
+dharma kāmavardhanīvilasita nirmalāṅga śubhadāyaka
+nitarāmapriyavādini vimukha natarāma agnisāyaka
+cidaṃbara gamanaśramāpaharaṇaṃ kadaṃbaramaṇa mama dīyatām
+viśvaṃbharitaṃ tvayāṣṭamūrtyā śaśvaddhanamādhīyatām
+śyāmaḷāṅgīkṛtavāmabhāga komaḷāṅgaja śarabhaṅga
+ṣaṇmukhapriyāṅgupriyajanaka hiraṇmayāṅga nata śarabhāṅga
+hara siṃhendramadhyamārdhāṅga narasiṃha ajināmbara
+purahara haimavatīmanohara hara rakṣitasuranikara
+vidita dharmavatikāyajidrāmau muditamanāḥ tvaṃ rakṣitavān
+nītimatīha jane 'tipriyo 'si prītimatirahitān śikṣitavān
+śriyo 'dhikāṃ tāṃ aṇimādidāṃ payodhikāntāmaṇisevitām
+dharmavardhanīṃ surarṣabhapriyāṃ nirmalabhaktairbhāvitām
+mananaśīlatāṃ gīrvāṇapateḥ jananavarjitāmuktavatīm
+bhūmiṣu vācaspatisaṃbandhasvāmine jñānaṃ dattavatīm
+mecakalyāṇīṃ vācaṃ diśatīṃ mocakadāyinīṃ ramase
+vicitrāmbarīṣavaradabhāga sacitraguptayamāgaḥ kṣamase
+sucaritramukhabhaktasaṅgīta sucaritramukharitavādya
+jyotisvarūpiṇi tvayi prasanne bhāti svarūpaṃ kiṃ nādya
+dhātuvardhanīṃ tavābhidhāsudhāṃ pātu kāminī mama rasanā
+sukhenāsikābhūṣaṇaṃ hi satāṃ mukhe nāsikeva vivasana
+kosalapaḥ tvā ''pūjyāghaṃ hitvā sabhāpate mumude hi
+bhaktāpadāna rasikapriya tyaktāpadānandaṃ mama dehi

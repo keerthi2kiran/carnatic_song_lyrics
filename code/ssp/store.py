@@ -28,6 +28,8 @@ def write(path, data):
         if kind:
             inner = ",\n   ".join(json.dumps(clean(it), ensure_ascii=False) for it in block[kind])
             extra = f'"verses": {json.dumps(block["verses"])}, ' if "verses" in block else ""
+            if block.get("as_written"):
+                extra += '"as_written": true, '
             lines.append(f'  {{"page": {block.get("page", 0)}, {extra}"{kind}": [\n   {inner}]}}{comma}')
         else:
             lines.append("  " + json.dumps(block, ensure_ascii=False) + comma)
