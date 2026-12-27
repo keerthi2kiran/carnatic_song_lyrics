@@ -1,4 +1,4 @@
-{"id": "B.15", "checked": false,
+{"id": "B.15", "checked": false, "edited": true,
  "raga": "kalyāṇi",
  "source": {"book": "A", "pdf": "ssp_append.pdf", "pages": [210, 211, 212]},
  "type": "kīrtana",
@@ -80,7 +80,7 @@
    {"bar": "||"}]},
   {"heading": "anupallavi"},
   {"page": 211, "line": [
-   {"s": "m", "w": "—¯ i", "clash": 1},
+   {"s": "m", "w": "ī"},
    {"s": "P", "pre": "/"},
    {"dot": 1},
    {"s": "m", "g": ["⋎"]},
@@ -214,7 +214,7 @@
    {"s": "s", "g": ["∴"], "w": "tī", "w2": "śrī", "w3": "vi"},
    {"s": "g", "o": 1, "pre": "/", "u": 1, "w3": "śrī"},
    {"s": "r", "o": 1, "u": 1},
-   {"s": "s", "o": 1, "w": "ya", "w2": "ha", "w3": "7va", "b3": 1},
+   {"s": "s", "o": 1, "w": "ya", "w2": "ha", "w3": "va", "b3": 1},
    {"s": "n", "w": "ni", "w2": "ri", "w3": "ra", "b3": 1},
    {"s": "d", "g": ["w"], "w": "ko", "w2": "ni", "w3": "da", "b3": 1},
    {"s": "n", "w": "ra", "w2": "ṁ"},

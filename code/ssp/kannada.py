@@ -65,6 +65,8 @@ def word(text):
     """One word or syllable."""
     # The edition sometimes prints a dot above r for the vowel ṛ (dhṙ tē, kṙ ṣṇa).
     text = unicodedata.normalize("NFC", text).lower().replace("ṙ", "ṛ")
+    # and one above h for the visarga (aṁtaḣ karaṇa, duḣkha); in braḣma it is h.
+    text = re.sub("ḣ(?![mnṇy])", "ḥ", text).replace("ḣ", "h")
     # A nasal held on its own ("haṁ ṁ ṁ") or starting a syllable ("ṁma"):
     # ಂ with no letter before it shows as a broken letter, so write ಮ್.
     if text[:1] in ("ṁ", "ṃ"):

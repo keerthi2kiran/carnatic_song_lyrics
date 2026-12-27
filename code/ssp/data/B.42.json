@@ -1,4 +1,4 @@
-{"id": "B.42", "checked": false,
+{"id": "B.42", "checked": false, "edited": true,
  "raga": "gauḷa",
  "source": {"book": "A", "pdf": "ssp_append.pdf", "pages": [268, 269, 270]},
  "type": "kīrtana",
@@ -18,7 +18,7 @@
   {"page": 268, "line": [
    {"mark": "segno"},
    {"s": "r", "w": "du"},
-   {"s": "r", "w": "ụ"},
+   {"s": "r", "w": "ḍu"},
    {"s": "p", "u": 1, "w": "kū"},
    {"s": "m", "g": ["w"], "u": 1},
    {"s": "P"},

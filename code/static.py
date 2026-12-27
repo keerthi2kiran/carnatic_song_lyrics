@@ -1326,22 +1326,67 @@ def index_page(listed):
 # sibilant, is written ಂ. Not ನ್ನ or ಮ್ಮ, not ಕಣ್ಗಳು or ತುಮ್ಹೀ.
 NASAL = ("(?:(?<!್)ಙ್(?=[ಕ-ಘ])|(?<!್)ಞ್(?=[ಚ-ಝ])|(?<!್)ಣ್(?=[ಟ-ಢ])|(?<!್)ನ್(?=[ತ-ಧ])"
          "|(?<!್)ಮ್(?=[ಕ-ಘಚ-ಝಟ-ಢತ-ಧಪ-ಭಶಷಸ]))")
-# In a notation the two letters may lie under different swaras: the ಂ then
-# closes the syllable before. Between two syllable cells there is only markup.
-NEXT_CELL = r"</i>(?:(?!<i[ >]|</p>|</div>).){0,900}?<i(?: [^>]*)?>"
-NASAL_OPENS_CELL = re.compile(r"([\u0c85-\u0cb9\u0cbe-\u0ccc])(" + NEXT_CELL + ")" + NASAL)
-NASAL_CLOSES_CELL = re.compile(r"(?<!್)([ಙಞಣನಮ])್(?=" + NEXT_CELL + r"([ಕ-ಭಶಷಸ]))")
+# In a notation the two letters may lie under different swaras: the ಂ then closes
+# the syllable before, also when that is still held (ಶಾ · ನ್ತಿ: ಶಾಂ · ತಿ). A syllable
+# never begins with ಂ or ಃ. Each verse under a swara is followed on its own.
+CELL = re.compile(r"(<b>)|(<h\d|</?section)|(</p>|</div>)|(?<=[bin]>)(<i(?: [^>]*)?>)([^<]*)(?=</i>)")
+OPENS = re.compile("ಂ|ಃ|" + NASAL.replace("(?<!್)", ""))
+CLOSES = re.compile("[ಙಞಣನಮ]್$")
+CLASS_NASAL = {c: n for n, row in (("ಙ", "ಕಖಗಘ"), ("ಞ", "ಚಛಜಝ"), ("ಣ", "ಟಠಡಢ"), ("ನ", "ತಥದಧ")) for c in row}
+HELD = "·.-– "
+
+
+def nasals_in_cells(text):
+    cells, before, verse, line = [], {}, 0, 0      # before: the last sung cell of each verse
+    for m in CELL.finditer(text):
+        if m[1]:
+            verse = 0
+        elif m[2]:
+            before, line = {}, line + 1
+        elif m[3]:
+            line += 1
+        else:
+            cell = {"at": m.span(5), "text": m[5], "old": m[5], "line": line}
+            cells.append(cell)
+            last, near = before.get(verse, (None, None))
+            cell["last"] = last
+            word = cell["text"]
+            nasal = OPENS.match(word)
+            if nasal:
+                rest = word[nasal.end():]
+                sung = last["text"].rstrip(HELD) if last else ""
+                if re.search("[ಅ-ಹೞಱಾ-ೌ]$", sung):        # an open syllable: it takes the sign
+                    last["text"] = sung + ("ಃ" if nasal[0] == "ಃ" else "ಂ") + last["text"][len(sung):]
+                    word = rest or "·"
+                elif nasal[0] != "ಃ" and sung.endswith("ಂ"):
+                    word = rest or "·"
+                elif nasal[0] == "ಂ":
+                    word = CLASS_NASAL.get(rest[:1], "ಮ") + "್" + rest
+                cell["text"] = word
+            if near and near["line"] == line and CLOSES.search(near["text"]) \
+                    and re.match(NASAL.replace("(?<!್)", ""), near["text"][-2:] + word) and near["text"][-3:-2] != "್":
+                sung = near["last"]["text"].rstrip(HELD) if near["last"] else ""
+                if len(near["text"]) > 2:
+                    near["text"] = near["text"][:-2] + "ಂ"
+                elif sung.endswith("ಂ"):                    # a nasal with a swara of its own
+                    near["text"] = "·"
+                elif re.search("[ಅ-ಹೞಱಾ-ೌ]$", sung):
+                    near["last"]["text"] = sung + "ಂ" + near["last"]["text"][len(sung):]
+                    near["text"] = "·"
+            before[verse] = (cell if word.strip(HELD) else last, cell)
+            verse += 1
+    out, done = [], 0
+    for cell in cells:
+        if cell["text"] != cell["old"]:
+            out += [text[done:cell["at"][0]], cell["text"]]
+            done = cell["at"][1]
+    return "".join(out) + text[done:]
 
 
 def anusvaras(text):
-    text = NASAL_OPENS_CELL.sub(r"\1ಂ\2", text)
-
-    def closing(match):
-        pair = match[1] + "್" + match[2]
-        return "ಂ" if re.match(NASAL, pair) else match[1] + "್"
-
-    text = NASAL_CLOSES_CELL.sub(closing, text)
-    return re.sub(NASAL, "ಂ", text)
+    if "<i" in text:
+        text = nasals_in_cells(text)
+    return re.sub("(?<!>)" + NASAL, "ಂ", text)
 
 
 def write(path, text):

@@ -1,4 +1,4 @@
-{"id": "B.37", "checked": false,
+{"id": "B.37", "checked": false, "edited": true,
  "raga": "nīlāṁbari",
  "source": {"book": "A", "pdf": "ssp_append.pdf", "pages": [252, 253, 254, 255, 256]},
  "type": "cauka varṇam",
@@ -921,7 +921,7 @@
    {"bar": "||"}]},
   {"page": 256, "line": [
    {"s": "s", "u": 1, "w": "i"},
-   {"s": "G", "pre": "/", "u": 1, "w": "d¯"},
+   {"s": "G", "pre": "/", "u": 1, "w": "dē"},
    {"s": "g", "g": ["∴"], "u": 1, "w": "mo"},
    {"s": "s", "u": 1, "sp": 1, "w": "ra"},
    {"s": "n", "o": -1, "pre": "\\", "u": 1, "w": "ma"},

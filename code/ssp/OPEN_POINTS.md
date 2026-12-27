@@ -73,7 +73,8 @@ site. The PDFs stay outside the repo, in G:\Keerthi\carnatic_song_lyrics\SSP.
    - A lone m, or a word ending in m, stays ಮ್.
    - These three rules change the Kannada only; the IAST stays as printed.
    - ṙ is read as ṛ (ೃ).
-   - Accents the scheme does not have (ḣ, ṡ, ȧ, ụ, ỵ, ŕ) become the plain
+   - ḣ is the visarga (aṁtaḣkaraṇa), but h in braḣma.
+  - Accents the scheme does not have (ṡ, ȧ, ụ, ỵ, ŕ) become the plain
      letter.
 9. Titles come from the book's outline, matched against the sahitya. 39 are
    not sure; their spelling should be checked (titles marked "title_unsure"
@@ -184,8 +185,9 @@ are listed at the end of ssp.html.
   the repeat dots, so do not convert that book again without looking.
 - A consonant doubled after r is written once in Kannada (ಪುರುಷಾರ್ಥ), except
   rkk in the Tamil songs listed in render.py (TAMIL). The IAST stays as printed.
-- About 15 syllables have an accent standing apart in the PDF (A.1 p.12
-  "ḷ¯.mgam" is ḷāṁgam); to be put right by hand.
+- Broken accents, footnote signs (* & 7) and verse numbers printed close to the
+  words were put right by hand in 20 appendix pieces (27 December 2026, marked
+  "edited"). Left as printed: B.35 "kr̄ dala va", B.25 "bu ṭyu".
 - The essays on rare ragas (lakshana vivarana) are not shown.
 - Where the appendix's heading has no mela, the murcchana is found by the
   raga's name (33 of 71 found).
