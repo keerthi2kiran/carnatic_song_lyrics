@@ -71,3 +71,10 @@ Mandra and tara marks in volume 2 (notation in alapa, karana, vartani, aksiptika
 2. Kallinatha's words in the Adyar edition, and what the verse says (ಮಂದ್ರಭೂರಿ, ತಾರಷಡ್ಜಗ್ರಹ …);
 3. the saved Sanskrit text, which writes mandra as anusvara (सां, also hidden in sandhi: माम्पां, गाङ्गां) and tara as an apostrophe (सा').
 Run `python -B -X utf8 tools/marks.py <part>`: it lists every swara whose mark differs from the saved text. Look at each on the scan and settle it. Passages it can't match well (few swaras "matched") must be compared by eye. When the scan is unclear and 2 is silent, follow the saved text. No general Q line about unclear marks; an M line only where a clear print differs from the other sources.
+
+## Worn swara letters (volume 2)
+In worn print स (left hook lost) looks like म, and sometimes like ग; the first letters read were wrong in this way. After typing any alapa, karana, rupaka or akshiptika run `python -B -X utf8 code/ratnakara/tools/marks.py <part> letters`. It lists every swara that differs from the saved text. Look at each place on the scan at 3x zoom or more:
+- the scan clearly shows our letter: keep it (the book's reading);
+- the scan clearly shows the saved letter: correct ours;
+- the letter is worn and could be either: follow the saved text (check the Adyar text too if they may differ), without a note.
+Real differences between the book and the saved text go in one short M line per raga, not one each. The tool can align to a wrong passage (long unmatched runs): then compare by eye with the right place in tools/saved-sanskrit.txt.

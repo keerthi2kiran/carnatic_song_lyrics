@@ -67,7 +67,7 @@ def check(secs):
                 for n in re.findall(r'॥(\d+)॥', r):
                     if last is not None and int(n) != last + 1: bad.append(f'verse {n} after {last}')
                     last = int(n)
-            for w in re.findall(rf'\S*[ಾ-ೌಅ-ಔಕ-ಹ][ಙಞಣನಮ]್[{STOP}]\S*', re.sub('ಕುನ್ಹನ್|ಸ್ತಾನ್ಪೂರ್ವಾ', '', r)): bad.append(f'nasal before stop: {w}')
+            for w in re.findall(rf'\S*[ಾ-ೌಅ-ಔಕ-ಹ][ಙಞಣನಮ]್[{STOP}]\S*', re.sub('ಕುನ್ಹನ್|ಸ್ತಾನ್ಪೂರ್ವಾ|ಅಮ್ಹಉ', '', r)): bad.append(f'nasal before stop: {w}')
             for w in re.findall(r'\S*ರ್([ಕ-ಹ])್\1\S*', r): bad.append(f'doubled after r: {r[:40]}')
             if re.search(r'[\u0900-\u0963\u0966-\u097f]', r): bad.append(f'Devanagari left: {r[:40]}')
     return bad, last

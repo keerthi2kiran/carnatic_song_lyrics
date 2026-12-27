@@ -1,10 +1,11 @@
 # -*- coding: utf-8 -*-
 """python -B -X utf8 tools/marks.py 2-2a   compare the mandra/tara marks of every notation passage with the saved Sanskrit text
-(there anusvara = mandra dot, apostrophe = tara stroke). Prints each passage with our marks and the saved ones where they differ."""
+(there anusvara = mandra dot, apostrophe = tara stroke). Prints each passage with our marks and the saved ones where they differ.
+python -B -X utf8 tools/marks.py 2-2a letters   lists instead the swaras whose letter or length differs (worn स and म look alike)"""
 import re,sys,difflib,os
-D=os.path.dirname(os.path.abspath(__file__)); n=sys.argv[1]
+D=os.path.dirname(os.path.abspath(__file__)); n=sys.argv[1]; LET='letters' in sys.argv; nl=[0]
 T=re.compile('(ಸ|ರಿ|ರೀ|ಗ|ಮ|ಪ|ಧ|ನಿ|ನೀ)(ಾ?)([\u0323\u0307]?)')
-def ours(l): return [(a+b,c) for a,b,c in T.findall(l)]
+def ours(l): return [(a+b,c) for a,b,c in T.findall(re.sub(r'\([^)]*\)','',l))]
 s=open(D+'/saved-sanskrit.txt',encoding='utf8').read()
 a=s.find('कैशिकीकार्मारवी'); start=max(s.rfind('ग्रन्थसंक्षेप',0,a),a-60000) if n[0]=='2' else 0
 s=s[start:]
@@ -34,6 +35,13 @@ def flush(no,q):
     r=best([k for k,_ in q])
     if not r: print(f'line {no}: not found in the saved text'); return
     p,w=r; m=difflib.SequenceMatcher(None,[k for k,_ in q],[k for k,_ in w],autojunk=False); hit=0; out=[]
+    if LET:
+        a=[k for k,_ in q]; b=[k for k,_ in w]
+        for op,i,j,k,l in m.get_opcodes():
+            if op=='equal' or i in(0,) and op=='insert' or i==len(a): continue
+            if op=='insert' and l-k>12: continue
+            nl[0]+=1; print(f'line {no} #{i+1}:',' '.join(a[max(0,i-4):i]),'[',' '.join(a[i:j]),'| saved',' '.join(b[k:l][:12]),']',' '.join(a[j:j+4]))
+        return
     for x,y,k in m.get_matching_blocks():
         for i in range(k):
             hit+=1; o,t=q[x+i][1],w[y+i][1]
@@ -53,4 +61,4 @@ for no,l in enumerate(open(f'{D}/../typed/{n}.txt',encoding='utf8').read().split
     if l.startswith('C '):
         body=re.split('—|ಇತ್ಯಾ|ಇತಿ',l[2:])[0]
         if len(T.sub('',body).replace(' ','').replace('।',''))<len(body)*.2: flush(no,ours(body))
-print(f'{tot[0]} swaras, {tot[1]} found in the saved text, {tot[2]} marks differ')
+print(f'{nl[0]} places differ' if LET else f'{tot[0]} swaras, {tot[1]} found in the saved text, {tot[2]} marks differ')
