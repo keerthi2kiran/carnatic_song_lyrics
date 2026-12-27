@@ -10,7 +10,7 @@
  "prose": [],
  "outline": "kırtana — emamma nanu brocutaku — Subbarama Dıksita",
  "title": "ēmaṁmā nanu brōcuṭaku",
- "check": {"usual": ["4", "8"], "odd": [{"line": 1, "bars": ["35/4", "4", "4"]}, {"line": 2, "bars": ["51/4", "4"]}, {"line": 3, "bars": ["10", "4", "4"]}, {"line": 4, "bars": ["8", "4", "17/4"]}, {"line": 6, "bars": ["33/4", "7/2", "9/2"]}, {"line": 8, "bars": ["11", "4", "4"]}], "lines": 8, "problems": {}},
+ "check": {"usual": ["4", "8"], "odd": [{"line": 1, "bars": ["35/4", "4", "4"]}, {"line": 2, "bars": ["8", "19/4", "4"]}, {"line": 3, "bars": ["10", "4", "4"]}, {"line": 4, "bars": ["8", "4", "17/4"]}, {"line": 6, "bars": ["33/4", "7/2", "9/2"]}, {"line": 8, "bars": ["11", "4", "4"]}], "lines": 8, "problems": {}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 290, "line": [
@@ -57,6 +57,7 @@
    {"s": "n", "g": ["w"], "u": 1, "sp": 1},
    {"s": "s", "o": 1, "u": 1, "w": "mē"},
    {"s": "m", "pre": "\\"},
+   {"bar": "|"},
    {"s": "g", "u": 1},
    {"s": "m", "u": 1},
    {"s": "p", "u": 2},

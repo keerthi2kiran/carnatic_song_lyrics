@@ -39,6 +39,15 @@ unknown = set()                     # letters met that the scheme lacks
 KEYS = sorted(list(CONSONANTS) + list(VOWELS) + list(SIGNS), key=len, reverse=True)
 
 
+# After r the edition doubles a consonant, as old books do (puruṣārttha,
+# garttatī, arccana, durggā); Kannada writes it once: ಪುರುಷಾರ್ಥ, ಗರ್ತತೀ.
+AFTER_R = re.compile("(?<=r)([kgcjṭḍtdpbmnṇvyl])(?=\\1)")
+
+
+def single_after_r(text):
+    return AFTER_R.sub("", text)
+
+
 def units(text):
     i = 0
     while i < len(text):
@@ -61,6 +70,8 @@ def word(text):
     if text[:1] in ("ṁ", "ṃ"):
         text = "m" + text[1:]
     text = NASAL_BEFORE_STOP.sub("ṁ", text)
+    # (rkk may be Tamil, "avarkku": render.py knows the song.)
+    text = re.sub("(?<=r)(?!kk)([kgcjṭḍtdpbmnṇvyl])(?=\\1)", "", text)
     out, pending = [], False        # pending: a consonant still waiting for its vowel
     for u in units(text):
         if u in CONSONANTS:

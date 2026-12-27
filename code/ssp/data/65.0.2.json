@@ -10,7 +10,7 @@
  "prose": [],
  "outline": "kırtana — bhaja re re citta — Muttusvami Dıksita",
  "title": "bhaja rē rē citta",
- "check": {"usual": ["7"], "odd": [{"line": 2, "bars": ["7", "6"]}, {"line": 4, "bars": ["14"]}, {"line": 6, "bars": ["7", "6", "7", "8"]}], "lines": 13, "problems": {}},
+ "check": {"usual": ["7"], "odd": [{"line": 2, "bars": ["7", "6"]}, {"line": 6, "bars": ["7", "6", "7", "8"]}], "lines": 13, "problems": {}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 196, "line": [
@@ -91,19 +91,20 @@
    {"s": "m", "g": ["⋎", "×"], "w": "ti"},
    {"s": "g"},
    {"bar": "|"}]},
-  {"page": 196, "verses": ["", ""], "line": [
-   {"s": "G", "g": ["⋎", "∵"], "w2": "kā"},
-   {"s": "r", "w2": "ṁ"},
-   {"s": "s", "w2": "kā"},
+  {"page": 196, "line": [
+   {"s": "G", "g": ["⋎", "∵"], "w": "kā"},
+   {"s": "r", "w": "ṁ"},
+   {"s": "s", "w": "kā"},
    {"s": "n", "o": -1, "g": ["w"]},
    {"s": "s"},
-   {"s": "r", "w2": "ṁ"},
-   {"x": "⁞"},
+   {"s": "r", "w": "ṁ"},
+   {"bar": "||", "repeat": 1},
    {"label": "2."},
-   {"s": "G", "g": ["⋎"], "w2": "kā"},
-   {"s": "r", "w2": "ṁ"},
+   {"s": "G", "g": ["⋎"], "w": "kā"},
+   {"s": "r", "w": "ṁ"},
    {"s": "R"},
-   {"s": "S"}]},
+   {"s": "S"},
+   {"bar": "||"}]},
   {"heading": "anupallavi"},
   {"page": 196, "line": [
    {"s": "n", "g": ["×"], "u": 1, "w": "ni"},

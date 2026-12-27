@@ -23,7 +23,8 @@ COMPOSERS = [("muttusvāmi", "Muthuswami Dikshitar"), ("tyāgayya", "Tyagaraja")
              ("ponnay", "Ponnaiah Pillai"), ("ponnai", "Ponnaiah Pillai"),
              # Prathamabhyasa Pustakamu's spellings.
              ("tyāgarāja", "Tyagaraja"), ("śyāma śāstri", "Shyama Shastri"), ("purandardāsa", "Purandara Dasa"),
-             ("rāmadāsa", "Bhadrachala Ramadasu"), ("kṣētrajña", "Kshetrayya"), ("vīṇa kuppayyar", "Venai Kuppaiyer"),
+             ("rāmadāsa", "Bhadrachala Ramadasu"), ("kṣētrajña", "Kshetrayya"),
+             ("kṣētray", "Kshetrayya"), ("vīṇa kuppayyar", "Venai Kuppaiyer"),
              ("subbarāma", "Subbarama Dikshitar")]
 
 
@@ -81,7 +82,7 @@ def accepted(best, known_composer):
 
 
 def raga_of(d):
-    if d["id"].startswith("P"):
+    if d["id"].startswith("P") or d["source"]["book"] == "A":
         return d["raga"]
     if d.get("janya") and d["id"].split(".")[1] != "0":
         return d["janya"][1].split("—")[-1].strip()
@@ -95,7 +96,8 @@ def main():
     keep = json.loads((HERE / "matches.json").read_text(encoding="utf-8")) if (HERE / "matches.json").exists() else {}
     fixed = keep.get("by_hand", {})
     found = {}
-    for path in sorted((HERE / "data").glob("[!MB]*.json"), key=lambda p: [p.stem[0] == "P"] + [int(x) for x in re.findall(r"\d+", p.stem)]):
+    paths = [p for p in (HERE / "data").glob("*.json") if not p.stem.startswith(("MRM", "BMK"))]
+    for path in sorted(paths, key=lambda p: [p.stem[0] == "P"] + [int(x) for x in re.findall(r"\d+", p.stem)]):
         d = json.loads(path.read_text(encoding="utf-8"))
         d["raga"] = raga_of(d)
         best = candidates(d, songs) if d["title"] else []

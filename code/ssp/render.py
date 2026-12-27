@@ -53,6 +53,10 @@ VOWEL_ENDS = set("aāiīuūeēoōṛṝĕŏ")
 HELD = ("-", "–", "·")
 
 
+# Words among the swaras, in brackets or not: "(caraṇa)", "ṇa ni".
+CUE = re.compile(r"\(\s*[^\W\d_].*\)|(?!eye$)(?=.*[aāiīuūēō])[^\W\d_]{2,}(\s[^\W\d_]+)*")
+
+
 def ends_in_vowel(word):
     last = word[-1:].lower()
     # Also the accented vowels the scheme lacks and reads as plain ones (ụ, ȧ).
@@ -187,6 +191,27 @@ def follow_lyrics(data, words, key):
                     before = (cell, i)
 
 
+# Songs in Tamil, where a doubled consonant after r is a sound of its own
+# (avarkku, pārttu).
+TAMIL = {"15.30.3", "29.6.3"}
+
+
+def single_after_r(data, words):
+    """One consonant after r, also where the two stand under different swaras
+    ("rt ti", "mūr ttē")."""
+    for block in data["blocks"]:
+        sung = [(words[id(it)][1], i) for it in block.get("line", []) if id(it) in words
+                for i, w in enumerate(words[id(it)][1]) if w.strip("·")]
+        for cell, i in sung:
+            cell[i] = kannada.single_after_r(cell[i].lower())
+        for (cell, i), (after, j) in zip(sung, sung[1:]):
+            a, b = cell[i], after[j]
+            if a.endswith("r") and len(b) > 1 and b[0] == b[1] and b[0] in kannada.CONSONANTS:
+                after[j] = b[1:]
+            elif len(a) > 1 and a[-2] == "r" and a[-1] == b[0] and b[0] in kannada.CONSONANTS:
+                cell[i] = a[:-1]
+
+
 def join_nasals(data):
     """The book often prints a held anusvara as its own syllable: "li ṁ ga ṁ ṁ".
     In Kannada the first ṁ joins the syllable before it if that ends in a vowel
@@ -293,6 +318,8 @@ def join_nasals(data):
                     cell[i] = re.sub(r"ṁ(?=nn|mm)", "", word)
                     if cell[i].strip("·"):
                         before = (cell, i)
+        if data["id"] not in TAMIL:
+            single_after_r(data, words)
         follow_lyrics(data, words, key)
         for item, cell in words.values():
             item["_k" + key] = " ".join(w if w and not w.strip("·") else kannada.text(w) for w in cell if w)
@@ -407,6 +434,8 @@ def cell(item, kn, verses=1):
     else:
         # "xk": the Kannada of a text (the raga that begins there).
         body = item.get("xk", item.get("x", "")) if kn else item.get("x", "")
+        if kn and "xk" not in item and CUE.fullmatch(body):
+            body = kannada.text(body)           # words that show where to resume
         classes += ["x", "raga"] if "xk" in item else ["x"]
     if item.get("beat"):
         classes.append("beat")          # a beat of the tala begins (the Bahattara Melakarta)

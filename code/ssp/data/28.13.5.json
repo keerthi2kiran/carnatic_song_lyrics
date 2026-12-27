@@ -7,7 +7,7 @@
  "subtitle": ["Tāna Varṇam in honour of"],
  "mela": [28, "harikedāragauḷa"],
  "janya": ["28.13", "janya (bhāṣāṅga) 6 — aṭhāṇā"],
- "prose": ["Vēṅkaṭēśvara Eṭṭēndra Pāṅịya", "Paternal Uncle of the Rājāḣ of Eṭṭayapuram.", "caraṇam pōnra anubandham", "After singing the muktāyi svara sāhitya, the pallavi should be completed."],
+ "prose": ["Vēṅkaṭēśvara Eṭṭēndra Pāṅịya", "Paternal Uncle of the Rājāḣ of Eṭṭayapuram.", "caraṇam pōnra anubandham"],
  "outline": "tana varnam —srı srımaharajasrita — Subbarama Dıksita",
  "title": "śrī śrīmahārājāśrita",
  "title_unsure": true,
@@ -236,7 +236,7 @@
    {"s": "d", "g": ["w"], "u": 1, "sp": 1, "w": "ḍai"},
    {"s": "n", "u": 1, "w": "i"},
    {"bar": "||"}]},
-  {"page": 176, "verses": ["", ""], "line": [
+  {"page": 176, "line": [
    {"s": "S", "o": 1, "w": "ī"},
    {"s": "S", "o": 1, "g": ["∴"], "w": "nā"},
    {"x": "⁞"},
@@ -348,7 +348,7 @@
    {"s": "s", "o": 1, "u": 1, "w": "ra"},
    {"s": "P", "pre": "\\", "u": 1, "sp": 1, "w": "dhā"},
    {"bar": "||"}]},
-  {"page": 177, "verses": ["", ""], "line": [
+  {"page": 177, "line": [
    {"s": "D", "u": 1, "w": "rā"},
    {"s": "n", "acc": "♮", "g": ["w"], "u": 1, "sp": 1, "w": "dha"},
    {"s": "s", "o": 1, "u": 1, "w": "ra"},
@@ -367,7 +367,6 @@
    {"s": "g", "acc": "♭", "u": 1, "w": "ri"},
    {"s": "g", "u": 1, "sp": 1, "w": "pa"},
    {"s": "m", "g": ["w"], "u": 1, "w": "da"},
-   {"bar": "|"},
    {"bar": "|"}]},
   {"page": 177, "line": [
    {"s": "R", "pre": "\\", "g": ["×"], "u": 1, "w": "sā"},

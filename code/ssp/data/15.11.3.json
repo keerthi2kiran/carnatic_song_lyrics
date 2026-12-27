@@ -10,7 +10,7 @@
  "prose": [],
  "outline": "kırtana — srı mahaganapatiravatu — Muttusvami Dıksita",
  "title": "śrī mahāgaṇapatiravatu",
- "check": {"usual": ["2", "3"], "odd": [{"line": 6, "bars": ["3", "2", "2", "3", "2", "5/2"]}, {"line": 13, "bars": ["3", "2", "2", "4", "2", "2"]}], "lines": 16, "problems": {"unread: 1": 1, "two syllables on one swara": 1}},
+ "check": {"usual": ["2", "3"], "odd": [{"line": 6, "bars": ["3", "2", "2", "3", "2", "5/2"]}, {"line": 13, "bars": ["3", "2", "2", "4", "2", "2"]}], "lines": 16, "problems": {"unread: 1": 1}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 237, "line": [
@@ -76,9 +76,11 @@
    {"s": "s", "u": 2},
    {"s": "R", "w": "o"},
    {"bar": "|"},
-   {"s": "S", "w": "ō ⌢⌣ S", "clash": 1},
+   {"s": "S", "w": "ō"},
    {"tie": 1},
    {"bar": "|"},
+   {"tie": 1},
+   {"s": "S"},
    {"bar": "||"}]},
   {"heading": "anupallavi"},
   {"page": 237, "line": [
@@ -109,7 +111,7 @@
    {"tie": 1},
    {"bar": "|"},
    {"tie": 1},
-   {"s": "S", "w": "⌣"},
+   {"s": "S"},
    {"bar": "|"},
    {"s": "n", "w": "la"},
    {"s": "p", "w": "ya"},

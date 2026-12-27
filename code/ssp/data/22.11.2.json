@@ -10,7 +10,7 @@
  "prose": [],
  "outline": "kırtana — saundararajam — Muttusvami Dıksita",
  "title": "sauṁdararājam",
- "check": {"usual": ["2", "4"], "odd": [{"line": 1, "bars": ["2", "4", "2", "7/2"]}, {"line": 9, "bars": ["2", "5", "2", "4"]}, {"line": 11, "bars": ["2", "5", "2", "4"]}, {"line": 14, "bars": ["2", "4", "2", "5"]}, {"line": 16, "bars": ["1", "4", "2", "4"]}, {"line": 17, "bars": ["2", "4", "2", "5"]}, {"line": 22, "bars": ["3", "4", "2", "4"]}], "lines": 27, "problems": {"two syllables on one swara": 1}},
+ "check": {"usual": ["2", "4"], "odd": [{"line": 1, "bars": ["2", "4", "2", "7/2"]}, {"line": 8, "bars": ["2", "5", "2", "4"]}, {"line": 10, "bars": ["2", "5", "2", "4"]}, {"line": 13, "bars": ["2", "4", "2", "5"]}, {"line": 15, "bars": ["1", "4", "2", "4"]}, {"line": 16, "bars": ["2", "4", "2", "5"]}, {"line": 21, "bars": ["3", "4", "2", "4"]}], "lines": 26, "problems": {"two syllables on one swara": 1}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 585, "line": [
@@ -102,13 +102,12 @@
    {"s": "m", "u": 1},
    {"bar": "|"}]},
   {"page": 586, "line": [
-   {"s": "R"},
+   {"s": "R", "w": "yē"},
    {"bar": "|"},
-   {"bar": "||"}]},
-  {"page": 586, "line": [
-   {"s": "S", "w": "yē"},
+   {"s": "S"},
    {"tie": 1},
-   {"s": "S"}]},
+   {"s": "S"},
+   {"bar": "||"}]},
   {"heading": "anupallavi"},
   {"page": 586, "line": [
    {"s": "r", "w": "naṁ"},

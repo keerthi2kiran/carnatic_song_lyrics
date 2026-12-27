@@ -11,7 +11,7 @@
  "outline": "kırtana — amba nı caranamu — Ramasvami Dıksita",
  "title": "aṁbā nī caraṇamu",
  "title_unsure": true,
- "check": {"usual": ["2", "4", "7", "8"], "odd": [{"line": 2, "bars": ["8", "2", "1"]}, {"line": 7, "bars": ["8", "4", "4", "1"]}], "lines": 12, "problems": {}},
+ "check": {"usual": ["2", "4", "7", "8"], "odd": [{"line": 2, "bars": ["8", "2", "1"]}, {"line": 7, "bars": ["8", "4", "4", "1"]}], "lines": 11, "problems": {}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 403, "line": [
@@ -262,10 +262,6 @@
    {"s": "m", "u": 1},
    {"bar": "||", "repeat": 1}]},
   {"page": 404, "line": [
-   {"bar": "||"},
-   {"s": "P"},
-   {"mark": "segno"}]},
-  {"page": 404, "line": [
    {"s": "p", "u": 1},
    {"s": "P", "u": 1},
    {"s": "n", "pre": "/", "u": 1},
@@ -294,7 +290,9 @@
    {"s": "g", "g": ["⋎"], "u": 1, "sp": 1},
    {"s": "R", "u": 1},
    {"s": "G", "pre": "/", "g": ["∼"], "u": 1},
-   {"s": "m", "u": 1, "w": "aṁ"},
+   {"s": "m", "u": 1},
+   {"bar": "||"},
+   {"s": "P", "w": "aṁ"},
    {"mark": "segno"}]}
  ]
 }

@@ -156,10 +156,8 @@
    {"s": "S", "g": ["fermata"]},
    {"tie": 1},
    {"bar": "|"},
-   {"bar": "|"},
    {"tie": 1},
    {"s": "S"},
-   {"bar": "||"},
    {"bar": "||"}]},
   {"heading": "anupallavi"},
   {"page": 104, "line": [

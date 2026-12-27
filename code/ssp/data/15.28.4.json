@@ -10,7 +10,7 @@
  "prose": ["This is a kṙti of Syāma Sāstri, who having obtained complete blessings of Goddess śrī Kāmākṣi shone as a", "superior among the vāggēyakāras. His compositions need to be sung with concentrated piḍis and beats."],
  "outline": "kırtana — trilokamata — Syama Sastri",
  "title": "trilōkamāta",
- "check": {"usual": ["4"], "odd": [{"line": 4, "bars": ["3", "4", "4", "4"]}, {"line": 8, "bars": ["1"]}, {"line": 9, "bars": ["3", "4", "4", "4"]}], "lines": 10, "problems": {"two syllables on one swara": 1}},
+ "check": {"usual": ["4"], "odd": [{"line": 4, "bars": ["3", "4", "4", "4"]}, {"line": 8, "bars": ["1"]}, {"line": 9, "bars": ["3", "4", "4", "4"]}], "lines": 10, "problems": {}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 318, "line": [
@@ -66,8 +66,10 @@
    {"s": "d", "podi": 1, "g": ["×"], "w": "ka"},
    {"s": "m"},
    {"s": "p", "podi": 1, "g": ["×"]},
-   {"s": "G", "w": "nu \\R S", "clash": 1},
+   {"s": "G", "w": "nu"},
    {"bar": "|"},
+   {"s": "R", "pre": "\\"},
+   {"s": "S"},
    {"bar": "||"}]},
   {"heading": "anupallavi"},
   {"page": 318, "line": [
@@ -166,7 +168,6 @@
   {"page": 319, "line": [
    {"tie": 1},
    {"s": "p"},
-   {"bar": "||"},
    {"bar": "||"}]},
   {"page": 319, "verses": ["1.", "2.", "3."], "line": [
    {"s": "m", "u": 1, "w": "gha", "w2": "kṙ", "w3": "ca"},

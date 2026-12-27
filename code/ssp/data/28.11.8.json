@@ -10,7 +10,7 @@
  "prose": ["dhīra bṙṁda maṁdāra | divya hāra śubhaśarīra |", "śrīrājādirāja | śrīmuddusāmiyeṭṭēṁdra ∥"],
  "outline": "cauka varnam — samıyentani —Subbarama Dıksita",
  "title": "sāmīyeṁtani",
- "check": {"usual": ["6"], "odd": [{"line": 2, "bars": ["27/2"]}, {"line": 3, "bars": ["6", "25/4"]}, {"line": 4, "bars": ["7", "6"]}, {"line": 5, "bars": ["11/2", "6"]}, {"line": 6, "bars": ["25/4", "6"]}, {"line": 7, "bars": ["7", "6"]}, {"line": 8, "bars": ["6", "13/2"]}, {"line": 10, "bars": ["6", "13/2"]}, {"line": 11, "bars": ["11/2", "6"]}, {"line": 12, "bars": ["13/2", "7"]}, {"line": 13, "bars": ["6", "7"]}, {"line": 19, "bars": ["5", "9/2"]}, {"line": 20, "bars": ["5", "6"]}, {"line": 26, "bars": ["6", "12"]}, {"line": 27, "bars": ["6", "13/2"]}, {"line": 33, "bars": ["6", "13/2"]}, {"line": 34, "bars": ["6", "7"]}], "lines": 34, "problems": {"two syllables on one swara": 1}},
+ "check": {"usual": ["6"], "odd": [{"line": 2, "bars": ["6", "15/2"]}, {"line": 3, "bars": ["6", "25/4"]}, {"line": 4, "bars": ["7", "6"]}, {"line": 5, "bars": ["11/2", "6"]}, {"line": 6, "bars": ["25/4", "6"]}, {"line": 7, "bars": ["7", "6"]}, {"line": 8, "bars": ["6", "13/2"]}, {"line": 10, "bars": ["6", "13/2"]}, {"line": 11, "bars": ["11/2", "6"]}, {"line": 12, "bars": ["13/2", "7"]}, {"line": 13, "bars": ["6", "7"]}, {"line": 19, "bars": ["5", "9/2"]}, {"line": 20, "bars": ["5", "6"]}, {"line": 26, "bars": ["6", "12"]}, {"line": 27, "bars": ["6", "13/2"]}, {"line": 33, "bars": ["6", "13/2"]}, {"line": 34, "bars": ["6", "7"]}], "lines": 34, "problems": {"two syllables on one swara": 1}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 138, "line": [
@@ -51,7 +51,8 @@
    {"s": "s", "w": "su"},
    {"s": "n", "o": -1, "g": ["w"], "u": 1, "w": "da"},
    {"s": "s", "u": 1},
-   {"s": "r", "u": 1, "sp": 1, "w": "ti"},
+   {"bar": "|"},
+   {"s": "r", "u": 1, "w": "ti"},
    {"s": "m", "u": 1},
    {"s": "r", "w": "su"},
    {"s": "s"},
@@ -64,7 +65,7 @@
    {"s": "n", "g": ["×"], "u": 1},
    {"s": "p", "u": 2, "w": "lu"},
    {"s": "n", "u": 2},
-   {"x": "⁞"}]},
+   {"bar": "||", "repeat": 1}]},
   {"page": 138, "line": [
    {"s": "s", "o": 1, "pre": "/", "w": "sa"},
    {"s": "s", "o": 1, "u": 2, "w": "ra"},

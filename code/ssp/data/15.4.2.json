@@ -10,7 +10,7 @@
  "prose": ["\u0011 Revered Dīkṣita, who did not usually compose sāhityas in praise of ordinary human beings, has com-", "posed the following mēgharañjani kīrtana in praise of Vēṅkatēśvara Eṭṭappa Mahārāja, regarding him as an"],
  "outline": "kırtana — venkatesvara — Muttusvami Dıksita",
  "title": "veṁkaṭēśvara",
- "check": {"usual": ["2", "4", "6"], "odd": [{"line": 6, "bars": ["2", "4", "2", "5"]}, {"line": 12, "bars": ["1"]}, {"line": 13, "bars": ["1", "4", "2", "4"]}, {"line": 17, "bars": ["3/2", "4", "2", "4"]}], "lines": 22, "problems": {"two syllables on one swara": 1}},
+ "check": {"usual": ["2", "4", "6"], "odd": [{"line": 6, "bars": ["2", "4", "2", "5"]}, {"line": 11, "bars": ["1"]}, {"line": 12, "bars": ["1", "4", "2", "4"]}, {"line": 16, "bars": ["3/2", "4", "2", "4"]}], "lines": 21, "problems": {}},
  "blocks": [
   {"note": "ಸಾಮಾನ್ಯ ಮನುಷ್ಯರನ್ನು ಹೊಗಳಿ ಸಾಹಿತ್ಯಗಳನ್ನು ರಚಿಸದ ಪೂಜ್ಯ ದೀಕ್ಷಿತರು, ವೇಂಕಟೇಶ್ವರ ಎಟ್ಟಪ್ಪ ಮಹಾರಾಜರನ್ನು ಭಗವಾನ್ ವಿಷ್ಣುವಿನ ಅಂಶವೆಂದು ಭಾವಿಸಿ, ಅವರನ್ನು ಸ್ತುತಿಸಿ ಈ ಮೇಘರಂಜನಿ ಕೀರ್ತನೆಯನ್ನು ರಚಿಸಿದ್ದಾರೆ.", "note_en": "Revered Dīkṣita, who did not usually compose sāhityas in praise of ordinary human beings, has composed the following mēgharañjani kīrtana in praise of Vēṅkaṭēśvara Eṭṭappa Mahārāja, regarding him as an aṁśa of Lord Viṣṇu."},
   {"heading": "pallavi"},
@@ -158,20 +158,19 @@
    {"s": "g", "w": "ha", "b": 1},
    {"bar": "||"}]},
   {"page": 204, "line": [
-   {"s": "m"},
-   {"s": "n"},
+   {"s": "m", "w": "ka"},
+   {"s": "n", "w": "ru"},
    {"bar": "|"},
-   {"s": "G", "pre": "\\"},
-   {"s": "m"},
-   {"s": "g"},
+   {"s": "G", "pre": "\\", "w": "ṇā"},
+   {"s": "m", "w": "ka"},
+   {"s": "g", "w": "ṭa"},
    {"bar": "||"},
-   {"s": "s"},
-   {"s": "r"},
+   {"s": "s", "w": "a"},
+   {"s": "r", "w": "kṣa"},
    {"bar": "|"},
+   {"s": "M", "pre": "/", "w": "pā"},
+   {"s": "M", "g": ["∴", "∼"], "w": "traṁ"},
    {"bar": "||"}]},
-  {"page": 204, "verses": ["", ""], "line": [
-   {"s": "M", "pre": "/", "w": "ka ru ṇā ka ṭa a kṣa", "clash": 1, "w2": "pā"},
-   {"s": "M", "g": ["∴", "∼"], "w2": "traṁ"}]},
   {"page": 204, "line": [
    {"s": "G", "w": "kaṁn"},
    {"bar": "|"},
@@ -190,7 +189,6 @@
   {"page": 205, "line": [
    {"tie": 1},
    {"s": "s"},
-   {"bar": "||"},
    {"bar": "||"}]},
   {"page": 205, "line": [
    {"s": "r", "w": "kaṁ"},

@@ -497,7 +497,8 @@ DASH_IS_A_BEAT = {f"varnams__{name}-geetham" for name in (
 
 
 def is_syllable(note):
-    return note.get("w", "-") != "-"
+    # Swaras in brackets are another way to sing the ones above, not sahitya.
+    return note.get("w", "-") != "-" and not note.get("w", "").startswith("(")
 
 
 def even_speed(notes, by_syllable, dash_beats=False):

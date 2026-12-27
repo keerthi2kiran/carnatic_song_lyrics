@@ -10,7 +10,7 @@
  "prose": ["This is a composition of the present ruler, Mahārājā, who is proﬁcient in languages sanskrit, tamizh,", "English, and so on, who is adept in playing the vīṇa, and who excelled in qualities such as vīra, koḍai", "(generous gift-giving), and aḍakka (calmness/politeness)."],
  "outline": "kırtana — muruka tarukilaiya — Venkatesvara Ettendra Maharaja",
  "title": "murukā tarukilaiyā",
- "check": {"usual": ["11", "2", "6", "7"], "odd": [{"line": 1, "bars": ["11/2", "7", "5"]}, {"line": 12, "bars": ["1", "6", "7"]}, {"line": 35, "bars": ["7", "15/2"]}], "lines": 45, "problems": {"unread: 6": 1, "two syllables on one swara": 3, "unread: 1": 1}},
+ "check": {"usual": ["11", "2", "6", "7"], "odd": [{"line": 1, "bars": ["11/2", "7", "5"]}, {"line": 12, "bars": ["1", "6", "7"]}, {"line": 35, "bars": ["7", "15/2"]}], "lines": 45, "problems": {"two syllables on one swara": 2}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 338, "line": [
@@ -228,8 +228,8 @@
    {"s": "R", "pre": "\\"},
    {"s": "S"}]},
   {"page": 339, "line": [
-   {"x": "6"},
-   {"s": "s", "o": 1, "podi": 1, "w": ". u", "b": 1, "clash": 1},
+   {"label": "6."},
+   {"s": "s", "o": 1, "podi": 1, "w": "u"},
    {"s": "g", "o": 1, "pre": "/", "u": 1, "w": "na"},
    {"s": "r", "o": 1, "u": 1, "w": "·"},
    {"bar": "||"},

@@ -10,7 +10,7 @@
  "prose": [],
  "outline": "kırtana — srı rajagopala — Muttusvami Dıksita",
  "title": "śrī rājagōpāla",
- "check": {"usual": ["4", "8"], "odd": [{"line": 2, "bars": ["17/2", "9/2", "4"]}, {"line": 3, "bars": ["8", "17/4", "4"]}, {"line": 5, "bars": ["19"]}, {"line": 6, "bars": ["9", "6", "4"]}, {"line": 8, "bars": ["10", "4", "4"]}, {"line": 9, "bars": ["5"]}, {"line": 10, "bars": ["33/4", "4", "4"]}, {"line": 12, "bars": ["15/2", "4", "4"]}, {"line": 14, "bars": ["7", "9/2", "4"]}, {"line": 15, "bars": ["8", "9/2", "4"]}, {"line": 19, "bars": ["9"]}, {"line": 21, "bars": ["15/2", "4", "4"]}], "lines": 22, "problems": {"two syllables on one swara": 2}},
+ "check": {"usual": ["4", "8"], "odd": [{"line": 2, "bars": ["17/2", "9/2", "4"]}, {"line": 3, "bars": ["8", "17/4", "4"]}, {"line": 5, "bars": ["19"]}, {"line": 6, "bars": ["9", "6", "4"]}, {"line": 8, "bars": ["10", "4", "4"]}, {"line": 9, "bars": ["5"]}, {"line": 10, "bars": ["33/4", "4", "4"]}, {"line": 12, "bars": ["15/2", "4", "4"]}, {"line": 14, "bars": ["7", "9/2", "4"]}, {"line": 15, "bars": ["8", "9/2", "4"]}, {"line": 19, "bars": ["9"]}, {"line": 21, "bars": ["15/2", "4", "4"]}], "lines": 22, "problems": {"two syllables on one swara": 1}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 293, "line": [
@@ -230,11 +230,11 @@
    {"mark": "segno"},
    {"bar": "||"}]},
   {"heading": "caraṇam"},
-  {"page": 294, "verses": ["", ""], "line": [
+  {"page": 294, "line": [
    {"mark": "hook-up"},
    {"s": "s", "w": "smē"},
    {"s": "r", "w": "rā"},
-   {"s": "m", "w2": "·"},
+   {"s": "m", "w": "·"},
    {"s": "p", "w": "na"},
    {"s": "d", "g": ["w"], "u": 1, "w": "na"},
    {"s": "N", "u": 1},
@@ -313,7 +313,7 @@
    {"bar": "||"}]},
   {"page": 294, "line": [
    {"tie": 1},
-   {"s": "p", "w": "⌢⌣ p", "clash": 1},
+   {"s": "p"},
    {"s": "p", "u": 1, "w": "pā"},
    {"s": "d", "u": 1},
    {"s": "S", "g": ["∼"], "w": "rā"},

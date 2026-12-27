@@ -10,7 +10,7 @@
  "prose": ["3. sa ka la bhuvanabhaya ha ra ṇa pa ṭucarita |"],
  "outline": "kırtana— sarasa samamukha — Svatittirunal Maharaja",
  "title": "sārasa samamukha",
- "check": {"usual": ["4", "8"], "odd": [{"line": 3, "bars": ["17/2", "4", "4"]}], "lines": 10, "problems": {}},
+ "check": {"usual": ["4", "8"], "odd": [{"line": 3, "bars": ["17/2", "4", "4"]}], "lines": 9, "problems": {}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 209, "line": [
@@ -150,11 +150,6 @@
    {"s": "g", "u": 1, "w": "rṇa", "w2": "budhani", "w3": "da"},
    {"s": "m", "u": 1, "w": "śa"},
    {"bar": "|"}]},
-  {"page": 210, "line": [
-   {"s": "r", "g": ["w"], "u": 1},
-   {"s": "g", "u": 1},
-   {"s": "S", "pre": "\\"},
-   {"dot": 1}]},
   {"page": 210, "verses": ["", "", ""], "line": [
    {"s": "d", "u": 2, "w": "śā", "w2": "kā", "w3": "yā"},
    {"s": "p", "u": 2},
@@ -163,6 +158,10 @@
    {"s": "m", "pre": "/", "g": ["×"], "u": 1},
    {"s": "r", "u": 1},
    {"bar": "|"},
+   {"s": "r", "g": ["w"], "u": 1},
+   {"s": "g", "u": 1},
+   {"s": "S", "pre": "\\"},
+   {"dot": 1},
    {"bar": "||"}]},
   {"page": 210, "verses": ["1.", "2.", "3."], "line": [
    {"s": "s", "u": 1, "w": "ni", "w2": "pa", "w3": "praka"},

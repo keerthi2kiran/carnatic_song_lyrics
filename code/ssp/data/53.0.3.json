@@ -11,7 +11,7 @@
  "outline": "tana varnam — ninikori — Sonti Venkatasubbayya",
  "title": "ninikori",
  "title_unsure": true,
- "check": {"usual": ["10", "4"], "odd": [{"line": 1, "bars": ["6"]}, {"line": 6, "bars": ["6"]}, {"line": 9, "bars": ["10", "4", "7/2"]}, {"line": 11, "bars": ["6"]}, {"line": 20, "bars": ["6"]}, {"line": 21, "bars": ["10", "4", "2"]}, {"line": 23, "bars": ["4", "2", "4"]}, {"line": 31, "bars": ["6"]}, {"line": 36, "bars": ["6"]}, {"line": 37, "bars": ["19/2"]}, {"line": 38, "bars": ["10", "4", "3"]}, {"line": 43, "bars": ["7"]}], "lines": 43, "problems": {"unread: (2)": 1}},
+ "check": {"usual": ["10", "4"], "odd": [{"line": 1, "bars": ["6"]}, {"line": 6, "bars": ["6"]}, {"line": 9, "bars": ["10", "4", "7/2"]}, {"line": 11, "bars": ["6"]}, {"line": 20, "bars": ["6"]}, {"line": 21, "bars": ["10", "4", "2"]}, {"line": 23, "bars": ["4", "2", "4"]}, {"line": 31, "bars": ["6"]}, {"line": 36, "bars": ["6"]}, {"line": 37, "bars": ["19/2"]}, {"line": 38, "bars": ["10", "4", "3"]}, {"line": 43, "bars": ["7"]}], "lines": 43, "problems": {"gamaka not placed": 1, "unread: (2)": 1}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 140, "line": [
@@ -163,7 +163,7 @@
    {"s": "d", "g": ["∴"], "u": 1, "w": "a"},
    {"s": "p", "u": 1, "w": "a"},
    {"bar": "||"}]},
-  {"page": 141, "verses": ["", ""], "line": [
+  {"page": 141, "line": [
    {"s": "S", "o": 1, "pre": "/", "w": "naṁ"},
    {"s": "S", "g": ["∴"], "w": "da"},
    {"x": "⁞"},

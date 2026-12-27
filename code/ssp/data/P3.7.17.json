@@ -12,7 +12,7 @@
  "prose": [],
  "outline": "",
  "title": "nannu brōva nīkinta",
- "check": {"usual": ["4"], "odd": [{"line": 1, "bars": ["1", "4", "4", "4"]}, {"line": 10, "bars": ["1", "4", "4", "4"]}, {"line": 11, "bars": ["3"]}, {"line": 15, "bars": ["4", "6"]}, {"line": 16, "bars": ["1", "4", "4", "4"]}, {"line": 19, "bars": ["4", "8", "4"]}, {"line": 21, "bars": ["5", "4", "4", "4"]}, {"line": 22, "bars": ["3"]}, {"line": 23, "bars": ["7/2", "4", "4", "4"]}], "lines": 25, "problems": {"two syllables on one swara": 2, "unread: (1)": 3, "unread: (2)": 3, "unread: (3)": 1, "unread: (4)": 1, "unread: ḣ": 1}},
+ "check": {"usual": ["4"], "odd": [{"line": 1, "bars": ["1", "4", "4", "4"]}, {"line": 9, "bars": ["4", "4", "4", "5"]}, {"line": 10, "bars": ["1", "4", "4", "4"]}, {"line": 11, "bars": ["3"]}, {"line": 15, "bars": ["4", "6"]}, {"line": 16, "bars": ["1", "4", "4", "4"]}, {"line": 19, "bars": ["4", "8", "4"]}, {"line": 21, "bars": ["5", "4", "4", "4"]}, {"line": 22, "bars": ["3"]}, {"line": 23, "bars": ["7/2", "4", "4", "4"]}], "lines": 25, "problems": {"unread: (1)": 3, "unread: (2)": 3, "unread: (3)": 1, "unread: (4)": 1, "unread: ḣ": 1}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 170, "line": [
@@ -238,8 +238,12 @@
    {"s": "g", "u": 1},
    {"s": "r", "u": 1},
    {"s": "R", "g": ["∵"]},
-   {"dot": 1, "w": "r s ḍ S", "clash": 1},
+   {"dot": 1},
    {"bar": "|"},
+   {"s": "r", "g": ["∵"]},
+   {"s": "s"},
+   {"s": "d", "o": -1},
+   {"s": "S"},
    {"bar": "||"}]},
   {"heading": "anupallavi"},
   {"page": 170, "line": [

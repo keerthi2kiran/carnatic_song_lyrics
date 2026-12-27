@@ -2,6 +2,7 @@
 
     python -B code/ssp/convert.py [PDF folder] [composition id ...]
     python -B code/ssp/convert.py PAP           (only Prathamabhyasa Pustakamu)
+    python -B code/ssp/convert.py APP           (only the appendix, ssp_append.pdf)
 
 Subbarama Dikshitar's Prathamabhyasa Pustakamu, in the same edition and type,
 is read the same way; its pieces have ids "P2.1.1" (see PAP_SECTIONS).
@@ -32,7 +33,8 @@ HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
 PDFS = Path(r"G:\Keerthi\carnatic_song_lyrics\SSP")
 BOOKS = [("ssp_cakram1-4.pdf", "I"), ("ssp_cakram5-6.pdf", "II"), ("ssp_7to12.pdf", "III"),
-         ("prathamAbhyAsa_pustakamu.pdf", "PAP")]
+         ("prathamAbhyAsa_pustakamu.pdf", "PAP"),
+         ("ssp_append.pdf", "A")]        # the appendix (anubandha): pieces "A.1", "B.2"
 # Prathamabhyasa Pustakamu: the kind of piece in each section. Sections not
 # listed (2.4 tānams, 3.8 maṅgaḷams) are left out, at the user's request
 # (24 December 2026). A piece's heading there is "name — raga — tala — composer".
@@ -146,6 +148,27 @@ def make_rows(page):
             marks.append(g)
         else:
             main.append(g)
+    cells = []
+    if getattr(page, "untangle", False):
+        cells, main = table_rows(slides(main, marks))
+    rows = [Row(grp) for grp in group_rows(main)]
+    for y, k, grp in cells:
+        row = Row(grp)
+        row.oy = y
+        if k == 0 and only_swaras(row):
+            row.kind = "swara"
+        elif k:
+            # (lines of swaras without words may stand as close as this)
+            letters = [g for g in grp if g.text_font and g.c.isalpha() and not g.bold]
+            bare = len(letters) >= 6 and all(g.c in SWARA_LETTERS and not g.marks.get("macron") for g in letters)
+            row.kind = "swara" if bare else "text"
+        rows.append(row)
+    rows.sort(key=lambda r: r.oy)
+    return rows, marks
+
+
+def group_rows(main):
+    """Glyphs of one height are a row."""
     # Rows are found from the letters alone: bars and dots of two rows can sit
     # at heights between them. (LaTeX lowers a whole column a little when a
     # mark sits above it, so a row's letters need not share one baseline.)
@@ -169,9 +192,185 @@ def make_rows(page):
             groups.append([g])
         else:
             best.append(g)
-    rows = [Row(grp) for grp in groups]
-    rows.sort(key=lambda r: r.oy)
-    return rows, marks
+    return groups
+
+
+ROW = 12                            # from one row of a line to the next, in points
+
+
+def clusters_of(glyphs, gap):
+    out = []
+    for g in sorted(glyphs, key=lambda g: g.oy):
+        if out and g.oy - out[-1][-1].oy <= gap:
+            out[-1].append(g)
+        else:
+            out.append([g])
+    return out
+
+
+def cue_end(glyphs, i):
+    """Where the bracket opened at i closes, if it holds words and not swaras."""
+    for j in range(i + 1, min(i + 40, len(glyphs))):
+        if glyphs[j].c in "|\u2225":
+            return None
+        if glyphs[j].c == ")":
+            inside = [g for g in glyphs[i + 1:j] if g.c.isalpha()]
+            return j if any(g.c not in SWARA_LETTERS or g.marks.get("macron") for g in inside) else None
+    return None
+
+
+def only_swaras(row):
+    """Is this a row of swaras, leaving out words in brackets that show where
+    to resume, as in "S n D p (carana)"?"""
+    letters, i = [], 0
+    while i < len(row.glyphs):
+        g = row.glyphs[i]
+        end = cue_end(row.glyphs, i) if g.c == "(" else None
+        if end:
+            i = end
+        elif g.text_font and g.c.isalpha():
+            letters.append(g)
+        i += 1
+    other = sum(g.c not in SWARA_LETTERS or bool(g.marks.get("macron")) for g in letters)
+    return len(letters) > 0 and other * 3 <= len(letters)
+
+
+def slides(main, marks):
+    """The PDF prints "bs" for a slide in a few places (the LaTeX command
+    \\bs without its backslash): put the sign back. "ul" (underline) before a
+    swara and "quad" (a space) are such commands too, and are left out;
+    "nokku" before a swara is the sign over it, and "eye" is a tie."""
+    row = sorted(main, key=lambda g: (round(g.oy), g.x0))
+    drop = set()
+    for i in range(len(row) - 2):
+        run = row[i:i + 4]
+        text = "".join(g.c for g in run)
+        if any(y.x0 - x.x1 > 1.3 or abs(y.oy - x.oy) > 1 for x, y in zip(run[:3], run[1:3])):
+            continue
+        if text[:3] == "eye" and (len(run) < 4 or run[3].x0 - run[2].x1 > 1.3 or abs(run[3].oy - run[2].oy) > 1):
+            run[0].c, run[0].font = "⌢", "CMMIB10"      # \\eye: the two halves of a tie
+            drop.update(id(g) for g in run[1:3])
+        elif text == "quad":
+            drop.update(id(g) for g in run)
+        elif text == "segn" and i + 4 < len(row) and row[i + 4].c == "o":
+            row[i].c, row[i].font = "§", "segno"
+            row[i].oy = min(row, key=lambda g: (abs(g.oy - row[i].oy) < 7 and g.c in SWARA_LETTERS and g.text_font
+                                                and g not in row[i:i + 5]) and abs(g.x0 - row[i].x0) or 1e6).oy
+            drop.update(id(g) for g in row[i + 1:i + 5])
+        elif re.match("ul[SRGMPDN]", text) or re.match("ul[srgmpdn]", text) and (
+                len(run) < 4 or run[3].x0 - run[2].x1 > 1.3 or abs(run[3].oy - run[2].oy) > 1):
+            drop.update(id(g) for g in run[:2])
+        elif text == "nokk" and i + 5 < len(row) and row[i + 4].c == "u" and row[i + 5].c in SWARA_LETTERS:
+            under = row[i + 5]
+            marks.append(pdfpage.Glyph("w", "CMSS8", 8, under.x0, under.y0 - 8, under.x1, under.y0, under.oy - 8))
+            drop.update(id(g) for g in row[i:i + 5])
+    for b, s, after in zip(row, row[1:], row[2:]):
+        if (b.c == "b" and s.c == "s" and b.text_font and s.text_font and s.x0 - b.x1 < 1 and abs(s.oy - b.oy) < 1
+                and after.c in SWARA_LETTERS and after.x0 - s.x1 > 1 and not s.marks):
+            b.c, b.x1 = "\\", s.x1
+            drop.add(id(s))
+    return [g for g in main if id(g) not in drop]
+
+
+def table_rows(main):
+    """The lines of notation in the appendix, read column by column.
+
+    A line there is a table: the bars divide it into columns, and each column
+    holds its swaras over its sahitya, one row for each verse. LaTeX often sets
+    one column several points lower than the next, so that its swaras stand
+    level with the sahitya beside them. So a row is not found by height alone:
+    the letters go by their distance from the swaras of their own column.
+
+    Returns (height, row of the line, glyphs) for each row, and what is left over."""
+    taken, result = set(), []
+    for band in clusters_of([g for g in main if g.c in "|\u2225"], 14):
+        top, bottom = band[0].oy, band[-1].oy
+        inside = [g for g in main if id(g) not in taken and g.size < 11.5 and top - 8 <= g.oy <= bottom + 14]
+        edges = []
+        for x in sorted(g.cx for g in band):
+            if not edges or x - edges[-1] > 4:
+                edges.append(x)
+
+        def column(g):
+            return sum(1 for x in edges if x < g.cx - 2)
+
+        columns = defaultdict(list)
+        for g in inside:
+            if g.text_font and g.c.isalpha() and g.size > 8.6:
+                columns[column(g)].append(g)
+        if not columns:
+            continue
+        columns = {number: clusters_of(glyphs, 4.5) for number, glyphs in columns.items()}
+        start = min(clusters[0][0].oy for clusters in columns.values())
+        place, anchors = {}, {}     # the row of each letter: 0 for the swaras
+        bars = max(sum(abs(x.cx - g.cx) < 2 for x in band) for g in band)
+        for number, clusters in columns.items():
+            first, k = clusters[0], -1
+            # (a column with words only is measured from the line itself)
+            # Letters of swaras alone are swaras, however low, unless a dot or
+            # a tie stands over them: then they are a syllable ("m").
+            swaras = (all(g.c in SWARA_LETTERS for g in first)
+                      and (len(clusters) > 1 or first[0].oy - start < 9.5 or not any(
+                          g.c in "·⌢⌣" and not is_gamaka(g) and column(g) == number and first[0].oy - g.oy > 9
+                          for g in inside)))
+            anchor = first[0].oy if swaras or first[0].oy == start else start
+            anchors[number] = anchor
+            for n, cluster in enumerate(clusters):
+                if n and cluster[0].oy - clusters[n - 1][0].oy < 9 and all(
+                        g.c in SWARA_LETTERS for g in cluster + clusters[n - 1]):
+                    pass                        # part of the swaras, set lower
+                else:
+                    far = round((cluster[0].oy - anchor) / ROW)
+                    if 1 < bars <= far and n == len(clusters) - 1:
+                        far = bars - 1          # words set well below: no more rows than bars
+                    k = max(k + 1, far)
+                place.update({id(g): k for g in cluster})
+        depth = max(place.values()) + 1
+        numbers = [g for g in inside if g.c.isdigit()]
+        heights = [c[0].oy for c in clusters_of(numbers, 5)]
+        bare = {k for k in range(depth) if all(x.c in SWARA_LETTERS or x.bold for x in inside if place.get(id(x)) == k)
+                and sum(place.get(id(x)) == k for x in inside) >= 6}
+        dots = defaultdict(list)
+        for g in sorted(inside, key=lambda g: g.oy):
+            if g.c not in "|∥" and column(g) not in anchors and not any(abs(h - g.oy) < 3 for h in dots[column(g)]):
+                dots[column(g)].append(g.oy)
+        for g in sorted(inside, key=lambda g: (round(g.oy), g.x0)):
+            if id(g) in place:
+                continue
+            before = [x for x in numbers if g.c == "." and abs(x.oy - g.oy) < 0.5 and -1 < g.x0 - x.x1 < 3]
+            if before and id(before[0]) in place:
+                k = place[id(before[0])]        # the "." stays with its number
+            elif g.c.isdigit():
+                # The numbers of verses stand in a column of their own, which
+                # may be set low too: they go by their order, first to first.
+                # A number by itself goes on the swaras.
+                k = 0
+                if 1 < len(heights) < depth:
+                    k = 1 + min(range(len(heights)), key=lambda i: abs(heights[i] - g.oy))
+            elif g.c in "|∥":
+                # Bars stand one over the other, one for each row, sometimes a
+                # little to the side.
+                stack = clusters_of([x for x in band if abs(x.cx - g.cx) < 10], 5)
+                k = next(n for n, level in enumerate(stack) if any(x is g for x in level))
+                if k >= depth:
+                    taken.add(id(g))            # the bar of a row that is empty
+                    continue
+            else:
+                number = column(g)
+                if number in anchors:
+                    k = round((g.oy - anchors[number]) / ROW)
+                else:                           # no letters here: rows of dots
+                    k = [abs(h - g.oy) < 3 for h in dots[number]].index(True)
+                k = max(0, min(depth - 1, k))
+                if k and k not in bare and g.c in "⌢⌣/\\§":
+                    k = 0                       # signs of the swaras, set low
+            place[id(g)] = k
+        for k in range(depth):
+            row = [g for g in inside if place.get(id(g)) == k]
+            if row:
+                result.append((start + ROW * k, k, row))
+                taken.update(id(g) for g in row)
+    return result, [g for g in main if id(g) not in taken]
 
 
 def mid(group):
@@ -181,7 +380,8 @@ def mid(group):
 def classify(row):
     letters = row.letters()
     big = [g for g in row.glyphs if g.text_font and g.size >= 11.5]
-    if big and sum(g.bold for g in big) >= len(big) * 0.6 and len(big) >= len(row.glyphs) * 0.5:
+    # (a row of the laghu signs that begin a line of the appendix is no title)
+    if big and sum(g.c.isalpha() and g.text_font for g in big) >= 3 and sum(g.bold for g in big) >= len(big) * 0.6 and len(big) >= len(row.glyphs) * 0.5:
         return "title"
     if letters and all(g.size <= 8.6 for g in letters):
         return "small"
@@ -200,6 +400,7 @@ def classify(row):
 # ---------------------------------------------------------------- compositions
 
 HEADING = re.compile(r"^(\d+)\.(\d+)\.(\d+)$")
+APPENDIX_HEADING = re.compile(r"^([AB])\.(\d+)$")   # "A.1", "B.2"
 RAGA_HEADING = re.compile(r"^(\d+)\.(\d+)$")
 
 
@@ -209,7 +410,7 @@ def page_rows(page):
     for row in rows:
         if not page.rotated and (row.oy < 64 or row.oy > 728):
             continue                # running heads and page numbers
-        row.kind = classify(row)
+        row.kind = row.kind or classify(row)
         if page.rotated and row.kind == "title" and re.fullmatch(r"page \d+", row.text):
             continue                # the page number of a page turned sideways
         keep.append(row)
@@ -225,6 +426,7 @@ def scan_book(path, book, pages=None):
     raga = {"mela": None, "janya": None}
     for index in (range(pages[0] - 1, pages[1]) if pages else range(doc.page_count)):
         page = pdfpage.read(doc[index])
+        page.untangle = True
         rows, marks = page_rows(page)
         footer = mela_of(page)
         if footer:
@@ -234,11 +436,12 @@ def scan_book(path, book, pages=None):
             if row.kind == "title":
                 text = row.text
                 tokens = text.split()
-                number = next((HEADING.match(t) for t in tokens if HEADING.match(t)), None)
+                heading = APPENDIX_HEADING if book == "A" else HEADING
+                number = next((heading.match(t) for t in tokens if heading.match(t)), None)
                 raga_number = next((RAGA_HEADING.match(t) for t in tokens[:1] if RAGA_HEADING.match(t)), None)
                 if number:
                     current = {"id": prefix + ".".join(number.groups()), "book": book, "pdf": path.name,
-                               "heading": " ".join(t for t in tokens if not HEADING.match(t)),
+                               "heading": " ".join(t for t in tokens if not heading.match(t)),
                                "pages": [page.number], "rows": [], "raga": dict(raga), "subtitle": []}
                     compositions.append(current)
                     just_titled = True
@@ -248,6 +451,8 @@ def scan_book(path, book, pages=None):
                     continue
                 if current is not None and plain(text) == plain(current["heading"]):
                     continue        # the heading again, on a page turned sideways
+                if book == "A" and plain(text).startswith("laksana"):
+                    continue        # an essay on the raga; the notation goes on after it
                 if raga_number:
                     raga["janya"] = (".".join(raga_number.groups()), " ".join(tokens[1:]))
                 elif re.match(r"^m[eē]ḷa \d+", text):
@@ -293,6 +498,11 @@ def parse_swara_row(row, page, verses):
     while i < len(glyphs):
         g = glyphs[i]
         c = g.c
+        end = cue_end(glyphs, i) if c == "(" else word_end(glyphs, i)
+        if end:
+            items.append({"x": " ".join(w for w, _ in words(glyphs[i:end + 1])), "_g": glyphs[end]})
+            i = end + 1
+            continue
         if g.text_font and c in SWARA_LETTERS and not g.bold:
             if g.size <= 7.6:       # jhanta: the first swara, written small
                 pending["jh"] = c
@@ -311,6 +521,8 @@ def parse_swara_row(row, page, verses):
             items.append(note)
         elif c == "·" or (c == "." and g.text_font and items and not items[-1].get("label")):
             items.append({"dot": 1, "_g": g})
+        elif c == "|" and items and items[-1].get("bar") == "|" and 5 < g.x0 - items[-1]["_g"].x0 < 16:
+            pass                                # one bar, set aside from its row
         elif c in "|∥":
             items.append({"bar": "||" if c == "∥" else "|", "_g": g})
         elif c == ":" and not g.text_font and any("bar" in it and g.x0 - it["_g"].x1 < 9 for it in items[-2:]):
@@ -323,15 +535,17 @@ def parse_swara_row(row, page, verses):
         elif c == "\\" or (c == "/" and g.text_font):
             pending["pre"] = c
             pending["_x0"] = g.x0
+        elif c == "§":                          # the word "segno", for the sign
+            items.append({"mark": "segno", "_g": g})
         elif c in "↗↖":
             items.append({"brace": "open" if c == "↗" else "close", "_g": g})
         elif c in "⌢⌣" and g.font.startswith("CMMIB"):
             if not (items and items[-1].get("tie") and abs(items[-1]["_g"].cx - g.cx) < 4):
                 items.append({"tie": 1, "_g": g})
-        elif c.isdigit() and i + 1 < len(glyphs) and glyphs[i + 1].c == "." \
-                and glyphs[i + 1].x0 - g.x1 < 1.5 and (g.bold or not items):
-            items.append({"label": c + ".", "_g": g})     # first or second ending
-            i += 1
+        elif c.isdigit() and number_end(glyphs, i) and (g.bold or not items):
+            end = number_end(glyphs, i)           # first or second ending, a verse
+            items.append({"label": "".join(x.c for x in glyphs[i:end]) + ".", "_g": g})
+            i = end
         elif c == "·" and leader_length(glyphs, i) >= 6:
             i += leader_length(glyphs, i) - 1    # dotted leader: a passage left out
             items.append({"x": "⋯", "_g": glyphs[i]})
@@ -363,6 +577,24 @@ def parse_swara_row(row, page, verses):
         it.pop("_cx", None)
         it.pop("_x0", None)
     return items
+
+
+def word_end(glyphs, i):
+    """Where the word beginning at i ends, if it is a word and not swaras."""
+    j = i
+    while j < len(glyphs) and glyphs[j].text_font and glyphs[j].c.isalpha() and (j == i or glyphs[j].x0 - glyphs[j - 1].x1 < 1.3):
+        j += 1
+    word = glyphs[i:j]
+    vowels = any(g.c in "aeiouıAEIOU" for g in word)
+    return j - 1 if len(word) > 1 and vowels else None
+
+
+def number_end(glyphs, i):
+    """Where the "." of a number beginning at i is, or None."""
+    j = i + 1
+    while j < len(glyphs) and glyphs[j].c.isdigit() and glyphs[j].x0 - glyphs[j - 1].x1 < 1.5:
+        j += 1
+    return j if j < len(glyphs) and glyphs[j].c == "." and glyphs[j].x0 - glyphs[j - 1].x1 < 1.5 else None
 
 
 def leader_length(glyphs, i):
@@ -624,16 +856,32 @@ def pap_json(comp, blocks, prose):
     }
 
 
+# the appendix's outline names the composer where the heading does not
+APPENDIX_COMPOSERS = {"A.15": "Rāmasvāmi Dīkṣita", "B.8": "Muttukkumārappulavar",
+                      "B.9": "Vēṅkaṭēśvara Eṭṭappa Mahārāja"}
+
+
 def to_json(comp, blocks, prose):
-    parts = [p.strip() for p in re.split(r"\s*[—–]\s*", comp["heading"]) if p.strip()]
+    heading, subtitle = comp["heading"], comp["subtitle"]
+    if comp["book"] == "A" and subtitle and subtitle[0] == "Dīkṣita":    # a heading on two lines
+        heading, subtitle = f"{heading} {subtitle[0]}", subtitle[1:]
+    parts = [p.strip() for p in re.split(r"\s*[—–]\s*", heading) if p.strip()]
     kind = parts[0].rstrip("*† ") if parts else ""
     tala = next((p for p in parts[1:] if "tāḷa" in p or "tāla" in p), "")
     composer = parts[-1].rstrip("*†, ") if len(parts) > 1 and parts[-1] != tala else ""
+    extra = {}
+    if comp["book"] == "A":
+        raga = next((p for p in parts[1:] if re.search(r"rāga(m)?$", p)), "").split(",")[-1]
+        raga = re.sub(r"\s*(dēśīya\s*)?rāgam?$", "", raga).strip()
+        extra["raga"] = raga or ("rāgamālikā" if re.search(r"māli|Māli", kind) else "")
+        composer = APPENDIX_COMPOSERS.get(comp["id"], composer)
+        comp["raga"] = {}
     return {
+        **extra,
         "id": comp["id"], "checked": False,
         "source": {"book": comp["book"], "pdf": comp["pdf"], "pages": comp["pages"]},
         "type": kind, "tala": tala, "composer": composer,
-        "heading": comp["heading"], "subtitle": comp["subtitle"],
+        "heading": heading, "subtitle": subtitle,
         "mela": comp["raga"].get("mela_footer"), "janya": comp["raga"].get("janya"),
         "blocks": blocks, "prose": prose,
     }
@@ -653,18 +901,19 @@ def outline_titles(comps, toc):
     take the name, in order, for each heading on the same page."""
     by_page = defaultdict(list)
     for level, title, page in toc:
-        if level >= 3:
+        if level >= 3 or re.search(r"[—–]", title):
             by_page[page].append(title)
     for comp in comps:
         entries = by_page.get(comp["pages"][0], [])
         kind = plain(re.split(r"[—–]", comp["heading"])[0]).split()[:1]
+        appendix = comp["book"] == "A"
         for n, title in enumerate(entries):
             parts = [p.strip() for p in re.split(r"[—–]", title)]
-            if kind and plain(parts[0]).split()[:1] == kind:
+            if appendix or kind and plain(parts[0]).split()[:1] == kind:
                 entries.pop(n)
                 comp["outline"] = title
                 middle = parts[1] if len(parts) > 2 or (len(parts) == 2 and parts[1][:1].islower()) else ""
-                if middle and "tala" not in plain(middle):
+                if middle and (appendix or "tala" not in plain(middle)):
                     comp["name"] = middle
                 break
 
@@ -753,7 +1002,8 @@ def main(argv):
     folder = Path(argv[0]) if argv and Path(argv[0]).is_dir() else PDFS
     # "PAP" reads only Prathamabhyasa Pustakamu; without it, only SSP.
     pap = "PAP" in argv
-    argv = [a for a in argv if a != "PAP"]
+    appendix = "APP" in argv
+    argv = [a for a in argv if a not in ("PAP", "APP")]
     # "II:284-288" reads only those pages of the second book (for testing).
     ranges ={a.split(":")[0]: tuple(map(int, a.split(":")[1].split("-"))) for a in argv if re.match(r"^I+:\d+-\d+$", a)}
     wanted = set(a for a in argv if not Path(a).is_dir() and a.split(":")[0] not in ranges)
@@ -763,6 +1013,8 @@ def main(argv):
         if ranges and book not in ranges:
             continue
         if pap != (book == "PAP"):
+            continue
+        if appendix != (book == "A"):
             continue
         comps, toc = scan_book(folder / name, book, ranges.get(book))
         outline_titles(comps, toc)

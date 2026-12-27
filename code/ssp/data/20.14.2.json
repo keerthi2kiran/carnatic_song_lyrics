@@ -10,7 +10,7 @@
  "prose": ["A composition of Vēṅkaṭēśvara Eḍḍappa Mahārājā, the great grandfather of the current regnal King."],
  "outline": "kırtana — karunasara — Kumara Eeddappa Maharaja",
  "title": "karuṇāsāra",
- "check": {"usual": ["4", "8"], "odd": [{"line": 1, "bars": ["7", "4", "4", "3/2"]}, {"line": 2, "bars": ["15/2", "4", "5", "1"]}, {"line": 3, "bars": ["7", "4", "5"]}, {"line": 4, "bars": ["9", "4", "4", "3/2"]}, {"line": 6, "bars": ["9", "4", "4"]}, {"line": 7, "bars": ["8", "4", "13/4"]}, {"line": 8, "bars": ["1"]}, {"line": 9, "bars": ["8", "4", "5"]}, {"line": 10, "bars": ["11", "6", "6"]}, {"line": 11, "bars": ["8", "11/2", "4"]}, {"line": 12, "bars": ["8", "7/2", "4"]}, {"line": 13, "bars": ["8", "4", "4", "1"]}], "lines": 13, "problems": {"unread: ul": 1}},
+ "check": {"usual": ["4", "8"], "odd": [{"line": 1, "bars": ["7", "4", "4", "3/2"]}, {"line": 2, "bars": ["15/2", "4", "5", "1"]}, {"line": 3, "bars": ["7", "4", "5"]}, {"line": 4, "bars": ["9", "4", "4", "3/2"]}, {"line": 6, "bars": ["9", "4", "4"]}, {"line": 7, "bars": ["8", "4", "13/4"]}, {"line": 8, "bars": ["8", "4", "5", "1"]}, {"line": 9, "bars": ["11", "6", "6"]}, {"line": 10, "bars": ["8", "11/2", "4"]}, {"line": 11, "bars": ["8", "7/2", "4"]}, {"line": 12, "bars": ["8", "4", "4", "1"]}], "lines": 12, "problems": {}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 494, "line": [
@@ -218,14 +218,6 @@
    {"bar": "||"}]},
   {"page": 494, "line": [
    {"tie": 1},
-   {"bar": "|"},
-   {"bar": "|"},
-   {"bar": "||"},
-   {"tie": 1},
-   {"s": "r"},
-   {"x": "⁞"}]},
-  {"page": 494, "line": [
-   {"tie": 1},
    {"s": "p"},
    {"s": "p", "u": 1},
    {"s": "d", "acc": "♮", "u": 1},
@@ -250,6 +242,8 @@
    {"s": "g", "g": ["⋎"]},
    {"tie": 1},
    {"bar": "||"},
+   {"tie": 1},
+   {"s": "r"},
    {"x": "⁞"}]},
   {"page": 495, "line": [
    {"label": "2."},
@@ -300,7 +294,6 @@
    {"s": "M", "pre": "\\", "u": 1},
    {"s": "g", "g": ["⋎"], "u": 1, "sp": 1},
    {"s": "r", "u": 1},
-   {"x": "ul"},
    {"s": "n", "pre": "/"},
    {"s": "D"},
    {"bar": "|"},

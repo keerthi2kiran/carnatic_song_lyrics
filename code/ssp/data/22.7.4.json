@@ -10,7 +10,7 @@
  "prose": [],
  "outline": "kırtana— devi satatam — Krsnasvami Ayya",
  "title": "dēvi satataṁ",
- "check": {"usual": ["1", "2"], "odd": [{"line": 5, "bars": ["2", "1", "2", "2", "1", "4"]}, {"line": 9, "bars": ["3", "1", "2", "2", "1", "2"]}], "lines": 15, "problems": {"two syllables on one swara": 2}},
+ "check": {"usual": ["1", "2"], "odd": [{"line": 5, "bars": ["2", "1", "2", "2", "1", "4"]}, {"line": 9, "bars": ["3", "1", "2", "2", "1", "2"]}], "lines": 14, "problems": {"two syllables on one swara": 1}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 547, "line": [
@@ -174,7 +174,7 @@
    {"tie": 1},
    {"bar": "|"},
    {"tie": 1},
-   {"s": "n", "w": "⌣"},
+   {"s": "n"},
    {"bar": "|"},
    {"s": "n", "g": ["∵"], "u": 1, "w": "ra"},
    {"s": "s", "o": 1, "u": 1},
@@ -310,11 +310,6 @@
    {"s": "m", "g": ["w"], "u": 1},
    {"mark": "segno"}]},
   {"page": 548, "line": [
-   {"s": "p"},
-   {"mark": "segno"},
-   {"bar": "|"},
-   {"s": "n", "pre": "/"}]},
-  {"page": 548, "line": [
    {"s": "m", "o": 1, "u": 1},
    {"s": "g", "o": 1, "u": 1},
    {"s": "s", "o": 1, "u": 1},
@@ -333,7 +328,10 @@
    {"bar": "||"},
    {"tie": 1},
    {"s": "p", "u": 1},
-   {"s": "m", "g": ["w"], "u": 1, "w": "dē vi", "clash": 1},
-   {"mark": "segno"}]}
+   {"s": "m", "g": ["w"], "u": 1},
+   {"s": "p", "w": "dē"},
+   {"mark": "segno"},
+   {"bar": "|"},
+   {"s": "n", "pre": "/", "w": "vi"}]}
  ]
 }

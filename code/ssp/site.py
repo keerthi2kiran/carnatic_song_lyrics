@@ -27,9 +27,10 @@ HERE = Path(__file__).resolve().parent
 TYPES = [("varṇam", "Varnams"), ("svarajati", "Swarajathis"), ("jatisvaram", "Jathiswarams"),
          ("jatīsvaram", "Jathiswarams"), ("gītam", "Geethams"), ("nōṭṭusvaram", "Nottuswaras"),
          ("padam", "Padams"), ("pada", "Padams"), ("daru", "Darus"), ("prabandham", "Prabandhas"),
-         ("ūḷādi", "Suladis"), ("kīrtana", "Krithis")]
+         ("ūḷādi", "Suladis"), ("kīrtana", "Krithis"), ("taraṅgam", "Tarangas")]
 # The same composer spelled several ways in the book, and names the site already uses.
 COMPOSERS = [
+    ("muttukkum", "Muttukkumara Pulavar"),      # before "kumāra"
     ("muttusvāmi", "Muthuswami Dikshitar"), ("subbarāma", "Subbarama Dikshitar"),
     ("rāmasvāmi dīkṣita", "Ramaswami Dikshitar"), ("bālusvāmi", "Baluswami Dikshitar"),
     ("bālasvāmi", "Baluswami Dikshitar"), ("cinnasvāmi", "Chinnaswami Dikshitar"),
@@ -48,6 +49,16 @@ COMPOSERS = [
     ("violin ponnusvāmi", "Violin Ponnuswamy"), ("rāmnād śrīnivāsa", "Ramanathapuram Srinivasa Iyengar"),
     ("śēṣayyaṅgār", "Margadarshi Seshayyangar"), ("eṭṭayapuram", "Ettayapuram Maharaja"),
     ("kulaśēkhara", "Swati Tirunal"),
+    # The appendix's spellings.
+    ("mātṙbhūtayy", "Kavi Matrbhutayya"), ("māṙbhūtayy", "Kavi Matrbhutayya"), ("kuppusām", "Kuppusvami Ayya"),
+    ("goplayyar", "Pallavi Gopala Iyer"), ("śrīnivāsayy", "Srinivasayya"), ("dorasām", "Dorasamayya"),
+    ("nārāyaṇatīrtha", "Narayana Tertha"), ("kṣētray", "Kshetrayya"),
+    ("cinnayy", "Tallapakam Cinnayya"), ("ghanam", "Ghanam Sinayya"), ("meraṭṭūr", "Merattur Venkatarama Sastri"),
+    ("girirāja", "Giriraja Kavi"), ("akkuḷ", "Akkul Swami"), ("pañcāpakēśa", "Panchapakesa Bhagavatar"),
+    ("vēṅku", "Tirunelveli Vengu Bhagavatar"), ("veṅku", "Tirunelveli Vengu Bhagavatar"),
+    ("prācīn", "Traditional"), ("ayyāsām", "Tiruvarur Ayyasami Nattuvanar"),
+    ("gōvondasām", "Govindasami"), ("gōvindasām", "Govindasami"), ("kūvaṇa", "Kuvanasami Ayya"),
+    ("vaikuṇṭha", "Vaikuntha Sastri"), ("svayaṁprakāśa", "Svayamprakasa Yatindra"),
 ]
 BOOKS = {
     "SSP": {"kn": "ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ", "en": "Sangita Sampradaya Pradarshini", "index": "ssp.html",
@@ -95,9 +106,14 @@ def composer_of(data):
     return ascii_name(re.sub(r"\(.*?\)", "", data["composer"])) or "Unknown"
 
 
+def in_appendix(data):
+    """A piece of the appendix (anubandha), "A.1" or "B.2": it stands under no mela."""
+    return data["source"]["book"] == "A"
+
+
 def raga_of(data):
     """(IAST name, mela number)."""
-    if book_of(data) != "SSP":
+    if book_of(data) != "SSP" or in_appendix(data):
         return data["raga"], 0
     mela = data.get("mela") or [0, ""]
     if data.get("janya") and data["id"].split(".")[1] != "0":
@@ -106,14 +122,17 @@ def raga_of(data):
 
 
 def tala_of(data):
-    tala = re.sub(r"\s*tāḷa\s*$", "", data["tala"]).strip()
-    return ascii_name(tala)
+    tala = re.sub(r"\s*tāḷ(am|a)?\s*$", "", data["tala"]).strip()
+    # The ragatalamalika names no tala in its heading.
+    return ascii_name(tala) or "Talamalika"
 
 
 def ready(data):
     """A piece as read from its file, with what the pages need worked out."""
     data["raga_iast"], data["mela_number"] = raga_of(data)
     data["order"] = [["SSP", "PAP", *melamalika.WORKS].index(book_of(data))] + [int(x) for x in re.findall(r"\d+", data["id"])]
+    if in_appendix(data):       # after the melas: the ragamalikas (A), then the other composers (B)
+        data["order"].insert(1, 100 + "AB".index(data["id"][0]))
     return data
 
 
@@ -190,9 +209,10 @@ def esc(value):
 def facts(data):
     raga = data["raga_iast"]
     # The nottuswarams name no raga: then no "ರಾಗ" either.
+    one = bool(raga) and raga != "rāgamālikā"      # a ragamalika has no one raga to name
     parts_kn = [kannada.name(data["type"]), kannada.name(data["tala"]), kannada.text(data["composer"]),
-                f"ರಾಗ {kannada.name(raga)}" if raga else ""]
-    parts_en = [data["type"], data["tala"], data["composer"], f"rāga {raga}" if raga else ""]
+                f"ರಾಗ {kannada.name(raga)}" if one else ""]
+    parts_en = [data["type"], data["tala"], data["composer"], f"rāga {raga}" if one else ""]
     kn = " · ".join(esc(p) for p in parts_kn if p.strip())
     en = " · ".join(esc(p) for p in parts_en if p.strip())
     return kn, en
@@ -203,6 +223,8 @@ def pages_text(data):
     span = str(pages[0]) if len(pages) == 1 else f"{pages[0]}–{pages[-1]}"
     if book_of(data) == "PAP":
         return f'{data["source"]["pdf"]}, PDF page{"s" if len(pages) > 1 else ""} {span}'
+    if in_appendix(data):
+        return f'the appendix ({data["source"]["pdf"]}), PDF page{"s" if len(pages) > 1 else ""} {span}'
     return f'volume {data["source"]["book"]} ({data["source"]["pdf"]}), PDF page{"s" if len(pages) > 1 else ""} {span}'
 
 
@@ -215,6 +237,9 @@ def raga_key(data):
     (None for Prathamabhyasa Pustakamu, which gives no mūrcchana)."""
     if book_of(data) != "SSP":
         return None
+    if in_appendix(data):       # by the raga's name
+        wanted = skeleton(data["raga"])
+        return next((k for k, v in MURCCHANA.items() if skeleton(v["raga"]) == wanted), None)
     return data["janya"][0] if data.get("janya") else str(data["mela"][0])
 
 
@@ -301,7 +326,7 @@ def index_body(pieces_pages):
     by_mela = defaultdict(list)
     mela_names = {}
     for data in load():
-        if book_of(data) != "SSP":
+        if book_of(data) != "SSP" or in_appendix(data):
             continue
         n = data["mela_number"]
         by_mela[n].append(data)
@@ -321,7 +346,21 @@ def index_body(pieces_pages):
         name = mela_names.get(n, "")
         sections.append(f'<h3 id="mela-{n}">{n}. <span lang="kn">{esc(kannada.name(name))}</span> '
                         f'<span class="en">{esc(name)}</span></h3><ul class="notated">{"".join(rows)}</ul>')
-    count = sum(1 for k in pieces_pages if not k.startswith(("P", "M", "B")))
+    for letter, name_kn, name in (("A", "ಅನುಬಂಧ: ರಾಗಮಾಲಿಕೆಗಳು", "Appendix: ragamalikas"),
+                                  ("B", "ಅನುಬಂಧ: ಇತರ ವಾಗ್ಗೇಯಕಾರರ ರಚನೆಗಳು", "Appendix: compositions of various composers")):
+        rows = []
+        for data in load():
+            if not (data["id"].startswith(letter + ".") and in_appendix(data) and data["id"] in pieces_pages):
+                continue
+            page, title_kn, title_en = pieces_pages[data["id"]]
+            about = [kannada.name(data["type"]), kannada.name(data["raga_iast"]), kannada.text(data["composer"]), data["id"]]
+            rows.append(f'<li><a href="{page}#ssp-{data["id"]}"><span lang="kn">{esc(title_kn)}</span> '
+                        f'<span class="en">{esc(title_en)}</span>'
+                        f'<small lang="kn">{esc(" · ".join(dict.fromkeys(p for p in about if p.strip())))}</small></a></li>')
+        if rows:
+            sections.append(f'<h3 id="appendix-{letter}"><span lang="kn">{name_kn}</span> <span class="en">{name}</span></h3>'
+                            f'<ul class="notated">{"".join(rows)}</ul>')
+    count = sum(1 for k in pieces_pages if not k.startswith(("P", "MRM", "BMK")))
     return f"""<section><h2>ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ <span class="en">Sangita Sampradaya Pradarshini</span></h2>
 <p lang="kn">ಸುಬ್ಬರಾಮ ದೀಕ್ಷಿತರ ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿಯ (1904) {count} ರಚನೆಗಳ ಸ್ವರಲಿಪಿ, ಗಮಕ ಚಿಹ್ನೆಗಳ ಸಹಿತ, ಕನ್ನಡ ಲಿಪಿಯಲ್ಲಿ.
 ಕಾಲ (ವೇಗ) ಪುಸ್ತಕದಲ್ಲಿ ಇರುವಂತೆಯೇ ಇದೆ. ಗೀತೆ, ತಾನ, ಸಂಚಾರಿಗಳು ಇನ್ನೂ ಸೇರಿಲ್ಲ.</p>

@@ -10,7 +10,7 @@
  "prose": [],
  "outline": "kırtana — tyagaraja palayasu mam — Muttusvami Dıksita",
  "title": "tyāgarāja pālayāśu māṁ",
- "check": {"usual": ["4", "8"], "odd": [{"line": 1, "bars": ["9", "4", "4"]}], "lines": 11, "problems": {"unread: 1": 1, "unread: 2": 1, "unread: ā": 1, "unread: 3": 1}},
+ "check": {"usual": ["4", "8"], "odd": [{"line": 1, "bars": ["9", "4", "4"]}], "lines": 10, "problems": {"unread: 1": 1, "unread: 2": 1, "unread: 3": 1}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 238, "line": [
@@ -34,17 +34,10 @@
    {"bar": "||", "repeat": 1}]},
   {"page": 238, "line": [
    {"x": "2"},
-   {"s": "g"},
-   {"s": "m", "pre": "/"},
-   {"s": "r"},
-   {"s": "s", "g": ["fermata"]},
-   {"bar": "||"}]},
-  {"page": 238, "line": [
-   {"s": "m"},
-   {"x": "ā"},
-   {"s": "m", "o": 1},
-   {"s": "m", "o": 1},
-   {"s": "m", "o": 1, "g": ["fermata"]},
+   {"s": "g", "w": "mā"},
+   {"s": "m", "pre": "/", "w": "ṁ"},
+   {"s": "r", "w": "ṁ"},
+   {"s": "s", "g": ["fermata"], "w": "ṁ"},
    {"bar": "||"}]},
   {"page": 238, "line": [
    {"x": "3"},

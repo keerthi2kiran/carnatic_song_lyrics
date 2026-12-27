@@ -7,7 +7,7 @@
  "subtitle": [],
  "mela": [51, "kāśirāmakriyāi"],
  "janya": ["45.1", "janya — sindhurāmakriyā"],
- "prose": ["\u0011 After singing the anupallavi, and the muktayi svaras afterwards, the pallavi should be taken up and completed."],
+ "prose": [],
  "outline": "tana varnam — srı kañci kamakoti — Subbarama Dıksita",
  "title": "śrī kaṁcī kāmakoṭi",
  "check": {"usual": ["10", "4"], "odd": [{"line": 1, "bars": ["6"]}, {"line": 4, "bars": ["10", "4", "9/2"]}, {"line": 6, "bars": ["6"]}, {"line": 11, "bars": ["6"]}, {"line": 15, "bars": ["9/2"]}, {"line": 16, "bars": ["9/2"]}, {"line": 17, "bars": ["6"]}, {"line": 20, "bars": ["3", "5"]}, {"line": 34, "bars": ["19/2", "4", "4"]}], "lines": 41, "problems": {"two syllables on one swara": 4, "unread: (2)": 1}},
@@ -66,7 +66,7 @@
    {"s": "p", "pre": "/", "g": ["×"], "u": 1, "w": "a"},
    {"s": "m", "u": 1},
    {"bar": "||"}]},
-  {"page": 124, "verses": ["", ""], "line": [
+  {"page": 124, "line": [
    {"s": "p", "pre": "/", "u": 1, "w": "a"},
    {"s": "p", "g": ["∴"], "u": 1, "w": "a"},
    {"s": "d", "u": 1, "w": "bhi"},
@@ -187,7 +187,7 @@
    {"s": "s", "o": 1, "pre": "/", "g": ["×"], "u": 1, "w": "a"},
    {"s": "n", "g": ["⋎"], "u": 1, "w": "a"},
    {"bar": "||"}]},
-  {"page": 125, "verses": ["", ""], "line": [
+  {"page": 125, "line": [
    {"s": "d", "u": 1, "w": "ra"},
    {"s": "g", "g": ["w"], "u": 1, "sp": 1, "w": "ka"},
    {"s": "m", "u": 1, "w": "a"},

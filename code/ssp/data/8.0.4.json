@@ -7,7 +7,7 @@
  "subtitle": [],
  "mela": [8, "janatōḍi"],
  "janya": ["3.2", "janya 2 — bhinnapañcama"],
- "prose": ["This kīrtana was composed by Kumāra Eṭṭēndra Mahaārāja, the great grandfather of the current mahā-", "rāja and heir to the kingdom. By the blessings of Lord muruga, this composer has fathomed the ocean of", "knowledge numerous arts such as sanskrit, telugu, tamizh, saṅgīta, sāhitya, was adept in upholding the", "dharma, was very famous and, was a great giver of gifts.", "z }| {", "svaram∥"],
+ "prose": ["This kīrtana was composed by Kumāra Eṭṭēndra Mahaārāja, the great grandfather of the current mahā-", "rāja and heir to the kingdom. By the blessings of Lord muruga, this composer has fathomed the ocean of", "knowledge numerous arts such as sanskrit, telugu, tamizh, saṅgīta, sāhitya, was adept in upholding the", "dharma, was very famous and, was a great giver of gifts.", "svaram∥"],
  "outline": "kırtana — gajavadana — Kumara Ettendra Maharaja",
  "title": "gajavadanā",
  "check": {"usual": ["1", "4", "7", "8"], "odd": [{"line": 2, "bars": ["2"]}, {"line": 3, "bars": ["35/4", "4", "4"]}, {"line": 5, "bars": ["7", "4", "21/4"]}, {"line": 7, "bars": ["7", "4", "11/2"]}, {"line": 8, "bars": ["2"]}, {"line": 11, "bars": ["15/2", "4", "4"]}, {"line": 13, "bars": ["15/2", "4", "4"]}], "lines": 20, "problems": {}},
@@ -89,7 +89,7 @@
    {"s": "n", "u": 1, "w": "va"},
    {"s": "d", "u": 1},
    {"bar": "||"}]},
-  {"page": 109, "verses": ["", ""], "line": [
+  {"page": 109, "line": [
    {"s": "p", "u": 1},
    {"s": "m", "g": ["w"], "u": 1, "w": "a"},
    {"brace": "close"},

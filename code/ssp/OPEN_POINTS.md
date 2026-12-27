@@ -163,3 +163,30 @@ not brought in: the sarali and alankaram exercises of the preliminaries
 All 120. The converter's line-length check flags lines whose bars differ in
 length (most in the eka and misra talas, where that is expected); the
 editor shows each piece beside its PDF page.
+
+# The appendix (anubandha), added 27 December 2026
+
+ssp_append.pdf, in the same folder as the other PDFs, is read by
+`python -B code/ssp/convert.py APP` into code/ssp/data/A.<n>.json (16
+ragamalikas) and B.<n>.json (55 pieces of various composers). 14 are on
+existing song pages (code/ssp/matches.json, by_hand); 57 have new pages. They
+are listed at the end of ssp.html.
+
+- None is checked by hand. The ragatalamalika (A.12, 447 lines) and the
+  ragangaragamalika (A.15, 291 lines) have the most unread text: words in
+  brackets that show where to resume are greyed in the line or moved out of it.
+- In the appendix some columns are set lower than others, so rows cannot be
+  found by height. Each line is read column by column, by the distance from the
+  swaras of that column (table_rows in convert.py).
+- 27 December 2026: the same reading was merged into 87 songs of volumes I-III
+  and 8 of Prathamabhyasa, line by line, keeping lines corrected by hand. The
+  other Prathamabhyasa pieces keep the old reading: there the new one only moves
+  the repeat dots, so do not convert that book again without looking.
+- A consonant doubled after r is written once in Kannada (ಪುರುಷಾರ್ಥ), except
+  rkk in the Tamil songs listed in render.py (TAMIL). The IAST stays as printed.
+- About 15 syllables have an accent standing apart in the PDF (A.1 p.12
+  "ḷ¯.mgam" is ḷāṁgam); to be put right by hand.
+- The essays on rare ragas (lakshana vivarana) are not shown.
+- Where the appendix's heading has no mela, the murcchana is found by the
+  raga's name (33 of 71 found).
+

@@ -10,7 +10,7 @@
  "prose": ["The following padam is a composition of Ghanam Śīnayyaā, the minister of Madurai Vijayaraṅga Nāyakkar."],
  "outline": "kırtana— srı venugopala — Muttusvami Dıksita",
  "title": "śrī vēṇugōpāla",
- "check": {"usual": ["3", "7"], "odd": [{"line": 5, "bars": ["5", "7"]}, {"line": 6, "bars": ["4"]}, {"line": 11, "bars": ["7", "2"]}, {"line": 19, "bars": ["7", "9/2"]}, {"line": 20, "bars": ["15/2", "3"]}], "lines": 20, "problems": {"two syllables on one swara": 1}},
+ "check": {"usual": ["3", "7"], "odd": [{"line": 5, "bars": ["5", "7"]}, {"line": 6, "bars": ["4"]}, {"line": 11, "bars": ["7", "2"]}, {"line": 19, "bars": ["7", "9/2"]}, {"line": 20, "bars": ["15/2", "3"]}], "lines": 20, "problems": {"unread: 0": 1}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 254, "line": [
@@ -208,7 +208,8 @@
    {"s": "n", "o": -1, "u": 1},
    {"bar": "||"}]},
   {"page": 255, "line": [
-   {"s": "s", "w": "0 śri", "clash": 1},
+   {"x": "0"},
+   {"s": "s", "w": "śri"},
    {"s": "m", "pre": "/", "w": "ta"},
    {"s": "m", "g": ["∵"], "u": 1, "w": "sa"},
    {"s": "G", "u": 1},

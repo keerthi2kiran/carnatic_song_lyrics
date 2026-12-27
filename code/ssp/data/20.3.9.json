@@ -10,7 +10,7 @@
  "prose": ["This is a kīrtana composed by the Mahārājā, who is the current ruler of Eṭṭayapuram."],
  "outline": "kırtana — muruka tarukilaiya — Ettayapuram Maharaja",
  "title": "murukā tarukilaiyā",
- "check": {"usual": ["7"], "odd": [{"line": 6, "bars": ["15/2", "7"]}, {"line": 9, "bars": ["7", "7", "6"]}, {"line": 10, "bars": ["7", "1"]}, {"line": 15, "bars": ["6", "7"]}, {"line": 16, "bars": ["6", "7"]}, {"line": 21, "bars": ["8", "7"]}], "lines": 32, "problems": {"unread: 1": 1}},
+ "check": {"usual": ["7"], "odd": [{"line": 6, "bars": ["15/2", "7"]}, {"line": 9, "bars": ["7", "7", "6"]}, {"line": 10, "bars": ["7", "1"]}, {"line": 15, "bars": ["6", "7"]}, {"line": 16, "bars": ["6", "7"]}, {"line": 21, "bars": ["8", "7"]}], "lines": 32, "problems": {}},
  "blocks": [
   {"heading": "pallavi"},
   {"page": 406, "line": [
@@ -301,20 +301,20 @@
    {"mark": "segno"},
    {"bar": "||"}]},
   {"heading": "caraṇam"},
-  {"page": 408, "verses": ["", ""], "line": [
-   {"x": "1"},
+  {"page": 408, "line": [
+   {"label": "1."},
    {"mark": "hook-up"},
-   {"s": "D", "w": ".", "b": 1, "w2": "aṁ"},
-   {"s": "P", "g": ["∵"], "w2": "pu"},
-   {"s": "M", "w2": "vi"},
+   {"s": "D", "w": "aṁ"},
+   {"s": "P", "g": ["∵"], "w": "pu"},
+   {"s": "M", "w": "vi"},
    {"bar": "|"},
-   {"s": "g", "w2": "yi"},
-   {"s": "m", "g": ["w"], "u": 1, "w2": "le"},
+   {"s": "g", "w": "yi"},
+   {"s": "m", "g": ["w"], "u": 1, "w": "le"},
    {"s": "p", "u": 1},
-   {"s": "m", "w2": "nnā"},
+   {"s": "m", "w": "nnā"},
    {"s": "g", "g": ["⋎"]},
    {"s": "r"},
-   {"s": "S", "w2": "ḷum"},
+   {"s": "S", "w": "ḷum"},
    {"bar": "|"}]},
   {"page": 408, "line": [
    {"s": "n", "o": -1, "w": "a"},

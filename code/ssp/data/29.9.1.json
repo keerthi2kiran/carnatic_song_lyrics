@@ -11,7 +11,7 @@
  "outline": "laksya prabandham — candaseyalaruna — Ramasvami Dıksita",
  "title": "caṁdaseyaḷaruṁa",
  "title_unsure": true,
- "check": {"usual": ["10", "9"], "odd": [], "lines": 14, "problems": {}},
+ "check": {"usual": ["10", "9"], "odd": [], "lines": 14, "problems": {"unread: 0": 1}},
  "blocks": [
   {"page": 285, "line": [
    {"s": "S", "o": 1, "w": "caṁ"},
@@ -177,7 +177,8 @@
    {"s": "p", "o": 1, "w": "na"},
    {"bar": "|"}]},
   {"page": 286, "line": [
-   {"s": "N", "o": 1, "w": "veṁ0", "b": 1},
+   {"s": "N", "o": 1, "w": "veṁ", "b": 1},
+   {"x": "0"},
    {"s": "p", "o": 1, "w": "ka", "b": 1},
    {"s": "n", "o": 1, "w": "ṭa", "b": 1},
    {"s": "P", "o": 1, "w": "kṙ", "b": 1},
