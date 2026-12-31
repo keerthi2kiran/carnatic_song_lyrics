@@ -13,9 +13,10 @@ from pathlib import Path
 
 from shataka import site as sh
 
-from .names import BOOKS, TAB_NAMES, COMPOSERS, KINDS, LANGUAGE, LANGUAGES, RAGAS, TALAS, TYPE, WORDS
+from .names import BOOKS, LESSONS, TAB_NAMES, COMPOSERS, KINDS, LANGUAGE, LANGUAGES, RAGAS, TALAS, TYPE, WORDS
 
 HERE = Path(__file__).resolve().parent
+SOURCES = {**BOOKS, **LESSONS}
 INDEXES = {b["index"] for b in BOOKS.values()}
 KN_DIGITS = str.maketrans("0123456789", "೦೧೨೩೪೫೬೭೮೯")
 COLUMNS = {"ಪಲ್ಲವಿ": "Pallavi", "ಅನುಪಲ್ಲವಿ": "Anupallavi"}
@@ -45,7 +46,7 @@ def heading_en(text):
 def load():
     """{"kovur/1": data}, in the order of the books."""
     out = {}
-    for name in BOOKS:
+    for name in SOURCES:
         for path in sorted((HERE.parent / name / "data").glob("*.json"), key=lambda p: int(p.stem)):
             data = json.loads(path.read_text(encoding="utf-8"))
             data["book_name"], data["key"] = name, f"{name}/{data['number']}"
@@ -74,7 +75,7 @@ def bracket(data):
 def kind(data):
     word = bracket(data)
     return (TYPE.get(data["key"]) or KINDS.get(word) or KINDS.get(word.split(" ")[-1])
-            or BOOKS[data["book_name"]]["type"])
+            or SOURCES[data["book_name"]]["type"])
 
 
 def title(data):
@@ -93,7 +94,7 @@ def page_name(data):
     plain = unicodedata.normalize("NFD", iast(title(data)))
     plain = "".join(c for c in plain if not unicodedata.combining(c))
     plain = re.sub(r"[^A-Za-z0-9]+", "_", capital(plain)).strip("_")[:40].strip("_")
-    return f"{BOOKS[data['book_name']]['code']}_{data['number']}_{plain}.html"
+    return f"{SOURCES[data['book_name']]['code']}_{data['number']}_{plain}.html"
 
 
 def lyrics(data):
@@ -133,7 +134,7 @@ def songs(template):
         name = title(data)
         english = capital(iast(name))
         composer, composer_kn = COMPOSERS[data["composer"]]
-        language = LANGUAGE.get(key, BOOKS[data["book_name"]]["language"])
+        language = LANGUAGE.get(key, SOURCES[data["book_name"]]["language"])
         song = dict.fromkeys(template)
         song.update(Name=english, Namekey=english, Name_kannada=name, Composer=composer, Composer_kannada=composer_kn,
                     Raga=raga(data)[0], Raga_kannada=raga(data)[1], Tala=tala(data)[0], Lang=language,
@@ -154,7 +155,7 @@ def attach(by_file):
         song, data = by_file[name], given[key]
         song.setdefault("books", []).append(data)
         song["tala"] = song["tala"] or tala(data)[0]
-        own, book = lyrics(data), BOOKS[data["book_name"]]
+        own, book = lyrics(data), SOURCES[data["book_name"]]
         shown = {letters(song), *(letters(a) for a in song.get("alternates", []))}
         if own and letters(own) not in shown:
             columns = dict.fromkeys(f"{c}{s}" for c in ("Pallavi", "Anupallavi", "Charanam") for s in ("", "_kannada"))
@@ -189,7 +190,7 @@ def notation(data, kn):
         several, before = len({b.get("sangati", 1) for b in lines if not b.get("cue")}) > 1, None
         for b in lines:
             number = b.get("sangati", 1)
-            if several and number != before and not b.get("cue"):
+            if several and number != before and (data["book_name"] in LESSONS or not b.get("cue")):
                 out.append(f'<p class="sangati">{"ಸಂಗತಿ" if kn else "Sangati"} '
                            f'{str(number).translate(KN_DIGITS) if kn else number}</p>')
             before = number
@@ -219,7 +220,7 @@ def part(song, book_name, kannada):
     for data in song.get("books", []):
         if data["book_name"] != book_name:
             continue
-        book = BOOKS[book_name]
+        book = SOURCES[book_name]
         name, name_kn = raga(data)
         tala_en, tala_kn = tala(data)
         composer, composer_kn = COMPOSERS[data["composer"]]
@@ -237,16 +238,22 @@ def part(song, book_name, kannada):
                      f'{"" if tala_en == "Talamalika" else " ತಾಳ"} · {esc(composer_kn)}</p>')
         else:
             title_line = f'<h2>{esc(book["en"])}</h2>'
-            facts = (f'<p class="ssp-facts">{data["number"]} · '
+            facts = (f'<p class="ssp-facts">{"" if book_name in LESSONS else str(data["number"]) + " · "}'
                      + " · ".join(esc(x) for x in (name if malika or not name else "rāga " + name, tala_en, composer) if x) + "</p>")
+        if book_name in LESSONS:
+            hint = (f'As taught by {esc(book["by"])}; typed from handwritten notes. '
+                    f'<a href="{next(iter(BOOKS.values()))["index"]}.html#key">Symbols</a>')
+        else:
+            hint = (f'From <i>{esc(book["en"])}</i> by {esc(book["by"])} ({book["year"]}), {pages}, number {data["number"]}.\n'
+                    f'Obvious slips of the print are corrected. <a href="{book["index"]}.html#key">Symbols</a> · '
+                    f'<a href="{book["index"]}.html">All the songs of this book</a>')
         out.append(f"""<section class="notation ssp shataka" id="{anchor(data)}{"" if kannada else "-en"}">
 {title_line}
 {facts}
 {scales}
 {written}
 {notes(data) if kannada else ""}
-<p class="hint">From <i>{esc(book["en"])}</i> by {esc(book["by"])} ({book["year"]}), {pages}, number {data["number"]}.
-Obvious slips of the print are corrected. <a href="{book["index"]}.html#key">Symbols</a> · <a href="{book["index"]}.html">All the songs of this book</a></p>
+<p class="hint">{hint}</p>
 </section>""")
     return "\n".join(out)
 

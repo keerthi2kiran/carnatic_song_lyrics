@@ -798,7 +798,7 @@ def notation_page(listed):
 {sum(1 for s in listed if from_book(s, "SSP"))} from <a href="ssp.html"><i>Sangita Sampradaya Pradarshini</i></a>,
 {sum(1 for s in listed if from_book(s, "PAP"))} from <a href="pap.html"><i>Prathamabhyasa Pustakamu</i></a>,
 {sum(1 for s in listed if s.get("shataka"))} from <a href="shataka.html"><i>{shataka.BOOK_EN}</i></a>,
-{sum(1 for s in listed if s.get("books"))} from <a href="#books">other books</a>.</p>
+{sum(1 for s in listed if any(d["book_name"] in books.BOOKS for d in s.get("books", [])))} from <a href="#books">other books</a>.</p>
 <div class="search"><input id="nq" type="search" placeholder="Search title, raga or lyrics" aria-label="Search songs with notation" autocomplete="off" enterkeyhint="search"></div>
 <p class="hint" id="nstatus" aria-live="polite"></p>
 <ul class="notated">{"".join(rows)}</ul></section>
@@ -1209,7 +1209,7 @@ def pieces_from_shataka(songs):
 
 
 def pieces_from_books(songs):
-    return sum(len(s.get("books", [])) for s in songs)
+    return sum(d["book_name"] in books.BOOKS for s in songs for d in s.get("books", []))
 
 
 def book_page(name, songs):

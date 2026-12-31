@@ -10,10 +10,12 @@ then http://localhost:8003/ . Works offline; Ctrl+C stops it.
 import datetime
 import functools
 import html
+import importlib
 import json
 import re
 import sys
 import threading
+import types
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -25,6 +27,10 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import build  # noqa: E402  (takes --book out of the arguments)
 import shataka  # noqa: E402
+# code/shataka as a package under another name, "shataka" being the module above
+sys.modules["shataka_folder"] = types.ModuleType("shataka_folder")
+sys.modules["shataka_folder"].__path__ = [str(HERE.parent / "shataka")]
+iast = importlib.import_module("shataka_folder.site").iast
 
 PDF = HERE.parent.parent / "books" / build.BOOK["pdf"]
 LOCK = threading.Lock()
@@ -48,7 +54,7 @@ def numbers():
 
 # ---- the notation ----------------------------------------------------------
 
-def cell(it):
+def cell(it, english=False):
     level = it.get("u", 0)
     cls = "c" + (f" u{min(level, 2)}" if level else "") + (" sp" if it.get("sp") else "")
     if "bar" in it:
@@ -56,30 +62,33 @@ def cell(it):
     if "s" in it:
         o = it.get("o", 0)
         dot = f' class="{"o" if o > 0 else "m"}1"' if o else ""
-        small = f"<small>{shataka.SWARA_KN[it['from'][0]]}</small>" if it.get("from") else ""
-        body = f"<b{dot}>{small}{shataka.SWARA_KN[it['s']]}{str(it.get('n', '')).translate(SUB)}</b>"
+        letter = (lambda x: x) if english else shataka.SWARA_KN.get
+        small = f"<small>{letter(it['from'][0])}</small>" if it.get("from") else ""
+        body = f"<b{dot}>{small}{letter(it['s'])}{str(it.get('n', '')).translate(SUB)}</b>"
     else:
         body = "<b>.</b>" if "dot" in it else "<b>×</b>"
     if it.get("stress"):
         cls += " stress"
     return (f'<span class="{cls}"><span class="gk">{"".join(it.get("g", []))}</span>{body}'
-            f"<i>{esc(it.get('w', ''))}</i></span>")
+            f"<i>{esc(iast(it.get('w', '')) if english else it.get('w', ''))}</i></span>")
 
 
-def notation(items, cue=""):
+def notation(items, cue="", english=False):
     """Underlines are drawn by each note, so that arcs may cross them freely.
-    cue: the words after ";", with which the pallavi is taken up again."""
+    cue: the words after ";", with which the pallavi is taken up again.
+    "english": true in book.json shows every line in English letters as well."""
     out, arcs = [], 0
     for it in shataka.joined(items):
         if it.get("arc"):
             out.append('<span class="arc">')
             arcs += 1
-        out.append(cell(it))
+        out.append(cell(it, english))
         closing = min(it.get("_close", 0), arcs)
         out.append("</span>" * closing)
         arcs -= closing
-    after = f'<span class="cue">({esc(cue)})</span>' if cue else ""
-    return f'<div class="nl">{"".join(out)}{"</span>" * arcs}{after}</div>'
+    after = f'<span class="cue">({esc(iast(cue) if english else cue)})</span>' if cue else ""
+    both = notation(items, cue, True) if build.BOOK.get("english") and not english else ""
+    return f'<div class="nl{" en" if english else ""}">{"".join(out)}{"</span>" * arcs}{after}</div>{both}'
 
 
 def sums(items):
@@ -142,7 +151,7 @@ main{padding:0 1rem 3rem} .two{display:grid;grid-template-columns:minmax(0,45fr)
 .c{display:inline-flex;flex-direction:column;align-items:center;min-width:1.5em}
 .c .gk{height:.8em;font-size:.8em;line-height:.8em} .c b{font-weight:normal;position:relative;padding:.25em .15em .35em;align-self:stretch;text-align:center;border-bottom:4px solid transparent}
 .c i{font-style:normal;font-size:.88em;min-height:1.3em;padding:.35em .1em 0;color:#1b4f8a;white-space:nowrap}
-.c.u1 b{border-bottom:1.5px solid;margin-bottom:2.5px} .c.u2 b{border-bottom:4px double} .c.sp{margin-left:.4em}
+.nl.en{margin-top:.5rem;color:#444} .c.u1 b{border-bottom:1.5px solid;margin-bottom:2.5px} .c.u2 b{border-bottom:4px double} .c.sp{margin-left:.4em}
 .cue{color:#1b4f8a;font-size:.88em;margin-left:.6em;align-self:center} .c.bar{min-width:.9em;color:#777} .c.stress b{font-weight:bold} small{font-size:.6em;vertical-align:super}
 b.o1::before,b.m1::after{content:"";position:absolute;left:50%;width:.2em;height:.2em;margin-left:-.1em;border-radius:50%;background:currentColor}
 b.o1::before{top:-.08em} b.m1::after{bottom:.02em}

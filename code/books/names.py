@@ -94,6 +94,14 @@ BOOKS = {
         "en": "Omkara Nada Sudha", "by_kn": "ಸಿ. ಹೊನ್ನಪ್ಪ ಭಾಗವತರ್", "by": "C. Honnappa Bhagavatar", "year": 2015,
         "about": "compositions of C. Honnappa Bhagavatar", "type": "Krithis", "language": "Kannada"},
 }
+# versions learnt from a teacher, typed from handwritten sheets in the same way:
+# a tab on the song page, but not a book with pages, a year and a list page
+LESSONS = {
+    "pragalbh": {
+        "code": "RSP", "kn": "ವಿದ್ವಾನ್ ಆರ್. ಎಸ್. ಪ್ರಗಲ್ಭ ಅವರ ಪಾಠ", "en": "Version of Vid. R. S. Pragalbh",
+        "by_kn": "ವಿದ್ವಾನ್ ಆರ್. ಎಸ್. ಪ್ರಗಲ್ಭ", "by": "Vid. R. S. Pragalbh", "type": "Krithis", "language": "Telugu"},
+}
+
 LANGUAGES = {"Kannada": "ಕನ್ನಡ", "Sanskrit": "ಸಂಸ್ಕೃತ", "Telugu": "ತೆಲುಗು", "Hindi": "ಹಿಂದಿ",
              "Tamizh": "ತಮಿಳು", "": ""}
 # where a song is not in its book's usual language ("": a tillana without sahitya)
@@ -186,6 +194,7 @@ WORDS = {"ಪಲ್ಲವಿ": "Pallavi", "ಅನುಪಲ್ಲವಿ": "Anupal
 
 # The tab of each book on a song page.
 TAB_NAMES = {
+    "pragalbh": ("ಪ್ರಗಲ್ಭ", "Pragalbh"),
     "sudhasagara": ("ಸುಧಾಸಾಗರ", "Sudhasagara"),
     "navaratnamale": ("ನವರತ್ನಮಾಲೆ", "Navaratnamale"),
     "gururaya": ("ಗುರುರಾಯರ ಕೃತಿ", "Gururayara"),
