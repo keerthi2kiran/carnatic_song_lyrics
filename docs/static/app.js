@@ -166,8 +166,7 @@
   function loadLyrics() {
     fetch("static/lyrics.json").then(ok).then(function (all) {
       all.forEach(function (pair, i) {
-        songs[i].enLyrics = SongSearch.key(pair[0]);
-        songs[i].knLyrics = SongSearch.key(pair[1]);
+        SongSearch.addLyrics(songs[i], pair);
       });
       if ($("q").value) update(shown);
     }).catch(function () {

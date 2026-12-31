@@ -19,6 +19,8 @@ from books import site as books
 from shataka import site as shataka
 from ssp import melamalika
 from ssp import site as ssp
+from sung import latin, sung
+from unsung import lyrics as unsung
 
 CODE = Path(__file__).resolve().parent
 DOCS = CODE.parent / "docs"
@@ -267,6 +269,7 @@ def load_songs():
     ssp.attach(by_file)
     shataka.attach(by_file)
     books.attach(by_file)
+    unsung.attach(by_file)
     return songs
 
 
@@ -820,6 +823,8 @@ def lyrics_block(song, script, heading=None):
     if mark:
         note = mark.get("note_kn" if kannada else "note", "")
         out.append(f'<p class="note">{html.escape(note)}</p>')
+    if song.get("from_notation"):
+        out.append(f'<p class="hint">{song["from_notation"]["note_kn" if kannada else "note"]}</p>')
     for english, kannada_name, column, _ in present:
         if not whole_song:
             out.append(f"<h3>{kannada_name if kannada else english}"
@@ -1390,8 +1395,10 @@ def anusvaras(text):
 
 
 def write(path, text):
+    text = anusvaras(text)
     with open(path, "w", encoding="utf-8", newline="\n") as handle:
-        handle.write(anusvaras(text))
+        handle.write(text)
+    return text
 
 
 def write_json(path, data):
@@ -1420,13 +1427,21 @@ def prepare():
     return songs, listed
 
 
+def all_lyrics(song, suffix):
+    """The lyrics of a song and its other versions; suffix: "" or "_kannada"."""
+    return " ".join(l for v in [song] + song.get("alternates", [])
+                    for c in ("Pallavi", "Anupallavi", "Charanam") for l in lines(v[c + suffix]))
+
+
 def main():
     songs, listed = prepare()
     DOCS.mkdir(exist_ok=True)
     shutil.copytree(CODE / "site", DOCS / "static", dirs_exist_ok=True)
     for song in songs:
         make = redirect_page if "redirect" in song else song_page
-        write(DOCS / song["file"], make(song))
+        text = write(DOCS / song["file"], make(song))
+        if has_notation(song) and "redirect" not in song:
+            song["sung"] = sung(text, anusvaras(all_lyrics(song, "_kannada")))
         # Older English-only pages of a removed duplicate must not linger.
         old = DOCS / (song["file"][:-len(".html")] + "_.html")
         if "redirect" in song and old.exists():
@@ -1440,13 +1455,14 @@ def main():
          **({"v": 1} if s.get("videos") else {})}
         for s in ordered])
     # Lyrics are a separate, larger file, fetched after the list is usable.
+    # Then come the words under the swaras that the lyrics do not have.
     write_json(DOCS / "static" / "lyrics.json", [
-        [" ".join(l for v in [s] + s.get("alternates", [])
-                  for c in ("Pallavi", "Anupallavi", "Charanam") for l in lines(v[c + suffix]))
-         for suffix in ("", "_kannada")]
+        [all_lyrics(s, ""), all_lyrics(s, "_kannada"), *([latin(s["sung"]), s["sung"]] if s.get("sung") else [])]
         for s in ordered])
     write(DOCS / "index.html", index_page(listed))
     write(DOCS / "credits.html", credits_page())
+    # No crawler of any kind is to read the site.
+    write(DOCS / "robots.txt", "User-agent: *\nDisallow: /\n")
     for name, text in menu_pages(listed):
         write(DOCS / name, text)
     write(DOCS / "ssp.html", ssp_page(songs))

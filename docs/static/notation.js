@@ -54,8 +54,7 @@
     if (input.value) update();
     return fetch("static/lyrics.json").then(ok).then(function (lyrics) {
       at.forEach(function (j, i) {
-        songs[j].enLyrics = SongSearch.key(lyrics[i][0]);
-        songs[j].knLyrics = SongSearch.key(lyrics[i][1]);
+        SongSearch.addLyrics(songs[j], lyrics[i]);
       });
       if (input.value) update();
     });

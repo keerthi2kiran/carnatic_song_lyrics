@@ -60,7 +60,10 @@ def today():
 # ---- reading -------------------------------------------------------------
 
 def lyric_source(song):
-    """Where this song's lyrics live: "db", "added" (notations.json) or None."""
+    """Where this song's lyrics live: "db", "added" (notations.json),
+    "notation" (put together from it: code/unsung) or None."""
+    if song.get("from_notation"):
+        return "notation"
     if song.get("_rowid"):
         return "db"
     # Songs added with a Shivkumar notation have an entry in notations.json;
@@ -201,6 +204,9 @@ def save_lyrics(song, columns, checks):
         entry["lyrics"] = {c: v for c, v in {**entry.get("lyrics", {}), **stored}.items() if v}
         with open(path, "w", encoding="utf-8", newline="\n") as handle:
             handle.write(json.dumps(notations, ensure_ascii=False, indent=1) + "\n")
+    elif source == "notation":
+        # The whole song goes in edited.json: make.py writes lyrics-made.txt anew.
+        stored = static.unsung.save_edited(song, stored)
     else:
         raise ValueError("this page has no lyrics of its own")
     song.update(stored)

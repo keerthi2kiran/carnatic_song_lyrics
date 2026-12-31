@@ -24,8 +24,18 @@
   function foldKannada(text) {
     return text.replace(/[\u200c\u200d]/g, "")
       .replace(/[ಆಈಊಏಓಾೀೂೇೋ]/g, function (c) { return KN_SHORT[c]; })
+      .replace(/[ಙಞಣನಮ]್(?=[ಕ-ಘಚ-ಝಟ-ಢತ-ಧಪ-ಭ])/g, "ಂ")      // ನನ್ದ, ನಂದ
       .replace(/[^\u0c80-\u0cff]+/g, " ")
       .trim();
+  }
+
+  // As code/sung.py joins the syllables under the swaras: a vowel that only
+  // repeats the one before it is not written again.
+  function joinedKey(text) {
+    text = text.replace(/\s+/g, "");
+    if (!KANNADA.test(text)) return key(text);
+    return key(text).replace(/([ಅಕ-ಹೞಱ])ಅ+/g, "$1").replace(/([ಇಐಿೈ])ಇ+/g, "$1")
+      .replace(/([ಉಔುೌ])ಉ+/g, "$1").replace(/([ಎೆ])ಎ+/g, "$1").replace(/([ಒೊ])ಒ+/g, "$1");
   }
 
   function fold(text) {
@@ -80,6 +90,7 @@
   function score(query, song) {
     var titles = query.kannada ? [song.knTitle] : [song.enTitle, song.altTitle];
     var lyrics = query.kannada ? song.knLyrics : song.enLyrics;
+    var sung = (query.kannada ? song.knSung : song.enSung) || "";
     var raga = query.kannada ? song.knRaga : song.enRaga;
     var i, at, best = -1;
     for (i = 0; i < titles.length; i++) {
@@ -95,16 +106,17 @@
     if (all(titles.join(" ") + " " + raga)) return 3;
     if (isRaga(query, raga)) return 3.5;
     // Kannada packs more sound into each character, so shorter words count.
-    if (!lyrics || query.typed < (query.kannada ? 2 : 3)) return -1;
+    if (!(lyrics || sung) || query.typed < (query.kannada ? 2 : 3)) return -1;
     if (lyrics.indexOf(query.key) !== -1) return 4;
+    if (sung.indexOf(query.joined) !== -1) return 4;
     // Otherwise every word must appear somewhere in the title or lyrics.
-    if (query.words.length > 1 && all(titles.join(" ") + " " + lyrics)) return 5;
+    if (query.words.length > 1 && all(titles.join(" ") + " " + lyrics + " " + sung)) return 5;
     return -1;
   }
 
   function parse(text) {
     var folded = fold(text);
-    return { kannada: KANNADA.test(text), key: folded.replace(/ /g, ""), words: folded.split(" "),
+    return { kannada: KANNADA.test(text), key: folded.replace(/ /g, ""), words: folded.split(" "), joined: joinedKey(text),
              typed: text.replace(/\s/g, "").length };
   }
 
@@ -131,5 +143,14 @@
     return { items: hits, fuzzy: fuzzy };
   }
 
-  root.SongSearch = { fold: fold, key: key, search: search, distance: distance, ragas: ragas, ragaKey: ragaKey };
+  // One song of lyrics.json: [English, Kannada], then the same for the words
+  // under the swaras, where the lyrics do not have them.
+  function addLyrics(song, texts) {
+    song.enLyrics = key(texts[0]);
+    song.knLyrics = key(texts[1]);
+    song.enSung = joinedKey(texts[2] || "");
+    song.knSung = joinedKey(texts[3] || "");
+  }
+
+  root.SongSearch = { addLyrics: addLyrics, fold: fold, key: key, search: search, distance: distance, ragas: ragas, ragaKey: ragaKey };
 })(this);

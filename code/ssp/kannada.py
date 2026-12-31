@@ -7,6 +7,7 @@ import sys
 import unicodedata
 
 CONSONANTS = {
+    "zh": "ಳ",     # Tamil
     "kh": "ಖ", "gh": "ಘ", "ch": "ಛ", "jh": "ಝ", "ṭh": "ಠ", "ḍh": "ಢ", "th": "ಥ", "dh": "ಧ", "ph": "ಫ", "bh": "ಭ",
     "k": "ಕ", "g": "ಗ", "ṅ": "ಙ", "c": "ಚ", "j": "ಜ", "ñ": "ಞ", "ṭ": "ಟ", "ḍ": "ಡ", "ṇ": "ಣ", "t": "ತ", "d": "ದ",
     "n": "ನ", "p": "ಪ", "b": "ಬ", "m": "ಮ", "y": "ಯ", "r": "ರ", "l": "ಲ", "v": "ವ", "ś": "ಶ", "ṣ": "ಷ", "s": "ಸ",
@@ -64,7 +65,9 @@ def units(text):
 def word(text):
     """One word or syllable."""
     # The edition sometimes prints a dot above r for the vowel ṛ (dhṙ tē, kṙ ṣṇa).
-    text = unicodedata.normalize("NFC", text).lower().replace("ṙ", "ṛ")
+    text = unicodedata.normalize("NFC", text).lower().replace("ṙ", "ṛ").replace("ṡ", "ṣ")
+    # In six syllables the dot of ṛ stands before it (b.r ha dī, dhām.rta).
+    text = text.replace(".r", "ṛ")
     # and one above h for the visarga (aṁtaḣ karaṇa, duḣkha); in braḣma it is h.
     text = re.sub("ḣ(?![mnṇy])", "ḥ", text).replace("ḣ", "h")
     # A nasal held on its own ("haṁ ṁ ṁ") or starting a syllable ("ṁma"):

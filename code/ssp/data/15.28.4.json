@@ -1,4 +1,4 @@
-{"id": "15.28.4", "checked": false,
+{"id": "15.28.4", "checked": false, "edited": true,
  "source": {"book": "I", "pdf": "ssp_cakram1-4.pdf", "pages": [318, 319]},
  "type": "kīrtana 3",
  "tala": "caturaśra jāti ēka tāḷa",
@@ -191,7 +191,7 @@
    {"s": "s", "w2": "ṭa", "w3": "ka"},
    {"s": "s", "o": 1, "u": 1, "w": "ku", "w2": "ni", "w3": "lpa"},
    {"s": "s", "o": 1, "u": 1, "w": "ri", "w2": "na", "w3": "va"},
-   {"s": "s", "o": 1, "w": "ya", "w2": "nu", "w3": "llli"},
+   {"s": "s", "o": 1, "w": "ya", "w2": "nu", "w3": "lli"},
    {"s": "n", "w": "mi"},
    {"bar": "||"}]},
   {"page": 319, "verses": ["1.", "2.", "3."], "line": [

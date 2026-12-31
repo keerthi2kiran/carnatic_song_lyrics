@@ -140,7 +140,7 @@ function lyricsPane(pane, lyrics) {
                                  checkToggle(checks, column, () => pane.setDirty(true))), text));
     }
   }
-  pane.body.append(h("p", { class: "hint" }, "Saved to ", lyrics.source === "db" ? "songlyrics.db" : "notations.json",
+  pane.body.append(h("p", { class: "hint" }, "Saved to ", lyrics.source === "db" ? "songlyrics.db" : lyrics.source === "notation" ? "unsung/edited.json" : "notations.json",
                      ". ಚರಣಗಳ ನಡುವೆ ಒಂದು ಖಾಲಿ ಸಾಲು / a blank line between verses."), grid);
   pane.save = () => api("/_api/save", { kind: "lyrics", file: FILE, columns: lyrics.columns, checks });
 }
