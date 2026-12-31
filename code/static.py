@@ -273,6 +273,18 @@ def load_songs():
     return songs
 
 
+# Crawlers that collect text to train AI models. Search engines are welcome.
+AI_CRAWLERS = ["GPTBot", "ClaudeBot", "anthropic-ai", "Google-Extended", "Applebot-Extended", "CCBot",
+               "meta-externalagent", "FacebookBot", "Bytespider", "Amazonbot", "cohere-ai",
+               "cohere-training-data-crawler", "AI2Bot", "Diffbot", "Omgilibot", "ImagesiftBot"]
+
+
+def robots():
+    """Search engines may read everything, AI training crawlers nothing."""
+    return ("User-agent: *\nAllow: /\n\n# No AI training\n"
+            + "".join(f"User-agent: {name}\n" for name in AI_CRAWLERS) + "Disallow: /\n")
+
+
 def common_ragas(songs):
     """The site's most used spelling of each raga: {raga_key: (name, Kannada name)}."""
     counts = Counter((s["raga"], s["raga_kn"]) for s in songs if s["raga"])
@@ -1461,8 +1473,7 @@ def main():
         for s in ordered])
     write(DOCS / "index.html", index_page(listed))
     write(DOCS / "credits.html", credits_page())
-    # No crawler of any kind is to read the site.
-    write(DOCS / "robots.txt", "User-agent: *\nDisallow: /\n")
+    write(DOCS / "robots.txt", robots())
     for name, text in menu_pages(listed):
         write(DOCS / name, text)
     write(DOCS / "ssp.html", ssp_page(songs))
