@@ -26,6 +26,7 @@ CODE = Path(__file__).resolve().parent
 DOCS = CODE.parent / "docs"
 SITE_TITLE = "ಸ್ವರಸಾಹಿತ್ಯ"
 MAIN_SITE = "https://rasarnava.org/"
+SITE = "https://swarasahitya.rasarnava.org/"      # with the last slash
 
 # The stored recording links no longer reach their recordings (checked
 # December 2026). They stay in the database; set True once they are replaced.
@@ -282,7 +283,8 @@ AI_CRAWLERS = ["GPTBot", "ClaudeBot", "anthropic-ai", "Google-Extended", "Appleb
 def robots():
     """Search engines may read everything, AI training crawlers nothing."""
     return ("User-agent: *\nAllow: /\n\n# No AI training\n"
-            + "".join(f"User-agent: {name}\n" for name in AI_CRAWLERS) + "Disallow: /\n")
+            + "".join(f"User-agent: {name}\n" for name in AI_CRAWLERS)
+            + f"Disallow: /\n\nSitemap: {SITE}sitemap.xml\n")
 
 
 def common_ragas(songs):
@@ -934,16 +936,43 @@ def print_brand():
 <div class="print-mark" aria-hidden="true"><img src="{logo}" alt=""><span>rasarnava.org</span></div>"""
 
 
-def page(title, body, scripts, body_class):
+def found_as(song):
+    """The title and description a search engine shows. People search for the
+    name with "lyrics" or "notation", in Kannada or English."""
+    written = any(lines(song.get(c + s)) for c in ("Pallavi", "Anupallavi", "Charanam") for s in ("", "_kannada"))
+    has = [x for x, there in ((("ಸಾಹಿತ್ಯ", "lyrics"), written), (("ಸ್ವರಲಿಪಿ", "notation"), has_notation(song))) if there]
+    kannada, english = " ಮತ್ತು ".join(k for k, _ in has), " and ".join(e for _, e in has)
+    title = " | ".join(x for x in (f"{song['title_kn']} {kannada}".strip() if song["title_kn"] else "",
+                                   f"{song['title']} {english}".strip()) if x)
+    facts = ", ".join(x for x in (f"raga {song['raga']}" if song["raga"] else "",
+                                  f"tala {song['tala']}" if song["tala"] else "") if x)
+    first = " ".join(l for c in ("Pallavi", "Anupallavi") for l in lines(song.get(c + "_kannada")))
+    if len(first) > 110:
+        first = first[:110].rsplit(" ", 1)[0] + " …"
+    by = "" if song["composer"] == "Unknown" else song["composer"]
+    text = f"{song['title']}{by and f' by {by}'}" + (f", {facts}" if facts else "")
+    text += f": {english} in Kannada and English." if english else "."
+    return title + (by and f" – {by}"), f"{text} {first}".strip()
+
+
+def page(title, body, scripts, body_class, address=None, description=""):
+    """address: the page's own file, "" for the home page, None to leave it out."""
     scripts = ["search.js", "header.js"] + [name for name in scripts if name != "search.js"]
     tags = "".join(f'<script src="{versioned(name)}" defer></script>\n' for name in scripts)
+    about = ""
+    if address is not None:
+        about = f'<link rel="canonical" href="{SITE}{quote(address)}">\n<meta property="og:url" content="{SITE}{quote(address)}">\n'
+    about += f'<meta property="og:title" content="{html.escape(title)}">\n<meta property="og:site_name" content="ಸ್ವರಸಾಹಿತ್ಯ Swara Sahitya">\n'
+    if description:
+        about += (f'<meta name="description" content="{html.escape(description)}">\n'
+                  f'<meta property="og:description" content="{html.escape(description)}">\n')
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
-<link rel="stylesheet" href="{versioned("style.css")}">
+{about}<link rel="stylesheet" href="{versioned("style.css")}">
 <script src="{versioned("prefs.js")}"></script>
 {tags}</head>
 <body class="{body_class}">
@@ -982,7 +1011,8 @@ def song_page(song):
 {meaning_block(song)}
 {recordings_block(song) if SHOW_RECORDINGS else ""}
 </main>"""
-    return page(f'{song["title"]} – {song["composer"]}', body, ["song.js"], "song-page")
+    title, description = found_as(song)
+    return page(title, body, ["song.js"], "song-page", song["file"], description)
 
 
 def redirect_page(song):
@@ -1115,6 +1145,7 @@ def site_footer():
 <a href="index.html" lang="kn">{SITE_TITLE}</a>
 <a href="{MAIN_SITE}">rasarnava.org</a>
 <a href="https://www.youtube.com/@rasarnav">YouTube</a>
+<a href="songs.html"><span lang="kn">ಎಲ್ಲ ಹಾಡುಗಳು</span> All songs</a>
 <a href="credits.html">Picture credits</a>
 </footer>"""
 
@@ -1218,6 +1249,30 @@ def ssp_page(songs):
     body = ssp.index_body(pieces)
     return page(f"ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ – {SITE_TITLE}",
                 f'{book_header("ಸಂಗೀತ ಸಂಪ್ರದಾಯ ಪ್ರದರ್ಶಿನಿ")}\n<main class="home browse ssp-index">\n{body}\n</main>', [], "menu-page")
+
+
+def all_songs_page(listed):
+    """Every song as a plain link: the home page's list is made by a script,
+    which not every search engine runs."""
+    groups = {}
+    for song in listed:
+        groups.setdefault(song["composer"], []).append(song)
+    out = []
+    for composer, songs in sorted(groups.items(), key=lambda g: (-len(g[1]), g[0])):
+        rows = "".join(f'<li><a href="{html.escape(quote(s["file"]))}">{both_names(s["title_kn"], s["title"])}</a></li>'
+                       for s in sorted(songs, key=lambda s: s["title"].lower()))
+        out.append(f'<details><summary>{both_names(songs[0]["composer_kn"], composer)} ({len(songs)})</summary><ul>{rows}</ul></details>')
+    body = f"""{site_header("", [(None, "All songs")])}
+<main><h1><span lang="kn">ಎಲ್ಲ ಹಾಡುಗಳು</span> All songs</h1>
+<p class="hint">{len(listed):,} songs by composer</p>
+{"".join(out)}</main>"""
+    return page(f"ಎಲ್ಲ ಹಾಡುಗಳು All songs – {SITE_TITLE}", body, [], "all-songs", "songs.html",
+                f"All {len(listed):,} Carnatic songs with lyrics or notation in Kannada and English, by composer.")
+
+
+def sitemap(files):
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            + "".join(f"<url><loc>{SITE}{quote(f)}</loc></url>\n" for f in files) + "</urlset>\n")
 
 
 def ssp_songs_page(listed):
@@ -1336,7 +1391,10 @@ def index_page(listed):
 </div>
 <noscript><p>Search needs JavaScript.</p></noscript>
 </main>"""
-    return page(SITE_TITLE, body, ["search.js", "app.js"], "home-page")
+    return page(f"{SITE_TITLE} Swara Sahitya – Carnatic song lyrics and notation in Kannada and English",
+                body, ["search.js", "app.js"], "home-page", "",
+                f"ಕರ್ನಾಟಕ ಸಂಗೀತ ರಚನೆಗಳ ಸಾಹಿತ್ಯ ಮತ್ತು ಸ್ವರಲಿಪಿ. Lyrics of {len(listed):,} Carnatic songs in Kannada and English, "
+                "many with swara notation. Search by name, raga, composer or a line of the lyrics.")
 
 
 # A nasal letter before a stop of its own class, or ಮ್ before any stop or
@@ -1474,7 +1532,9 @@ def main():
     write(DOCS / "index.html", index_page(listed))
     write(DOCS / "credits.html", credits_page())
     write(DOCS / "robots.txt", robots())
-    for name, text in menu_pages(listed):
+    write(DOCS / "songs.html", all_songs_page(listed))
+    menus = list(menu_pages(listed))
+    for name, text in menus:
         write(DOCS / name, text)
     write(DOCS / "ssp.html", ssp_page(songs))
     write(DOCS / "ssp_songs.html", ssp_songs_page(listed))
@@ -1482,6 +1542,9 @@ def main():
     write(DOCS / "shataka.html", shataka_page(songs))
     for name, book in books.BOOKS.items():
         write(DOCS / f"{book['index']}.html", book_page(name, songs))
+    others = ["songs.html", *(name for name, _ in menus), "ssp.html", "ssp_songs.html", "pap.html", "shataka.html",
+              *(f"{book['index']}.html" for book in books.BOOKS.values())]
+    write(DOCS / "sitemap.xml", sitemap(["", *others, *(s["file"] for s in songs if "redirect" not in s)]))
     print(f"Built {len(songs)} song pages ({len(listed)} listed) and the home page in {DOCS}")
 
 

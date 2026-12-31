@@ -19,3 +19,5 @@ User-agent: Diffbot
 User-agent: Omgilibot
 User-agent: ImagesiftBot
 Disallow: /
+
+Sitemap: https://swarasahitya.rasarnava.org/sitemap.xml
