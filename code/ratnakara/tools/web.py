@@ -18,7 +18,7 @@ for f in sorted((H/'typed').glob('*.txt')):
     (O/'parts'/f'{n}.html').write_text(f'<!DOCTYPE html><html lang="kn"><meta charset="utf-8"><title>{n}</title><main>{m}</main></html>',encoding='utf8')
     P.append(dict(id=n,sec=sec,part=part,undone=n in UNDONE,topics=tp))
 toc=''
-for c,name in (('1','ಅಧ್ಯಾಯ 1: ಸ್ವರಗತಾಧ್ಯಾಯ'),('2','ಅಧ್ಯಾಯ 2: ರಾಗವಿವೇಕಾಧ್ಯಾಯ'),('3','ಅಧ್ಯಾಯ 3: ಪ್ರಕೀರ್ಣಕಾಧ್ಯಾಯ'),('4','ಅಧ್ಯಾಯ 4: ಪ್ರಬಂಧಾಧ್ಯಾಯ (ನಡೆಯುತ್ತಿದೆ)')):
+for c,name in (('1','ಅಧ್ಯಾಯ 1: ಸ್ವರಗತಾಧ್ಯಾಯ'),('2','ಅಧ್ಯಾಯ 2: ರಾಗವಿವೇಕಾಧ್ಯಾಯ'),('3','ಅಧ್ಯಾಯ 3: ಪ್ರಕೀರ್ಣಕಾಧ್ಯಾಯ'),('4','ಅಧ್ಯಾಯ 4: ಪ್ರಬಂಧಾಧ್ಯಾಯ')):
     toc+=f'<h2 class="part">{name}</h2>'; old=''
     for p in P:
         if p['id'][0]!=c: continue
@@ -43,7 +43,7 @@ nav a{{color:var(--red);text-decoration:none;min-height:44px;display:flex;align-
 </style></head><body>
 <nav hidden><a id="prev">‹ ಹಿಂದಿನದು</a><a href="#top">ಪರಿವಿಡಿ</a><a id="next">ಮುಂದಿನದು ›</a></nav>
 <main id="toc"><h1>ಸಂಗೀತರತ್ನಾಕರ</h1><p class="sub">ಶಾರ್ಙ್ಗದೇವ ವಿರಚಿತ · ಕನ್ನಡ ಅನುವಾದ, ಪರಿಶೀಲನೆಗಾಗಿ ಕರಡು</p>
-<p class="key">ಆರ್. ಕೆ. ಶೃಂಗಿ ಮತ್ತು ಪ್ರೇಮಲತಾ ಶರ್ಮಾ ಅವರ ಇಂಗ್ಲಿಷ್ ಅನುವಾದದಿಂದ. ಹಳದಿ ಪೆಟ್ಟಿಗೆಗಳಲ್ಲಿ ತಜ್ಞರನ್ನು ಕೇಳಬೇಕಾದ ಪ್ರಶ್ನೆಗಳಿವೆ. ಅಧ್ಯಾಯ 1, 2 ಮತ್ತು 3 ಪೂರ್ತಿಯಾಗಿವೆ.</p>{toc}</main>
+<p class="key">ಆರ್. ಕೆ. ಶೃಂಗಿ ಮತ್ತು ಪ್ರೇಮಲತಾ ಶರ್ಮಾ ಅವರ ಇಂಗ್ಲಿಷ್ ಅನುವಾದದಿಂದ. ಹಳದಿ ಪೆಟ್ಟಿಗೆಗಳಲ್ಲಿ ತಜ್ಞರನ್ನು ಕೇಳಬೇಕಾದ ಪ್ರಶ್ನೆಗಳಿವೆ. ಅಧ್ಯಾಯ 1 ರಿಂದ 4 ಪೂರ್ತಿಯಾಗಿವೆ.</p>{toc}</main>
 <main id="read" hidden></main>
 <script>{{
 const P={json.dumps([[p['id'],p['undone']] for p in P])},$=i=>document.getElementById(i),nav=document.querySelector('nav');

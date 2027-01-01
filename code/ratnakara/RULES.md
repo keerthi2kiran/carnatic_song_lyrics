@@ -84,3 +84,5 @@ Titles: `= ಅಧ್ಯಾಯ 3: ಪ್ರಕೀರ್ಣಕಾಧ್ಯಾಯ` 
 Terms: vaggeyakara ವಾಗ್ಗೇಯಕಾರ · gandharva ಗಾಂಧರ್ವ · gana ಗಾನ · marga/deshi ಮಾರ್ಗ/ದೇಶೀ · gayana/gayani ಗಾಯನ/ಗಾಯನೀ · shabda (voice) ಶಬ್ದ · sharira ಶಾರೀರ · gamaka ಗಮಕ · sthaya ಸ್ಥಾಯ (plural ಸ್ಥಾಯಗಳು; not ಸ್ಥಾಯಿ) · alapti ಆಲಪ್ತಿ · ragalapti ರಾಗಾಲಪ್ತಿ · rupakalapti ರೂಪಕಾಲಪ್ತಿ · vrinda ವೃಂದ ·
 prabandha ಪ್ರಬಂಧ · dhatu ಧಾತು · udgraha ಉದ್‌ಗ್ರಾಹ · melapaka ಮೇಲಾಪಕ · dhruva ಧ್ರುವ · antara ಅಂತರ · abhoga ಆಭೋಗ · anga (svara, biruda, pada, tena/tenaka, pata, tala) ಅಂಗ (ಸ್ವರ, ಬಿರುದ, ಪದ, ತೇನಕ, ಪಾಟ, ತಾಲ) · jati (of prabandhas: medini …) ಜಾತಿ (ಮೇದಿನೀ, ಆನಂದಿನೀ, ದೀಪನೀ, ಭಾವನೀ, ತಾರಾವಲೀ) · suda ಸೂಡ · ali ಆಲಿ · viprakirna ವಿಪ್ರಕೀರ್ಣ · salagasuda ಸಾಲಗಸೂಡ ·
 Names of talas, prabandhas and metres drop the final -ಮ್ in running text. Prabandha names follow the Sanskrit (ಏಲಾ, ಕರಣ, ಢೆಂಕೀ, ವರ್ತನೀ, ಝೋಂಬಡ, ಲಂಭ, ರಾಸ, ಏಕತಾಲೀ). Metre and metrical feet (gana: ಮಗಣ …), laghu ಲಘು, guru ಗುರು, druta ದ್ರುತ, pluta ಪ್ಲುತ.
+
+- *S. Rāj* in the footnotes is the book ‘ಸಂಗೀತರಾಜ’ (of Kumbha), never a person; *S.R.* is ಸಂಗೀತರತ್ನಾಕರ.
