@@ -62,6 +62,8 @@ def part(words, phrases, used):
 
     def pieces(phrase):
         """The phrase, or the longest runs of its words that are sung in this part."""
+        if not phrase:                    # nothing left: it would be found before every letter
+            return []
         if places(phrase):
             return [phrase]
         for n in range(len(phrase) - 1, 1, -1):
@@ -106,7 +108,10 @@ SIGNS = dict(zip("ಅಆಇಈಉಊಋಎಏಐಒಓಔ", ["", *"ಾಿೀು�
 
 
 def joined(text):
-    """ಪ್ಒರೆ, a consonant and its vowel under two swaras, is ಪೊರೆ."""
+    """ಪ್ಒರೆ, a consonant and its vowel under two swaras, is ಪೊರೆ. A word is never begun by a sign:
+    ವಿನ ಂಬ is ವಿನ ಅಂಬ (its ಅ was taken for the held vowel before it), and ಇಯ ೈ is ಇಯೈ."""
+    text = re.sub("(?<!\\S)ಂ ?", "ಅಂ", text)
+    text = re.sub(" (?=[ಃಾ-್])", "", text)
     return re.sub("(?<=[ಕ-ಹೞಱ])್([ಅ-ಔ])", lambda m: SIGNS[m[1]], text)
 
 

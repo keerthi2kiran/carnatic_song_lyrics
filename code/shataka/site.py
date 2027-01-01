@@ -313,10 +313,11 @@ def key_html():
     return f'<table class="gkey"><tbody>{cells}</tbody></table>'
 
 
-def index_body(places):
-    """places: {song number: (page file, Kannada raga)}."""
+def index_body(places, titles):
+    """places: {song number: page file}; titles: {song number: title}."""
     rows = []
     for data in load():
+        data["title"] = titles[data["number"]]
         about = [raga(data)[1], data["tala"], data["notation_by"][1]]
         rows.append(f'<li><a href="{places[data["number"]]}#shataka-{data["number"]}">'
                     f'<span lang="kn">{data["number"]}. {esc(data["title"])}</span> '

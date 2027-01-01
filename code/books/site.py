@@ -269,12 +269,13 @@ def key_html():
     return sh.key_html().replace("</tbody>", rows + "</tbody>")
 
 
-def index_body(name, places):
-    """The list of one book, in the order it is printed. places: {"kovur/1": page file}."""
+def index_body(name, places, titles):
+    """The list of one book, in the order it is printed. places: {"kovur/1": page file}; titles: {"kovur/1": title}."""
     book, rows = BOOKS[name], []
     for key, data in load().items():
         if data["book_name"] != name:
             continue
+        data["title"] = titles[key]
         about = [data["raga"], tala(data)[1]]
         if name in ("sudhasagara", "sukriti", "bhaktisudha"):      # several composers
             about.insert(0, COMPOSERS[data["composer"]][1])

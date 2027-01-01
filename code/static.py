@@ -409,7 +409,11 @@ def load_curation(songs):
     for name, title in data.get("titles", {}).items():
         find(name)["title"] = title
     for name, title in data.get("titles_kn", {}).items():
-        find(name)["title_kn"] = title
+        song = find(name)
+        for piece in song.get("books", []) + song.get("shataka", []):  # for the book's own list of songs
+            if piece["title"] == song["title_kn"]:
+                piece["title"] = title
+        song["title_kn"] = title
     for entry in data.get("alternate", []):
         page_song, other = find(entry["page"]), find(entry["from"])
         page_song.setdefault("alternates", []).append(other)
@@ -837,7 +841,7 @@ def lyrics_block(song, script, heading=None):
     if mark:
         note = mark.get("note_kn" if kannada else "note", "")
         out.append(f'<p class="note">{html.escape(note)}</p>')
-    if song.get("from_notation"):
+    if song.get("from_notation") and song["from_notation"]["note"]:
         out.append(f'<p class="hint">{song["from_notation"]["note_kn" if kannada else "note"]}</p>')
     for english, kannada_name, column, _ in present:
         if not whole_song:
@@ -1214,8 +1218,9 @@ def pieces_from_books(songs):
 
 def book_page(name, songs):
     places = {data["key"]: song["file"] for song in songs for data in song.get("books", [])}
+    titles = {data["key"]: data["title"] for song in songs for data in song.get("books", [])}
     return page(f"{books.BOOKS[name]['kn']} – {SITE_TITLE}",
-                f'{book_header(books.BOOKS[name]["kn"])}\n<main class="home browse ssp-index">\n{books.index_body(name, places)}\n</main>',
+                f'{book_header(books.BOOKS[name]["kn"])}\n<main class="home browse ssp-index">\n{books.index_body(name, places, titles)}\n</main>',
                 [], "menu-page")
 
 
@@ -1226,8 +1231,9 @@ def book_header(name):
 
 def shataka_page(songs):
     places = {data["number"]: song["file"] for song in songs for data in song.get("shataka", [])}
+    titles = {data["number"]: data["title"] for song in songs for data in song.get("shataka", [])}
     return page(f"{shataka.BOOK_KN} – {SITE_TITLE}",
-                f'{book_header(shataka.BOOK_KN)}\n<main class="home browse ssp-index">\n{shataka.index_body(places)}\n</main>',
+                f'{book_header(shataka.BOOK_KN)}\n<main class="home browse ssp-index">\n{shataka.index_body(places, titles)}\n</main>',
                 [], "menu-page")
 
 

@@ -19,6 +19,7 @@ NOTE = {"note_kn": "ಈ ಸಾಹಿತ್ಯವನ್ನು ಸ್ವರಲಿ�
         "note": "These lyrics were put together from the notation; the word divisions are still to be checked."}
 
 
+
 def load(files=None):
     """{page: {"columns": {"Pallavi": text, ...}, "spelling": bool}}"""
     out, song, column = {}, None, None
@@ -30,7 +31,7 @@ def load(files=None):
             name, *flags = line[2:].split()
             if name in out:
                 raise SystemExit(f"unsung/lyrics*.txt: {name} is there twice")
-            song = out[name] = {"columns": {}, "spelling": "spelling" in flags}
+            song = out[name] = {"columns": {}, "spelling": "spelling" in flags, "book": "book" in flags}
         elif re.fullmatch(r"\[[PAC]\]", line):
             column = COLUMNS[line[1]]
             song["columns"][column] = ""
@@ -68,7 +69,7 @@ def attach(by_file):
             raise SystemExit(f"unsung/lyrics*.txt: there is no page called {name}")
         if any(song.get(c + s) for c in COLUMNS.values() for s in ("", "_kannada")):
             continue                      # lyrics typed since then come first
-        song["from_notation"] = NOTE
+        song["from_notation"] = {"note_kn": "", "note": ""} if entry["book"] else NOTE
         if name in corrected:
             song.update(corrected[name])
             continue

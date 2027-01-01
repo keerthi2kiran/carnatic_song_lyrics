@@ -1,6 +1,7 @@
 # Lyrics put together from the notation, for songs that have no other lyrics.
 # "= page" begins a song; [P], [A], [C] pallavi, anupallavi, charanam.
 # "= page spelling" : the words are also spelt as usual, where the notation has them only by sound.
+# "= page spelling book" : typed from a printed book, not from the notation.
 # (…) in brackets is not in the notation at that place: a heading, or the return to the pallavi.
 
 = SSP_B-35_Tavaka_Karakamale
@@ -213,3 +214,23 @@
 ತಾಳಾದೇ ಶಾರ್ಙ್ಗಂ ಉದೈತ್ತ ಶರಮಳೈ ಪೋಲ್
 ವಾಳ ಉಲಗಿನಿಲ್ ಪೆಯ್ದಿಡಾಯ್ ನಾಂಗಳುಂ
 ಮಾರ್ಗಳಿ ನೀರಾಡ ಮಗಿಳ್ನ್ದೇಲೋರ್ ಎಂಬಾವಾಯ್
+
+= PAP_2-1-11_Areddhanuja spelling book
+[C]
+(ಧ್ರುವ)
+ಅರೇ ದನುಜವರ ನಿರ್ಘಾತ ವಿಖ್ಯಾತ ಪೌರುಷ
+ಧೀರು ಸಂಧರೂ ರೇ ರೇ ತ್ರಿವಿಧ
+
+(ಅಂತರಿ)
+ಕಲಿತಗುಣ ಸಂನಾಥ ಕಸ್ತೂರಿರಂಗನಾಥಾ
+
+(ಜಾವಡ)
+ಉಭಯ ಕಾವೇರಿ ಮಝ್ಝಾರೆ ನಿದ್ರಾಳು ಶಯ್ಯಾಳು
+ರೇ ರೆ ಸುರಜಾತ ಪಾರಿಜಾತಾ ರೇ
+ತಿಯಂವ ಇಯ ಇಯ್ಯೈಯ್ಯ ಅ ಇಯ ಅ ಇಯ್ಯೈಯ್ಯ ಎ
+ಆ ಅ ಅ ಇಯಂ ಒ ತ್ರಿವಿಧ
+ಕಲಿತಗುಣ ಸಂನಾಥ ಕಸ್ತೂರಿರಂಗನಾಥಾ
+
+ಗುರು ಗೋವಿಂದ ದೀಕ್ಷಿತ ಪುತ್ರ ವೆಂಕಟಮಖಿ
+ಸ್ವಾಮಿ ಜಯ ಜೀವು ರೇ ರೆ ತ್ರಿವಿಧ
+ಕಲಿತಗುಣ ಸಂನಾಥ ಕಸ್ತೂರಿರಂಗನಾಥಾ
