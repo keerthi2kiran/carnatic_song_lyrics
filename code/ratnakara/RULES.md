@@ -78,3 +78,9 @@ In worn print स (left hook lost) looks like म, and sometimes like ग; the f
 - the scan clearly shows the saved letter: correct ours;
 - the letter is worn and could be either: follow the saved text (check the Adyar text too if they may differ), without a note.
 Real differences between the book and the saved text go in one short M line per raga, not one each. The tool can align to a wrong passage (long unmatched runs): then compare by eye with the right place in tools/saved-sanskrit.txt.
+
+## Chapters 3 and 4
+Titles: `= ಅಧ್ಯಾಯ 3: ಪ್ರಕೀರ್ಣಕಾಧ್ಯಾಯ` or `= ಅಧ್ಯಾಯ 4: ಪ್ರಬಂಧಾಧ್ಯಾಯ`, then `== ಭಾಗ k: ಶ್ಲೋಕ a–b` (a=1, b=2 …). Give a `== ಪ್ರಕರಣ` line only if the book itself divides the chapter into numbered sections.
+Terms: vaggeyakara ವಾಗ್ಗೇಯಕಾರ · gandharva ಗಾಂಧರ್ವ · gana ಗಾನ · marga/deshi ಮಾರ್ಗ/ದೇಶೀ · gayana/gayani ಗಾಯನ/ಗಾಯನೀ · shabda (voice) ಶಬ್ದ · sharira ಶಾರೀರ · gamaka ಗಮಕ · sthaya ಸ್ಥಾಯ (plural ಸ್ಥಾಯಗಳು; not ಸ್ಥಾಯಿ) · alapti ಆಲಪ್ತಿ · ragalapti ರಾಗಾಲಪ್ತಿ · rupakalapti ರೂಪಕಾಲಪ್ತಿ · vrinda ವೃಂದ ·
+prabandha ಪ್ರಬಂಧ · dhatu ಧಾತು · udgraha ಉದ್‌ಗ್ರಾಹ · melapaka ಮೇಲಾಪಕ · dhruva ಧ್ರುವ · antara ಅಂತರ · abhoga ಆಭೋಗ · anga (svara, biruda, pada, tena/tenaka, pata, tala) ಅಂಗ (ಸ್ವರ, ಬಿರುದ, ಪದ, ತೇನಕ, ಪಾಟ, ತಾಲ) · jati (of prabandhas: medini …) ಜಾತಿ (ಮೇದಿನೀ, ಆನಂದಿನೀ, ದೀಪನೀ, ಭಾವನೀ, ತಾರಾವಲೀ) · suda ಸೂಡ · ali ಆಲಿ · viprakirna ವಿಪ್ರಕೀರ್ಣ · salagasuda ಸಾಲಗಸೂಡ ·
+Names of talas, prabandhas and metres drop the final -ಮ್ in running text. Prabandha names follow the Sanskrit (ಏಲಾ, ಕರಣ, ಢೆಂಕೀ, ವರ್ತನೀ, ಝೋಂಬಡ, ಲಂಭ, ರಾಸ, ಏಕತಾಲೀ). Metre and metrical feet (gana: ಮಗಣ …), laghu ಲಘು, guru ಗುರು, druta ದ್ರುತ, pluta ಪ್ಲುತ.

@@ -11,14 +11,14 @@ for f in sorted((H/'typed').glob('*.txt')):
     t=(H/'review'/f'{n}.html').read_text(encoding='utf8'); m=t[t.index('<main>')+6:t.index('</main>')]
     m=re.sub(r'<details>(?:(?!</details>).)*<img.*?</details>','',m,flags=re.S); assert '<img' not in m,n
     s=[html.unescape(re.sub('<.*?>','',x)) for x in re.findall('<p class="sub">(.*?)</p>',m)]
-    sec=next(x for x in s if x.startswith('ಪ್ರಕರಣ')).split(' · ')[0]
+    sec=next((x for x in s if x.startswith('ಪ್ರಕರಣ')),'').split(' · ')[0]   # chapters 3 and 4 have no sections
     part=next((x for x in s if x.startswith('ಭಾಗ')),'').replace('–LAST','ರಿಂದ'); m=m.replace('–LAST','ರಿಂದ')
     if n.startswith('2-2'): sec='ಪ್ರಕರಣ 2: ರಾಗಾಂಗ ಮೊದಲಾದವುಗಳ ನಿರ್ಣಯ'
     tp=[re.sub(r'\s+',' ',html.unescape(re.sub('<.*?>','',x))).strip() for x in re.findall('<h2[^>]*>(.*?)</h2>',m,re.S)]
     (O/'parts'/f'{n}.html').write_text(f'<!DOCTYPE html><html lang="kn"><meta charset="utf-8"><title>{n}</title><main>{m}</main></html>',encoding='utf8')
     P.append(dict(id=n,sec=sec,part=part,undone=n in UNDONE,topics=tp))
 toc=''
-for c,name in (('1','ಅಧ್ಯಾಯ 1: ಸ್ವರಗತಾಧ್ಯಾಯ'),('2','ಅಧ್ಯಾಯ 2: ರಾಗವಿವೇಕಾಧ್ಯಾಯ')):
+for c,name in (('1','ಅಧ್ಯಾಯ 1: ಸ್ವರಗತಾಧ್ಯಾಯ'),('2','ಅಧ್ಯಾಯ 2: ರಾಗವಿವೇಕಾಧ್ಯಾಯ'),('3','ಅಧ್ಯಾಯ 3: ಪ್ರಕೀರ್ಣಕಾಧ್ಯಾಯ'),('4','ಅಧ್ಯಾಯ 4: ಪ್ರಬಂಧಾಧ್ಯಾಯ (ನಡೆಯುತ್ತಿದೆ)')):
     toc+=f'<h2 class="part">{name}</h2>'; old=''
     for p in P:
         if p['id'][0]!=c: continue
@@ -43,7 +43,7 @@ nav a{{color:var(--red);text-decoration:none;min-height:44px;display:flex;align-
 </style></head><body>
 <nav hidden><a id="prev">‹ ಹಿಂದಿನದು</a><a href="#top">ಪರಿವಿಡಿ</a><a id="next">ಮುಂದಿನದು ›</a></nav>
 <main id="toc"><h1>ಸಂಗೀತರತ್ನಾಕರ</h1><p class="sub">ಶಾರ್ಙ್ಗದೇವ ವಿರಚಿತ · ಕನ್ನಡ ಅನುವಾದ, ಪರಿಶೀಲನೆಗಾಗಿ ಕರಡು</p>
-<p class="key">ಆರ್. ಕೆ. ಶೃಂಗಿ ಮತ್ತು ಪ್ರೇಮಲತಾ ಶರ್ಮಾ ಅವರ ಇಂಗ್ಲಿಷ್ ಅನುವಾದದಿಂದ. ಹಳದಿ ಪೆಟ್ಟಿಗೆಗಳಲ್ಲಿ ತಜ್ಞರನ್ನು ಕೇಳಬೇಕಾದ ಪ್ರಶ್ನೆಗಳಿವೆ. ಅಧ್ಯಾಯ 1 ಮತ್ತು 2 ಪೂರ್ತಿಯಾಗಿವೆ.</p>{toc}</main>
+<p class="key">ಆರ್. ಕೆ. ಶೃಂಗಿ ಮತ್ತು ಪ್ರೇಮಲತಾ ಶರ್ಮಾ ಅವರ ಇಂಗ್ಲಿಷ್ ಅನುವಾದದಿಂದ. ಹಳದಿ ಪೆಟ್ಟಿಗೆಗಳಲ್ಲಿ ತಜ್ಞರನ್ನು ಕೇಳಬೇಕಾದ ಪ್ರಶ್ನೆಗಳಿವೆ. ಅಧ್ಯಾಯ 1, 2 ಮತ್ತು 3 ಪೂರ್ತಿಯಾಗಿವೆ.</p>{toc}</main>
 <main id="read" hidden></main>
 <script>{{
 const P={json.dumps([[p['id'],p['undone']] for p in P])},$=i=>document.getElementById(i),nav=document.querySelector('nav');
