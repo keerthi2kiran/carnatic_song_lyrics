@@ -160,7 +160,8 @@ def attach(by_file):
         if own and letters(own) not in shown:
             columns = dict.fromkeys(f"{c}{s}" for c in ("Pallavi", "Anupallavi", "Charanam") for s in ("", "_kannada"))
             song.setdefault("alternates", []).append(
-                {**columns, **own, "file": "", "book": data["book_name"], "headings": (f"ಸಾಹಿತ್ಯ: {book['kn']}", f"Lyrics: {book['en']}")})
+                {**columns, **own, "file": "", "book": data["book_name"], "headings": ("ಸಾಹಿತ್ಯ", "Lyrics") if data["book_name"] in LESSONS
+                 else (f"ಸಾಹಿತ್ಯ: {book['kn']}", f"Lyrics: {book['en']}")})
 
 
 # ---- the notation ----------------------------------------------------------
@@ -241,7 +242,7 @@ def part(song, book_name, kannada):
             facts = (f'<p class="ssp-facts">{"" if book_name in LESSONS else str(data["number"]) + " · "}'
                      + " · ".join(esc(x) for x in (name if malika or not name else "rāga " + name, tala_en, composer) if x) + "</p>")
         if book_name in LESSONS:
-            hint = (f'As taught by {esc(book["by"])}; typed from handwritten notes. '
+            hint = (f'The pathantara is by {esc(book["by"])}; the sahitya is by {esc(composer)}. Typed from handwritten notes. '
                     f'<a href="{next(iter(BOOKS.values()))["index"]}.html#key">Symbols</a>')
         else:
             hint = (f'From <i>{esc(book["en"])}</i> by {esc(book["by"])} ({book["year"]}), {pages}, number {data["number"]}.\n'

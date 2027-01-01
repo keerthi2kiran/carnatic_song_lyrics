@@ -95,11 +95,12 @@ BOOKS = {
         "about": "compositions of C. Honnappa Bhagavatar", "type": "Krithis", "language": "Kannada"},
 }
 # versions learnt from a teacher, typed from handwritten sheets in the same way:
-# a tab on the song page, but not a book with pages, a year and a list page
+# a tab on the song page, but not a book with pages, a year and a list page.
+# only the pathantara is the teacher's, so the lyrics are not headed with the name
 LESSONS = {
     "pragalbh": {
-        "code": "RSP", "kn": "ವಿದ್ವಾನ್ ಆರ್. ಎಸ್. ಪ್ರಗಲ್ಭ ಅವರ ಪಾಠ", "en": "Version of Vid. R. S. Pragalbh",
-        "by_kn": "ವಿದ್ವಾನ್ ಆರ್. ಎಸ್. ಪ್ರಗಲ್ಭ", "by": "Vid. R. S. Pragalbh", "type": "Krithis", "language": "Telugu"},
+        "code": "RSP", "kn": "ಪಾಠಾಂತರ: ವಿದ್ವಾನ್ ಆರ್. ಎಸ್. ಪ್ರಗಲ್ಭ್", "en": "Pathantara of Vid. R. S. Pragalbh",
+        "by_kn": "ವಿದ್ವಾನ್ ಆರ್. ಎಸ್. ಪ್ರಗಲ್ಭ್", "by": "Vid. R. S. Pragalbh", "type": "Krithis", "language": "Telugu"},
 }
 
 LANGUAGES = {"Kannada": "ಕನ್ನಡ", "Sanskrit": "ಸಂಸ್ಕೃತ", "Telugu": "ತೆಲುಗು", "Hindi": "ಹಿಂದಿ",
@@ -182,7 +183,7 @@ RAGAS = dict(p.strip().split("=") for p in """
 ನೀಲಾಂಬರಿ=Neelambari""".strip().replace("\n", ";").split(";"))
 
 # the words of the section headings
-WORDS = {"ಪಲ್ಲವಿ": "Pallavi", "ಅನುಪಲ್ಲವಿ": "Anupallavi", "ಚರಣ": "Charanam", "ಸಮಷ್ಟಿ ಚರಣ": "Samashti Charanam",
+WORDS = {"ಪಲ್ಲವಿ": "Pallavi", "ಅನುಪಲ್ಲವಿ": "Anupallavi", "ಚರಣ": "Charanam", "ಸಮಷ್ಟಿ ಚರಣ": "Samashti Charanam", "ಶೇಷ ಚರಣ": "Sesha Charanam",
          "ಸಮಷ್ಠಿ ಚರಣ": "Samashti Charanam", "ಚಿಟ್ಟೆಸ್ವರ": "Chittaswara", "ಚಿಟ್ಟೆಸ್ವರ ಸಾಹಿತ್ಯ": "Chittaswara Sahitya",
          "ಎತ್ತುಗಡೆ ಸ್ವರ": "Ettugade Swara", "ಎತ್ತುಗಡೆಸ್ವರ": "Ettugade Swara", "ಎತ್ತುಗಡೆ ಸ್ವರಗಳು": "Ettugade Swaras",
          "ಉಗಾಭೋಗ": "Ugabhoga", "ಮಂಗಳ": "Mangalam", "ಗೀತೆ": "Geetham", "ಸಾಹಿತ್ಯ": "Sahitya",
@@ -194,7 +195,7 @@ WORDS = {"ಪಲ್ಲವಿ": "Pallavi", "ಅನುಪಲ್ಲವಿ": "Anupal
 
 # The tab of each book on a song page.
 TAB_NAMES = {
-    "pragalbh": ("ಪ್ರಗಲ್ಭ", "Pragalbh"),
+    "pragalbh": ("ಪ್ರಗಲ್ಭ್", "Pragalbh"),
     "sudhasagara": ("ಸುಧಾಸಾಗರ", "Sudhasagara"),
     "navaratnamale": ("ನವರತ್ನಮಾಲೆ", "Navaratnamale"),
     "gururaya": ("ಗುರುರಾಯರ ಕೃತಿ", "Gururayara"),

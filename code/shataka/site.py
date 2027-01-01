@@ -109,7 +109,8 @@ def cell(it, kn):
 
 def line(items, kn, cue=""):
     """A line, as review.py draws it: an underline runs over the items that
-    carry "u" (a bar inside it too; 2: a second line under it), a new one starts at "sp"; an arc runs from
+    carry "u" (a bar inside it too; 2: a second line under it), a new one starts at "sp"
+    ("sp": 2, all its lines anew); an arc runs from
     the note with "arc" to the one book.joined marks "_close"."""
     shown = book.joined(items)
     sung = [it for it in shown if it.get("w") and it["w"] != "."]
@@ -131,7 +132,7 @@ def line(items, kn, cue=""):
 
     for i, it in enumerate(shown):
         has = it.get("u", 0)
-        kept = max(has - 1, 0) if it.get("sp") and has <= under else min(has, under)
+        kept = 0 if it.get("sp") == 2 else max(has - 1, 0) if it.get("sp") and has <= under else min(has, under)
         if kept < under or kept < has:
             cut_arcs()
             out.append("</span>" * (under - kept) + '<span class="k">' * (has - kept))

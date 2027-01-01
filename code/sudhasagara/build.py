@@ -81,10 +81,12 @@ def item(tok):
 
 
 def items(text):
-    """typed.items, with & and <; any depth of { }."""
-    out, level, fresh, prev = [], 0, False, 0
+    """typed.items, with & and <; any depth of { }. With "akshara" in book.json
+    {{M p} n} after another underline starts both its lines anew ("sp": 2)."""
+    out, level, fresh, prev, opened = [], 0, False, 0, 0
     for tok in text.replace("{", " { ").replace("}", " } ").split():
         if tok == "{":
+            opened = opened if fresh else level
             level, fresh = level + 1, True
         elif tok == "}":
             level -= 1
@@ -94,7 +96,7 @@ def items(text):
                 it["u"] = 1 if "bar" in it else level
             if "bar" not in it:
                 if level and fresh and prev:
-                    it["sp"] = 1
+                    it["sp"] = 2 if level > 1 and not opened and BOOK.get("akshara") else 1
                 fresh, prev = False, level
             out.append(it)
     if level:

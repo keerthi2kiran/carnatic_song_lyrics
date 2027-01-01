@@ -1,7 +1,8 @@
 {
- "book": "ವಿದ್ವಾನ್ ಆರ್. ಎಸ್. ಪ್ರಗಲ್ಭ ಅವರ ಪಾಠ",
+ "book": "ಪಾಠಾಂತರ: ವಿದ್ವಾನ್ ಆರ್. ಎಸ್. ಪ್ರಗಲ್ಭ್",
  "by": "Vid. R. S. Pragalbh",
  "year": 0,
  "pdf": "../code/pragalbh/sheets.pdf",
- "english": true
+ "english": true,
+ "akshara": true
 }
