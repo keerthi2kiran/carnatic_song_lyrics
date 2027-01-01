@@ -106,13 +106,15 @@ def page(titles, secs, vol=1):
                 o.append({'V': '<div class="verses">', 'N': '<div class="notes">', 'L': '<ol>', 'G': f'<div class="g{" wide" if t.count("|") > 9 else ""}"><table>'}.get(k, ''))
             d = 'td' if k == was or (rows + [('', '')] * 2)[j + 1][0] != 'G' else 'th'; was = k   # a single row has no header
             if k == 'V': o.append('<p>' + '<br>'.join(x.strip() for x in t.split(' / ')) + '</p>')
-            elif k == 'S': o.append(f'<h3>{t}</h3>')
+            elif k == 'S': o.append(f'<h3>{ref(t)}</h3>')
             elif k == 'T': o.append(f'<p>{ref(t)}</p>')
             elif k == 'C': o.append(f'<p class="c">{ref(t)}</p>')
-            elif k == 'L': o.append(f'<li{" class=own" if t.startswith("(") else ""}>{ref(t)}</li>')
+            elif k == 'L':
+                num = re.match(r'(\d+)\. ', t)        # typed with its number: let the list show it, once
+                o.append(f'<li value="{num[1]}">{ref(t[num.end():])}</li>' if num else f'<li{" class=own" if t.startswith("(") else ""}>{ref(t)}</li>')
             elif k == 'G': o.append('<tr>' + ''.join(f'<{d}>{ref(x.strip())}</{d}>' for x in t.split('|')) + '</tr>')
             elif k == 'X': o.append('<div class="x"><b>ಸರಳ ವಿವರಣೆ (ಪುಸ್ತಕದ್ದಲ್ಲ)</b>' + ''.join(f'<p>{x}</p>' for x in html.escape(t).split(' | ')) + '</div>')
-            elif k == 'M': o.append(f'<div class="m"><b>ಪಾಠದ ಟಿಪ್ಪಣಿ (ಪುಸ್ತಕದ್ದಲ್ಲ):</b> {html.escape(t)}</div>')
+            elif k == 'M': o.append(f'<div class="m"><b>ಪಾಠದ ಟಿಪ್ಪಣಿ (ಪುಸ್ತಕದ್ದಲ್ಲ):</b> {ref(t)}</div>')
             elif k == 'Q': o.append(f'<div class="q">❓ {html.escape(t)}</div>')
             elif m == 'N*': o.append(f'<p id="s{i}"><b>*</b>{t}</p>')
             elif k == 'N':
