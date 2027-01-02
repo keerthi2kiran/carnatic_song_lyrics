@@ -18,3 +18,13 @@ Parts: 1-3a, 1-3b, 1-3c, 1-3d, 1-3e, 1-4a. Done so far:
 - 1-4a: 114R 115L 115R 116L 116R 117L 117R (two glosses added: kutatana, sadharani). 1-4a COMPLETE
 
 SECOND READING OF 1-3a TO 1-4a COMPLETE (2027-01-02)
+
+APPENDICES AND INTRODUCTIONS (2027-01-02)
+- 1-a1 (219R-222L) typed; Sanskrit compared with Sushruta and Charaka on sa.wikisource; second reading against the scans done (no change)
+- 1-a2 (222R-224R) typed, clean; second reading done (no change)
+- 1-a3 (225L-234R) typed, clean; two worn places on pp. 410 and 411 marked; second reading against all scans done, one added heading removed
+- 1-0a (3R-8R) typed partly without the scans open, then every line of 4L-8R checked against the scans; five small corrections
+- 1-0b (9L-19R) typed; second reading done (one verb corrected, one added heading removed)
+- 2-0 (vol. 2, 4L-7R) typed; second reading done (no change)
+
+ALL PARTS OF BOTH VOLUMES TYPED AND READ TWICE (2027-01-02)
