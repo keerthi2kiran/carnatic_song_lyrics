@@ -28,3 +28,10 @@ APPENDICES AND INTRODUCTIONS (2027-01-02)
 - 2-0 (vol. 2, 4L-7R) typed; second reading done (no change)
 
 ALL PARTS OF BOTH VOLUMES TYPED AND READ TWICE (2027-01-02)
+
+CHECKED AGAINST OTHER EDITIONS (2027-01-02)
+Sources: R. Sathyanarayana's Kannada translation (1968, sections 1-3 of chapter 1), Adyar vol. 1, Bhavaprakashana (Baroda).
+- 1.2.105 sharngin = Sharngadeva (was Dhanvantari): translation changed, note added
+- 1-3a Sharadatanaya's first dhatu = skin; 1.3.36 raktika kept; 1.4.21 druhina = Shiva, the commentaries are silent
+- Random checks: verses of 1.1-1.3 against Sathyanarayana, nine later sections against the scans: no mistakes found
+- 1.4.55-60 (pages 198-201 missing): translation checked against Kallinatha and Simhabhupala, Adyar vol. 1 pp. 154-161, no change; four explanations (X) added
